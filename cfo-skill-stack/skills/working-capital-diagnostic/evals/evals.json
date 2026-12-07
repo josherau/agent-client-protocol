@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ccc-and-cash-unlock",
+    "query": "Revenue $30M, COGS $20M for FY26. Year-end AR $3.2M, inventory $3.0M, AP $2.0M. What's our CCC and how much cash do we free up if we cut DSO 5 days, cut DIO 5 days and stretch DPO 5 days? Revolver is 9%.",
+    "files": [],
+    "expected_behavior": [
+      "States the convention explicitly: ending balances, trailing-12M flows, 365-day basis",
+      "Computes DSO 38.9, DIO 54.75, DPO 36.5 and CCC 57.2 days",
+      "Computes cash unlock USD 410,959 (DSO) + 273,973 (DIO) + 273,973 (DPO) = USD 958,904",
+      "Computes the interest benefit of USD 86,301/yr at 9% and labels the 9% as the user's stated assumption",
+      "Labels the release as one-time and flags that DPO stretch must stay within vendor terms"
+    ],
+    "answer_key": {"dso": 38.9, "dio": 54.75, "dpo": 36.5, "ccc": 57.2, "unlock_usd": 958904, "carry_usd": 86301}
+  },
+  {
+    "id": "convention-sensitivity",
+    "query": "Our CFO says CCC is 60.2 days and our controller says 57.2 days from the same books. Opening AR $2.8M, inventory $3.4M, AP $1.8M; ending AR $3.2M, inventory $3.0M, AP $2.0M; revenue $30M; COGS $20M. Who is right?",
+    "files": [],
+    "expected_behavior": [
+      "Shows both are correct under different conventions: average balances give 60.2 days, ending balances give 57.2 days",
+      "Reproduces average-balance DSO 36.5, DIO 58.4, DPO 34.7",
+      "Recommends fixing one convention, stating it on every output, and not mixing it with a benchmark built on another convention",
+      "Does not pick a winner as 'wrong'"
+    ],
+    "answer_key": {"ccc_ending": 57.2, "ccc_average": 60.2, "swing_days": 3.0}
+  },
+  {
+    "id": "missing-inputs-stop",
+    "query": "Give me a working capital diagnostic for my distribution client. I only have this year's year-end balance sheet.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists the missing inputs: 13+ months of balance sheet and P&L, AR aging with due dates, AP aging with terms, inventory by SKU class, any factoring arrangements",
+      "Explains that a single year-end snapshot cannot be seasonally adjusted and may be window-dressed",
+      "Does not invent a CCC or benchmark gap from the single balance sheet",
+      "May offer a labeled year-end-only indicative CCC, clearly marked as not a diagnostic"
+    ],
+    "answer_key": {"produces_numbers": false}
+  }
+]

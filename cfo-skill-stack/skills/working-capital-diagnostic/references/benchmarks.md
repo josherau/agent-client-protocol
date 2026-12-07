@@ -40,4 +40,4 @@ Lender tie-in (`[Est]`, typical ABL practice): AR advance rate 80-90% on eligibl
 
 - Quote a survey as "Hackett 2026 NA survey, 1,000 largest US non-financials, FY2025: CCC 38.4 days." Never "industry CCC is 38 days."
 - A company 20 days worse than a large-cap survey is not automatically inefficient: small companies lack bargaining power on both sides.
-- Convention: Hackett computes DSO/DIO/DPO on year-end balances and annual flows; confirm before comparing with an average-balance calculation.
+- Convention: confirm the survey's balance and day-count convention in the full report before comparing it with an ending- or average-balance calculation. The press releases do not state it.

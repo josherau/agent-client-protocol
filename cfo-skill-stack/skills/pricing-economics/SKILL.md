@@ -76,6 +76,7 @@ The governing principle: **profit sensitivity is computed from the client's own 
 - **Finite-move constant-elasticity threshold** ε* = ln(1 ÷ (1 + |%ΔV*|)) ÷ ln(1 + ΔP).
 - **Dollar impact** = ΔP$ × Q_after − (Q_before − Q_after) × (P_before − VC).
 - **Lerner sanity check** (P − MC) ÷ P = −1 ÷ ε. ε = −2 → 50% margin; −4 → 25%. Sanity only; capacity and fixed cost override.
+- **Discount volume lift** needed for a discount d at CM% m: d ÷ (m − d). 10% at CM 50% → +25.0%; 20% at CM 50% → +66.7%.
 - **Break-even units** = Fixed ÷ (P − VC). **Margin of safety** = (Rev − BE Rev) ÷ Rev. **DOL** = CM$ ÷ EBIT.
 
 **Worked example** (USD, FY26) [Calc], verified in Python. Revenue 20.0M, variable cost 12.0M, fixed 7.0M, EBIT 1.0M, CM% 40%:
@@ -88,6 +89,18 @@ The governing principle: **profit sensitivity is computed from the client's own 
 | Fixed cost −1% | +70K | +7.0% |
 
 Price +5%: %ΔV* = −0.05 ÷ (0.40 + 0.05) = **−11.1%**. Local elasticity limit 2.5; finite-move limit ε* = ln(1/1.1111) ÷ ln(1.05) = **−2.41**. Price −5%: needs **+14.3%** volume. Price −10% at CM 30%: **+50%**; at CM 20%: **+100%**. If +5% price loses 2% of 100,000 units at P = 100, VC = 60: impact = 5 × 98,000 − 2,000 × 40 = **USD +410K**. DOL = 8.0M ÷ 1.0M = **8.0x**.
+
+**Special cases** (apply before reporting the grid):
+
+| Case | Treatment |
+|---|---|
+| Multi-product with cross-sell or attach | Compute break-even on the bundle CM$ (lead product + attach), not the lead product alone. |
+| Subscription / contracted revenue | Volume loss arrives only at renewal; spread the effect over the renewal calendar, not the calendar year. Cohort math → `private-equity:unit-economics`. |
+| Capacity-constrained | If demand exceeds capacity, volume loss costs nothing until demand falls below capacity; price is the rationing tool. Test with the capacity-adjusted break-even. |
+| Price cut to fill idle capacity | Use incremental CM only if the cut is fenced from existing customers; otherwise existing volume reprices at the lower price (cannibalization = existing Q × ΔP). |
+| Pass-through of a cost increase | Required price move to hold CM$ is ΔP$ = ΔC$; to hold CM% it is ΔC$ ÷ (1 − CM%). Mechanics in `price-increase-playbook`. |
+| Tiered line with downgrade risk | Net impact = Σ over tiers of (tier ΔP × retained Q) − migrated Q × (old tier CM$ − new tier CM$). Report migration share explicitly. |
+| FX-exposed price | Convert to functional currency before CM%; see `gross-margin-bridge` for the FX bar. |
 
 ## Deliverable
 
@@ -114,6 +127,7 @@ House style: currency/units/period on every figure; `[Data]/[Calc]/[Est]`; concl
 
 ## Common mistakes
 
+- Mixing sign conventions: ΔP is a signed fraction, so %ΔV* is negative for a rise (volume you can lose) and positive for a cut (volume you must gain). Print the sign in every grid header.
 - Blending CM% across segments with different mix, then applying one break-even to all.
 - Applying the local elasticity rule to a 10%+ move without the finite-move check.
 - Treating allocated overhead as variable, which understates volume tolerance.

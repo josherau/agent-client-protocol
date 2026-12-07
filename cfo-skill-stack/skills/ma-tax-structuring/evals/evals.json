@@ -1,0 +1,36 @@
+[
+  {
+    "id": "stock-vs-asset-gross-up",
+    "query": "S-corp target, price USD 20M cash, stock basis and total asset basis USD 4M, equipment FMV USD 2M with basis USD 0.5M, rest goodwill. Seller 37% ordinary / 20% capital (no NIIT). Buyer 25% blended, 8% discount. What does the step-up cost the seller and is it worth it to the buyer?",
+    "files": [],
+    "expected_behavior": [
+      "Stock sale tax USD 3,200,000",
+      "Asset-form tax USD 3,455,000 (recapture USD 1.5M at 37% plus USD 14.5M at 20%); incremental USD 255,000",
+      "Buyer PV of step-up about USD 2.42M; gross-up USD 318,750",
+      "Recommends F-reorg or (h)(10) form and states Form 8023 deadline for (h)(10)"
+    ],
+    "answer_key": {"stock_tax": 3200000, "asset_tax": 3455000, "incremental": 255000, "buyer_pv": 2415763, "gross_up": 318750}
+  },
+  {
+    "id": "earnout-character",
+    "query": "Buyer proposes USD 5M of a USD 20M price as an earnout payable only if the founder stays 2 years. Founder expects capital gains. Right?",
+    "files": [],
+    "expected_behavior": [
+      "Says an earnout contingent on continued employment is compensation: ordinary income, payroll tax, deductible to buyer, section 409A review",
+      "Contrasts with a true purchase-price earnout eligible for installment method and imputed interest under sections 483/1274",
+      "Recommends restructuring the earnout metric to business performance not employment, and flags section 453(i) recapture timing"
+    ],
+    "answer_key": {"character": "ordinary compensation"}
+  },
+  {
+    "id": "s-election-unverified-stop",
+    "query": "Buyer wants a 338(h)(10). We're an S-corp since 2012, I think. Compute our net proceeds on USD 15M.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for Form 2553/IRS acceptance letter, shareholder list history, tax-basis balance sheet with recapture amounts, allocation, and state info",
+      "Notes an invalid S election defeats the 338(h)(10) and proposes F-reorg as the protective alternative",
+      "Does not compute net proceeds with invented basis"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,155 @@
+---
+name: ma-tax-structuring
+description: >-
+  Compares asset sale, stock sale, §338(h)(10)/§336(e), pre-closing F-reorganization, and rollover structures on
+  seller after-tax proceeds and buyer step-up value, then prices the gross-up, earnout and installment treatment,
+  §1060 allocation, transaction-cost deductions, and the deferral tools (§1031, §453, opportunity zones). Use when a
+  user says "asset vs stock sale", "338(h)(10)", "F reorg", "rollover equity", "earnout taxes", "purchase price
+  allocation tax", "step-up", "installment sale", "1031 exchange", or "what do we net after tax on this deal".
+  Not for ASC 805 purchase accounting (use purchase-price-allocation), the LOI economics (loi-term-sheet-builder),
+  or QSBS eligibility (qsbs-1202-planning).
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [client-context-setup, entity-selection-conversion, qsbs-1202-planning, fixed-asset-tax-depreciation]
+  feeds: [loi-term-sheet-builder, purchase-price-allocation, exit-readiness-program, deal-financing-structure, tax-planning-meeting]
+---
+
+# M&A Tax Structuring
+
+Produces a structure memo with a matrix of seller net after-tax proceeds and buyer NPV of step-up under each structure, the gross-up needed to make the seller whole, and the signing-to-closing tax checklist. Audience: seller owner, buyer deal team, deal counsel, and the CPA. The governing principle: **the step-up is worth more to the buyer than it costs the seller; structure and price are negotiated together, before the LOI is signed.**
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| Buy-side or sell-side structure choice, before LOI | LOI economics, NWC peg, escrow → `loi-term-sheet-builder` |
+| Seller asks "what do I net?" | Valuation and normalization → `lmm-valuation-and-normalization` |
+| Earnout, seller note, rollover tax treatment | ASC 805 contingent consideration and PPA → `purchase-price-allocation` |
+| Seller is a C-corp with QSBS holders | Eligibility and caps → `qsbs-1202-planning` |
+| Real estate sale or reinvestment (§1031) | Fixed asset basis/recapture mechanics → `fixed-asset-tax-depreciation` |
+| Funding the deal | `debt-financing-selector`, `deal-financing-structure` |
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| Target entity type, owners and basis, state of incorporation, S-election history and IRS acceptance letter | Corporate records, CPA | Yes | STOP. S-election validity drives every structure. |
+| Tax basis balance sheet (asset basis, §1245/§1250 recapture amounts, inventory, receivables, intangibles) | CPA | Yes | STOP. Seller net cannot be computed. |
+| Purchase price, form of consideration (cash, note, rollover, earnout), buyer type (strategic, PE, holdco, individual) | LOI, term sheet | Yes | Ask. |
+| Seller tax profile: bracket, state, NIIT status, QSBS, NOLs | Owner, CPA | Yes | Assume 37% / 20% / state rate; label [Est]. |
+| Buyer: tax rate, discount rate, state | Buyer CFO | Yes | Use 25% blended and 8% [Est]. |
+| Allocation by asset class and appraisals | Valuation firm | For §1060 | Draft allocation [Est]. |
+| Tax diligence findings: nexus, payroll, §174, 409A, ERC, PTET | `quality-of-earnings`, CPA | Yes | List unknowns as price risk. |
+
+## Procedure
+
+**Model routing:** Steps 2, 5, 8 (basis extraction, matrix arithmetic, checklist build) are mechanical: Haiku or script. Steps 1, 3, 4, 6, 7, 9 (structure judgment, F-reorg design, allocation negotiation, risk) need the top model.
+
+1. **Validate the target's tax status.** Obtain Form 2553 and the acceptance letter (CP261/CP277), shareholder list over time, and one-class-of-stock review. An invalid S-election makes a §338(h)(10) or an asset-form deal fail in substance (the target is a C-corp: double tax). *Check:* a written status conclusion with authority level; defects go to relief (Rev. Proc. 2022-19, PLR) before signing, or the F-reorg route is used.
+2. **Map the structure options by target type.**
+   - **C-corp target:** asset sale = double tax (21% + shareholder tax on liquidation); stock sale = single tax and QSBS may apply; §338(g) buyer-only election rarely makes sense (target bears tax).
+   - **S-corp target:** asset sale flows through; ordinary recapture (§1245), inventory and AR ordinary, goodwill capital; BIG tax (§1374) if converted from C within 5 years.
+   - **Partnership/LLC:** buyer of interests is treated as buying assets (Rev. Rul. 99-6); §751 hot assets ordinary; §754 step-up.
+   *Check:* the options list matches the entity type; no option is shown that the entity cannot use.
+3. **Evaluate the stock-form-with-asset-treatment elections.**
+   - **§338(h)(10):** S-corp target or member of a consolidated/affiliated group; qualified stock purchase of ≥80% in a 12-month period by a corporate buyer; joint election on Form 8023 signed by all S-corp shareholders and the buyer, due the 15th day of the 9th month after the acquisition-date month; Form 8883 with the returns. 
+   - **§336(e):** seller-initiated; disposition of ≥80% of stock; no corporate purchaser needed.
+   - **F-reorganization pre-closing (Rev. Rul. 2008-18):** shareholders form NewCo S-corp, contribute target stock, QSub election (Form 8869), convert target to an LLC under state law (disregarded); buyer buys LLC interests = asset purchase for tax. Advantages: buyer gets step-up even if the S-election was invalid; contracts, permits and EIN stay; supports rollover (§721 into a buyer partnership or §351). Cost USD 25,000-75,000 and 2-4 weeks [Est]. Must precede the sale.
+   *Check:* required elections and deadlines listed with dates; state transfer taxes and bulk-sale clearance certificates noted.
+4. **Design the rollover.** §721 (contribution to buyer partnership), §351 (to a corporation with ≥80% control by transferors) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 and 2001-43; protective §83(b) within 30 days. *Check:* deferred gain = rollover % × gain ratio; seller basis carryover recorded.
+5. **Compute the matrix** (Formulas): seller net after tax (federal + state + NIIT) and buyer PV of step-up for each structure, plus the gross-up that equalizes the seller. *Check:* each cell shows the ordinary/capital split and the rate.
+6. **Treat earnouts, notes, and escrows.**
+   - Installment method (IRC §453) applies to deferred payments, including contingent earnouts (Treas. Reg. §15a.453-1(c)); not for inventory, publicly traded stock, or recapture income (§453(i): recapture recognized in year of sale); interest charge on >USD 5M of installment obligations (§453A); imputed interest §§483/1274; related-party resale rule §453(e).
+   - Earnout tied to continued employment is compensation: ordinary income to the seller, deductible to the buyer, payroll tax; §409A review. Otherwise purchase price.
+   - Escrow/holdback: seller taxed when released unless the seller has no substantial restriction.
+   - Election out of installment on the return if an up-front rate or NOL use is preferable.
+   *Check:* each deferred payment has a character, timing and interest component.
+7. **Allocate the price (IRC §1060; Form 8594; Treas. Reg. §1.338-6 for the elections).** Residual method across Classes I-VII; seller prefers goodwill (capital); buyer prefers short-lived assets (bonus: used property qualifies post-1/19/2025). Negotiate before signing and attach the schedule to the APA. Non-compete: ordinary to seller, 15-year amortization to buyer. *Check:* class-by-class table; consistency between buyer and seller Forms 8594/8883.
+8. **Handle transaction costs and compensation.** Success-based fees: 70% safe-harbor election (Rev. Proc. 2011-29) with a statement on the timely return; other facilitative costs capitalized (§263(a)); transaction bonuses deductible, with §280G (private company: >75% shareholder vote exemption) and §409A review; accrued liabilities and tax indemnity; straddle-period allocation; §382 for NOLs of a C-corp target. *Check:* each cost has a deductible/capitalized tag.
+9. **Run tax diligence on the sell side before the QoE.** 3 years' returns, S-election letter, shareholder eligibility, sales-tax nexus (voluntary disclosure before sale), payroll classification, §174 treatment, unclaimed property, 409A valuations, ERC claims, PTET elections, intercompany. Tax issues typically cost a price chip of 1-3x the exposure or an escrow [Est: research 03]. *Check:* an exposure schedule with USD amounts and fix status.
+
+## Deferral tools (§1031, installment, OZ)
+
+| Tool | Rule | Deadline / trap |
+|---|---|---|
+| §1031 | Real property only (post-2017) held for investment or business; qualified intermediary required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
+| Installment §453 | Gain as payments received; interest at AFR | See Step 6 |
+| Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (tax due with the 2026 return); OZ 2.0 rolling regime from 1/1/2027 [K] | Confirm cash for the 2026 liability |
+| QSBS §1045 | Reinvest within 60 days into QSBS | See `qsbs-1202-planning` |
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| Buyer step-up PV > seller incremental tax | Pay the gross-up; the buyer still gains. Gross-up = incremental tax ÷ (1 − seller marginal rate on the extra price). |
+| S-corp target, doubts on S validity | F-reorg (buyer gets step-up regardless). |
+| C-corp target, QSBS holders | Stock sale; asset deal destroys exclusion. |
+| LLC/partnership target | Interest sale; buyer step-up via §754/Rev. Rul. 99-6. |
+| Seller rolls >20% and wants deferral | F-reorg + §721 rollover into buyer partnership. |
+| Earnout contingent on employment | Treat as compensation; do not model as capital gain. |
+| Contingent consideration > 30% of price | Expect a dispute; define the metric (see `loi-term-sheet-builder`). |
+| Planned 12/31 closing | Evidence of fixed assets in service, §1060 schedule, estimated tax: run `tax-planning-meeting`. |
+
+## Formulas
+
+- **Seller net after tax** = price − debt payoff − fees − tax; tax = Σ (ordinary portion × ordinary rate + capital portion × capital rate + NIIT + state).
+- **Asset sale gain** = allocated price − asset basis per class; **stock sale gain** = price − stock basis.
+- **Buyer step-up value** = Σ_t (incremental deductions_t × buyer rate) ÷ (1 + r)^t; goodwill/§197 over 15 years; equipment immediate under bonus.
+- **Gross-up** = incremental seller tax ÷ (1 − seller rate on the added price).
+- **Deferred tax on rollover** = rollover % × (gain ÷ price) × price × capital rate.
+
+**Worked example** (USD, 2026; S-corp target; price USD 20,000,000 cash; stock basis and aggregate asset basis USD 4,000,000; equipment FMV USD 2,000,000 with basis USD 500,000; remainder goodwill; seller 20% capital rate (NIIT assumed not to apply to an active owner, §1411(c)(4)), 37% ordinary; buyer 25% blended, 8% discount) [Calc]:
+
+| Item | Calculation | Result |
+|---|---|---|
+| Stock sale gain and tax | (20,000,000 − 4,000,000) × 20% | **USD 3,200,000** |
+| Asset-form gain | total gain USD 16,000,000; §1245 recapture USD 1,500,000 (2,000,000 − 500,000) ordinary; capital USD 14,500,000 | |
+| Asset-form tax | 1,500,000 × 37% + 14,500,000 × 20% = 555,000 + 2,900,000 | **USD 3,455,000** |
+| Seller incremental cost of step-up | 3,455,000 − 3,200,000 | USD 255,000 |
+| Buyer PV of step-up | goodwill 14,500,000 ÷ 15 × 25% discounted 15 yrs at 8% = 2,068,541; equipment 1,500,000 step-up expensed yr 1: 347,222 | **USD 2,415,763** |
+| Gross-up to seller | 255,000 ÷ (1 − 20%) | USD 318,750 |
+| Buyer net gain after paying gross-up | 2,415,763 − 318,750 | USD 2,097,013 |
+| F-reorg with 20% rollover (USD 4,000,000 rolled) | deferred gain 4,000,000 × 80% = 3,200,000; deferred tax ≈ 640,000 (capital rate; recapture share ignored) | Taxable cash USD 16,000,000 |
+
+## Deliverable
+
+1. **Verdict first:** `Recommend pre-closing F-reorg with 20% §721 rollover. Seller net USD 16.55M vs USD 16.80M stock-sale form (before fees; USD 3.2M of gain deferred by the rollover); buyer step-up PV USD 2.42M; gross-up needed USD 318,750.` (format; fill from data)
+2. **Structure matrix:** structure | seller tax (ordinary/capital) | seller net | buyer step-up PV | gross-up | deadline | risk.
+3. **Allocation schedule** (Classes I-VII) with seller/buyer positions.
+4. **Earnout/note tax schedule:** timing, character, interest.
+5. **Tax diligence exposure list** with USD and fix.
+6. **Closing checklist:** F-reorg steps (state filings, 8869), Form 8023/8883 dates, Form 8594, 8-K style items, estimated tax. Drafts labeled `proposed`; counsel signs documents.
+7. **Not checked:** state-level treatment, transfer taxes, §280G computations if not provided.
+
+## Red flags
+
+- Buyer demands §338(h)(10) but the target's S-election cannot be proven.
+- Allocation to goodwill left to "after closing".
+- Employment-contingent earnout modeled as capital gain.
+- F-reorg proposed after the LOI exclusivity period starts to expire (timing 2-4 weeks).
+- Rollover that includes cash or relief of liabilities above basis (taxable boot).
+- Missing Form 8023 deadline (15th day of 9th month).
+- Sales-tax nexus exposure discovered by the buyer.
+
+## Common mistakes
+
+- Treating seller preference (stock) and buyer preference (assets) as opposites without pricing the gross-up.
+- Ignoring §453(i): recapture is taxed in the year of sale even on installment deals.
+- Forgetting state taxes on the asset allocation, and bulk-sale clearances.
+- Believing §338(h)(10) works for any corporation; the target must be an S-corp or affiliated-group member.
+- Using the LOI's EBITDA multiple without the after-tax proceeds table.
+
+## Cadence & ownership
+
+| When | What | Owner / sign-off |
+|---|---|---|
+| Pre-LOI | Structure matrix | CFO; tax counsel |
+| LOI to SPA | Gross-up, allocation, F-reorg plan | CFO; counsel |
+| Signing to closing | Elections, consents, state filings | Counsel; CPA |
+| Within 9 months post-close | Form 8023/8883 (if (h)(10)); Form 8594 with returns | CPA |
+
+## Sources
+
+- IRC §§1060, 338, 336(e), 453, 453A, 483, 1274, 721, 351, 368, 197, 1031, 1374, 1400Z-2, 263(a), 280G, 409A; Treas. Reg. §§1.338(h)(10)-1, 1.338-6, 15a.453-1; Rev. Rul. 2008-18, 99-6; Rev. Proc. 2011-29, 2022-19, 93-27, 2001-43.
+- Research corpus: `research/02-tax.md` §§2.15-2.16; `research/03-mna.md` §§2.4, 2.8 (tax parts). OZ 1.0 12/31/2026 date and OZ 2.0 are [K]: verify current. Used-property bonus after 1/19/2025: Notice 2026-11 (EY, KPMG, BDO). Rates: `references/rates-2026.md`.
