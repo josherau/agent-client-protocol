@@ -59,14 +59,14 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 2. **Build the do-nothing baseline.** For each entity and owner, project 2026 taxable income: YTD actual plus Q4 forecast, adjusted for book-to-tax items known (meals 50%, §174A, depreciation, PTET).
    - Federal: use `references/rates-2026.md`. Pass-through owners: ordinary at up to 37%, §199A, SE/FICA, NIIT 3.8% where applicable. C-corp: 21%.
    - State: each state's rate on its apportioned base.
-   - Estimated-tax position: C-corp safe harbor is 100% of current-year tax (large corporations cannot use prior year); individuals 100% of prior-year tax (110% if prior-year AGI > USD 150,000; IRC §6654(d)). Compute the Q4 payment due (12/15/2026 C-corp; 1/15/2027 owner) and the expected balance due.
+   - Estimated-tax position: C-corp safe harbor is 100% of current-year tax (large corporations, taxable income ≥ USD 1M in any of the 3 prior years, may use prior-year tax only for the first installment, IRC §6655(d)(2)); individuals 100% of prior-year tax (110% if prior-year AGI > USD 150,000; IRC §6654(d)). Compute the Q4 payment due (12/15/2026 C-corp; 1/15/2027 owner) and the expected balance due.
    - Marginal rate for each owner: federal + state + the SALT-cap torpedo (48.1% effective federal rate in the MAGI band USD 505,000-606,333 when state tax exceeds the cap; see `ptet-salt-planning`).
    *Check:* baseline total tax reconciles to prior-year effective rate within an explainable bridge (income change × marginal rate). Unexplained gap >10% → re-check inputs.
 3. **Screen the menu.** For every lever below, answer: applicable? input present? deadline still reachable? Drop levers failing any test and list them in "Not evaluated" with the reason.
 4. **Quantify each surviving lever** with the formula in Formulas. For each: mechanism, authority, USD after-tax cash effect (current year and PV), cash needed now, cash cost of the underlying spend, deadline, risk rating, owner. Delegate the mechanics to the specialist skill and import its number; do not recompute a number the specialist owns.
 5. **Apply the economic-substance and spend filters.**
    - IRC §7701(o): both an objective (meaningful change in economic position) and a subjective (substantial non-tax purpose) prong. A strategy whose only motive is tax is removed.
-   - Spend filter: never spend USD 1 of cash to save less than USD 0.50 of tax unless the asset is needed anyway. A pure deferral item is shown as PV benefit only.
+   - Spend filter: never spend USD 1 of cash to save less than USD 0.50 of tax unless the asset is needed anyway [H, house rule]. A pure deferral item is shown as PV benefit only.
    - Run `tax-controversy-and-risk` listed-transaction screen on anything promoter-sourced.
 6. **Rank** by: (after-tax cash saved, PV) ÷ (effort days × risk weight). Risk weights: Low 1 (statute/regs, mechanical), Medium 2 (facts-intensive, documentation-dependent), High 4 (aggressive, promoter-sold). State the authority level for each position: "should" (clear authority), "more likely than not", or "substantial authority" (IRC §6662(d)(2)(B)).
 7. **Build the scenario table:** Do nothing vs Plan A (all Low-risk levers) vs Plan B (A plus Medium). Columns: federal tax, state tax, total cash tax in 2026, deferred tax, PV benefit at 7% [Est], cash cost of underlying spend, risk, binding deadline. Show interactions: §199A is reduced by retirement contributions, bonus and PTET (they lower QBI); wage-related levers interact with `s-corp-owner-compensation`.
@@ -96,7 +96,7 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 ### Timing levers (owned here)
 
 - **Cash method:** deduct expenses charged or mailed by 12/31; 12-month rule for prepaids (Treas. Reg. §1.263(a)-4(f)); defer invoicing only where no constructive receipt (income is taxed when available).
-- **Accrual method:** bonuses accrued at 12/31 and paid within 2.5 months are deductible in 2026 (Treas. Reg. §1.404(b)-1T), **except** amounts owed to a >50% owner or S-corp shareholder, which are deductible only when paid (IRC §267(a)(2)). Recurring-item exception: 8.5 months (§461(h)). Advance payments: §451(c) deferral.
+- **Accrual method:** bonuses accrued at 12/31 and paid within 2.5 months are deductible in 2026 (Treas. Reg. §1.404(b)-1T), **except** amounts owed to a >50% C-corp owner, any S-corp shareholder or any partner, which are deductible only when paid (IRC §267(a)(2), (b), (e)). Recurring-item exception: 8.5 months (§461(h)). Advance payments: §451(c) deferral.
 - **Write-offs:** bad debts by specific charge-off with documented collection effort; obsolete inventory sold, destroyed, or offered at reduced price by 12/31; abandoned assets; worthless stock (§165(g)); §1244 ordinary loss up to USD 50,000 / 100,000 MFJ.
 - **Charitable:** C-corp deduction only above 1% of taxable income, 10% ceiling, 5-year carryforward; plan a gift only if donating anyway.
 - **Distributions:** S-corp distributions pro rata and within basis (Form 7203); see `s-corp-owner-compensation`.
@@ -112,7 +112,7 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 | 12/15/2026 | C-corp 4th estimated payment | EFTPS confirmation |
 | 12/31/2026 | Accountable plan written; owner comp reset runs through payroll before 12/31 | Plan document, payroll register |
 | 1/15/2027 | Owner 4th estimate (individual) | IRS Direct Pay confirmation |
-| Return due date (3/16/2027 S-corp/partnership if calendar; 4/15/2027 C-corp and individual; extended dates) | Profit-sharing contributions; §174A statements; Form 3115; election statements | Filed return copy |
+| Return due date (3/15/2027 S-corp/partnership if calendar; 4/15/2027 C-corp and individual; extended dates) | Profit-sharing contributions; §174A statements; Form 3115; election statements | Filed return copy |
 
 Verify each date against `tax-compliance-calendar` and each state's current rules before the meeting.
 
@@ -143,7 +143,7 @@ Verify each date against `tax-compliance-calendar` and each state's current rule
 | Lever | Calculation | After-tax cash effect |
 |---|---|---|
 | PTET: pay 6.0% on USD 1,200,000 allocable income | 1,200,000 × 6.0% = USD 72,000 paid; × 37% | **USD 26,640 permanent** |
-| Equipment needed anyway: USD 300,000, in service 12/22/2026, 100% bonus | 300,000 × 37% = USD 111,000 deferred; reversing over 7 yrs SL proxy, PV at 7% | **USD 25,541 PV benefit** (USD 111,000 is timing, not saving) |
+| Equipment needed anyway: USD 300,000, in service 12/22/2026, 100% bonus | 300,000 × 37% = USD 111,000 deferred; reversing over 7 yrs SL from 2027 [Est proxy; the actual MACRS mid-quarter schedule differs], PV at 7% | **USD 25,541 PV benefit** (USD 111,000 is timing, not saving) |
 | Cash balance + 401(k) for owner age 52 | see `retirement-plan-tax-design` | imported |
 | Optional purchase of USD 300,000 asset not needed | saves USD 111,000 tax, costs USD 300,000 cash | **−USD 189,000 net cash: reject** |
 

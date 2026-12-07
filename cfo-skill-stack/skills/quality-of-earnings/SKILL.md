@@ -55,7 +55,7 @@ A QoE is a consulting engagement, not an audit or review. It gives no assurance 
 3. **Reconcile book to tax return.** Tie TTM and each prior year pre-tax book income to the return via Sch. M-1/M-3. *Check:* unexplained variance > 5% of pre-tax income [Est] goes to the findings log (hidden income or cash-basis tax reporting).
 4. **Revenue quality (ASC 606).**
    - Cut-off: test the last 10 and first 10 business days of each year-end and the last 3 months; 25-40 invoices per year to contract/PO/delivery evidence.
-   - Credit memos issued in the 60 days after period end > 1% of period revenue is a red flag.
+   - Credit memos issued in the 60 days after period end > 1% of period revenue is a red flag [Est].
    - Price/volume/mix bridge; recurring vs one-time split; backlog roll-forward; logo and dollar churn, NRR for subscription.
    - Concentration: top-1/5/10 customers as % revenue and gross profit, three years.
    *Check:* every revenue adjustment cites an invoice or contract. Route policy questions to `revenue-recognition-606`.
@@ -155,11 +155,11 @@ A QoE is a consulting engagement, not an audit or review. It gives no assurance 
 | **Price impact** at 6.0x | (4,145 − 3,295) × 6.0 = **USD 5,100K** | |
 | Cash conversion | (3,295 − 400 capex − 150 ΔNWC) ÷ 3,295 = 83.3% | green |
 
-NWC peg: normalized month-end NWC, USD K, Oct to Sep: 1,020 1,060 1,110 1,180 1,250 1,300 1,280 1,210 1,140 1,090 1,050 1,030. TTM average **1,143.3** (6-month 1,133.3). Peak-to-trough range 280 ÷ 1,143 = 24.5%, just under the 25% seasonality trigger, so use the average with a USD 50K deductible collar and document that a peak-month close (1,300) would add USD 156.7K to price. Net debt: bank debt 1,800 + finance leases 220 + accrued interest 15 + deferred payroll taxes 140 + earned bonuses 120 + transaction bonuses 200 + employer tax 15.3 (7.65% [Est]) + pre-close income tax 85 + customer deposits (cost-to-serve, negotiated) 300 = 2,895.3; less unrestricted cash 390 (450 reported less 60 trapped) = **2,505.3**. EV 19,770 (3,295 × 6.0) → equity value **USD 17,264.7K**.
+NWC peg: normalized month-end NWC, USD K, Oct to Sep: 1,020 1,060 1,110 1,180 1,250 1,300 1,280 1,210 1,140 1,090 1,050 1,030. TTM average **1,143.3** (6-month 1,133.3). Peak-to-trough range 280 ÷ 1,143 = 24.5%, just under the 25% seasonality trigger, so use the average with a USD 50K deductible collar and document that a peak-month close (1,300) would add USD 156.7K to price. Net debt: bank debt 1,800 + finance leases 220 + accrued interest 15 + deferred payroll taxes 140 + earned bonuses 120 + transaction bonuses 200 + employer tax 24.5 (7.65% × 320 [Est]) + pre-close income tax 85 + customer deposits (cost-to-serve, negotiated) 300 = 2,904.5; less unrestricted cash 390 (450 reported less 60 trapped) = **2,514.5**. EV 19,770 (3,295 × 6.0) → equity value **USD 17,255.5K**.
 
 ## Deliverable
 
-1. **Headline first:** `Diligence-Adjusted EBITDA USD 3,295K TTM Q3 FY26 vs 4,145K management-adjusted (−USD 850K, −20.5%); price exposure USD 5,100K at 6.0x. Peg USD 1,143K; net debt USD 2,505K.`
+1. **Headline first:** `Diligence-Adjusted EBITDA USD 3,295K TTM Q3 FY26 vs 4,145K management-adjusted (−USD 850K, −20.5%); price exposure USD 5,100K at 6.0x. Peg USD 1,143K; net debt USD 2,514.5K.`
 2. Bridge table with category, amount, rating, decision, evidence ref; waterfall chart data.
 3. Proof-of-cash schedule by month with unexplained variance.
 4. Revenue quality pack: concentration, cohort, cut-off results, credit-memo test.

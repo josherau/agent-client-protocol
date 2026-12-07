@@ -23,7 +23,7 @@
     "files": [],
     "expected_behavior": [
       "Carry = -3.7% = -USD 37,000/yr; recommends sweep to paydown while keeping Tier 1 plus 1 month, subject to unused fee and redraw terms",
-      "Rejects institutional prime in operating tier: floating NAV and mandatory liquidity fee when daily net redemptions exceed 5% (SEC IC-34959, compliance Oct 2 2024); 25bp is under the 50bp pickup trigger but requires named reason",
+      "Rejects institutional prime in operating tier: floating NAV and mandatory liquidity fee when daily net redemptions exceed 5% (SEC IC-34959, compliance Oct 2 2024); 25bp is under the 50bp pickup trigger, but the prime-fund prohibition still applies without board approval and a written fee/floating-NAV memo",
       "Labels recommendations proposed, no transfers made"
     ],
     "answer_key": {

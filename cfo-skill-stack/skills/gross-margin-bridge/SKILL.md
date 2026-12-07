@@ -47,7 +47,7 @@ The governing principle: **a bridge that does not tie to the dollar is a story, 
 **Model routing:** Steps 1-3, 5 (joins, reconciliation, formula computation, tie-out) are mechanical: script or Haiku subagent writing to disk. Steps 4, 6, 7 (convention choice and disclosure, driver commentary, so-what) need the top model.
 
 1. **Choose the grain.** SKU-month where units are stable; otherwise product line. Use the finest grain with stable units and a unique price: coarser grain moves mix into price (see the aggregation test below). *Check:* grain stated; units comparable across periods.
-2. **Reconcile.** Σ revenue and Σ COGS by SKU = GL for both periods within 0.5%; non-product items isolated. *Check:* reconciliation table; any difference shown with amount and next step, never forced.
+2. **Reconcile.** Σ revenue and Σ COGS by SKU = GL for both periods within 0.5% [H]; non-product items isolated. *Check:* reconciliation table; any difference shown with amount and next step, never forced.
 3. **Classify products:** continuing (Q0 > 0 and Q1 > 0), new (Q0 = 0), discontinued (Q1 = 0). New and lost products are separate bars; they are excluded from the volume, mix and share calculations. *Check:* continuing + new + lost units = total units.
 4. **Fix the convention and disclose it.** Default **Convention A** (the house convention):
    - restate period 1 to constant currency (period-0 rates) first;
@@ -55,7 +55,7 @@ The governing principle: **a bridge that does not tie to the dollar is a story, 
    - volume and mix effects at **base** (period-0) unit margins;
    - mix measured against the base average margin over continuing products.
    Print the convention on the page. *Check:* the convention note names all four choices.
-5. **Compute the bars** with the formulas below, in this order: constant-currency restatement → new/lost → price → cost → volume → mix → FX. *Check:* Price + Cost + Volume + Mix + New − Lost + FX + Other = ΔGM$ to the dollar. If it does not tie, find the data error; do not add a plug.
+5. **Compute the bars** with the formulas below, in this order: constant-currency restatement → new/lost → price → cost → volume → mix → FX. *Check:* Price + Cost + Volume + Mix + New + Lost (negative by definition) + FX + Other = ΔGM$ to the dollar. If it does not tie, find the data error; do not add a plug.
 6. **Run the convention sensitivity.** Recompute mix under Convention B (current margins, price/cost at base volume) and at one level of aggregation up. Report the range. Flag if the mix bar changes by more than 10% or flips sign. *Check:* both conventions tie to the same ΔGM$; only the split between bars differs.
 7. **Split the cost bar** into material, labor, freight, overhead spending, and absorption (below). Distinguish a true cost change from an absorption change when volume swings. *Check:* split sums to the cost bar.
 8. **GM% bridge in percentage points** (below) alongside the dollar bridge. *Check:* the pp bars sum to GM%₁ − GM%₀.

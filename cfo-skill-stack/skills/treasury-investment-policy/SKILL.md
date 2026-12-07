@@ -74,7 +74,7 @@ Intake if no CLIENT.md (≤5 questions): entity and state(s); debt and covenants
    - Policy default: government or Treasury MMFs only for Tier 1 and 2. Institutional prime funds need board approval and a stated rationale (fee and NAV-float risk).
    - Status check performed 2026-12: no SEC proposal or order rescinding the 2023 framework was found in searches; 2026 fund prospectuses still describe it. Re-verify before citing.
    *Check:* IPS language names the fund types allowed and cites the release.
-6. **Build the maturity ladder** (Tier 2/3). Rungs match known outflows (quarterly estimates, annual insurance premium, debt amortization, bonuses). Rule: no rung matures later than the earliest date the funds could be needed in the downside 13-week case. Example in Worked example. *Check:* sum of rungs = tier balance; every rung has a use-of-funds label.
+6. **Build the maturity ladder** (Tier 2/3). Rungs match known outflows (quarterly estimates, annual insurance premium, debt amortization, bonuses). Rule: no rung matures later than the earliest date the funds could be needed in the downside 13-week case. Example in Worked example. Rungs with original maturity > 3 months are short-term investments, not cash equivalents (ASC 230-10-20); check the covenant's "Unrestricted Cash" definition before counting them. *Check:* sum of rungs = tier balance; every rung has a use-of-funds label.
 7. **Authority matrix.** CFO/controller invests within policy; two-person rule (initiator, approver) for any transfer to an investment account; transfers >USD 250K or >10% of the Tier 1 target need CEO co-approval; exceptions, new instrument classes and new counterparties go to CEO and board/owner; annual re-approval by board. *Check:* signature block names roles, not just individuals.
 8. **Yield review** (formulas below). For each account compute: net yield, after-state-tax yield, annual USD drag vs best eligible alternative, and carry vs revolver. Rank vehicles by safety, then net after-tax yield, then operational friction (settlement T+0 vs T+1, cutoffs, wire capability). *Check:* every yield is labeled APY, 7-day SEC yield, discount rate or BEY, and net of fees; promotional bonus APY is excluded.
 9. **Lender overlay.** Align permitted investments to the credit agreement (often only Treasuries, lender CDs, AAA-rated MMFs). Confirm cash dominion accounts, DACAs, and whether covenant "Unrestricted Cash" excludes the account types in Tier 3. Where the agreement is narrower than the IPS, the agreement controls and the IPS says so.
@@ -103,14 +103,14 @@ Allocation context (AFP Liquidity Survey, fielded March 2026, 309 US treasury pr
 - **T-bill price** P = 100 − d × t/360 (d discount rate, t days to maturity).
 - **Bond-equivalent yield (BEY)** = (100 − P)/P × 365/t (for t ≤ 182 days).
 - **Net MMF yield** = 7-day SEC yield (already net of fees). Compare net to net.
-- **Effective state rate** t_s,eff = t_s × (1 − t_f) for entities that deduct state tax federally. For pass-through owners facing the SALT cap, use t_s with no offset (OBBBA cap USD 40,000 for 2025, indexed +1%/yr through 2029, phase-down above MAGI USD 500K; verify current).
+- **Effective state rate** t_s,eff = t_s × (1 − t_f) for entities that deduct state tax federally. For pass-through owners facing the SALT cap, use t_s with no offset (OBBBA cap USD 40,400 for 2026 (USD 40,000 for 2025), indexed +1%/yr through 2029, phase-down above MAGI USD 505,000 for 2026; verify current).
 - **After-state-tax yield, fund with state-exempt fraction p**: y_net = y × [1 − t_s,eff × (1 − p)].
-- **Tax-equivalent yield** of a fully state-exempt Treasury vs a fully state-taxable alternative: TEY = y_T ÷ (1 − t_s,eff). Authority: 31 U.S.C. §3124 (state tax exemption for interest on US obligations). Funds pass the exemption through only above a state-specific threshold (commonly 50% of assets at quarter-ends in some states; confirm per state); repo and many agency securities do not qualify. Use the fund's annual state-exempt percentage table.
+- **Tax-equivalent yield** of a fully state-exempt Treasury vs a fully state-taxable alternative: TEY = y_T ÷ (1 − t_s,eff). Authority: 31 U.S.C. §3124 (state tax exemption for interest on US obligations; franchise taxes excepted). Funds pass the exemption through only above a state-specific threshold (commonly 50% of assets at quarter-ends in some states; confirm per state); repo and many agency securities do not qualify. Use the fund's annual state-exempt percentage table.
 - **Negative carry** = yield on cash − borrowing rate. Annual cost = balance × carry.
 - **ECR breakeven balance** = monthly analysis fees ÷ ((MMF yield − ECR) ÷ 12).
 - **Idle-cash drag** = (balance above Tier 1 target) × (best eligible yield − actual yield).
 
-**Worked example** [Calc]. Client: C-corp, state rate 7.0%, federal 21%, USD 6.0M Tier 2 reserve, monthly disbursements USD 1.8M, 13-week downside trough USD 1.9M, covenant minimum liquidity USD 1.0M.
+**Worked example** [Calc]. Client: C-corp, state rate 7.0%, federal 21%, USD 6.0M of invested cash above Tier 1 (Tier 2 = 5.40 − 2.70 = USD 2.70M; the other USD 3.30M is Tier 3 only if earmarked, else surplus), monthly disbursements USD 1.8M, 13-week downside trough USD 1.9M, covenant minimum liquidity USD 1.0M.
 
 | Item | Calc | Result |
 |---|---|---|
@@ -120,13 +120,13 @@ Allocation context (AFP Liquidity Survey, fielded March 2026, 309 US treasury pr
 | TEY of a 4.00% Treasury MMF | 4.00 ÷ (1 − 0.0553) | **4.234%**; state-tax benefit 23.4 bp = USD 2,341 per USD 1M per year |
 | Fund with 60% exempt fraction | 4.00 × (1 − 0.0553 × 0.4) | 3.911% after state tax |
 | Negative carry on USD 1M | 3.6% − 7.3% | **−3.7% = −USD 37,000/yr** (sweep to revolver paydown) |
-| ECR breakeven | 1,200 ÷ ((4.0% − 1.0%) ÷ 12) | **USD 480,000** balance |
+| ECR breakeven (assumes USD 1,200/month analysis fees, 1.0% ECR [Est]) | 1,200 ÷ ((4.0% − 1.0%) ÷ 12) | **USD 480,000** balance |
 
 Reserve ladder for USD 6.0M, one-sixth (USD 1.0M) each in 1, 2, 3, 6, 9 and 12-month bills, rolling each maturity into the 12-month point unless the outflow it was matched to arrives. Annual premium due month 9 and Q2 estimates due month 3 are named uses.
 
 ## Deliverable
 
-1. **Verdict line:** `Tier 1 target USD 2.70M, Tier 2 to USD 5.40M (3.0 months), Tier 3 USD [x]M earmarked. Current idle-cash drag USD [x]K/yr at 3.6% vs 4.10% best eligible. Policy exceptions: [n].`
+1. **Verdict line:** `Tier 1 target USD 2.70M, Tiers 1+2 USD 5.40M (3.0 months; Tier 2 USD 2.70M), Tier 3 USD [x]M earmarked. Current idle-cash drag USD [x]K/yr at 3.6% vs 4.10% best eligible. Policy exceptions: [n].`
 2. `Treasury-Policy-IPS.docx` (proposed; sections per `references/ips-template.md`) with approval signature block unsigned.
 3. `Cash-Yield-Review.xlsx` (formulas live): account | tier | balance | yield and type | net after-tax yield | recommended vehicle | annual USD impact | approval needed.
 4. Ladder schedule (rung, maturity, amount, expected BEY, use of funds).
