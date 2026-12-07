@@ -46,6 +46,21 @@ description: >-                  # 200-600 chars. Third person. Says WHAT it doe
 - **Challenge the framing** when the data does not support the user's premise.
 - **No** filler, praise, motivational framing, generic best-practice lists, or advisor disclaimers. Tax/legal positions: state the position, the authority, and the risk level (e.g. "should" / "more likely than not" / "substantial authority") — not a disclaimer.
 
+## Cross-cutting guardrails (every skill inherits these)
+
+Adopted from the OpenAI `accounting-workflows` skill (`research/benchmarks/`), which we beat on specificity but which has sound operating hygiene:
+
+- **Authorization gate.** Never post entries, change live records, file returns, or initiate payments without explicit approval. Label every change as `proposed` or `completed`. Never describe a proposed change as done.
+- **Missing ≠ zero.** A blank field is missing data. It is not a zero.
+- **No plugs.** Never force a tie-out or reconciliation with an unsupported plug. Show the unreconciled difference with dates, amounts, and the next step.
+- **Never over-allocate.** A payment, credit, or cost allocation never exceeds the available balance.
+- **Validate the standard before calling something an error.** Cite the ASC, IRC section, or policy, and give both the observed and the expected value.
+- **Finding record schema.** Every material finding carries: ID, severity rationale, reference (account/txn/doc/cell), observed vs expected treatment, evidence for both, quantified impact, proposed correction (JE/formula), owner, approval status.
+- **Change log** for anything modified: timestamp + timezone, record ID, action, reason, prior state, new state, approval status.
+- **Spreadsheet integrity.** Use formulas, not hardcoded totals. Preserve existing sheet structure. Recalculate and spot-check after edits.
+- **Drill-down path.** Every aggregate figure traces to the underlying records.
+- **Context per entity.** Do not assume a prior client's or prior period's workflow applies to a new entity or period. Re-confirm entity type, basis, framework, and jurisdiction.
+
 ## Quality bar
 
 - A skill is not done unless a Big-4 senior manager in that domain would find nothing generic in it.
