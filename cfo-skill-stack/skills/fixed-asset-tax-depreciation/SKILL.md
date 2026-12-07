@@ -41,6 +41,14 @@ Produces, for each 2026 addition, the recovery method (100% bonus, §179, or MAC
 | States of filing and their bonus/§179 conformity | State DOR | Yes | Verify current; list states not checked. |
 | Prior tax FA register | CPA | Yes | Ask. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Accounting method and tax year?
+2. Fixed-asset register available (system)?
+3. Planned Q4 purchases and delivery dates?
+4. States of filing?
+5. Owned real estate with a basis above USD 750,000?
+
 ## Procedure
 
 **Model routing:** Steps 1, 2, 7 (register build, classification, register update) are mechanical: Haiku or script. Steps 3-6, 8 (method choice, in-service judgment, cost seg decision, state conformity, memo) need the top model.
@@ -58,6 +66,14 @@ Produces, for each 2026 addition, the recovery method (100% bonus, §179, or MAC
 6. **Evaluate cost segregation (owned real property).** An engineering study reclassifies 39/27.5-year components to 5/7/15-year; with 100% bonus the year-1 deduction is typically 15-40% of building basis [Est: practitioner range; no primary source]. Heuristic: study if building basis ≥ USD 750,000-1,000,000 and hold ≥3 years [Est]; cost USD 5,000-20,000+ for USD 1-5M buildings [Est]. Catch-up for prior-year acquisitions: Form 3115 (automatic, §481(a) adjustment in the current year, no amended return). Recapture: §1245 ordinary income on sale. *Check:* net PV benefit after study cost and the expected hold period.
 7. **Safe harbors:** de minimis (Treas. Reg. §1.263(a)-1(f)): expense items ≤USD 2,500 per item/invoice without an applicable financial statement, ≤USD 5,000 with one, by annual election statement and consistent book policy; routine maintenance safe harbor; small taxpayer building safe harbor (avg receipts ≤ USD 10M; UBIA ≤ USD 1M; repairs ≤ lesser of USD 10,000 or 2% of UBIA). *Check:* election statement drafted (`proposed`); book policy matches.
 8. **State conformity and the registers.** Many states decouple from bonus and/or limit §179 (e.g., CA, IL add-back, PA, NY partly [K]; verify current for each state). Maintain separate federal, AMT/E&P if relevant, and state depreciation registers; compute the state add-back and the later recovery. *Check:* a state add-back USD amount per state, or "not evaluated".
+
+### Escalate to the CPA or counsel before proceeding
+
+- Any asset acquired under a contract dated within 60 days of 1/19/2025: counsel confirms the binding-contract date and any amendments.
+- Leases, sale-leasebacks, or financing with a bargain purchase option: tax ownership (true lease vs conditional sale) is a legal conclusion.
+- Related-party sales of used equipment, or assets acquired in a business combination (the §179/bonus used-property tests and §1060 allocation interact).
+- Cost-seg studies: the engineer's report is an input; the CPA owns the method change and §481(a) adjustment.
+- Nothing is placed in service by paperwork: the operations lead signs the in-service memo with a date and photograph.
 
 ## Decision rules & thresholds
 

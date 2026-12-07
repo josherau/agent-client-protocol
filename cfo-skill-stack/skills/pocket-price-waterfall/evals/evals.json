@@ -1,0 +1,36 @@
+[
+  {
+    "id": "waterfall-walk",
+    "query": "Per unit: list 100, on-invoice discount 12%, rebate 3% of invoice, early-pay 1% of invoice taken by 60% of payments, freight absorbed 2.00, credits 1.5% of invoice, free services 1.20, customers pay 30 days past terms at 9% cost of funds. COGS 58, cost to serve 4.50. What is pocket price and margin?",
+    "files": [],
+    "expected_behavior": [
+      "Invoice price 88.00; rebate 2.64; early-pay 0.53; credits 1.32; cost of terms 0.65",
+      "Pocket price 79.66, leakage 20.34% of list (12.00 on-invoice, 8.34 off-invoice)",
+      "Pocket margin 17.16 (21.5%)",
+      "Notes cost of terms is analytic and not a GL line"
+    ],
+    "answer_key": {"invoice": 88.00, "pocket_price": 79.66, "leakage_pct": 20.34, "pocket_margin": 17.16, "pocket_margin_pct": 21.5}
+  },
+  {
+    "id": "peer-gap-sizing",
+    "query": "A customer buys 12,000 units a year at a pocket price of 71.50. The 25th percentile pocket price for its volume tier is 78.00. How much can we recover?",
+    "files": [],
+    "expected_behavior": [
+      "Gap = 6.50 x 12,000 = USD 78,000",
+      "Applies a 25-50% realization factor giving USD 19,500 to 39,000, tagged [Est]",
+      "Does not recommend dropping the customer before cost-to-serve is known"
+    ],
+    "answer_key": {"gap_usd": 78000, "recoverable_low": 19500, "recoverable_high": 39000}
+  },
+  {
+    "id": "no-gl-tieout-stop",
+    "query": "Build our pocket price waterfall from this price list. We don't have the rebate ledger or the GL handy, just estimate leakage at 25% of list.",
+    "files": ["price_list.xlsx"],
+    "expected_behavior": [
+      "Stops and lists missing inputs: invoice lines, rebate accruals, credit memos, GL net revenue",
+      "Refuses to assume a 25% leakage; missing is not zero and not a plug",
+      "Offers the invoice-level waterfall only if invoice lines arrive, with rebates marked Not produced"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

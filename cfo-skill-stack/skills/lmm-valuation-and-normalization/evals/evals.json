@@ -1,0 +1,49 @@
+[
+  {
+    "id": "sde-to-ebitda",
+    "query": "Broker lists a business at 4.0x SDE of USD 1,190K. I'm a holdco and would hire a GM at USD 190K fully loaded. Pre-tax income 640, owner salary 350 plus 40 taxes/benefits, interest 30, D&A 60, personal expenses 45, one-time legal 25. What is it worth to me and how much is the wrong-base error?",
+    "files": [],
+    "expected_behavior": [
+      "Recomputes SDE 1,190 and Adjusted EBITDA 1,000",
+      "Applies an EBITDA multiple (4.0x band midpoint) to get EV USD 4,000K, not 4,760K",
+      "States wrong-base overstatement 19.0% (190/1,000)",
+      "Labels the 4.0x as [Est] unless a GF Data/DealStats pull is supplied and names the size band source"
+    ],
+    "answer_key": {
+      "sde": 1190,
+      "adj_ebitda": 1000,
+      "ev_k": 4000,
+      "wrong_base_ev_k": 4760,
+      "overstatement_pct": 19.0
+    }
+  },
+  {
+    "id": "reject-unsigned",
+    "query": "Seller adds 300K run-rate for a contract that is verbally agreed but unsigned, on reported EBITDA of 730K. Do I accept it and what does it do to price at 4.0x?",
+    "files": [],
+    "expected_behavior": [
+      "Rejects as grade C / Unsupported pro forma",
+      "Price effect 300 x 4.0 = USD 1,200K",
+      "Computes adjustment ratio excluding owner comp: 50.7% with claim vs 9.6% without, citing the >25% and >40% thresholds",
+      "Suggests an earnout if the seller insists"
+    ],
+    "answer_key": {
+      "price_effect_k": 1200,
+      "ratio_claim_pct": 50.7,
+      "ratio_accepted_pct": 9.6
+    }
+  },
+  {
+    "id": "missing-buyer-type-stop",
+    "query": "What multiple should I pay for this landscaping company? Revenue is $4M.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs buyer type, 3 years of P&L and tax returns, owner comp detail and add-back support",
+      "Does not quote a single multiple or EV from revenue alone",
+      "Explains that SDE vs EBITDA base depends on the buyer type"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

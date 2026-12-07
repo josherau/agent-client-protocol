@@ -39,6 +39,14 @@ Produces, per entity and owner, a go/no-go PTET decision with the federal saving
 | Entity cash and distributions plan | Bank (Mercury), treasury | Yes | Ask. |
 | Owner estimated payments in progress | Owner | Optional | Note. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Which entities and entity types, and which states have income?
+2. Who are the owners, where do they live, and approximate MAGI?
+3. Was a PTET election or payment made in prior years?
+4. Does a credit agreement restrict tax payments?
+5. Who is the CPA and who releases payments?
+
 ## Procedure
 
 **Model routing:** Steps 1, 2, 5 (SALT-cap arithmetic, state table fill-in, calendar) are mechanical: Haiku or script, with each state rule re-read from the DOR page. Steps 3, 4, 6, 7 (go/no-go, credit mismatch, QBI interaction, risk) need the top model.
@@ -55,6 +63,14 @@ Produces, per entity and owner, a go/no-go PTET decision with the federal saving
 5. **Build the calendar.** Per state: election method (annual election on a timely filed return, prior-year election, or irrevocable by a date); installment payment dates; the **year in which the payment must be made to be deductible federally** (a payment made in 2026 is a 2026 deduction on a cash-method entity basis; payments after 12/31 for the 2026 year generally deduct in 2027 unless the entity is accrual and the all-events test is met; §461(h) economic performance for taxes is payment, except the recurring item exception); extension payments. *Check:* every payment is mapped to the tax year in which it is deductible; **verify current** against the state DOR.
 6. **Model QBI and other interactions.** PTET is deductible against QBI (reduces the §199A deduction by 20% × PTET, ≈ 7.4 percentage points of the 37% saving). Reduces K-1 income for other limits (§461(l), §179 taxable income limit). Compare: net federal saving = PTET × 37% − PTET × 20% × 37% (if QBI deduction not wage-limited) = PTET × 29.6% for a fully utilized QBI deduction. *Check:* the saving is shown before and after the QBI reduction.
 7. **Fund and document.** Entity pays from operating cash; treat as an entity-level tax expense (K-1 income reduced), not a distribution; owner receives credit or exclusion statement. Confirm lender covenants treat PTET as a permitted tax payment (`covenant-compliance-tracker`). *Check:* payment confirmations are retained by number; GL account separate (`close:je` for the entries). Stage payments; do not initiate them.
+
+### Escalate to the CPA before proceeding
+
+- Any state whose current-year PTET statute, election form or payment due date has not been read from the DOR page on the day of use: list it as "not verified" and stop for that state.
+- Tiered structures (an S-corp owning a partnership, or the reverse), trusts, or non-individual owners: eligibility and credit rules differ by state.
+- Owners resident in a state that gives no credit or exclusion for PTET paid to another state: model the leakage before electing.
+- Mid-year ownership changes or entity conversions: PTET base and election eligibility need state-by-state review.
+- Payments are staged by the controller and released by the owner or CFO; the skill never initiates them.
 
 ## Decision rules & thresholds
 
@@ -115,6 +131,8 @@ If the QBI deduction is wage-limited (above the threshold), the wage limit may a
 - Forgetting that PTET reduces QBI.
 - Missing quarterly/installment PTET dates in states that require them.
 - Using memory for state rules; they change annually and several states changed regimes in 2025-2026 [?].
+- Treating a PTET payment as a distribution on the books, which breaks the K-1 and the entity deduction tie-out.
+- Missing that owners file nonresident returns to claim the credit.
 
 ## Cadence & ownership
 

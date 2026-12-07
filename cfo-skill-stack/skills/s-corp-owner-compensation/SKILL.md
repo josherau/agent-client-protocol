@@ -41,6 +41,14 @@ Produces a written reasonable-compensation file for each shareholder-employee: r
 | Shareholder agreement and distribution history (pro rata?) | Counsel | Yes | Ask. |
 | Benefit details: health insurance, HSA, retirement deferrals, expense reimbursements | Payroll, AP | Yes | Ask. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Is the entity an S-corp today (IRS acceptance letter on file)?
+2. Who are the shareholders, their ownership %, and which of them perform services?
+3. What W-2 and distributions did each shareholder take in the last 3 years?
+4. Which states and payroll provider?
+5. Who is the CPA and is there board or shareholder minutes practice?
+
 ## Procedure
 
 **Model routing:** Steps 2, 5, 6 (BLS pull, basis roll-forward, savings arithmetic) are mechanical: Haiku or script. Steps 1, 3, 4, 7 (role decomposition, range selection, exam-risk rating, memo) need judgment: top model.
@@ -57,6 +65,15 @@ Produces a written reasonable-compensation file for each shareholder-employee: r
    - Unreimbursed employee business expenses are not deductible by the employee (made permanent by OBBBA).
    *Check:* plan document and resolution exist; one sample reimbursement traced to its substantiation.
 8. **Document and calendar.** Minutes record the analysis; payroll runs on a regular schedule (not a year-end true-up lump if avoidable); annual review in Q4. *Check:* board minutes dated before the first affected pay date; Form 1125-E (officer compensation, assets ≥ USD 500,000 gross receipts) matches W-2.
+
+### Escalate to CPA or counsel before proceeding
+
+- Any open year where the owner W-2 was USD 0 or below the 25th percentile: amended 941s, Form 8919 and penalty exposure need counsel; do not self-correct by a year-end bonus alone.
+- Stock basis cannot be reconstructed (no Forms 7203 or prior K-1 basis schedules): a CPA must rebuild it before any distribution above USD 0 is approved.
+- Non-pro-rata distributions in prior years or shareholder loans with no notes: counsel reviews second-class-of-stock risk (Rev. Proc. 2022-19).
+- IRS or state employment-tax inquiry: route to `tax-controversy-and-risk`; stop all changes to the compensation file.
+- Owner is also an employee of a related entity (holdco, management company): compensation is split by services; align with `intercompany-transfer-pricing`.
+- Staged outputs: the minutes, accountable plan and basis schedule are labeled `proposed`; nothing is signed, filed or paid by this skill.
 
 ## Decision rules & thresholds
 

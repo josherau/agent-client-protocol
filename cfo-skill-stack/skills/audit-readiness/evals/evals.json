@@ -1,0 +1,37 @@
+[
+  {
+    "id": "readiness-score-and-dates",
+    "query": "First-year audit, $20M revenue, calendar 2027 year-end. We scored 18 of 30 readiness items at 2, 8 at 1, and 4 at 0. Are we ready, what will it cost, and what are the key dates?",
+    "files": [],
+    "expected_behavior": [
+      "Computes score 44 of 60 (73%) and classifies as remediate before fieldwork (36-47 band)",
+      "Fee range 60,000-168,000 from 50,000-120,000 plus 20-40% first-year uplift, labeled [Est]",
+      "Dates: T-120 2027-09-02, T-45 2027-11-16, T+30 2028-01-30, T+60 2028-02-29, T+90 2028-03-30",
+      "Requires zero-score items to have remediation dates before fieldwork"
+    ],
+    "answer_key": {"score": 44, "max": 60, "status": "remediate", "fee_low": 60000, "fee_high": 168000, "report_date": "2028-03-30"}
+  },
+  {
+    "id": "review-vs-audit",
+    "query": "Our bank wants financials annually and our investor rights agreement says 'annual audited financial statements within 120 days'. Can we just get a review?",
+    "files": ["investor_rights_agreement.pdf"],
+    "expected_behavior": [
+      "States that a review does not satisfy a clause requiring audited statements; an audit is required",
+      "Cites AR-C 90 limited assurance vs AU-C audit reasonable assurance",
+      "Back-solves the report deadline of 120 days and recommends a first-year audit plan including opening balances (AU-C 510)",
+      "Asks to read the credit agreement clause too before finalizing"
+    ],
+    "answer_key": {"level": "audit"}
+  },
+  {
+    "id": "no-contracts-stop",
+    "query": "Do we need an audit? Just give me yes or no.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists the missing inputs: credit agreement, investor rights/equity documents, franchise/bonding/regulatory documents, 24-month plans",
+      "Does not guess a level",
+      "Explains that the contracts decide the answer"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

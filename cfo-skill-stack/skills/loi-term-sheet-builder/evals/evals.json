@@ -1,0 +1,47 @@
+[
+  {
+    "id": "closing-waterfall",
+    "query": "LOI at EV 12,000K. Debt 1,900K, seller transaction expenses 350K, cash 500K, estimated NWC 1,090K vs peg 1,170K, non-RWI indemnity escrow at 10% of EV and adjustment escrow 1% of EV. What cash do sellers get at close?",
+    "files": [],
+    "expected_behavior": [
+      "NWC adjustment -80K",
+      "Pre-escrow price 10,170K",
+      "Escrows 1,200K + 120K",
+      "Cash to sellers 8,850K",
+      "Flags collar and deductible vs tipping treatment as an open definition"
+    ],
+    "answer_key": {
+      "nwc_adj": -80,
+      "pre_escrow": 10170,
+      "cash_at_close": 8850
+    }
+  },
+  {
+    "id": "rwi-vs-escrow",
+    "query": "EV is $12M. Should we buy RWI? Rate on line 3.25%, limit 10% of EV, underwriting fee $45K.",
+    "files": [],
+    "expected_behavior": [
+      "Limit 1,200K, premium 39.0K, total ~85.6K before broker fee, 7.1% of limit",
+      "Applies the EV < USD 15-20M rule: propose negotiated escrow (5-10%) or note set-off",
+      "Cites Hub 2026 for pricing and notes underwriting fee and tax are [Est]; says RWI excludes NWC adjustments and known issues"
+    ],
+    "answer_key": {
+      "limit_k": 1200,
+      "premium_k": 39.0,
+      "total_k": 85.6
+    }
+  },
+  {
+    "id": "missing-ebitda-basis-stop",
+    "query": "Draft an LOI at 6x for the company. I don't have the EBITDA yet but the broker said it is about 2M.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs stated Adjusted EBITDA basis, buyer type, financing source and structure",
+      "Refuses to leave NWC and debt-like undefined and offers bracketed definitions pending QoE",
+      "Rejects 'price subject to QoE' without an EBITDA basis and re-trade trigger"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

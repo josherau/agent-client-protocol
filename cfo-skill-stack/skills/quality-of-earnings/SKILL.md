@@ -203,7 +203,7 @@ House style applies. Label `proposed`; unsupported items shown, not hidden. List
 
 ## Sources
 
-- AICPA Statement on Standards for Consulting Services No. 1 (CS 100): consulting, no assurance. ASC 606, 842, 805; IRC 1411 not applicable here.
+- AICPA Statement on Standards for Consulting Services No. 1 (CS 100): consulting, no assurance. ASC 606, 842, 805.
 - SBA SOP 50 10 8 and Procedural Notice 5000-872764 (effective 2025-09-30); SOP 50 10 8.1 (Information Notice 5000-880695, effective 2026-10-01): QoE requirement and DSCR change from secondary sources, https://www.sba.gov/document/information-notice-5000-880695-issuance-sop-50-10-81 . Verify current SOP text before quoting.
 - SRS Acquiom M&A Deal Terms Study (2025, 2026 editions): adjustment escrow median ~1% of transaction value.
 - Research corpus: `research/03-mna.md` §2.3-2.5; `research/00-ecosystem.md` §5.4 (CaseMark taxonomy, Anthropic dd-checklist).

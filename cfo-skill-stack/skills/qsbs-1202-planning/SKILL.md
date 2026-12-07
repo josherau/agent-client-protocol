@@ -41,6 +41,14 @@ Produces an eligibility file per issuer and per holder, the exclusion in USD at 
 | Holder basis, holding period start (original issuance date), gifted/inherited status | Holders, CPA | Yes | Ask. |
 | Planned sale date, price, structure | Owner | Optional | Show exclusion at 3/4/5-year dates. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Which legal entity issued the stock, and has it ever been an LLC or S-corp (dates)?
+2. When was each issuance and for what consideration?
+3. What were total assets at each financing?
+4. What is the business, and any redemptions in the last 3 years?
+5. Which states do the holders live in, and is a sale expected?
+
 ## Procedure
 
 **Model routing:** Steps 2, 5, 6 (ledger extraction, gross-asset arithmetic, tier math) are mechanical: Haiku or script. Steps 1, 3, 4, 7 (qualification judgment, anti-abuse, stacking, memo) need top-model judgment.
@@ -59,6 +67,15 @@ Produces an eligibility file per issuer and per holder, the exclusion in USD at 
    - **State:** California does not conform (taxes the gain); verify each resident state (NJ, PA, MS, AL, HI listed as non-conforming [K]).
    *Check:* each lever carries a USD effect and a named risk.
 8. **Build the documentation file** (day one, then annually): issuance board consent; stock purchase agreement with a §1202 representation by the company; gross-asset certificate at issuance and annually; 80% active-business log; redemption log; Section 83(b) elections; gift documents; Form 8949/Schedule D support at sale. *Check:* a buyer's counsel can reconstruct each test from the file in under a day.
+
+### Escalate to tax counsel before proceeding
+
+- Any gift program: gift-tax return (Form 709), valuation, trust drafting, and anti-abuse analysis are counsel's, not this skill's.
+- Any conclusion that stock qualifies for a buyer's representation or an opinion: counsel issues it; this skill only builds the fact file.
+- Redemptions, recapitalizations, or reorganizations within 2 years of an issuance: Treas. Reg. §1.1202-2 analysis by counsel.
+- Gross assets within 15% of USD 75M at an issuance: counsel confirms the measurement approach ([?] adjusted basis vs FMV for the new limit) and the controlled-group aggregation.
+- §1045 rollovers: counsel confirms the replacement stock qualifies and how the new tiers apply to it.
+- Label every computed exclusion `[Est]` until counsel has accepted the fact file.
 
 ## Decision rules & thresholds
 

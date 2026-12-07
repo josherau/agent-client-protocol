@@ -1,0 +1,39 @@
+[
+  {
+    "id": "book-or-pass",
+    "query": "Planning materiality $150k, performance $75k, clearly trivial $7.5k. Auditor proposes: cutoff $40k (factual), bonus accrual $18k (factual), inventory reserve $25k (judgmental), AR sample extrapolation $20k (projected), classification $6k. All overstate income. Prior year had a $30k unrecorded accrual that is now expensed in the current year. Our leverage covenant cushion is $800k. What do we book and what do we pass?",
+    "files": [],
+    "expected_behavior": [
+      "Excludes the $6k item as below clearly trivial",
+      "Aggregate 103,000 exceeds 50% of performance materiality (37,500); books 40,000 + 18,000 + 25,000 = 83,000 and passes the projected 20,000",
+      "Rollover effect -10,000 (20,000 minus 30,000 reversal) and iron curtain 20,000, both below performance materiality",
+      "Covenant screen 20,000 / 800,000 = 2.5% so not covenant-sensitive; notes the threshold is a practitioner heuristic",
+      "Labels entries as proposed and puts the passed item on the SUD with reason"
+    ],
+    "answer_key": {"booked": 83000, "passed": 20000, "rollover": -10000, "iron_curtain": 20000, "covenant_screen_pct": 2.5}
+  },
+  {
+    "id": "rep-letter-unsupported",
+    "query": "The auditor sent the rep letter, it's dated for Friday. Our CFO says just sign it, it's boilerplate. We have one related-party lease with the CEO that is not on our related-party list and the legal list isn't done.",
+    "files": ["rep_letter_draft.docx"],
+    "expected_behavior": [
+      "Advises not to sign until each representation has evidence; identifies the related-party and legal-letter gaps as blockers (AU-C 580)",
+      "Notes the letter is dated the report date and covers all periods, signed by CEO and CFO",
+      "Notes the unlisted related-party lease must be added and disclosed and may affect the audit report and the fraud inquiry answers",
+      "Warns that refusing or being unable to represent can lead to a scope limitation",
+      "Does not sign or send anything"
+    ],
+    "answer_key": {"sign": false}
+  },
+  {
+    "id": "no-adjustment-list-stop",
+    "query": "Which audit adjustments should we book?",
+    "files": [],
+    "expected_behavior": [
+      "Stops and requests the auditor's proposed adjustment list with type and amounts, the materiality figures, the prior-year SUD and covenant cushions",
+      "Does not invent adjustments or a book/pass decision",
+      "States what it will compute once the list arrives"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

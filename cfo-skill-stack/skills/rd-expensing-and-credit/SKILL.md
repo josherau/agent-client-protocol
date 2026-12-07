@@ -41,6 +41,14 @@ Produces (1) the §174A treatment decision for 2026 and any unamortized 2022-202
 | Entity type, controlled group, tax year, return due date | CPA | Yes | Ask. |
 | Prior 174 capitalization (2022-2024) and unamortized balance | Prior returns, tax FA register | Yes | STOP for the transition decision. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Entity type, receipts for the last 5 years, controlled group?
+2. Which products/projects involve engineering or software development?
+3. Are time records or tickets available by employee?
+4. Prior R&D credits or 174 capitalization?
+5. Who is the CPA?
+
 ## Procedure
 
 **Model routing:** Steps 4 and 5 (QRE roll-up and credit arithmetic) are mechanical: Haiku or script; the Gusto `calculate_rd_tax_credit` helper may be used for a first pass and is checked against Step 5. Steps 1-3, 6-8 (eligibility, elections, evidence, risk) need the top model.
@@ -122,6 +130,8 @@ Benchmark: practitioner claim that the ASC credit is about 6-10% of qualified wa
 - Forgetting §280C(c) and double-benefiting.
 - Missing that the reduced-credit election must be on the original timely return.
 - Assuming 2022-2024 amended returns are still possible.
+- Claiming contractor costs at 100% instead of 65%.
+- Skipping the state R&D credit review, which often carries its own documentation and carryforward rules.
 
 ## Cadence & ownership
 

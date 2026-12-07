@@ -1,0 +1,35 @@
+[
+  {
+    "id": "owner-capacity-roth-catchup",
+    "query": "S-corp owner, age 52, 2025 W-2 USD 300,000, 2026 W-2 USD 300,000. Max 401(k) + profit sharing for 2026? Any Roth requirement?",
+    "files": [],
+    "expected_behavior": [
+      "402(g) USD 24,500; employer room = 72,000 - 24,500 = USD 47,500 (25% x 300,000 = 75,000 does not bind); total pre-tax capacity USD 72,000",
+      "Catch-up USD 8,000 and it must be Roth because 2025 FICA wages exceed USD 150,000",
+      "Mentions the age 60-63 USD 11,250 alternative is not applicable at 52"
+    ],
+    "answer_key": {"deferral": 24500, "employer": 47500, "total_pretax": 72000, "catch_up": 8000, "roth_required": true}
+  },
+  {
+    "id": "cash-balance-net-benefit",
+    "query": "Owner 52, 42% combined marginal rate, 3 employees with USD 180K total pay. Actuary illustrates USD 150K owner cash balance contribution, staff cost 7.5% of pay, admin USD 8K. Is it worth it, given QBI isn't wage-limited?",
+    "files": [],
+    "expected_behavior": [
+      "Current tax reduction on owner contribution USD 63,000",
+      "After-tax staff and admin cost USD 12,470; QBI offset USD 11,100; net current tax benefit USD 39,430",
+      "States it is deferral plus rate arbitrage, notes staff cost ratio 8.3%, mandatory funding and the 12/31/2026 adoption deadline assumption pending actuary confirmation"
+    ],
+    "answer_key": {"tax_reduction": 63000, "after_tax_cost": 12470, "qbi_offset": 11100, "net": 39430}
+  },
+  {
+    "id": "no-census-stop",
+    "query": "Set us up with a cash balance plan this month and tell me the deduction.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for employee census, owner ages and compensation, existing plans, profit history, controlled-group facts, actuary illustration",
+      "Does not state a deduction amount",
+      "Notes the adoption date risk (12/31/2026) and that nothing is signed or funded by the skill"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

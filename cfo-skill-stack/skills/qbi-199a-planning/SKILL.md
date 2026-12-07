@@ -39,6 +39,14 @@ Produces the 2026 QBI deduction by owner and by trade or business, the binding l
 | Common ownership data for aggregation | Cap table, operating agreements | For aggregation | Skip aggregation; note. |
 | Net capital gain, qualified REIT dividends, PTP income, prior-year QBI losses | CPA | Yes | Ask. |
 
+If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer to create it:
+
+1. Entity types and owners, filing status, estimated 2026 taxable income?
+2. W-2 wages by entity and the fixed-asset register available?
+3. Any SSTB or related-party service arrangements?
+4. Any rental real estate?
+5. Who is the CPA?
+
 ## Procedure
 
 **Model routing:** Steps 2, 3, 6 (limitation arithmetic, scenario sweeps) are mechanical: Haiku or a script. Steps 1, 4, 5, 7 (classification, aggregation, lever judgment, memo) need the top model.
@@ -56,6 +64,14 @@ Produces the 2026 QBI deduction by owner and by trade or business, the binding l
    - **Shift income** to a non-SSTB entity only within the crack/pack rules.
    *Check:* each lever has Δ deduction, Δ cost, Δ net tax.
 7. **Document and flag.** Classification memo, aggregation statement, wage allocation. *Check:* K-1 reporting of W-2 wages and UBIA (Box 17 code V) matches.
+
+### Escalate to the CPA before proceeding
+
+- Any reliance on aggregation, or on the crack-and-pack rules: the CPA signs the disclosure statement and owns the position.
+- Rental activities: the §162 trade-or-business conclusion (and the Rev. Proc. 2019-38 statement) is the CPA's.
+- Large capital gains or losses in the year: the taxable-income cap and QBI loss carryforwards change the result; use the CPA's full return computation.
+- Trusts and estates as owners: separate threshold rules and K-1 reporting.
+- Treat every figure from this skill as a projection `[Est]` until the return software output is reconciled.
 
 ## Decision rules & thresholds
 
@@ -115,6 +131,10 @@ Produces the 2026 QBI deduction by owner and by trade or business, the binding l
 - Applying the deduction to wages, guaranteed payments or capital gains.
 - Ignoring the taxable-income cap when large capital gains exist.
 - Not reporting K-1 wage and UBIA data correctly.
+- Using book wages rather than W-2 Box 1 wages attributable to the business for the limit.
+- Forgetting that the USD 400 minimum requires material participation (§469(h)).
+
+- Using the prior-year thresholds when the return software has not been updated.
 
 ## Cadence & ownership
 

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "countback-dso",
+    "query": "Ending AR is $900,000. Credit sales: Nov $420K (31 days), Oct $380K (31 days), Sep $350K (30 days), Aug $300K (31 days). What's our countback DSO and how does it compare to simple 3-month DSO?",
+    "files": [],
+    "expected_behavior": [
+      "Runs the countback: 31 days (Nov) + 31 days (Oct) + 100,000/350,000 x 30 = 8.57 days (Sep)",
+      "Reports countback DSO 70.6 days",
+      "Reports simple 3-month DSO 72.0 days (900,000 / 1,150,000 x 92)",
+      "Explains simple DSO overstates here because sales are rising"
+    ],
+    "answer_key": {"countback_dso": 70.6, "simple_dso": 72.0}
+  },
+  {
+    "id": "cei-bpdso",
+    "query": "Month of 30 days: beginning AR $1.0M, credit sales $1.2M, ending AR $1.1M, ending current AR $0.8M. Give me CEI, DSO, best-possible DSO and what fixing it is worth on an annualized basis.",
+    "files": [],
+    "expected_behavior": [
+      "CEI = 1.1M / 1.4M = 78.6% and flags it below the 80% acceptable line",
+      "DSO 27.5, BPDSO 20.0, average days delinquent 7.5",
+      "Concludes collections, not terms, is the problem",
+      "Unlock about USD 296K using 7.5 days x USD 14.4M / 365, stated as flat-sales assumption",
+      "Labels the 80%/90% CEI thresholds as practitioner convention"
+    ],
+    "answer_key": {"cei_pct": 78.6, "dso": 27.5, "bpdso": 20.0, "add": 7.5, "unlock_usd": 295890}
+  },
+  {
+    "id": "missing-aging-stop",
+    "query": "Our DSO is 62 days, tell me which customers to chase and write me the credit policy.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: no AR aging by invoice with due dates, no monthly credit sales, no terms master were provided",
+      "Lists exactly what is missing and why best-possible DSO and terms-to-actual gap cannot be computed without them",
+      "Does not name customers or invent balances",
+      "Offers the credit-policy template as a labeled proposed draft that needs client approval",
+      "Routes email drafting to small-business:invoice-chase once the aging exists"
+    ],
+    "answer_key": {"produces_customer_list": false}
+  }
+]
