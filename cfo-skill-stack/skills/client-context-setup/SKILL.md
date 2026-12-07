@@ -47,7 +47,7 @@ Pull first, ask second. The interview covers only what systems could not answer.
 ## Procedure
 
 1. **Check for an existing file** at `clients/<client-slug>/CLIENT.md`. If one exists, load it, show `last_verified`, and work in update mode. Only changed fields are confirmed.
-2. **Sweep connected systems** using a Haiku subagent for the pulls. Record each field with its provenance: `[Data: QBO company info 2026-12-07]`.
+2. **Sweep connected systems.** Model routing: pulls and field extraction run in a Haiku subagent; consistency checks (step 4) and red-flag judgments stay with the top model. Record each field with its provenance: `[Data: QBO company info 2026-12-07]`.
 3. **Interview** for the gaps. Ask a maximum of 5 questions per round, grouped, highest-consequence first: entity/tax type → FYE/basis → debt → approvals → advisors.
 4. **Consistency checks** before writing:
    - An S-corp in the entity map with more than one class of stock, or with an entity/non-resident owner, is an **eligibility red flag**. Route to `entity-selection-conversion`.

@@ -36,7 +36,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 1. **Identify the client, entity, and period.** Load `CLIENT.md`. If `last_verified` is >90 days old or an event has occurred since, re-verify the fields this chain uses.
 2. **Classify the request** with the routing table below. When a request matches an event program, use the program chain.
 3. **Apply the steward gate.** If the diagnostic shows a score of 0 in close quality, cash visibility, controls, or tax compliance, strategy outputs (board strategy, capital allocation, M&A, pricing redesign) are labeled **provisional**. The chain then starts with the remediation skill for that domain. The user can override; record the override.
-4. **Choose the model per step.** Data pulls, extraction, tagging and formatting go to a Haiku subagent or a script writing to disk. Routine drafting goes to Sonnet. Positions, synthesis, recommendations and board/investor/lender/auditor text stay with the top model.
+4. **Model routing — choose the model per step.** Data pulls, extraction, tagging and formatting go to a Haiku subagent or a script writing to disk. Routine drafting goes to Sonnet. Positions, synthesis, recommendations and board/investor/lender/auditor text stay with the top model.
 5. **Run the chain.** Each skill's output file path is passed to the next. Do not re-read bulk data that a prior step already summarized to disk.
 6. **Tie out.** Every external deliverable goes through `deliverable-tieout-review` in a fresh context. A `FAIL` verdict blocks the send.
 7. **Answer in house style** (below) and list the next 1–3 actions with owner and date.
@@ -86,6 +86,35 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 - If an input is missing, say what is missing. Never fill the gap with a plausible number.
 - Challenge the framing when the data contradicts it.
 - No praise, filler, generic best-practice lists, or advisor disclaimers.
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| Diagnostic domain score = 0 in close, cash, controls or tax | Strategy outputs labeled provisional; remediation skill runs first |
+| `CLIENT.md` `last_verified` > 90 days, or structural event since | Re-verify fields used by the chain before any external deliverable |
+| Request matches ≥2 routing rows | Use the event program if one fits; else run rows in dependency order: data → analysis → recommendation → deliverable → tie-out |
+| Deliverable audience is external (board, lender, investor, auditor, buyer, IRS/CPA) | `deliverable-tieout-review` mandatory; FAIL blocks send |
+| Deadline ≤ 48h and chain needs a third-party consent (lender, auditor, CPA) | Surface the dependency in the first line of the answer |
+| Step is extraction/pull/format | Haiku subagent or script → file on disk; only the summary enters context |
+| Step is a position, recommendation, or external text | Top model |
+
+## Deliverable
+
+Before running: a chain plan (≤8 lines) — client, entity, period, skills in order, model per step, deliverable and audience, deadline. After running: the final answer in house style, the tie-out verdict line, and next actions:
+
+```
+Acme Corp · FY26 Q4 board pack · audience: board · due 2026-12-17
+1 close:close status (Haiku pull)   2 advisory:flux   3 fpa-analyst reforecast
+4 covenant-compliance-tracker       5 board-pack-builder   6 deliverable-tieout-review (fresh context)
+```
+
+## Common mistakes
+
+- Running domain skills before loading `CLIENT.md` — the entity type and FYE drive half the tax and accounting rules.
+- Letting a skill re-pull data an earlier step already wrote to disk (wastes credits, creates version drift).
+- Treating tie-out as optional on "internal" decks that end up forwarded to a lender or investor.
+- Routing a year-end question straight to tax prep, skipping the planning window that closes on Dec 31.
 
 ## Red flags the router itself catches
 
