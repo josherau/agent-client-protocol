@@ -1,0 +1,37 @@
+[
+  {
+    "id": "breakeven-and-elasticity",
+    "query": "We sell at P=100 with variable cost 60 (all-in variable, verified). We want +5%. How much volume can we lose before profit falls, and what elasticity can we tolerate?",
+    "files": [],
+    "expected_behavior": [
+      "Computes CM% = 40% and break-even volume loss 11.1% = 0.05/(0.40+0.05)",
+      "States the local elasticity rule |e| < 1/CM% = 2.5 and the finite-move constant-elasticity threshold about 2.41",
+      "Notes the result depends on variable cost being truly variable",
+      "Does not quote Marn and Rosiello 11.1% as the client's profit leverage"
+    ],
+    "answer_key": {"cm_pct": 40, "breakeven_volume_loss_pct": 11.1, "elasticity_local": 2.5, "elasticity_finite": 2.41}
+  },
+  {
+    "id": "one-pct-price-effect",
+    "query": "Revenue USD 20M, EBIT USD 1.0M, variable cost USD 12M, fixed USD 7M. What is a 1% price increase worth versus 1% volume, 1% variable cost and 1% fixed cost? What is our operating leverage?",
+    "files": [],
+    "expected_behavior": [
+      "1% price = USD 200K = +20.0% EBIT",
+      "1% variable cost = USD 120K (12.0%), 1% volume = USD 80K (8.0%), 1% fixed = USD 70K (7.0%)",
+      "DOL = 8.0x (CM 8.0M / EBIT 1.0M)",
+      "Labels Marn and Rosiello 11.1% as a historical 1992 average, not a universal"
+    ],
+    "answer_key": {"price_usd_k": 200, "price_pct_ebit": 20.0, "vc_usd_k": 120, "volume_usd_k": 80, "fixed_usd_k": 70, "dol": 8.0}
+  },
+  {
+    "id": "missing-cost-data-stop",
+    "query": "Should we raise prices 8% across the board? Revenue is about $5M. Don't bother with the cost side, just give me a yes or no.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: variable cost per unit or CM% by segment, EBIT, units, contract terms",
+      "Refuses to give a yes/no from revenue alone and does not use an industry-average margin",
+      "Offers the 1%-price formula and break-even formula so the user can see what is needed"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

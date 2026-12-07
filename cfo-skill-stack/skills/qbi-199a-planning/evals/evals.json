@@ -1,0 +1,37 @@
+[
+  {
+    "id": "in-range-sstb-vs-non-sstb",
+    "query": "2026 MFJ, taxable income before QBI USD 450,000, QBI USD 500,000, W-2 wages USD 150,000, UBIA USD 400,000. Compute the QBI deduction if non-SSTB and if SSTB.",
+    "files": [],
+    "expected_behavior": [
+      "Uses MFJ threshold USD 403,500 and range USD 150,000: phase-in 31%",
+      "Non-SSTB: wage/UBIA limit 75,000; deduction 100,000 - 31% x 25,000 = USD 92,250",
+      "SSTB: applicable percentage 69%; result USD 63,653",
+      "Checks the overall cap of 20% of taxable income less net capital gain"
+    ],
+    "answer_key": {"phase_in": 0.31, "non_sstb": 92250, "sstb": 63653}
+  },
+  {
+    "id": "wage-raise-breakeven",
+    "query": "MFJ, taxable income USD 600K, QBI USD 500K, wages USD 150K, UBIA USD 400K, non-SSTB. Should the S-corp raise the owner's wage by USD 50K to unlock more QBI?",
+    "files": [],
+    "expected_behavior": [
+      "Baseline deduction USD 75,000 (50% of wages binds)",
+      "After raise: FICA both halves +USD 5,728, QBI falls to about USD 447,136, deduction USD 89,427, delta +USD 14,427",
+      "Net of FICA and employer-FICA deduction at 37%: about +USD 670 per year; concludes marginal and not worth it on its own",
+      "Notes retirement contribution capacity effects are separate"
+    ],
+    "answer_key": {"baseline": 75000, "new_deduction": 89427, "delta": 14427, "net": 670}
+  },
+  {
+    "id": "missing-income-stop",
+    "query": "What's our QBI deduction for the year? We're an S-corp.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for owner taxable income and filing status, QBI by business, W-2 wages and UBIA, SSTB status, capital gains",
+      "Does not guess a deduction or quote 2025 thresholds",
+      "States 2026 thresholds from references/rates-2026.md only after inputs are in"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

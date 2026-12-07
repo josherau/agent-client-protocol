@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cash-method-481a",
+    "query": "C-corp, accrual, no inventory or deferred revenue, average gross receipts $18M. Beginning-2026 AR is $2.4M and AP/accrued deductible liabilities are $0.9M. If we move to the cash method, what's the 481(a) adjustment and the federal cash tax effect at 21%?",
+    "files": [],
+    "expected_behavior": [
+      "§481(a) = -2,400,000 + 900,000 = negative 1,500,000 (favorable), taken entirely in the year of change",
+      "Federal tax effect 315,000 (one-time deferral)",
+      "Confirms eligibility: receipts below the §448(c) threshold (USD 32M for 2026, verify) and aggregates the controlled group",
+      "Classifies as an automatic change under Rev. Proc. 2025-23 (verify list and DCN) and says to attach Form 3115 to the timely filed return with a copy to the IRS",
+      "Warns the deferral reverses if the business shrinks and that state conformity must be checked"
+    ],
+    "answer_key": {"481a": -1500000, "tax_effect": 315000, "spread_years": 1}
+  },
+  {
+    "id": "positive-adjustment-spread",
+    "query": "We found we've been expensing qualified improvements that should be capitalized; the cumulative effect is $800K of extra income. Can we fix it, and how does it hit taxable income?",
+    "files": [],
+    "expected_behavior": [
+      "Says this is an impermissible method needing a Form 3115; file before IRS contact for audit protection",
+      "Positive §481(a) of 800,000 spread over 4 years = 200,000 per year; tax 42,000 per year at 21%",
+      "Notes that if taken in an IRS exam it is generally taken in full in the earliest open year",
+      "Asks for confirmation that Rev. Proc. 2025-23 lists the change and that the company is not under exam"
+    ],
+    "answer_key": {"annual_adjustment": 200000, "annual_tax": 42000, "years": 4}
+  },
+  {
+    "id": "missing-returns-stop",
+    "query": "Should we file a 3115 to switch to cash? We're an accrual-basis company.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists the needed inputs: 3 prior years' returns, average gross receipts (controlled group), beginning balance sheet (AR, AP, inventory, deferred revenue), exam status",
+      "Does not state a §481(a) amount or tax effect",
+      "Explains the eligibility test and the 4-step process so the user knows what to send"
+    ],
+    "answer_key": {"produces_481a": false}
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c-corp-provision",
+    "query": "C-corp, pre-tax book income $2.0M, state rate 6%, federal 21%. Meals nondeductible $50k, tax depreciation exceeds book by $300k, accrued bonus not yet deductible $80k. Give me current, deferred, total expense and ETR.",
+    "files": [],
+    "expected_behavior": [
+      "Taxable income 1,830,000; state 109,800; federal 361,242; current 471,042",
+      "Blended rate 25.74%; net DTL 56,628; total expense 527,670; ETR 26.38%",
+      "Rate reconciliation: statutory 514,800 + meals 12,870 = 527,670",
+      "Labels the single-state conforming assumption and entries as proposed"
+    ],
+    "answer_key": {"current": 471042, "deferred": 56628, "total": 527670, "etr_pct": 26.38}
+  },
+  {
+    "id": "asu-2023-09-nonpbe",
+    "query": "We're a private S-corp-owned C-corp sub with calendar year-end. When does ASU 2023-09 hit us and what do we need to start tracking now?",
+    "files": [],
+    "expected_behavior": [
+      "States annual periods beginning after Dec 15, 2025, so FY2026 for a calendar-year non-PBE, prospective with retrospective permitted",
+      "Says to capture income taxes paid net of refunds by federal, state and foreign jurisdiction from 1/1/2026",
+      "Explains non-PBE rate reconciliation is qualitative by category, not the full numerical table, and flags to confirm in ASC 740-10-50",
+      "Cites the verification source and date"
+    ],
+    "answer_key": {"first_fiscal_year": 2026}
+  },
+  {
+    "id": "unknown-entity-stop",
+    "query": "Do our tax provision for the year, here's the trial balance.",
+    "files": ["tb.xlsx"],
+    "expected_behavior": [
+      "Stops and asks for entity tax classification, states filed, prior-year provision and return, tax basis data, and three-year results",
+      "Does not assume C-corp or compute federal tax for a possible pass-through",
+      "Offers to produce only what the inputs allow, labeled proposed"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

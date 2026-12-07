@@ -1,0 +1,147 @@
+---
+name: tax-controversy-and-risk
+description: >-
+  Screens tax strategies against IRS listed and reportable transactions (micro-captives, syndicated conservation
+  easements, ERC claims), triages IRS and state notices (CP2000, CP504, LT11, IDRs, 30-day and 90-day letters),
+  runs audit defense with deadlines and a response protocol, and prepares penalty relief (first-time abatement,
+  the 2026 Automatic Exemption from Penalty, reasonable cause, Rev. Proc. 84-35). Use when a user says "IRS notice",
+  "audit", "penalty abatement", "first time abate", "is this strategy legit", "listed transaction", "ERC claim",
+  "Form 8886", "innocent spouse". Not for the calendar (tax-compliance-calendar), income tax provision (income-tax-provision)
+  or planning design (tax-planning-meeting).
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  tax_year: 2026
+  depends_on: [client-context-setup, tax-compliance-calendar, year-end-tax-close, income-tax-provision]
+  feeds: [tax-planning-meeting, ma-tax-structuring, audit-readiness, quality-of-earnings, board-pack-builder]
+---
+
+# Tax Controversy and Risk
+
+Produces two deliverables: (1) a **risk gate** that screens any promoted or proposed strategy before the company acts, and (2) a **controversy file** for any notice or exam: classification, deadline, owner, response plan, penalty relief path and dollar exposure. Audience: CFO, CPA or tax counsel, the board (for material positions) and an acquirer (open tax exposure and indemnities).
+
+Governing principle: **deadlines are jurisdictional; positions are documented before they are taken.** A missed 90-day Tax Court window, an unfiled Form 8886 or an unsupported return position cannot be repaired by effort later. Every position gets a stated confidence level (substantial authority, reasonable basis, more likely than not, should) and a named authority. This skill stages responses; it does not sign, file or send. Representation requires Form 2848 signed by the taxpayer.
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| A vendor, adviser or promoter proposes a deduction strategy | Designing legitimate planning → `tax-planning-meeting`, `qsbs-1202-planning`, `retirement-plan-tax-design` |
+| IRS or state notice, IDR, exam letter | Filing dates and extensions → `tax-compliance-calendar` |
+| Late return penalties, FTD, FTP | Quarterly ASC 740 uncertain positions → `income-tax-provision` |
+| Prior ERC claim review | Payroll tax reconciliation → `payroll-tax-compliance` |
+| Diligence findings on tax exposure | Deal structuring → `ma-tax-structuring` |
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| The notice or letter (all pages), date on the letter, envelope date if available | Client, IRS online account | Yes | STOP. Never respond from a description. |
+| Form 2848 (power of attorney) and Form 8821 as needed | Client signature | Yes before contact | STOP. Prepare the form; do not contact the IRS without it. |
+| The return(s) and workpapers for the period | CPA | Yes | STOP. |
+| For strategies: engagement letter, promoter materials, opinion, fee terms, flow of funds | Client, adviser | Yes | STOP and say what is needed. |
+| Payment history and penalty history for the prior 3 years | IRS transcripts (account, wage and income) | Yes for penalty relief | Request transcripts via Form 8821/e-Services. |
+| Prior ERC filings and 941-X copies | Payroll provider, CPA | Yes for ERC review | List as missing. |
+
+## Procedure
+
+**Model routing:** Steps 1, 5 and 8 (transcripts, deadline math, document indexing) are mechanical: Haiku/script. Steps 2 to 4, 6 and 7 need judgment and stay with the top model; a licensed practitioner reviews anything sent to the IRS.
+
+1. **Triage the notice.** Identify the type, date, response-by date, tax period and amount. Common types: CP2000 (underreporter proposal; 30 days), CP14/CP501/CP503/CP504 (balance due; CP504 and LT11/Letter 1058 are intent to levy; Collection Due Process request within 30 days), CP3219A or Letter 531 (**statutory notice of deficiency: 90 days to petition Tax Court; 150 days if addressed outside the US; jurisdictional, §6213(a)**), 4564 (information document request), 30-day letter (Appeals protest), CP2501/5071C (identity). Calendar the deadline the day the notice is received, with T-14 and T-3 alerts. *Check:* the deadline is derived from the letter's stated date and the rule, and appears on the calendar.
+2. **Authorize and protect.** Obtain Form 2848 signed; request transcripts; if time is short, write for an extension before the deadline (extensions are not automatic). Never let the client speak to the IRS without preparation. *Check:* POA on file; contact log opened.
+3. **Risk gate for any strategy** (run before the strategy is implemented). Ask all of these; any "yes" to 2, 3, 4 or 5 escalates to tax counsel before action:
+   1. Is the transaction on the IRS listed-transaction or transaction-of-interest list (`references/rates-2026.md` §2) or a "substantially similar" arrangement?
+   2. Is the promoter paid a contingent fee or a percentage of the deduction?
+   3. Does the deduction exceed the cash invested by more than 2 to 1?
+   4. Is a tax opinion supplied by the promoter's own counsel?
+   5. Is confidentiality or a non-disclosure condition required?
+   Then: identify whether Form 8886 (reportable transaction disclosure) is required; penalty for failure (§6707A) is 75% of the tax decrease, minimum USD 5,000 (individual) / USD 10,000 (other), maximum USD 10,000 / USD 50,000 for reportable, and USD 100,000 / USD 200,000 for listed transactions; §6662A accuracy penalty 20% (30% if undisclosed); statute of limitations stays open until one year after disclosure (§6501(c)(10)). *Check:* a gate memo with answers, authority, confidence level and decision.
+4. **Strategy-specific screens** (status as of 2026-12-07; verify at irs.gov):
+   - **Micro-captive insurance:** final regulations TD 10029 (Jan 14, 2025) designate certain micro-captive arrangements as listed transactions and others as transactions of interest. In 2026 a Texas federal court partially vacated the *listed* designation and upheld the *transaction of interest* rule (Bloomberg Tax, Apr 16, 2026; a July 2026 report on a related case conflicts on the listed-transaction holding): read the opinion and the IRS response before relying on either. Disclosure under the transaction-of-interest rule remains in force. Avoid unless there is real risk distribution, arm's-length premiums and actuarial support; do not sell as tax planning. Material advisers file Form 8918.
+   - **Syndicated conservation easements:** listed under Notice 2017-10; SECURE 2.0 §605 disallows deductions exceeding 2.5 times the partners' adjusted basis for contributions after Dec 29, 2022; court challenges to the notice were mixed (verify current status). Treat as high risk: 40% gross valuation penalty and §6662A.
+   - **ERC claims:** the filing window closed Apr 15, 2025; OBBBA disallows claims for Q3/Q4 2021 filed after Jan 31, 2024 and extends assessment to 6 years for those quarters (research [K]; not confirmed by search); the IRS closed most remaining claims by Dec 31, 2025 per GAO (Feb 2026); the ERC Withdrawal Program remains described by the National Taxpayer Advocate as ongoing for unpaid/uncashed claims (Feb 2026). For clients with a claim: eligibility review (government order, gross receipts decline, supply chain), compare to the promoter's study, and decide to withdraw, repay or defend. Denials (Letter 105C) allow 2 years to sue or appeal administratively. *Check:* each claim has an eligibility conclusion and amount at risk.
+   - Others on the watch list (verify the IRS Dirty Dozen for 2026): monetized installment sales, abusive deferred compensation/419 plans, charitable trust and basis schemes, §1202 stacking through sham gifts.
+5. **Compute the exposure.** Tax + accuracy penalty (§6662 20%; 40% gross valuation/undisclosed reportable) + failure to file/pay (§6651) + interest (federal underpayment rate, set quarterly; verify) over the open period. Statute: 3 years from filing (§6501(a)); 6 years if >25% of gross income omitted (§6501(e)); unlimited for fraud, no return, or undisclosed listed transactions. *Check:* exposure by year and penalty type with the formulas shown.
+6. **Penalty relief path** (in order):
+   1. **Automatic Exemption from Penalty (AEP)** [new, 2026]: the IRS announced in July 2026 that first-time penalty abatement is being replaced by automatic relief applied in original-return processing when the taxpayer has a clean 3-year history (12 consecutive quarters for quarterly returns); fully replaces FTA for original returns with due dates on or after Jan 1, 2027; limited to certain penalty and return types. During transition, request relief if a notice arrives and you believe you qualify. Verify scope at irs.gov (penalty relief page).
+   2. **First-time abatement (FTA)** (IRM 20.1.1.3.3.2.1) where still available: no penalties (or penalties abated for reasons other than FTA) in the prior 3 years for the same return type, all required returns filed or on valid extension, tax paid or in a payment arrangement and current; covers FTF, FTP and FTD for one period; request by phone, letter or Form 843. Verify current IRM text.
+   3. **Reasonable cause** (Reg. §301.6651-1(c)): ordinary business care and prudence: death, serious illness, disaster, inability to obtain records, IRS error; reliance on a professional is limited (*Boyle*: filing deadline is nondelegable). Document facts and timeline.
+   4. **Rev. Proc. 84-35** (small partnerships, 10 or fewer partners, all natural persons or estates, all returns timely, all partners reported) for §6698 late-filing penalties. Interest is not abated except for IRS delay (§6404(e)) or tied to abated penalties.
+   *Check:* the request is filed inside the window and cites the criteria met with evidence.
+7. **Audit defense protocol.** Respond only to the question asked; Bates-number documents; summary schedules tie to the GL; practitioner reviews all before issue; ask for the contact log; consider Fast Track Settlement; Appeals by written protest (formal protest above USD 25,000; small case request at or below). Statute extension (Form 872): negotiate scope. BBA partnership audits: partnership representative; imputed underpayment at highest rate (37%); push-out election under §6226 within 45 days of the FPA; modification; election out for 100 or fewer eligible partners. *Check:* a response log: request, date received, due, owner, status.
+8. **Log and report.** Maintain a controversy register (notice, period, deadline, owner, USD exposure, status) for the board and provision (ASC 740-10 uncertain tax positions). Update registered agent and Form 8822-B within 60 days of a change of responsible party so notices are not missed. *Check:* register reviewed monthly.
+
+## Decision rules & thresholds
+
+| Condition | Action |
+|---|---|
+| Statutory notice of deficiency | Calendar day 90 (150 if abroad); petition Tax Court before it; no extension possible |
+| CP2000 | Respond within 30 days with agree/disagree and support; request extension in writing if needed |
+| Levy notice (CP504, LT11, Letter 1058) | CDP hearing request within 30 days of Letter 1058/LT11; arrange payment alternatives |
+| Strategy fails any gate item 2 to 5 | Stop; escalate to counsel; no action before opinion |
+| Listed transaction participated in | File Form 8886 with the return and with OTSA copy; late filing penalty applies |
+| Clean 3-year compliance history and penalty on a return type | AEP/FTA first, then reasonable cause |
+| Appeal amount at or below USD 25,000 | Small case request; above: formal written protest |
+| Uncertain tax position | Record unrecognized benefit if not more likely than not (ASC 740-10-25-6) |
+
+## Formulas
+
+- **FTF** = 5% x unpaid tax per month (4.5% when FTP also applies), max 25%; **FTP** = 0.5% x unpaid tax per month, max 25% (§6651).
+- **Accuracy penalty** = 20% x underpayment (§6662); **§6662A** = 20% (30% undisclosed) x reportable transaction understatement.
+- **Interest** = tax x federal short-term rate + 3 points, compounded daily (rate changes quarterly; verify).
+- **Total exposure** = tax + penalties + interest.
+
+**Worked example** [Calc]: S-corp owner's return filed 3 months late, balance due USD 40,000.
+
+| Item | Amount |
+|---|---|
+| FTF 4.5% x 3 months x 40,000 | USD 5,400 |
+| FTP 0.5% x 3 months x 40,000 | USD 600 |
+| Combined penalties (5% x 3 = 15%) | **USD 6,000** |
+| If AEP/FTA applies | USD 0 (interest on the tax remains) |
+| Strategy risk: micro-captive deduction USD 300,000 disallowed at 37% | Tax USD 111,000; accuracy 20% = USD 22,200 (40% = USD 44,400 if gross valuation); §6662A 20% on understatement USD 111,000 = USD 22,200 (30% undisclosed = USD 33,300) (penalties do not stack beyond the highest of the applicable accuracy penalties, §6662A(e)); interest additional |
+| Non-disclosure failure: §6707A on USD 111,000 decrease (75% = USD 83,250) | If only a transaction of interest/reportable: capped at USD 10,000 (individual) or USD 50,000 (other). If listed: USD 83,250 (caps USD 100,000 / USD 200,000) |
+
+## Deliverable
+
+1. **Verdict line:** `CP2000 for TY2024: proposed deficiency USD 18,400 plus USD 3,680 accuracy penalty; response due Jan 5, 2027. Recommend partial agreement (USD 6,100) and dispute USD 12,300 with 1099-K reconciliation. AEP/FTA not available (penalty in 2023).`
+2. **Controversy register** row and **response plan** (documents, owner, date).
+3. **Strategy gate memo** (for any strategy) with decision.
+4. **Penalty relief request draft** (letter/Form 843 text), labeled `proposed`.
+5. **Exposure table** by year with penalty types.
+6. **Not checked:** state notices, foreign reporting, transcripts not yet received.
+
+## Red flags
+
+- Responding to an IRS letter without Form 2848 and transcripts.
+- Missing the 90-day Tax Court window or the CDP 30-day window.
+- A deduction larger than twice the cash invested; contingent-fee promoters; confidentiality demands.
+- Prior ERC claims paid on a promoter's study without eligibility support.
+- Letters going to a former registered agent or an old address.
+- Late-filed Form 8886; participation in a micro-captive without a disclosure analysis.
+- Answering an IDR with verbal assertions and unsupported schedules.
+
+## Common mistakes
+
+- Assuming a vacated or enjoined rule means no disclosure duty: confirm the current status of each notice or regulation before dropping a filing.
+- Requesting FTA when the 3-year history is not clean, and thereby losing the one-time shot on a smaller penalty.
+- Treating reliance on the CPA as automatic reasonable cause for a late filing (*Boyle*).
+- Paying a penalty and then seeking a refund when abatement should have come first.
+- Forgetting state analogues (most states have penalty abatement and voluntary disclosure programs).
+
+## Cadence & ownership
+
+| When | What | Owner |
+|---|---|---|
+| On any notice (same day) | Triage, calendar, POA | Controller; CFO notified |
+| Weekly during an exam | Status log, IDR queue | CFO, CPA |
+| Monthly | Controversy register review | CFO |
+| Before any strategy | Risk gate memo | CFO; counsel if escalated |
+| Quarterly | UTP reserve and disclosure review | Controller with `income-tax-provision` |
+
+## Sources
+
+- IRC §6213, §6501, §6651, §6656, §6662, §6662A, §6698, §6707A, §6226, §6404(e); Reg. §301.6651-1(c); IRM 20.1.1.3.3.2.1; Rev. Proc. 84-35; *United States v. Boyle*, 469 U.S. 241 (1985); Notice 2017-10; TD 10029 (micro-captive, 90 Fed. Reg. Jan 14, 2025).
+- Micro-captive: Journal of Accountancy https://www.journalofaccountancy.com/news/2025/jan/regs-identify-microcaptive-transactions-as-reportable-transactions.html ; Bloomberg Tax (Apr 16, 2026) https://news.bloombergtax.com/daily-tax-report/u-s-district-court-vacates-irs-listed-transaction-rule-for-micro-captive-insurance-arrangements ; captive.com (Jul 1, 2026).
+- AEP: IRS newsroom https://www.irs.gov/newsroom/irs-simplifies-penalty-relief-introduces-automatic-process-for-eligible-taxpayers ; National Taxpayer Advocate blog (Jul 2026). ERC: GAO-26-107456; Journal of Accountancy Feb 2026; TAS. Verified by search 2026-12-07 (secondary).
+- Research `02-tax.md` §2.20 to §2.21; `references/rates-2026.md`.

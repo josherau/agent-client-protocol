@@ -1,0 +1,35 @@
+[
+  {
+    "id": "optional-purchase-rejected",
+    "query": "Owner at 37% federal wants to buy a USD 400K machine in December to use bonus depreciation. We don't need it. Do it?",
+    "files": [],
+    "expected_behavior": [
+      "Computes tax deferred USD 148,000 (400,000 x 37%)",
+      "Net cash effect -USD 252,000; recommends rejecting under the spend filter",
+      "Notes bonus is timing, and that if the machine is needed anyway it must be placed in service by 12/31/2026 with evidence"
+    ],
+    "answer_key": {"tax_deferred": 148000, "net_cash": -252000}
+  },
+  {
+    "id": "suv-bonus-vs-179",
+    "query": "We bought a 7,000 lb GVWR SUV for USD 90,000, placed in service Dec 15, 80% business use with mileage log. What's the 2026 deduction?",
+    "files": [],
+    "expected_behavior": [
+      "Business-use basis USD 72,000",
+      "Explains the USD 32,000 cap applies to section 179 only; 100% bonus is not capped for vehicles over 6,000 lb GVWR, so deduction is USD 72,000",
+      "Notes business use must exceed 50% and flags state decoupling add-back"
+    ],
+    "answer_key": {"deduction": 72000, "sec179_cap": 32000}
+  },
+  {
+    "id": "delivery-after-year-end",
+    "query": "The CNC machine ships Dec 28 and the installer is booked Jan 6. Claim it on the 2026 return, right?",
+    "files": [],
+    "expected_behavior": [
+      "States placed in service requires ready and available for specific use by 12/31/2026; installation not complete means no 2026 bonus",
+      "Moves the deduction to 2027 and lists evidence needed for in-service date",
+      "Asks for contract date and any alternative asset already operational"
+    ],
+    "answer_key": {"claim_2026": false}
+  }
+]

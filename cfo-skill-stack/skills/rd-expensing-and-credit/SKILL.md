@@ -1,0 +1,140 @@
+---
+name: rd-expensing-and-credit
+description: >-
+  Plans and quantifies domestic R&E expensing under IRC §174A (OBBBA, tax years beginning after 12/31/2024),
+  the Rev. Proc. 2025-28 transition elections, and the §41 research credit (ASC vs regular, §280C(c) reduced
+  credit, startup payroll tax offset), with the four-part test file that survives audit. Use when a user says
+  "R&D credit", "section 174", "174A", "capitalized software development costs", "Form 6765", "payroll tax
+  offset for startups", "ASC credit", or "can we still amend for 2022-2024 R&D". Not for accounting for
+  capitalized software under ASC 350-40 (use technical-accounting-memo), method-change mechanics (accounting-method-changes),
+  or state credits detail.
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [client-context-setup, accounting-method-changes, small-business:tax-season-organizer]
+  feeds: [tax-planning-meeting, year-end-tax-close, tax-controversy-and-risk]
+---
+
+# R&E Expensing and the Research Credit
+
+Produces (1) the §174A treatment decision for 2026 and any unamortized 2022-2024 balance, (2) the §41 credit computation under both methods with the better one selected, (3) the payroll-offset decision for qualifying startups, and (4) the documentation package. Audience: CFO, the CPA signing Form 6765, and an IRS examiner. The governing principle: **the credit is won or lost on contemporaneous evidence of experimentation, not on the dollar computation.**
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| Software or product development spend in 2026 | ASC 350-40 / ASC 730 accounting → `technical-accounting-memo` |
+| Deciding expense vs amortize under §174A | Form 3115 mechanics → `accounting-method-changes` |
+| Startup (receipts < USD 5M) wanting payroll offset | Payroll compliance and Form 8974 → `payroll-tax-compliance` |
+| Claim for prior open years | Audit exposure → `tax-controversy-and-risk` |
+| Year-end plan | `tax-planning-meeting` |
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| Projects: business components, objectives, uncertainty, alternatives tested | Engineering leads, Jira/GitHub | Yes | STOP. No project list means no credit claim. |
+| Employee list with W-2 Box 1 wages and % time on qualified services (direct, supervision, support) | Gusto/payroll, time tracking | Yes | STOP. List staff without time data; do not guess percentages. |
+| Contractor invoices and contracts (who bears risk and owns rights) | AP, contracts | Yes | Exclude contractor QREs not supported. |
+| Supplies consumed in research | GL | Yes | Exclude if not traced. |
+| Gross receipts for the current and prior 4 years; prior 3 years' QREs | Prior Form 6765 | Yes for the regular/ASC computation | Compute ASC with 6% rule only if no prior QREs are certain. |
+| Entity type, controlled group, tax year, return due date | CPA | Yes | Ask. |
+| Prior 174 capitalization (2022-2024) and unamortized balance | Prior returns, tax FA register | Yes | STOP for the transition decision. |
+
+## Procedure
+
+**Model routing:** Steps 4 and 5 (QRE roll-up and credit arithmetic) are mechanical: Haiku or script; the Gusto `calculate_rd_tax_credit` helper may be used for a first pass and is checked against Step 5. Steps 1-3, 6-8 (eligibility, elections, evidence, risk) need the top model.
+
+1. **Classify each project and cost under §174A.** Specified R&E costs (including software development, software development is treated as R&E by statute) incurred in tax years beginning after 12/31/2024 are deductible when paid or incurred, or the taxpayer may elect to capitalize and amortize over ≥60 months from first benefit (§174A(c)), or the §59(e) 10-year election. Foreign research (performed outside the US) stays 15-year amortization under §174. Exclude land, depreciable property (depreciable under §168), and overhead not directly tied. *Check:* every cost bucket is labeled domestic/foreign and expensed/amortized.
+2. **Decide the 2026 treatment and the transition position.**
+   - **2026 costs:** default is current deduction. Consider the §174A(c) amortization election only when a loss/NOL would be wasted or the §41/§280C interplay favors it.
+   - **Unamortized 2022-2024 domestic balance:** deduct in full in 2025 or ratably over 2025-2026 (OBBBA transition; Rev. Proc. 2025-28). For the 2026 year, any remaining ratable half is deductible in 2026.
+   - **Small business retroactive election (SBR):** average annual gross receipts ≤ USD 31M (§448(c)); restate tax years beginning after 12/31/2021; statement election with §481(a) adjustment; amended-return deadline **July 6, 2026 (per Thomson Reuters): closed as of 2026-12-07.** 2024 filers had an automatic extension to file a superseding return (Grant Thornton). Do not offer this to a client who missed it unless a primary-source check (Rev. Proc. 2025-28 text) shows an extension.
+   *Check:* the decision cites Rev. Proc. 2025-28 section and has the §481(a) amount if any.
+3. **Apply the §41(d) four-part test to each business component** (Treas. Reg. §1.41-4): (1) permitted purpose (new or improved function, performance, reliability, quality); (2) technological in nature (physical or biological science, engineering, computer science); (3) elimination of uncertainty about capability, method, or design; (4) process of experimentation: ≥80% of activities of the component are elements of a process of experimentation (modeling, simulation, systematic trial and error). Exclusions (§41(d)(4)): research after commercial production, adaptation or duplication, surveys, funded research, foreign research. Internal-use software must also meet the high threshold of innovation test (Treas. Reg. §1.41-4(c)(6)); software for sale or hosted for customers does not. *Check:* one page per business component with the four tests answered and evidence cited (ticket IDs, test plans).
+4. **Compute QREs** (§41(b)): W-2 wages for qualified services × time %; supplies consumed; 65% of contract research (75% for qualified research consortia, 100% for qualified energy research [K]); computer rental for research. Wages: use contemporaneous time tracking or a documented technical-lead estimate by project (a survey alone is weak). *Check:* wages tie to the payroll register within USD 1; contractor payments trace to invoices and agreements with substantial rights and economic risk language.
+5. **Compute the credit both ways** (Formulas) and select the higher after §280C. Regular: 20% × (QREs − base amount; base ≥ 50% of current QREs). ASC: 14% × (QREs − 50% × average QREs of the 3 prior years); 6% × QREs if any of the 3 prior years had zero QREs. §280C(c): either reduce the §174A deduction by the credit (cost = credit × tax rate) or elect the reduced credit (credit × (1 − 21%)) on a timely filed original return. *Check:* a side-by-side with the election cost for pass-throughs at 37% (the reduced-credit election at 21% is usually better).
+6. **Payroll-tax offset (startups).** Qualified small business: gross receipts < USD 5M for the election year and no gross receipts before the 5th preceding tax year. Elect on Form 6765 with a timely original return; claim on Form 8974 against employer payroll tax from the first quarter beginning after the return is filed; up to USD 500,000 per year (USD 250,000 against OASDI and USD 250,000 against Medicare employer share); up to 5 tax years; the election cannot be revoked except with IRS consent [K]. *Check:* eligibility computed with controlled-group aggregation; Form 8974 quarterly sequence in `payroll-tax-compliance`.
+7. **Assemble the audit file.** Project memos; time records; payroll tie-out; contracts; test plans/results; ticket exports; Form 6765 Section G business-component reporting (required for tax years beginning after 2025 [?] verify the current form instructions); for refund claims, the supporting statement required since 1/10/2022 (all business components, QRE by component, officer signature). *Check:* a cold reader can trace any QRE dollar to a person, a project and a record.
+8. **Deliver the computation and the position.** State the authority level: credit portion with full contemporaneous documentation "should" be sustained; reconstructed percentages "more likely than not" at best. Stage Form 6765 and elections for the CPA; do not file.
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| Domestic software development in 2026 | Deduct currently under §174A unless a documented reason to amortize. |
+| Foreign development costs | 15-year amortization (mid-year convention); separate bucket. |
+| SBR election not made by July 6, 2026 | Not available for 2022-2024 restatement; use 2025-2026 transition only. |
+| Credit year with no prior-3-year QREs | ASC at 6% of QREs. |
+| Pass-through owner at 37% | Elect the reduced credit under §280C(c)(2): cost 21% vs 37%. |
+| Receipts < USD 5M and first revenue within 5 years | Evaluate payroll offset: cash benefit now, no income tax needed. |
+| Time % based on reconstruction after year-end with no records | Reduce the claimed wages or accept "more likely than not" and say so. |
+| Credit study vendor on contingency | Require project-level documentation; fee typically 10-30% of benefit [Est]; avoid unsupported studies. |
+| Credit study identifies only routine development | Narrow the business components; do not claim. |
+
+Benchmark: practitioner claim that the ASC credit is about 6-10% of qualified wages for software firms [Est; verify per client; no primary source].
+
+## Formulas
+
+- **ASC credit** = 14% × max(0; QREs − 50% × avg QREs of the 3 prior years); if no prior QREs: 6% × QREs.
+- **Regular credit** = 20% × (QREs − base amount); base amount = fixed-base % × avg gross receipts of the 4 prior years, minimum 50% of current QREs.
+- **QREs** = qualified wages × time % + supplies + 65% × contract research + computer rental.
+- **Reduced credit (§280C(c)(2))** = credit × (1 − 21%).
+- **Deduction-reduction cost** = credit × owner/entity marginal rate.
+- **Payroll offset limit** = min(credit, USD 500,000; USD 250,000 OASDI + USD 250,000 Medicare per year).
+
+**Worked example** (USD, 2026) [Calc]:
+
+| Item | Calculation | Result |
+|---|---|---|
+| QREs | wages 645,000 + supplies 60,000 + 65% × 300,000 contract (195,000) | USD 900,000 |
+| Prior 3-year average QREs | given | USD 500,000 |
+| ASC credit | 14% × (900,000 − 50% × 500,000 = 650,000) | **USD 91,000** |
+| §280C reduced credit | 91,000 × (1 − 21%) | USD 71,890 (credit allowed; no deduction reduction) |
+| Alternative: full credit, reduce §174A deduction by 91,000 | at 37% owner rate: 91,000 × 37% | cost USD 33,670; at 21%: USD 19,110 |
+| Better election for a 37% pass-through owner | cost of the reduced credit = 91,000 − 71,890 = USD 19,110 vs USD 33,670 | **Elect reduced credit: saves USD 14,560** |
+| §174A deduction on USD 900,000 domestic cost | 900,000 × 21% (C-corp) vs five-year amortization with PV benefit | immediate deduction USD 189,000 tax effect at 21%; amortization defers |
+
+## Deliverable
+
+1. **Verdict first:** `2026 ASC credit USD 91,000 on USD 900,000 QREs (reduced-credit election: USD 71,890 net). Domestic costs expensed under §174A. SBR retroactive window closed 7/6/2026. Risk: Medium (time % supported by Jira-based allocation).` (format; fill from data)
+2. **QRE schedule** by employee and project with source references.
+3. **Credit computation:** regular vs ASC vs elections.
+4. **§174A position memo:** treatment, transition, SBR status.
+5. **Audit file index** and open evidence gaps.
+6. **Forms (drafts, `proposed`):** Form 6765, Form 8974 plan, Form 3115 or statement.
+7. **Not checked:** state R&D credits; Form 6765 Section G requirement for the year.
+
+## Red flags
+
+- Credit claimed on routine development, bug fixes, or post-launch maintenance.
+- Time percentages unchanged across employees (e.g., everyone 80%).
+- Contractors with no substantial-rights or economic-risk language; foreign contractors claimed.
+- Officers' wages claimed at 100% with no records.
+- SBR election offered after the deadline.
+- Payroll offset claimed while controlled-group receipts exceed USD 5M.
+- Credit and §174A deduction both claimed in full without §280C.
+
+## Common mistakes
+
+- Treating every software dollar as qualified research.
+- Choosing the regular method out of habit; ASC is easier and often equal or better.
+- Forgetting §280C(c) and double-benefiting.
+- Missing that the reduced-credit election must be on the original timely return.
+- Assuming 2022-2024 amended returns are still possible.
+
+## Cadence & ownership
+
+| When | What | Owner / sign-off |
+|---|---|---|
+| Quarterly | Project and time tracking refresh | Engineering lead; controller |
+| Q4 | Estimate QRE and §174A position for planning | CFO |
+| Return preparation | Form 6765, election, offset | CPA; CFO reviews |
+| Annually | Audit file refresh | CFO |
+
+## Sources
+
+- IRC §§174, 174A, 41, 280C(c), 3111(f), 59(e); Treas. Reg. §1.41-4; P.L. 119-21 (OBBBA); Rev. Proc. 2025-28.
+- Verified 2026-12-07: $31M and the SBR deadline July 6, 2026 (Thomson Reuters https://tax.thomsonreuters.com/news/small-business-re-expensing-changes-explained/); statement election and §481(a) (EY https://taxnews.ey.com/news/2025-1914); superseding return relief for 2024 (Grant Thornton). Primary Rev. Proc. 2025-28 text not retrieved: verify current.
+- Not verified: Form 6765 Section G for 2026; payroll offset limits (statute knowledge).
+- `references/rates-2026.md`; research corpus `research/02-tax.md` §2.5.

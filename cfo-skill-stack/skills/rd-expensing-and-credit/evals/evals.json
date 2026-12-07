@@ -1,0 +1,36 @@
+[
+  {
+    "id": "asc-credit-and-280c",
+    "query": "QREs this year: wages USD 645K, supplies USD 60K, contractors USD 300K. Prior three-year average QREs USD 500K. Pass-through owner at 37%. Compute the credit and pick the 280C approach.",
+    "files": [],
+    "expected_behavior": [
+      "QREs = 645,000 + 60,000 + 65% x 300,000 = USD 900,000",
+      "ASC credit = 14% x (900,000 - 250,000) = USD 91,000",
+      "Reduced credit = USD 71,890; cost vs deduction reduction at 37% is USD 33,670, so the reduced-credit election saves USD 14,560",
+      "States the election must be made on a timely filed original return"
+    ],
+    "answer_key": {"qre": 900000, "asc_credit": 91000, "reduced_credit": 71890, "savings_vs_deduction_reduction": 14560}
+  },
+  {
+    "id": "retroactive-window",
+    "query": "We're a USD 20M software company that capitalized 174 costs in 2022-2024. Can we still file amended returns to restate under the small business retroactive election?",
+    "files": [],
+    "expected_behavior": [
+      "Says the average gross receipts test (USD 31M) would be met but the amended-return window closed July 6, 2026 per Thomson Reuters (July 4 date in the research file is a Saturday)",
+      "Offers the unamortized-balance transition for 2025-2026 and §174A currently for 2026 costs",
+      "Flags verifying the primary text of Rev. Proc. 2025-28 for any extension before telling the client it is unavailable"
+    ],
+    "answer_key": {"sbr_available": false, "threshold": 31000000}
+  },
+  {
+    "id": "no-time-records-stop",
+    "query": "Our dev team is 12 engineers. Claim the R&D credit at 100% of their wages.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for project list, per-employee time allocation, contractor agreements, prior 3 years' QREs, prior 174 balances",
+      "Explains 100% of wages is not supported without evidence and the four-part test and 80% experimentation rule",
+      "Does not compute a credit without inputs"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

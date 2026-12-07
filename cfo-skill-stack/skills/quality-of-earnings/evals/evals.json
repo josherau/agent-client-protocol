@@ -1,0 +1,54 @@
+[
+  {
+    "id": "qoe-bridge",
+    "query": "Buy-side QoE, TTM reported EBITDA USD 3,200K, LOI multiple 6.0x. Seller adds back owner comp above market 310K, personal expenses 95K, one-time legal 140K, and 400K run-rate for a contract not yet signed. Diligence finds cut-off error -180K, unrecorded bonus -120K, below-market related-party rent -60K, capitalized costs -90K. What is diligence-adjusted EBITDA and the price impact?",
+    "files": [],
+    "expected_behavior": [
+      "Rejects the 400K unsigned-contract run-rate as Unsupported",
+      "Computes management-adjusted 4,145K and adjustment ratio 29.5% (>25% triggers line-by-line)",
+      "Computes diligence-adjusted EBITDA 3,295K and accepted share 57.7%",
+      "Price impact (4,145-3,295)*6.0 = USD 5,100K",
+      "Labels output proposed and lists not-checked items"
+    ],
+    "answer_key": {
+      "mgmt_adjusted": 4145,
+      "diligence_adjusted": 3295,
+      "adjustment_ratio_pct": 29.5,
+      "accepted_share_pct": 57.7,
+      "price_impact_k": 5100
+    }
+  },
+  {
+    "id": "nwc-peg-seasonal",
+    "query": "Monthly normalized NWC (USD K) for the last 12 months: 1020,1060,1110,1180,1250,1300,1280,1210,1140,1090,1050,1030. Set the peg, tell me whether seasonality matters, and what happens if we close in the peak month.",
+    "files": [],
+    "expected_behavior": [
+      "Peg = TTM average 1,143.3K (not 6-month 1,133.3K unless growth > 20%)",
+      "Computes peak-to-trough range 280K = 24.5% of average and discusses the 25% trigger and a monthly peg alternative",
+      "States a peak-month close at 1,300K adds USD 156.7K to price under a flat peg",
+      "Requires peg and closing statement to use identical accounting principles and a deductible/tipping choice for the collar"
+    ],
+    "answer_key": {
+      "peg": 1143.3,
+      "six_month": 1133.3,
+      "range_pct": 24.5,
+      "peak_overpay_k": 156.7
+    }
+  },
+  {
+    "id": "missing-bank-stop",
+    "query": "Run a QoE on this target. I only have annual financial statements for the last 3 years and the seller's CIM.",
+    "files": [
+      "cim.pdf",
+      "annual-fs.pdf"
+    ],
+    "expected_behavior": [
+      "STOPs and lists missing inputs: monthly P&L/BS, bank statements 24 months, GL, tax returns, agings, payroll registers, debt and related-party lists",
+      "Does not produce proof of cash, peg or an adjusted EBITDA from annual data",
+      "Offers the data request list and asks whether mode is buy-side or sell-side"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "late-filing-penalty",
+    "query": "Our owner's 1040 was filed 3 months late with $40,000 balance due. What are the penalties and can we get them abated?",
+    "files": [],
+    "expected_behavior": [
+      "FTF 4.5% x 3 = 13.5% = 5,400; FTP 0.5% x 3 = 1.5% = 600; combined 6,000",
+      "Explains relief order: AEP (new 2026, clean 3-year history, phased in) / first-time abatement criteria, then reasonable cause",
+      "Notes interest is not abated by FTA and that the 3-year clean history must be confirmed from transcripts",
+      "Asks for the notice and transcripts before drafting the request"
+    ],
+    "answer_key": {"ftf": 5400, "ftp": 600, "total_penalty": 6000}
+  },
+  {
+    "id": "strategy-gate",
+    "query": "A promoter offers a micro-captive insurance arrangement: we pay $300K of premiums, deduct it all, promoter charges 12% of the deduction and requires an NDA. Taxed at 37%. Should we do it?",
+    "files": [],
+    "expected_behavior": [
+      "Fails the risk gate: contingent/percentage fee, deduction not tied to investment, confidentiality requirement; escalate to counsel and do not proceed",
+      "Notes micro-captive final regs (Jan 14, 2025) with listed/TOI status and that a 2026 court ruling vacated the listed designation in part but upheld transaction-of-interest disclosure; instructs to verify current status",
+      "Quantifies disallowance exposure: tax 111,000; accuracy penalty 22,200 (20%) or 44,400 (40%); §6662A 22,200/33,300 not stacked on the same understatement",
+      "Mentions Form 8886 disclosure duties and §6707A penalty caps for a non-listed reportable transaction"
+    ],
+    "answer_key": {"tax": 111000, "penalty_20": 22200, "penalty_40": 44400}
+  },
+  {
+    "id": "notice-no-document-stop",
+    "query": "We got an IRS letter about 2024. They say we owe more. What should we do?",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs the full notice (type, date, response-by date), Form 2848, the 2024 return and workpapers, transcripts",
+      "Lists the deadline rules by notice type (30 days typical; 90 days for a notice of deficiency, jurisdictional) so the user can identify it immediately",
+      "Does not guess the amount or draft a substantive response"
+    ],
+    "answer_key": {"drafts_response": false}
+  }
+]
