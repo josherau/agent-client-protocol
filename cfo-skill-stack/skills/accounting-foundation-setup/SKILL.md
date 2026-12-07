@@ -92,6 +92,17 @@ Principle: **choose the cheapest framework that satisfies every user of the stat
 
 Bridge ties; GAAP income is 125,000 (25%) above cash income, a driver the lender will ask about. Tie-out: if opening equity cannot be proven to within 0.5% of total assets (e.g. USD 3,000,000 total assets → USD 15,000), the difference is a scope or evidence problem, not a plug.
 
+**ASU snapshot for a calendar-year non-PBE** (verified 2026-12-07 by Big-4 and mid-tier summaries; ASU texts not opened; full tracker in `references/asu-tracker.md`):
+
+| ASU | What changes | First annual period | Action by |
+|---|---|---|---|
+| 2023-09 | Income tax disclosures: taxes paid by jurisdiction; qualitative rate-reconciliation categories for non-PBEs | FY2026 | Capture cash taxes by jurisdiction from 1/1/2026 |
+| 2025-05 | CECL expedient and non-PBE collections election for current AR/contract assets | FY2026 | Elect and disclose in FY2026 statements |
+| 2025-06 | Internal-use software: probable-to-complete threshold, stages removed | FY2028 (early adoption allowed) | Parallel run in 2027 |
+| 2026-01 | PIK dividends on equity-classified preferred | FY2027 | Review preferred terms in 2027 |
+| 2026-02 | Environmental credits (new topic) | FY2029 (non-PBE) | Only if credits held or owed |
+No 2026 ASU targeted only at private companies was found; the PCC met June 1-2, 2026 with no new alternative found. Run the live fasb.org check before relying on this list.
+
 **Framework decision ladder** (apply top to bottom, stop at the first that satisfies all users):
 
 | Rung | Framework | Typical user | Cost vs GAAP audit [H] |

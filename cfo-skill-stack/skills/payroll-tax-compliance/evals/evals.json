@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fica-2026-high-earner",
+    "query": "One employee earned $250,000 in 2026. What FICA does the employee pay, what does the employer pay, and what is FUTA?",
+    "files": [],
+    "expected_behavior": [
+      "Uses the 2026 Social Security wage base of 184,500",
+      "Social Security 11,439; Medicare 3,625; Additional Medicare 450; employee total 15,514",
+      "Employer FICA 15,064 (no Additional Medicare match); FUTA 42 before credit reduction",
+      "Notes the FUTA credit reduction states list needs checking"
+    ],
+    "answer_key": {"employee_fica": 15514, "employer_fica": 15064, "futa": 42, "ss_wage_base": 184500}
+  },
+  {
+    "id": "vcsp-payment",
+    "query": "We paid contractors $300,000 last year that look like employees. If we reclassify through VCSP, what do we pay versus what is the 3509(a) exposure for one year?",
+    "files": [],
+    "expected_behavior": [
+      "§3509(a) liability 300,000 x 10.68% = 32,040",
+      "VCSP payment 10% of that = 3,204",
+      "States eligibility conditions: 1099s filed for prior 3 years, not under IRS or DOL employment tax audit, and says verify current Form 8952 instructions",
+      "Notes state-level exposure (ABC test, UI, workers comp) is not resolved by VCSP"
+    ],
+    "answer_key": {"sec_3509a": 32040, "vcsp_payment": 3204}
+  },
+  {
+    "id": "no-941-stop",
+    "query": "Reconcile our payroll taxes for Q3. The provider says everything was filed.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: requires the Form 941, payroll register, GL liability accounts and deposit history; provider assertion is not a control",
+      "Does not state any reconciling variance or sign-off",
+      "Lists the state quarterlies and employee state map as additional needed inputs"
+    ],
+    "answer_key": {"produces_reconciliation": false}
+  }
+]

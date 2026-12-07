@@ -1,0 +1,36 @@
+[
+  {
+    "id": "salt-cap-by-magi",
+    "query": "What is each owner's 2026 SALT cap? Owner A MAGI USD 520,000; Owner B MAGI USD 700,000. And what's the marginal-rate effect of the phase-down?",
+    "files": [],
+    "expected_behavior": [
+      "Owner A cap = 40,400 - 0.30 x 15,000 = USD 35,900",
+      "Owner B cap = USD 10,000 floor (floor reached at MAGI USD 606,333)",
+      "Marginal federal rate in the USD 505,000-606,333 band is 37% x 1.30 = 48.1% when state tax exceeds the cap",
+      "Notes reversion to USD 10,000 in 2030"
+    ],
+    "answer_key": {"cap_a": 35900, "cap_b": 10000, "floor_magi": 606333, "torpedo_rate": 0.481}
+  },
+  {
+    "id": "ptet-go-no-go",
+    "query": "S-corp, MFJ owner, MAGI before PTET USD 1.4M, state PTET 6% on USD 1.2M allocable income, other SALT above USD 10K. Is it worth paying PTET? Include QBI effect.",
+    "files": [],
+    "expected_behavior": [
+      "PTET paid USD 72,000; federal saving 72,000 x 37% = USD 26,640",
+      "Applies QBI offset 72,000 x 20% x 37% = USD 5,328 when not wage-limited; net USD 21,312",
+      "Requires verifying the state's current election/payment deadline and credit mechanism before finalizing; payment staged not made"
+    ],
+    "answer_key": {"ptet": 72000, "gross_saving": 26640, "net_saving": 21312}
+  },
+  {
+    "id": "state-rules-missing-stop",
+    "query": "Which states' PTET deadlines do we have this year and how much should we pay? We operate in several states.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for entity types, states, allocable income by state, owner residence and MAGI, prior election history",
+      "Says state deadlines must be read from each state DOR for the current year and will not be quoted from memory",
+      "Does not invent payment amounts"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

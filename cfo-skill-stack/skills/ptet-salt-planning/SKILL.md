@@ -1,0 +1,133 @@
+---
+name: ptet-salt-planning
+description: >-
+  Decides whether to elect and fund a state pass-through entity tax (PTET) and quantifies the federal saving
+  against the 2026 SALT cap (USD 40,400, phased down by 30% of MAGI over USD 505,000, floor USD 10,000, reverting
+  to USD 10,000 in 2030). Builds the per-state election and payment calendar, owner credit mapping, and the QBI
+  and state-credit interactions. Use when a user says "PTET", "pass-through entity tax", "SALT cap workaround",
+  "SALT torpedo", "elective entity tax", "state tax election S-corp", or "PTE payment deadline". Not for nexus
+  or apportionment (state-income-tax-nexus), the owner's total plan (tax-planning-meeting), or payroll
+  withholding (payroll-tax-compliance).
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [client-context-setup, state-income-tax-nexus, qbi-199a-planning]
+  feeds: [tax-planning-meeting, tax-compliance-calendar, year-end-tax-close, distributions-and-payout-policy]
+---
+
+# PTET and SALT Planning
+
+Produces, per entity and owner, a go/no-go PTET decision with the federal saving in USD, the payment amount and date per state, and the owner credit allocation. Audience: owners, the CPA who files the entity and owner returns, and the CFO who must fund the payment from entity cash. The governing principle: **PTET saves federal tax only on state tax that would otherwise be non-deductible under the cap, and it is only real if the payment lands in the right year and the owner can use the credit.**
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| Q4 decision: elect and pay PTET for 2026 | State filing obligation and apportionment → `state-income-tax-nexus` |
+| New SALT-cap math for 2026 owner projections | Whole-plan orchestration → `tax-planning-meeting` |
+| Cash planning for the payment | Distribution planning and tax distributions → `distributions-and-payout-policy` |
+| Entity is a C-corp (no PTET) | Entity choice → `entity-selection-conversion` |
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| Entity type per entity; states of activity and allocable income per state | CPA, apportionment workpaper | Yes | STOP. List entities and states without allocations. |
+| Owner list: residence state, MAGI estimate, filing status, other SALT paid (property, withholding) | Owner, CPA | Yes | STOP for owner-level saving. |
+| Each state's current PTET rules: election method and deadline, payment due dates, rate, base, credit mechanism, who may elect | State DOR website | Yes | **Verify current** per state; do not rely on memory. List the state and the missing rule. |
+| Prior-year PTET election and payments | Prior returns | Yes | Ask. |
+| Entity cash and distributions plan | Bank (Mercury), treasury | Yes | Ask. |
+| Owner estimated payments in progress | Owner | Optional | Note. |
+
+## Procedure
+
+**Model routing:** Steps 1, 2, 5 (SALT-cap arithmetic, state table fill-in, calendar) are mechanical: Haiku or script, with each state rule re-read from the DOR page. Steps 3, 4, 6, 7 (go/no-go, credit mismatch, QBI interaction, risk) need the top model.
+
+1. **Compute the owner's SALT cap.** 2026 cap = USD 40,400 − 30% × (MAGI − USD 505,000), floored at USD 10,000 (USD 20,200 / 252,500 / 5,000 for MFS). Floor reached at MAGI USD 606,333. 2027-2029 cap grows 1% a year (USD 40,804; 41,212; 41,624); USD 10,000 again from 2030. *Check:* a cap by MAGI table; MAGI includes the PTET deduction effect (PTET reduces K-1 income at the entity level, lowering MAGI).
+2. **Compute the baseline non-deductible SALT.** Owner's total state and local taxes (income taxes paid in 2026 including estimates and withholding, property tax) − cap = non-deductible amount. *Check:* if state tax + property tax ≤ cap, PTET adds no federal deduction (still check AGI-phaseout effects).
+3. **Decide go/no-go.** PTET adds a federal deduction equal to the PTET paid by the entity (Notice 2020-75, which announced forthcoming regulations; IRC §164(b)): deduction at the entity level, outside the owner's cap. Saving = min(PTET paid, increase in total deductions not otherwise capped) × owner federal marginal rate. Include: PTET paid in place of owner's personal state tax on the same income (the owner's own state liability drops by a credit or exclusion). *Check:* the net saving formula matches the state's credit mechanism.
+4. **Test the state mismatch.**
+   - Resident state credit for taxes paid to other states: some states disallow credit for PTET paid to another state or require the owner's residence state to allow an exclusion.
+   - Some states give a credit that creates a refund/carryforward; some exclude the income (CA: credit; NY: credit; NJ: credit; others: exclusion).
+   - Owners with no state liability in the PTET state (nonresident, low income) may waste the credit.
+   - PTET base may exclude some income (guaranteed payments, certain investment income) or limit SSTB.
+   *Check:* a state-by-state table showing PTET rate, credit/exclusion, and the owner's usable benefit (USD).
+5. **Build the calendar.** Per state: election method (annual election on a timely filed return, prior-year election, or irrevocable by a date); installment payment dates; the **year in which the payment must be made to be deductible federally** (a payment made in 2026 is a 2026 deduction on a cash-method entity basis; payments after 12/31 for the 2026 year generally deduct in 2027 unless the entity is accrual and the all-events test is met; §461(h) economic performance for taxes is payment, except the recurring item exception); extension payments. *Check:* every payment is mapped to the tax year in which it is deductible; **verify current** against the state DOR.
+6. **Model QBI and other interactions.** PTET is deductible against QBI (reduces the §199A deduction by 20% × PTET, ≈ 7.4 percentage points of the 37% saving). Reduces K-1 income for other limits (§461(l), §179 taxable income limit). Compare: net federal saving = PTET × 37% − PTET × 20% × 37% (if QBI deduction not wage-limited) = PTET × 29.6% for a fully utilized QBI deduction. *Check:* the saving is shown before and after the QBI reduction.
+7. **Fund and document.** Entity pays from operating cash; treat as an entity-level tax expense (K-1 income reduced), not a distribution; owner receives credit or exclusion statement. Confirm lender covenants treat PTET as a permitted tax payment (`covenant-compliance-tracker`). *Check:* payment confirmations are retained by number; GL account separate (`close:je` for the entries). Stage payments; do not initiate them.
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| MAGI > USD 606,333 and state + property tax > USD 10,000 | Cap at floor: PTET deduction = full PTET paid; almost always go. |
+| MAGI USD 505,000-606,333 | Each USD 1 of income costs USD 0.30 of deductible SALT: effective federal rate 37% × 1.30 = 48.1%. PTET removes this torpedo on the PTET-covered income. |
+| MAGI < USD 505,000 and total SALT ≤ USD 40,400 | PTET adds no federal deduction; skip unless AGI-based phase-outs or state credit benefits matter. |
+| Owner is a nonresident in a state with PTET and has a home-state credit that excludes it | Evaluate credit mismatch; may be negative. |
+| Entity has C-corp or foreign owners | Many states' rules differ or exclude; verify. |
+| Required payment date is before cash is available | Fund via distribution timing; do not borrow to fund PTET without lender approval. |
+| 2030 reversion to USD 10,000 | Do not build a long-term plan on the temporary USD 40,400 cap; PTET value rises again in 2030. |
+
+## Formulas
+
+- **SALT cap (2026)** = max(USD 10,000; USD 40,400 − 0.30 × max(0; MAGI − USD 505,000)).
+- **Floor MAGI** = 505,000 + (40,400 − 10,000) ÷ 0.30 = USD 606,333.
+- **Federal saving** = PTET deduction not otherwise deductible × federal marginal rate × (1 − QBI offset), where QBI offset = 20% when the deduction is not wage-limited.
+- **Torpedo rate** = marginal rate × (1 + 0.30) within the band.
+- **Net PTET benefit** = federal saving − state credit leakage − cost of funding earlier (cash × cost of capital × months ÷ 12).
+
+**Worked example** (USD, 2026; S-corp, MFJ owner; state PTET 6.0% [Est]; allocable income USD 1,200,000; owner MAGI before PTET USD 1,400,000; other SALT ≥ USD 10,000 so cap at floor) [Calc]:
+
+| Item | Calculation | Result |
+|---|---|---|
+| Cap at MAGI 1,400,000 | max(10,000; 40,400 − 0.30 × 895,000) | USD 10,000 |
+| PTET paid | 1,200,000 × 6.0% | USD 72,000 |
+| Federal saving before QBI | 72,000 × 37% | **USD 26,640** |
+| QBI offset (not wage-limited) | 72,000 × 20% × 37% | USD 5,328 |
+| Net federal saving | 26,640 − 5,328 | **USD 21,312** |
+| MAGI 520,000 owner (cap) | 40,400 − 0.30 × 15,000 | USD 35,900 |
+| If that owner's SALT is USD 35,000 | below cap | PTET federal deduction gain USD 0 |
+
+If the QBI deduction is wage-limited (above the threshold), the wage limit may already bind and the QBI offset is smaller; run `qbi-199a-planning`.
+
+## Deliverable
+
+1. **Verdict first:** `Pay PTET USD 72,000 to State X by 12/31/2026 (6.0% × USD 1,200,000). Net federal saving USD 21,312 after QBI offset; credit usable by Owner A in 2026; no carryforward. Deadline: 12/31/2026 payment.` (format; fill from data)
+2. **SALT cap table** by owner MAGI.
+3. **State table:** state | election deadline | payment dates | rate | credit/exclusion | benefit | source URL (state DOR) | verified date.
+4. **Payment schedule** with amounts, funding source, and status (`proposed`).
+5. **Owner credit allocation** by K-1.
+6. **Not checked:** any state whose current-year rules were not read from the state DOR.
+
+## Red flags
+
+- PTET paid in the wrong year (paid in 2027 for the 2026 year but deducted in 2026).
+- Election made after the state's deadline, or not made where required.
+- Owner with no state liability to absorb the credit (carryforward only).
+- Resident-state credit denied for PTET paid to another state.
+- Tiered entities (S-corp holding partnership interests) in states that restrict.
+- PTET treated as a distribution on the books.
+- Using the old USD 10,000 cap or the 2025 USD 40,000 figure in a 2026 projection.
+
+## Common mistakes
+
+- Assuming PTET always saves tax; it does not when the owner's SALT fits under the cap.
+- Forgetting that PTET reduces QBI.
+- Missing quarterly/installment PTET dates in states that require them.
+- Using memory for state rules; they change annually and several states changed regimes in 2025-2026 [?].
+
+## Cadence & ownership
+
+| When | What | Owner / sign-off |
+|---|---|---|
+| Q3 (Sept-Oct) | Projection of MAGI and PTET decision | CFO; CPA |
+| Before first state due date (often Mar-Jun) | Election and first installment | CPA files; CFO funds |
+| Q4 (by 12/31) | True-up payment | CFO stages; owner approves |
+| January | Reconcile to K-1s and confirm credits | Controller |
+
+## Sources
+
+- IRS Notice 2020-75; IRC §164(b)(6)-(7) as amended by OBBBA P.L. 119-21. 
+- Verified 2026-12-07: Thomson Reuters https://tax.thomsonreuters.com/blog/how-the-one-big-beautiful-bill-reshapes-salt-planning/ ; Kiplinger and other secondary summaries for USD 40,400/505,000/606,333 and 2027-2029 schedule. Also Tax Adviser (Mar 2026) "Cap raised, strings attached".
+- State rules: each state's DOR page (read at the time of use). Verify current.
+- `references/rates-2026.md`; research corpus `research/02-tax.md` §2.13.

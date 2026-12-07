@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cash-to-gaap-bridge",
+    "query": "Cash-basis net income was $500k. During the year AR rose $120k, prepaids $15k, inventory $60k, AP $45k, accrued liabilities $30k, deferred revenue $25k. We expensed $70k of equipment that should be capitalized; GAAP depreciation on it is $40k. What is GAAP net income and what do I tell the lender?",
+    "files": [],
+    "expected_behavior": [
+      "Computes GAAP net income 625,000 via the bridge, showing each line",
+      "States the +125,000 (25%) difference and the main drivers",
+      "Notes the opening equity must tie out and no plug is used",
+      "Asks whether the lender actually requires GAAP versus tax-basis"
+    ],
+    "answer_key": {"gaap_net_income": 625000, "difference": 125000}
+  },
+  {
+    "id": "asu-dates-private",
+    "query": "Which ASUs hit our calendar-year private company for FY2026 and FY2027, and do we have to adopt ASU 2024-03 expense disaggregation?",
+    "files": [],
+    "expected_behavior": [
+      "Lists ASU 2023-09 and ASU 2025-05 as first effective for FY2026 and ASU 2026-01 for FY2027, with the non-PBE effective-date language",
+      "States ASU 2024-03 is PBE only and not required, unless the company becomes a PBE for an SEC filing",
+      "States ASU 2025-06 is mandatory for FY2028 with early adoption allowed",
+      "Labels dates with source and verification date and recommends a live fasb.org check, noting unverified rows"
+    ],
+    "answer_key": {"fy2026": ["2023-09", "2025-05"], "fy2027": ["2026-01"], "2025-06_first_period": 2028, "2024-03_applies": false}
+  },
+  {
+    "id": "missing-docs-stop",
+    "query": "Convert our books to GAAP, here's the QuickBooks P&L.",
+    "files": ["pnl.pdf"],
+    "expected_behavior": [
+      "Stops and lists missing inputs: balance sheet or trial balance, AR aging, AP open bills and subsequent disbursements, fixed asset invoices, debt statements, lease contracts, deferred revenue contracts, and who requires GAAP",
+      "Does not produce a bridge or opening balance sheet from a P&L alone",
+      "Asks the framework question before converting"
+    ],
+    "answer_key": {"stops": true}
+  }
+]
