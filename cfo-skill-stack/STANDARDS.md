@@ -6,19 +6,33 @@ Every skill in `skills/` follows this standard. Drafting agents and reviewers ch
 
 ```
 skills/<skill-name>/
-  SKILL.md              # ≤ 450 lines. The procedure. Loaded when the skill triggers.
-  references/*.md       # Optional. Deep tables, law excerpts, templates, benchmarks. Loaded only when a step says "read references/x.md".
+  SKILL.md              # 150-450 lines (hard cap 500, per Anthropic guidance). The procedure.
+  references/*.md       # Deep tables, law excerpts, templates, benchmarks, worked cases. ONE level deep.
+                        # Any reference file >100 lines starts with a table of contents.
+                        # Law/rate-dependent values live in references/rates-2026.md (swapped each January).
+  evals/evals.json      # 3 scenarios minimum: {query, files, expected_behavior[], answer_key (numeric where possible)}
 ```
+
+Per-client context: every skill first reads `clients/<client>/CLIENT.md` if present (entity type, tax classification,
+fiscal year-end, accounting basis, systems, materiality, approvers, CoA mapping, lenders/covenants). If absent, ask the
+≤5 intake questions the skill lists, then offer to create it. Client data never lives in this repo.
 
 ## Frontmatter
 
 ```yaml
 ---
 name: kebab-case-name            # matches folder name
-description: >-                  # 200-600 chars. Third person. Says WHAT it does, WHEN to use it
+description: >-                  # 200-1024 chars (hard max 1024). Third person. Says WHAT it does, WHEN to use it
   (trigger phrases a CFO would actually type), and what it does NOT cover (route-to).
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [skills it calls]   # including the user's existing skills
+  feeds: [skills that consume its output]
 ---
 ```
+
+Name rules (Anthropic): ≤64 chars, lowercase/digits/hyphens, never contains "anthropic" or "claude".
 
 ## Required SKILL.md sections (in this order)
 

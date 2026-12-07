@@ -1,0 +1,156 @@
+# CFO Skill Stack — Catalog
+
+67 new skills in 9 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+
+Consolidation: 134 skills proposed across 7 research files → 67. Merges are noted in the `Merged from` column so nothing researched is lost.
+
+Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` tax · `03` M&A · `04` treasury/capital/risk · `05` pricing/profit/WC · `06` strategic CFO/holdco.
+
+## 0 · Foundation (build first — every other skill depends on these)
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `cfo-router` | Front door. Classifies the ask, checks the client context file, sequences skills (new + existing), enforces house style | — | 00, all |
+| `deliverable-tieout-review` | Independent re-derivation of every number in a board/lender/investor/auditor deliverable; cross-document tie-out; mandatory "Not checked" list | review-numbers/report-tieout patterns | 00 |
+| `client-context-setup` | `clients/<client>/CLIENT.md`: entity/tax type, FYE, basis, systems, materiality, approvers, lenders & covenants, owners | close-setup pattern | 00, 06 |
+
+## 1 · Fractional CFO operating system
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `finance-health-diagnostic` | 12-domain 0–4 scored assessment, 30/60/90 plan; steward domains gate strategy work | cfo-capability-assessment | 06 |
+| `fractional-engagement-os` | Engagement scope/SOW, per-client deliverable calendar across the portfolio, capacity view | fractional-engagement-scoping, fractional-portfolio-calendar | 06, 00 |
+| `finance-stack-selector` | System selection by stage (QBO→Intacct/NetSuite thresholds, AP, cards, payroll, FP&A, cap table) with TCO | — | 06 |
+| `finance-org-design` | Finance team structure, hire sequence (bookkeeper→controller→CFO), cost % revenue benchmarks | — | 06 |
+| `kpi-architecture` | Driver tree (ROIC/DuPont), KPI dictionary with formulas, owners, targets; leading vs lagging | — | 06 |
+| `operating-rhythm` | Weekly flash / WBR / monthly ops review / QBR cadence, scorecard, meeting templates | operating-rhythm-setup | 06 |
+| `board-pack-builder` | Board deck, pre-read, minutes, audit-committee agenda; governance calendar | board-deck-builder, board-governance-cadence | 06, 00 |
+| `investor-update-writer` | Monthly/quarterly investor update, tied out | — | 06 |
+| `strategic-plan-3yr` | 3-year plan: targets, bets, resource plan, financial bridge | — | 06 |
+| `scenario-stress-test` | Base/down/severe scenarios, liquidity runway, covenant & breakeven triggers, pre-agreed levers | — | 06 |
+| `business-case-evaluator` | NPV/IRR/payback with risk-class hurdle, sensitivity, kill criteria, post-investment review | — | 06 |
+| `turnaround-cfo-playbook` | Triage, cash control, lender negotiation/forbearance, stakeholder comms | — | 06 |
+| `entity-governance-calendar` | Annual reports, franchise taxes, registered agents, minutes, BOI status check | compliance-calendar-entities | 06, 02 |
+
+## 2 · Holdco & capital allocation
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `holdco-capital-allocation` | Reinvest / distribute / acquire / pay down decision; keep-fix-sell portfolio review | capital-allocation-framework, portfolio-review-keep-fix-sell | 06, 04 |
+| `cost-of-capital` | Private-company WACC (build-up, size premium), tiered hurdle rates by risk class | cost-of-capital-hurdle-rates | 04, 06 |
+| `holdco-operating-model` | Shared services, management fee design, intercompany agreements, cash pooling/sweeps, intercompany loans (AFR) | holdco-operating-model, holdco-cash-management | 06, 04 |
+| `holdco-consolidation-pack` | Multi-entity consolidation, intercompany eliminations, NCI, entity-to-owner bridge | — | 00, 01 |
+| `distributions-and-payout-policy` | Distribution capacity, S-corp/partnership tax distributions, restricted-payment checks | — | 04 |
+| `equity-incentive-design` | Profits interests / phantom / SARs / options by entity type; pool sizing; 409A & ASC 718 hooks | exec-comp-equity-design, equity-comp-finance | 06, 00, 04 |
+
+## 3 · Accounting, audit & controls
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `revenue-recognition-606` | ASC 606 contract review, 5-step analysis, rev-rec schedules, principal/agent, variable consideration, mods (highest-frequency technical topic) | asc606-revenue-recognition | 01, 00 |
+| `technical-accounting-memo` | Auditor-ready position memos for every other topic: ASC 842, 718/409A, 805/350 goodwill, 326 CECL, 810 VIE/common control, 470 debt mods, 350-40 software (one reference file per ASC) | asc842-lease-accounting, stock-comp-409a-asc718, business-combination-ppa-goodwill, cecl-allowance-private, consolidation-vie-intercompany, debt-modification-covenants-asc470, capitalized-software-asc350-40 | 01, 00 |
+| `accounting-foundation-setup` | Cash→accrual/GAAP conversion, chart of accounts, accounting policy manual, private-company-alternative election register, ASU adoption tracker | accounting-policy-manual, cash-to-accrual-gaap-conversion, chart-of-accounts-design, asu-adoption-tracker | 01 |
+| `close-process-design` | Close calendar, task owners, materiality/review thresholds, recon risk-rating, days-to-close benchmark plan (executes via **[existing]** `close:*`) | close-calendar-and-thresholds | 01 |
+| `income-tax-provision` | ASC 740 private co: current/deferred, valuation allowance, uncertain positions, RTP, ASU 2023-09 disclosures | income-tax-provision-smb, income-tax-provision-asc740 | 01, 02 |
+| `audit-readiness` | Review vs audit vs compilation decision, auditor selection, first-year audit, SAS 145-ready PBC list & timeline | assurance-level-and-auditor-selection, audit-readiness-pbc | 01 |
+| `audit-close-out` | Fieldwork management, summary of unadjusted differences, AJE/PAJE handling, management rep letter, auditor comms | audit-adjustments-and-reps, audit-fieldwork-and-adjustments | 01, 00 |
+| `internal-controls-design` | COSO-lite scorecard, one risk-and-control matrix shared with the PBC, SoD matrix with compensating controls, delegation of authority, fraud-risk assessment, SOC report reliance, SOX-readiness path | smb-controls-design, coso-controls-assessment, segregation-of-duties-and-doa, fraud-risk-and-red-flags, sox-readiness-ipo-path, soc-report-vendor-reliance | 01, 00 |
+
+## 4 · Tax — compliance & strategy
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `tax-compliance-calendar` | Per-client federal/state/payroll/1099/estimates calendar | client-tax-calendar | 02 |
+| `year-end-tax-close` | Year-end tax checklist, book-to-tax (M-1/M-3), CPA workpaper package, §163(j) calc | year-end-tax-close, tax-workpaper-package, interest-limitation-163j | 02 |
+| `tax-planning-meeting` | Q3/Q4 projection → strategy menu → quantified savings → implementation checklist (orchestrates the tax skills below) | entity-tax-planning-review | 02, 00 |
+| `entity-selection-conversion` | C vs S vs LLC/partnership modeling, conversion mechanics and traps | — | 02 |
+| `s-corp-owner-compensation` | Reasonable comp, basis/AAA tracking, distribution planning, accountable plan | — | 02 |
+| `qsbs-1202-planning` | Eligibility test, tiered exclusion (post-OBBBA), stacking, §1045 rollover | — | 02 |
+| `ptet-salt-planning` | PTET election by state, SALT cap math, payment timing | — | 02 |
+| `qbi-199a-planning` | QBI deduction optimization: wage/UBIA limits, SSTB, aggregation | — | 02 |
+| `rd-expensing-and-credit` | §174A domestic expensing elections, §41 credit (ASC), payroll offset | — | 02 |
+| `fixed-asset-tax-depreciation` | Bonus vs §179 vs MACRS, cost segregation, de minimis safe harbor | — | 02 |
+| `state-income-tax-nexus` | Nexus & apportionment study, P.L. 86-272, remote employees | — | 02 |
+| `sales-use-tax-compliance` | Economic nexus scan, taxability (incl. SaaS), exposure quantification, VDA plan | multistate-tax-exposure-scan | 02, 00 |
+| `payroll-tax-compliance` | Multi-state withholding, worker classification, 941/940 reconciliation | — | 02 |
+| `ma-tax-structuring` | Asset vs stock, §338(h)(10)/§336(e)/F-reorg, rollover, earnout tax, §1060, installment & §1031 | ma-tax-structuring, deferral-1031-installment | 02, 03 |
+| `retirement-plan-tax-design` | 401(k)/profit sharing/cash balance design for owner tax deferral | — | 02 |
+| `intercompany-transfer-pricing` | Management fees, intercompany charges, §482 support, state addback risk | multi-entity-intercompany-tax | 02 |
+| `accounting-method-changes` | Form 3115 opportunities (automatic vs non-auto), §481(a) | — | 02 |
+| `tax-controversy-and-risk` | Listed-transaction screen, IRS notice response, audit defense, penalty abatement (FTA) | tax-risk-avoid-list, audit-defense-penalty-abatement | 02 |
+
+## 5 · Pricing & profitability
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `pricing-economics` | Price-lever impact, break-even volume, elasticity, CVP & operating leverage | price-lever-impact-model, breakeven-operating-leverage | 05 |
+| `pocket-price-waterfall` | List→pocket price leakage analysis by customer/SKU | — | 05 |
+| `price-increase-playbook` | Increase sizing, segmentation, sequencing, comms, churn guardrails, tariff/cost pass-through | — | 05 |
+| `discount-governance-deal-desk` | Approval matrix, margin floors, deal scoring | — | 05 |
+| `value-pricing-and-packaging` | Value-based price setting, good-better-best, pricing metric | — | 05 |
+| `services-rate-card-realization` | Rate cards, utilization/realization/leverage, WIP | — | 05 |
+| `customer-product-profitability` | Cost-to-serve, whale curve, SKU/customer rationalization | — | 05 |
+| `gross-margin-bridge` | Price/volume/mix/cost/FX margin bridge | gross-margin-bridge-pvm | 05 |
+| `sales-comp-margin-design` | Commission plans tied to margin/cash, cost-of-sales benchmarks | — | 05 |
+
+SaaS unit economics → **[existing]** `private-equity:unit-economics`.
+
+## 6 · Working capital & spend
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `working-capital-diagnostic` | CCC decomposition, benchmark gap, cash-unlock sizing and plan | working-capital-ccc-diagnostic | 05 |
+| `ar-credit-collections` | Credit policy, collection cadence, CEI/best-possible DSO (drafting via **[existing]** `invoice-chase`) | ar-collections-playbook | 05 |
+| `ap-terms-and-early-pay` | Terms extension program, early-pay discount math, card rebates | — | 05 |
+| `inventory-optimization` | ABC/XYZ, EOQ, safety stock, turns, excess & obsolete | — | 05 |
+| `spend-and-vendor-optimization` | Spend cube, vendor consolidation, contract renegotiation playbook | spend-cube-procurement, vendor-contract-renegotiation | 05 |
+| `saas-spend-audit` | License utilization, shelfware, renewal calendar | — | 05 |
+| `zero-based-budget-review` | ZBB on discretionary spend where it pays | — | 05 |
+| `headcount-cost-modeling` | Fully loaded cost, hiring plan cost, comp benchmarks | — | 05 |
+
+## 7 · Treasury, financing & risk
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `treasury-investment-policy` | Investment policy statement, cash tiering, eligible instruments, yield optimization (TEY) | treasury-investment-policy, idle-cash-yield-optimizer | 04 |
+| `bank-counterparty-risk` | FDIC/ICS exposure map, bank health monitoring, multi-bank architecture | — | 04 |
+| `payment-fraud-controls` | Vendor master & callback controls, positive pay, BEC defense, crime-policy alignment | vendor-master-and-payment-controls | 04, 01 |
+| `debt-financing-selector` | Debt options (bank/SBA/ABL/venture/mezz/RBF/seller), sizing, all-in cost; acquisition financing | debt-financing-selector, deal-financing-structure | 04, 03 |
+| `abl-borrowing-base` | Borrowing base certificate, eligibility, availability forecast | — | 04 |
+| `covenant-compliance-tracker` | Covenant calcs, EBITDA-cushion headroom, early warning, compliance certificate | covenant-design-and-compliance | 04, 06, 00 |
+| `lender-reporting-package` | Monthly/quarterly lender package | lender-reporting-covenants | 04, 06 |
+| `interest-rate-hedging` | Swap/cap decision, hedge sizing, ASC 815 simplified method | — | 04 |
+| `equity-fundraising-playbook` | Raise readiness, data room, process, investor pipeline | — | 04 |
+| `equity-round-economics` | SAFE/note conversion, dilution, cap table pro forma, term sheet economics & waterfall | cap-table-safe-dilution-modeling, term-sheet-economics | 04 |
+| `fx-risk-policy` | Exposure map, hedge policy, forwards | — | 04 |
+| `erm-risk-register` | Risk register, heat map, owners, KRIs | — | 04 |
+| `insurance-program-review` | Coverage gap analysis, limits, renewal process | — | 04 |
+
+## 8 · M&A
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `acquisition-strategy-and-sourcing` | Thesis, criteria scorecard, sourcing funnel with conversion benchmarks | acquisition-thesis-and-criteria, deal-sourcing-funnel | 03 |
+| `lmm-valuation-and-normalization` | SDE/EBITDA normalization, add-back defense, multiple by size band | — | 03 |
+| `loi-term-sheet-builder` | LOI with NWC peg, debt-like items, escrow, indemnity, earnout, rollover terms | — | 03 |
+| `quality-of-earnings` | Buy-side or sell-side QoE: proof of cash, adjusted EBITDA bridge, NWC peg, net debt | quality-of-earnings-review, sell-side-qoe-readiness | 03, 00 |
+| `closing-funds-flow-and-true-up` | Funds flow memo, closing checklist, post-close NWC true-up | — | 03 |
+| `purchase-price-allocation` | ASC 805 PPA, opening balance sheet, §1060/Form 8594 | purchase-accounting-and-opening-balance-sheet | 03 |
+| `finance-integration-100-day` | Day-1 to Day-100 finance integration, synergy tracking scorecard | finance-integration-100-day, synergy-tracking-and-integration-scorecard | 03, 00 |
+| `exit-readiness-program` | 12–24 month exit readiness, value-driver scorecard, data room, banker selection | — | 03 |
+
+## Routing to existing skills (not rebuilt)
+
+| Need | Existing skill |
+|---|---|
+| Monthly close execution | `close:close`, `close:*`, `finance:close-management`, `small-business:close-month` |
+| JEs, recs, flux | `close:je`, `close:reconcile`, `advisory:flux`, `finance:variance-analysis` |
+| FP&A, budget, forecast | `fpa-analyst`, `annual-budget` |
+| 13-week cash | `cash-flow-model-builder`, `advisory:cashflow`, `cfo-cash-dashboard`, `cash-reconciliation-reporting` |
+| Management report / dashboard | `advisory:management-report`, `advisory:dashboard` |
+| SOX testing, audit support | `finance:sox-testing`, `finance:audit-support` |
+| Tax packet for CPA, estimates, 1099 list | `small-business:tax-season-organizer`, `small-business:tax-prep` |
+| Collections emails, bill pay | `small-business:invoice-chase`, `small-business:pay-the-bills` |
+| Valuation models | `financial-analysis:dcf-model`, `lbo-model`, `comps-analysis`, `3-statement-model` |
+| PE deal work | `private-equity:*` (dd-checklist, ic-memo, returns, unit-economics, value-creation-plan) |
+| Sell-side documents | `investment-banking:cim-builder`, `teaser`, `buyer-list`, `process-letter`, `merger-model` |
