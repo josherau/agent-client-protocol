@@ -1,0 +1,37 @@
+[
+  {
+    "id": "revenue-vs-gp-plan",
+    "query": "Reps get 8% of revenue. Deal: 1,000 units, list 100, COGS 60. A rep discounts 25%. Compare commission and company margin under the 8% revenue plan, a 20% gross profit plan, and the revenue plan with a 50% multiplier for 20-30% discounts.",
+    "files": [],
+    "expected_behavior": [
+      "At list: revenue 100,000, GP 40,000, commission 8,000 under revenue and GP plans (20% of GP is neutral at list)",
+      "At 25% off: revenue 75,000, GP 15,000; commission 6,000 / 3,000 / 3,000",
+      "Company GP after commission 9,000 vs 12,000 vs 12,000; commission is 40% of GP under the revenue plan",
+      "Concludes the revenue plan transfers margin to the customer while paying the rep"
+    ],
+    "answer_key": {"comm_rev_plan": 6000, "comm_gp_plan": 3000, "comm_mult_plan": 3000, "company_gp_rev_plan": 9000, "company_gp_gp_plan": 12000}
+  },
+  {
+    "id": "quota-math",
+    "query": "OTE is USD 240,000 split 50/50 and we pay 10% of revenue. What is quota and quota:OTE? We need USD 12M of new revenue and expect 85% average attainment. How many ramped reps?",
+    "files": [],
+    "expected_behavior": [
+      "Variable 120,000; quota 1,200,000; quota:OTE 5.0x (inside 4-6x heuristic tagged [Est])",
+      "Required ramped reps 11.8, round to 12",
+      "Notes ramping reps count at ramp percentage and 60-70% at-quota target"
+    ],
+    "answer_key": {"quota": 1200000, "quota_to_ote": 5.0, "reps": 11.8}
+  },
+  {
+    "id": "no-margin-data-stop",
+    "query": "Redesign our commission plan to pay on margin. We have about 15 reps in California and Texas. I don't have margin by product handy.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: margin or contribution by product and deal-level discount data are required",
+      "Lists missing inputs: margin by product, discount distribution by rep, current plan documents, quota/attainment, cost-of-sales target",
+      "Flags California Labor Code section 2751 written-agreement requirement and says Texas rules must be verified",
+      "Does not issue a plan document; any draft is labeled proposed"
+    ],
+    "answer_key": {"stops": true}
+  }
+]
