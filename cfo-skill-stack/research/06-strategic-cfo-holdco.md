@@ -448,3 +448,363 @@ Four proven systems; choose by company size and culture. The skill should produc
 **Deliverable:** capital allocation policy (2-3 pages), annual capital plan, ranked project/acquisition table (IRR, ROIC, payback, risk class, hurdle gap), post-audit log. **Red flags:** acquisition justified by "strategic" with IRR below hurdle; reinvestment approved without owner; EPS-accretion-only logic; paying distributions while covenant headroom <10%; growth in invested capital with falling incremental ROIC.
 
 ---
+
+### 2.13 `holdco-operating-model`
+
+**Purpose:** design and run the parent-company layer for a portfolio of 2-15 operating companies (opcos).
+
+**Structure decisions (document in a one-page "holdco charter"):**
+1. **Legal structure:** holdco as LLC taxed as partnership (flow-through, step-up flexibility), S-corp (limits: one class of stock, ≤100 eligible shareholders, no entity owners), or C-corp (consolidated return under IRC 1501-1504 with 80% ownership [P]; QSBS potential on original-issue stock [see 2.18]). Choose on: owner tax profile, exit plan (asset vs stock sale; Section 338(h)(10)/336(e) availability for S-corps/consolidated subs [P]), lender requirements, state tax. Tax counsel signs off.
+2. **Opco ownership:** 100% subs vs partial ownership; use separate legal entities per business for liability ring-fencing; avoid guaranteeing opco debt from holdco unless priced.
+3. **Decision rights matrix (who decides what):** opco GM/CEO: operations, hiring below VP, pricing within bands, capex <$X; holdco CEO/CFO: budget approval, capex >$X, debt, M&A, exec comp, auditor, banking, legal entity actions, dividends. Written, reviewed annually.
+
+**Shared services:** candidate functions and sizing rule - centralize when the same process occurs in ≥3 opcos and total opco cost > holdco cost: accounting/close & AP/AR, payroll, treasury, tax/compliance, insurance & benefits procurement, legal/contract templates, HR/recruiting, IT/security, FP&A/reporting, M&A/integration. Keep local: sales, operations, customer relationships. Maintain service catalog with SLA (e.g., close by BD8; AP payment runs weekly; response 1 BD). Benchmark cost-of-service against market (2.19).
+
+**Management fee / cost allocation:**
+- Methods: (a) **cost-plus** (allocated holdco costs + 5-10% markup [B]; IRS safe-harbor "services cost method" under Treas. Reg. 1.482-9(b) allows charging cost with no markup for qualifying low-margin back-office services among controlled parties [P]); (b) **% of revenue** (commonly 1-5% [B]) or % of EBITDA; (c) **fixed fee** by service catalog; (d) per-unit charges (per employee payroll, per transaction).
+- Arm's-length principle: IRC 482 for related-party pricing [P]; for pass-through opcos owned by the same owners this matters less federally but matters for: state tax apportionment, noncontrolling interests, lenders (restricted payments/affiliate covenants), partial-ownership opcos (minority holders must be fairly charged), S-corp reasonable compensation, and sale diligence (buyers will "normalize" fees out of EBITDA - add back real management fees, deduct real replacement cost).
+- Documentation: written **Management Services Agreement (MSA)** per opco - parties, service schedule, fee formula, payment terms (monthly, within 15 days), term and termination (30-90 days), standard of care, confidentiality, subordination to senior debt if lender requires, annual true-up, governing law.
+- Accounting: opco expense / holdco revenue; eliminate on consolidation (ASC 810 [P]). Consider sales tax and state treatment of management fees (some states tax services); IRS Form 1099 not required for intercompany but track for state.
+- Lender approval: many credit agreements limit management fees to a cap (e.g., 2-5% of revenue, or subordinated/blocked if default) [B] - check covenants before setting fees.
+
+**Intercompany agreements checklist:** MSA; **intercompany loan notes** (interest at ≥ applicable federal rate (AFR) to avoid below-market-loan imputed interest under IRC 7872 [P]; AFR published monthly by IRS in Revenue Rulings); lease agreements for shared real estate (market rent); shared employee/PEO agreements; IP license (name/brand); cost-sharing agreements; tax-sharing agreement (consolidated groups: who pays/receives what; stand-alone method); guarantee agreements; distribution policy; indemnification.
+
+**Cash pooling/treasury:**
+- Structures: (1) **Zero-balance accounts (ZBA)** sweeping opco balances to a master holdco account daily, with intercompany receivable/payable recorded; (2) **notional pooling** (offsetting balances, available in some banks/jurisdictions; rarely US-domestic); (3) simple **target-balance sweeps** (e.g., opco keeps 5 days of disbursements, excess swept weekly); (4) holdco revolver funding opcos.
+- Rules: each opco has a **minimum operating cash** (e.g., 1 payroll + 1 week of AP [B]) and **maximum**; sweeps booked as intercompany loans/distributions with documented classification (loan vs equity; Section 385 factors for corporate debt vs equity [P]); consider lender cash dominion/blocked-account requirements which can conflict with sweeps; ring-fence legally restricted cash (trust, customer deposits, tax); state corporate laws: distributions must satisfy solvency tests (DGCL 170/173; DLLCA 18-607 [P]); fraudulent transfer risk when an opco upstreams cash while insolvent.
+- Controls: dual approval on sweep configuration; daily consolidated cash position report; intercompany balances reconciled monthly and eliminated; settle or capitalize intercompany balances at least annually (documented board consent).
+
+**Upstreaming limits:** dividends/distributions subject to (a) opco lender restricted-payments covenants (often: no default, pro forma FCCR ≥ threshold, liquidity ≥ $X), (b) state law solvency, (c) minority holders, (d) tax distributions for pass-through owners (pay estimated taxes quarterly on allocated income: dates April 15, June 15, September 15, January 15 [P]).
+
+**Reporting from opcos (the "standard monthly pack"):** 12-line P&L, balance sheet, cash and debt, KPI scorecard, backlog/pipeline, headcount, covenants, 1-paragraph GM commentary; due BD10; holdco consolidates by BD15. Standard chart of accounts mapping (opco COA → holdco reporting COA) maintained in a mapping table.
+
+**Consolidation mechanics:** consolidated financials (ASC 810), eliminations (intercompany revenue/expense, receivables/payables, investment vs equity), noncontrolling interest, foreign currency if any (ASC 830), goodwill/purchase accounting on acquisitions (ASC 805), consolidated EBITDA bridging standalone sum minus holdco costs. Provide **both** "opco-sum" and "consolidated incl. holdco" EBITDA and show holdco cost drag as % of opco EBITDA (target ≤10-15% [B] for a small holdco; falling with scale).
+
+**Holdco metrics:** portfolio EBITDA, holdco cost % of EBITDA, net debt/EBITDA (consolidated and at holdco), cash at holdco vs opcos, distributions yield on invested capital, portfolio-weighted ROIC, management-fee collection rate, number of opcos below hurdle.
+
+**Deliverable:** holdco charter, decision rights matrix, MSA template, intercompany agreement set, cash-pool policy, monthly pack template, consolidation map. **Red flags:** fees set to extract cash during opco distress; undocumented intercompany balances; holdco guaranteeing debt without fee/priority; opco lender default triggered by sweeping; commingled bank accounts; comp paid at holdco for opco work without allocation.
+
+---
+
+### 2.14 `portfolio-review-keep-fix-sell`
+
+**Cadence:** monthly opco scorecards (BD15); **quarterly portfolio review** (half-day, 2-3 weeks after quarter close); annual strategic review (Q4) feeding capital allocation and budget.
+
+**Per-opco scorecard (12 inputs, scored 1-5; compute composite):**
+1. Growth: TTM revenue growth, organic (weight 10%)
+2. Profitability: EBITDA margin vs peers (10%)
+3. Returns: ROIC vs hurdle and WACC (20%)
+4. Cash conversion: (EBITDA − capex − ΔNWC)/EBITDA (10%)
+5. Leverage/liquidity headroom and covenant status (10%)
+6. Market position/moat: share, pricing power, switching costs, recurring revenue % (10%)
+7. Customer concentration (top customer %, top 5 %) (5%)
+8. Management quality and bench depth (10%)
+9. Strategic fit/synergy (shared services, cross-sell) (5%)
+10. Risk: regulatory, key-person, cyclicality (5%)
+11. Capital needs (capex intensity, working capital) (3%)
+12. Exit attractiveness (current multiple vs expected next-3-year multiple) (2%)
+
+**Classification rules (decision tree):**
+- **KEEP / INVEST**: ROIC ≥ hurdle AND growth ≥ GDP+ (or ≥ budget) AND composite ≥ 3.8. Action: allocate incremental capital, retain management with equity.
+- **KEEP / HARVEST**: ROIC ≥ hurdle, growth <3%, good cash conversion (>80%). Action: maximize distributions, minimal reinvestment.
+- **FIX**: ROIC below hurdle but fixable cause identified (pricing, cost, leadership) AND forward ROIC with plan ≥ hurdle within 12-18 months. Action: 90-day turnaround plan with milestones, KPI triggers, owner, funding cap; re-review at each quarter; if milestones missed twice → SELL.
+- **SELL**: forward IRR of holding < hurdle (or < best alternative use of capital) AND no credible fix; or business is worth more to a buyer (strategic multiple arbitrage ≥ 1.5-2.0 turns above your internal value [B]); or concentration/risk exceeds tolerance; or holdco management time consumed. Action: engage banker/broker, prep sell-side QoE, clean financials, normalize EBITDA.
+
+**Hold-versus-sell test (explicit math):**
+1. Estimate **sale value today (net of taxes, fees, debt payoff)** = EV × (1 − fees 2-5%) − debt − tax on gain.
+2. Project **hold case**: FCF to equity for 5 years + exit value in year 5 at a conservative multiple; discount at your hurdle (or compute IRR of: −sale value today, +yearly FCF, +year-5 net proceeds).
+3. **Sell if hold IRR < hurdle rate** or < reinvestment IRR available elsewhere (e.g., 20% hurdle for acquisition of a comparable business at 4-5x EBITDA yields ≈ 20-25% unlevered pre-tax cash yield [B]).
+4. Sensitivity: exit multiple ±1.0x; EBITDA ±15%; account for tax basis and deferral (installment sale, 1031 N/A for business; QSBS exclusion if qualified [2.18]).
+
+**Portfolio dashboard (one page, hand to the dashboard skill):** table per opco with columns: revenue TTM, EBITDA TTM, EBITDA %, growth, ROIC, FCF conversion, net debt/EBITDA, covenant headroom, cash, key KPI, RAG vs plan, classification (keep/fix/sell), next milestone; portfolio totals with weighted averages; heat map; capital allocation chart (sources/uses YTD); top 5 risks; bridging of portfolio EBITDA vs prior year (by opco).
+
+**Quarterly review agenda (3 hours):** (1) portfolio dashboard 20 min; (2) opco deep dives - rotate 2-3 per quarter with GM presenting 15 min; (3) fix-list status 30 min; (4) capital allocation decisions 30 min; (5) M&A pipeline 20 min; (6) shared services performance 15 min; (7) talent/succession 15 min; (8) decisions and owners 15 min.
+
+**Deliverable:** scorecard model, classification memo per opco, hold-vs-sell workbook, dashboard spec, action tracker. **Red flags:** keeping a "fix" in fix status for >4 quarters; selling the best asset to fund weak ones; no one outside the opco challenges the opco forecast; management bonus tied only to revenue.
+
+---
+
+### 2.15 `scenario-stress-test`
+
+**Scenario architecture (build on the driver-based forecast; do not rebuild it):**
+
+| Scenario | Definition | Probability weighting [B] |
+|---|---|---|
+| Base | Board-approved plan/forecast | 50-60% |
+| Upside | +10-20% volume/price with proportional cost variability | 10-15% |
+| Downside | Plausible adverse: revenue −15 to −25% vs base, gross margin −200 to −400 bps, DSO +10 days | 20-30% |
+| Severe/stress | Revenue −30 to −40%, loss of top customer (concentration), margin −500+ bps, credit tightening | 5-10% |
+| Reverse stress | Solve for the breaking point: how far must revenue fall (or margin) for cash to hit zero or covenants to breach within 12 months | n/a |
+
+**Steps:**
+1. Identify the top 5-8 drivers (revenue volume, price, gross margin, DSO, DPO/inventory, headcount cost, interest rate, FX). Use KPI driver tree (2.10).
+2. For each driver define the shock (absolute or %), timing (immediate vs ramp), and correlation (e.g., revenue down → DSO up).
+3. Run each scenario monthly for 24 months (and weekly for first 13 weeks through the 13-week cash skill).
+4. Output for every scenario: revenue, EBITDA, FCF, **minimum cash and the month it occurs**, **liquidity runway** = (cash + undrawn committed availability) / average monthly net cash burn (if burn > 0), covenant headroom at each test date, borrowing base availability.
+5. **Reverse stress:** goal-seek the revenue decline (holding cost structure and lever plan constant) that breaches (a) the minimum cash policy, (b) the first covenant, (c) zero cash; report the "break-even revenue %" and months of lead time.
+6. **Lever library (rank by speed, size, reversibility, execution risk):**
+   - Immediate (0-2 weeks): freeze hiring/discretionary spend; pause capex; extend DPO on non-critical vendors (within terms/with vendor agreements); accelerate collections (early-pay discounts 1-2%/10 days, factoring); stop distributions; draw revolver (before a covenant/MAC event).
+   - Near (2-8 weeks): headcount actions (furlough/hours cuts/layoffs - note WARN Act 60-day notice for ≥100 employees with plant closings/mass layoffs [P]); pricing actions; renegotiate rent/vendor contracts; sell excess inventory/assets.
+   - Structural (2-6 months): footprint, product line exits, sale-leaseback, equity/subordinated financing, covenant amendment.
+7. **Trigger-Action Plan (TAP):** for each scenario define observable triggers (e.g., 3 consecutive weeks of orders <85% of plan; DSO >55; cash <8 weeks of fixed costs) and the pre-approved actions with owner and lead time; require **action cost and run-rate savings** for each lever (e.g., "freeze hiring: $0 cost, $42k/month by month 3").
+8. Present a **scenario summary page**: table of key outputs by scenario, minimum cash chart, covenant headroom, and "levers required to stay above minimum cash" quantified.
+9. Refresh quarterly and on trigger events.
+
+**Probability-weighted expected value** only for valuation/decision analyses; for liquidity decisions manage to the downside/severe case, not the expected case.
+
+**Deliverable:** scenario workbook (assumption sheet with named scenario selector, outputs, lever table), 2-page memo. **Red flags:** downside that is only a revenue haircut with no cost stickiness or working-capital drag; no lender-covenant outputs; unrealistic lever assumptions (cuts with zero severance, immediate); presenting one scenario only.
+
+---
+
+### 2.16 `strategic-plan-3yr`
+
+**Process (12-14 weeks, can be compressed to a 2-day offsite plus 4 weeks of modeling):**
+1. **Diagnostic (weeks 1-3):** customer/segment profitability, market position, competitive moat, capability gaps, financial baseline (3-year history), health scores (2.2.A).
+2. **Aspiration (week 4):** 3-year targets (revenue, EBITDA margin, cash flow, ROIC), expressed as ranges and tied to value (EBITDA × multiple); decide posture (grow, harvest, reposition, prepare for sale).
+3. **Strategic choices (weeks 5-6):** "where to play / how to win" - 3-5 strategic pillars; kill list (what we will stop); use Playing-to-Win cascade (Lafley & Martin) or the EOS V/TO.
+4. **Initiatives (weeks 6-8):** list 8-15 candidates; score on value (NPV/ROIC), feasibility, time-to-impact, strategic fit, risk; fund top ones; each initiative needs an owner, milestones, KPIs, cost (opex/capex/people), and risks.
+5. **Financial plan (weeks 8-10):** 3-year driver-based P&L, balance sheet, cash flow integrated with the annual budget (year 1 = budget), capital plan (capex, M&A, debt capacity at target leverage), headcount plan, scenario range (2.15). Reconcile: sum of initiative impacts + base momentum = plan; show a **bridge from current EBITDA to year-3 EBITDA by initiative** with probability-adjusted values.
+6. **Capital & funding (week 10):** sources and uses by year; leverage path; distribution policy; covenant headroom; need for equity.
+7. **Governance (weeks 11-12):** quarterly strategy review, scorecard with initiative KPIs, rock/OKR cascade, annual refresh; board approval.
+8. **Communication:** 1-page strategy summary; management cascade.
+
+**Rules:** plan growth must reconcile to capacity (people, capital, systems); a 3-year plan with >30% CAGR needs explicit evidence for capacity and demand; hockey-stick check: year-3 growth rate should not exceed years 1-2 without a named driver; every initiative >$250k needs a business case (2.17).
+
+**Deliverable:** strategy deck (≤25 slides), financial model, initiative portfolio tracker, one-page plan.
+
+---
+
+### 2.17 `business-case-evaluator`
+
+**Inputs:** investment amount by period (capex, working capital, one-time costs), incremental revenue/cost savings by period, useful life/terminal value, tax rate, depreciation method (post-2025: 100% bonus depreciation permanently restored for property acquired after January 19, 2025 under OBBBA; Section 179 limit increased to $2.5M with phaseout beginning at $4.0M for 2025 [V - confirm indexation for 2026]), working capital change, financing (analyze unlevered first), discount rate, risk class, downside/upside cases.
+
+**Method:**
+1. Build incremental after-tax cash flow by year: ΔEBITDA − ΔCash taxes − Capex − ΔNWC (+ terminal value / salvage). Use cash taxes with actual depreciation (tax shield matters: with 100% bonus, the year-1 tax shield = capex × tax rate - verify state conformity; many states decouple from federal bonus).
+2. Metrics:
+   - **NPV** = Σ CFt/(1+r)^t − I (Excel: `=NPV(rate, CF1:CFn)+CF0`; use `XNPV` for irregular dates).
+   - **IRR** (Excel `IRR`/`XIRR`); **MIRR** (Excel `MIRR(values, finance_rate, reinvest_rate)`) when cash flows change sign repeatedly.
+   - **Payback** = years until cumulative CF ≥ 0; **discounted payback** same with discounted CFs.
+   - **Profitability index** = PV of inflows / initial investment (capital-constrained ranking).
+   - **ROIC on the project** = steady-state NOPAT / total capital invested.
+   - **EVA/economic profit** = (ROIC − WACC) × capital.
+3. **Hurdle by risk class** [B practitioner ladder; set the base WACC with Damodaran's industry data and company capital structure; small private companies often use a size/illiquidity premium]:
+
+| Risk class | Examples | Hurdle (IRR, after-tax unless noted) |
+|---|---|---|
+| 1 Compliance/safety/mandatory | Regulatory | Cost-minimization (no hurdle) |
+| 2 Cost reduction / maintenance replacement | Equipment replace, automation | WACC + 0-2 pts; payback ≤3 yrs |
+| 3 Capacity expansion in existing products | New line, 2nd location | WACC + 3-5 pts; payback ≤4 yrs |
+| 4 New product/service/market | Entry | WACC + 6-10 pts; payback ≤5 yrs |
+| 5 Acquisition (platform/ bolt-on) | LMM buyout | 20-25%+ unlevered IRR for platform, 15-20% for bolt-on at integration multiples [B]; Constellation/TransDigm style 20% typical public statements [V] |
+| 6 Venture/speculative | New tech | WACC + 12-20 pts; treat as options |
+
+   WACC for LMM private companies commonly 12-18% [B]; a "single company-wide hurdle of 15%" is acceptable only if risk classes are within a narrow band.
+4. **Sensitivity and breakeven:** tornado (±20% on price, volume, cost, delay 6 months, capex +15%); breakeven volume/price at NPV=0; scenario table (downside/base/upside) and probability-weighted NPV; **real options** note (value of waiting/staging) for phased projects.
+5. **Strategic/non-financial gating:** capacity, management bandwidth, strategic fit, reversibility (cost to exit), financing availability.
+6. **Decision memo (1 page):** recommendation (approve/reject/defer/stage), investment, base-case NPV/IRR/payback vs hurdle, downside NPV, key assumptions with owners, risks and mitigants, kill criteria and post-audit date (12 months), approval signatures per delegation of authority (e.g., <$25k GM; $25-100k CEO; >$100k board/investment committee).
+
+**Hire ROI variant:** fully loaded cost (salary × 1.25-1.35 for taxes/benefits + equipment/software + recruiting 15-25% of salary [B]), ramp time (sales: 4-6 months to productivity), incremental gross profit; break-even gross profit/month; payback months.
+
+**Lease vs buy / buy vs build variants:** compare PV of after-tax cash flows at after-tax cost of debt; include residual value, maintenance, ASC 842 balance sheet effects.
+
+**Common mistakes:** sunk costs; ignoring working capital and ramp; IRR on non-conventional flows; double counting synergies; terminal value >60-70% of NPV without sensitivity; using accounting profit not cash; discount rate that doesn't match risk; no post-audit.
+
+**Deliverable:** business case workbook (assumptions, CF, metrics, tornado, scenarios) + decision memo.
+
+---
+
+### 2.18 `exec-comp-equity-design` (private companies)
+
+**Decision tree by entity type:**
+- **C-corp:** ISOs (incentive stock options) and NSOs; restricted stock (83(b) election within 30 days of grant [P]); RSUs (rare in private cos because of double-trigger issues); phantom stock; SARs. 
+- **S-corp:** cannot issue a second class of stock; options/phantom/SARs are possible but must avoid creating a second class (Treas. Reg. 1.1361-1(l) [P]); phantom equity and SARs commonly used; stock grants require care (one class; voting differences OK). 
+- **LLC taxed as partnership:** **profits interests** (the standard), options on LLC units (taxable complexity), phantom units, SARs.
+
+**Option pool sizing benchmarks** [B]: venture-backed startups: seed 10-15% reserved pool, Series A ~10-15% post-money unallocated pool, later rounds 5-10%; typical grants: CEO (post-seed) 4-10%, C-level 1-3%, VP 0.5-1.5%, director 0.25-0.5%, senior engineer 0.1-0.4% (Carta/Pave/Option Impact/Holloway data series) [V - cite the specific year/dataset when quoting]. For **LMM/PE-backed businesses**: management incentive pool typically 8-15% of fully diluted equity (profits interests or options with a threshold at deal value), allocated to 3-10 key managers; for **owner-operated** SMBs: 2-10% total, vesting over 4-5 years, to key employees, often tied to a sale event.
+
+**Profits interests in LLCs** [P]:
+- Revenue Procedures 93-27 and 2001-43 provide safe harbor: a profits interest received for services is not taxable at grant if it is not related to a substantially certain and predictable income stream, not disposed of within two years, and not a publicly-traded partnership interest; economically a "threshold/hurdle" equal to current liquidation value (participates only in future appreciation above the grant-date value). Protective 83(b) election recommended within 30 days under Rev. Proc. 2001-43 treatment (vesting-based).
+- Mechanics: LLC agreement amendment creating "Class B/Profits Interest Units" with a **participation threshold** (distribution threshold) set at fair market value at grant (needs a valuation, a "liquidation value" analysis, commonly a 409A-type appraisal); vesting (time 4-5 years and/or performance/sale event), forfeiture, repurchase rights, drag-along, transfer restrictions; tax distributions; capital account book-ups (revaluations under Treas. Reg. 1.704-1(b)(2)(iv)(f) [P]).
+- Holder is a **partner**: receives K-1 (not W-2), pays self-employment tax where applicable, makes estimated payments, cannot be an employee for payroll/benefit purposes in the same capacity (Rev. Rul. 69-184 [P]); consider "double-dip" issues and withholding for state taxes.
+- Section 1061 (3-year holding for applicable partnership interests) mostly targets investment fund managers; operating-business profits interests generally outside "applicable trade or business" [P - confirm with tax counsel].
+- Conversion to C-corp (blockers/IPO): requires a plan; profits interests convert into stock at value.
+
+**Phantom equity / SARs** [P]:
+- **Phantom equity**: contractual right to cash (or equity) equal to value of notional units/shares; no actual ownership; payable upon a liquidity event, vesting, or fixed date; taxable as ordinary W-2 income when paid; employer gets deduction at payment. Subject to **IRC 409A** unless exempt (short-term deferral); must specify permissible payment events (separation from service, death, disability, change in control event as defined, fixed date/schedule, unforeseeable emergency) - violating 409A triggers 20% additional tax plus interest on the employee [P]; six-month delay for specified employees of public companies only.
+- **SARs**: right to appreciation over strike price (FMV on grant) - exempt from 409A if on "service recipient stock" (common stock), strike ≥ FMV at grant, no deferral feature beyond exercise [P: Treas. Reg. 1.409A-1(b)(5)(i)(B)]. Settle in cash or stock.
+- Typical design: units = % of equity value above a base value; pool 5-10%; 4-year vest; accelerate on change in control (single or double trigger); forfeit on termination for cause; payout in a 3-year installment after a sale (aligned to buyer payment); cap/floor; "good leaver/bad leaver" repurchase rules.
+
+**409A valuations:** options/SARs need strike ≥ FMV; **safe harbor**: independent appraisal presumed reasonable if performed within 12 months and no material events (financing, large contract, M&A offer) since [P: Treas. Reg. 1.409A-1(b)(5)(iv)(B)]; refresh annually and after material events. For profits interests, an equivalent valuation supports the threshold.
+
+**ISO limits** [P]: $100,000 of ISOs first exercisable per employee per calendar year at grant-date FMV; 10-year term; 10%-holder 5-year term and 110% strike; AMT on exercise spread; disqualifying disposition rules. **83(b) rule:** election within 30 days of transfer for restricted stock (or early-exercised options) - missing it means ordinary income at each vest.
+
+**QSBS (Section 1202) - post-OBBBA** [P: One Big Beautiful Bill Act (P.L. 119-21), signed July 4, 2025; IRC 1202 amended]: for stock issued **after July 4, 2025**: tiered exclusion of 50% (hold ≥3 years), 75% (≥4 years), 100% (≥5 years); per-issuer gain cap raised from $10M to **$15M** (indexed for inflation after 2026) or 10x basis; aggregate gross assets threshold increased from $50M to **$75M** (indexed). Stock issued before July 5, 2025 follows the old rules (100% after 5 years, $10M cap, $50M gross asset test). Applies to C-corporations in qualified trades; excludes services businesses (health, law, accounting, consulting, financial services, hospitality, etc.). [V - confirm the 2026 indexed figures on IRS/Joint Committee publications.] Implication: for C-corp holdco structures, issuing original-issue stock to managers and investors can qualify; LLC profits interests do not qualify unless the LLC converts to a C-corp (holding period starts at conversion).
+
+**Section 199A** (20% QBI deduction) made permanent by OBBBA [P], with enhanced phase-in and minimum deduction changes [V - confirm specifics] - affects pass-through comp structure (guaranteed payments/W-2 wage limits).
+
+**Process:** (1) goals and who/why (retain, attract, align to exit); (2) choose instrument by entity type; (3) valuation to set threshold/strike; (4) size pool (dilution table at exit values: 1x, 2x, 3x EV); (5) vest/forfeit/leaver terms; (6) legal docs (counsel); (7) approvals (board/members written consent); (8) tax filings (83(b), K-1 mechanics, 409A documentation); (9) communications package (value illustration at three exit prices); (10) annual review.
+
+**Cash comp frameworks:** base at 50th-75th percentile for key roles; annual bonus 10-30% of base for managers, 30-60% executives [B]; plan metrics = same KPIs as the scorecard, with gates (EBITDA ≥ 90% of budget, covenant compliance) and cap/curve; sales commissions 8-12% of first-year revenue [B] with clawbacks; sale-event bonus pool (typically 3-10% of transaction proceeds [B]) for transaction incentive plans (TIPs). Benchmark with Salary.com/Pave/Radford/Culpepper/Mercer surveys [V].
+
+**Deliverable:** instrument recommendation memo, dilution/payout waterfall at multiple exit values, term sheet for award agreements, approval resolutions, tax checklist. **Red flags:** granting options at stale 409A; S-corp second-class-of-stock risk; phantom plan payable on employee election (409A violation); promising "equity" without paper; no repurchase mechanics (cap-table mess at departure); pool created post-money vs pre-money confusion.
+
+---
+
+### 2.19 `finance-org-design`
+
+**Role ladder and when to hire (practitioner consensus [B]; no published standard):**
+
+| Revenue / complexity | Typical finance structure |
+|---|---|
+| <$2M, single entity | Outsourced bookkeeper + CPA (tax) |
+| $2-5M | Outsourced accounting (monthly close) + fractional CFO advisory (4-10 hrs/mo) |
+| $5-15M | Staff accountant/AP-AR clerk + controller (outsourced or part-time) + fractional CFO (20-40 hrs/mo) |
+| $10-30M | Full-time controller (+ AP/AR/payroll staff 1-3) + fractional CFO or first FT CFO if raising capital/M&A |
+| $30-100M | CFO (FT) + controller + FP&A analyst + AP/AR/payroll team (4-8 FTE) |
+| >$100M multi-entity | CFO, VP Finance/controller, FP&A lead, tax lead, treasury, internal audit/controls, shared service center |
+
+**Controller vs CFO decision rules:** hire/upgrade a **controller** when: books close >BD10 repeatedly; >2 entities or >1 currency; audit/reviewed statements required; revenue recognition judgments; headcount >50; the owner is still approving every transaction. Hire a **CFO** (FT) when: raising institutional capital or debt >$5M; ≥2 acquisitions per year planned; board with outside directors; strategic planning/capital allocation needs >20 hrs/week; covenant complexity; exit within 24 months. Keep **fractional** when needs <25 hrs/week and no direct reports beyond controller.
+
+**Benchmarks - cost of finance (as % of revenue)** [B; sources: APQC Open Standards Benchmarking, Hackett Group Finance benchmark, Gartner finance staffing]: large-company median total cost of the finance function is roughly 1% of revenue, with top performers about 0.6-0.8% and bottom quartile >1.5% [V]; finance FTEs per $1B revenue ~ 40-65 median [V]. SMB reality: finance costs commonly 2-4% of revenue at $5-30M revenue, with outsourced + fractional models at 1.5-3% [B practitioner; no published source]. Use: compute actual cost of finance = (salaries+benefits+outsourced fees+software+audit/tax fees allocated) / revenue; compare to ranges; if >4% at >$10M revenue check duplication, manual processes, or outside spend.
+
+**Process:** inventory finance work (activities × hours); map to roles; calculate cost of finance and per-transaction cost (AP invoice cost, close days); design target structure with spans (controller:staff 1:5-8); define role scorecards (3-5 outcome KPIs, e.g., controller: close by BD8, <2% post-close adjustments, audit PBC <5 BD); backup matrix; comp bands; sequence hires by risk (control, then capacity, then analytics); consider offshore/outsourced AP (cost 40-60% lower [B]) with controls.
+
+**Hiring scorecard (controller):** technical (GAAP, multi-entity consolidation, revenue recognition), systems (ERP implementation), audit liaison, team leadership, communication; interview exercise: reconcile a messy trial balance and explain an unexplained variance in 60 minutes; references: CFO and auditor.
+
+**Deliverable:** org design memo, cost-of-finance calculation, role scorecards, hiring plan with trigger metrics. **Red flags:** CFO hired before controller capability exists; all knowledge in one bookkeeper; owner is the only approver; finance cost cut by removing review/controls.
+
+---
+
+### 2.20 `compliance-calendar-entities`
+
+**Principle:** one master calendar per legal entity listing authority, form, due date, owner, status, document link. Verify all dates annually; dates below are common federal/Delaware/major-state items [P/V]; treat as a template, not a substitute for state-specific verification.
+
+**Federal (calendar-year entities):**
+- Jan 15: Q4 estimated tax (individuals, C-corp use own schedule: April 15, June 15, Sept 15, Dec 15 for calendar-year C-corps) [P]
+- Jan 31: W-2 and 1099-NEC to recipients/filing; Form 941 Q4; Form 940 [P]
+- Feb 28 / Mar 31: 1099/1096 paper/e-file (1099-NEC due Jan 31) [P]
+- **Mar 15:** Form 1120-S and 1065 (and K-1s); extension via Form 7004 → Sept 15 [P]
+- **Apr 15:** Form 1120 (C-corp), individual returns, Q1 estimates; 1120 extension to Oct 15 [P]
+- Apr 30, Jul 31, Oct 31, Jan 31: Form 941 quarterly payroll returns [P]
+- Jul 31: Form 5500 (plan year = calendar) or extend with Form 5558 to Oct 15 [P]
+- Sept 15: partnership/S-corp extended returns; Q3 estimate; Oct 15 extended individual/C-corp.
+- Dec 31: year-end planning: 100% bonus depreciation purchases placed in service (OBBBA restored 100% bonus for property acquired after Jan 19, 2025 [V - confirm]); retirement plan contributions; owner comp reasonableness (S-corp); equity grants before year-end valuation.
+- **Beneficial Ownership (CTA/BOI)**: As of March 2025, FinCEN interim final rule exempts U.S.-formed companies and U.S. persons from BOI reporting (only foreign-formed entities registered in the U.S. report) [V - verify latest status/ final rule].
+
+**State/entity items (verify per state):**
+- **Delaware:** corporation annual report and franchise tax due **March 1** (min tax and annual report fee [V]; Authorized Shares Method often overstates - use Assumed Par Value Capital Method; e.g., 5M authorized shares method tax ~$85k vs APVC min $400 [V]); LLC/LP/GP annual tax $300 due **June 1** [P].
+- **California:** LLC/LLP minimum franchise tax $800 due by 15th day of 4th month; LLC fee based on gross receipts (≥$250k); corporations $800 minimum tax (S-corp 1.5% tax); Statement of Information filing every 2 years (LLC/corporation: biennially; some annually for corporations) [V].
+- **Texas:** franchise (margin) tax report/payment due **May 15**; Public Information Report [P/V].
+- **New York:** LLC publication requirement within 120 days of formation (costly in NYC) [V]; biennial statement.
+- **Other items:** registered agent annual renewal (and address changes); foreign qualification in states where doing business; sales tax nexus (economic nexus thresholds: typically $100,000 or 200 transactions per *South Dakota v. Wayfair* (2018) standards [P]) review annually; business licenses; professional licenses; DOT/permits; insurance renewals (workers' comp audit, GL, D&O, cyber); trademark/Madrid renewals; domain/SSL; UCC-1 lapse (5 years; continuation within 6 months before lapse) for lender relationships.
+- **Entity governance:** annual shareholder/member meeting or written consent; elect directors/managers/officers; ratify prior acts; minutes book; stock ledger and cap table reconciliation; operating agreement updates after ownership changes; bank signer resolutions; BOI N/A; S-corp election validity (Form 2553 filed timely; shareholder eligibility); intercompany agreements dated; related-party loan notes; fixed asset and debt schedules.
+
+**Entity cleanup procedure (inherited messy structures):** inventory all entities (EIN, state of formation, status, owners, tax classification, bank accounts, registered agents); check good standing certificates (state SOS); identify dormant entities → dissolve (file final returns, tax clearance) or reinstate (back-fees); confirm each state registration; reconcile org chart to cap tables and tax returns.
+
+**Deliverable:** master calendar (Sheet/ICS), entity register, good-standing tracker, quarterly "next 60 days" alert. **Red flags:** administratively dissolved entity still operating; missed Delaware franchise tax (void status); S-corp with ineligible shareholder (terminated election); unfiled state returns where payroll exists; registered agent lapses (service of process missed).
+
+---
+
+### 2.21 `turnaround-cfo-playbook`
+
+(13-week cash is a separate skill; this covers everything around it.)
+
+**Phase 0: Triage (days 0-3)**
+1. Take control of cash: identify all bank accounts and signers; daily cash report; cash is the only metric that matters now; centralize disbursement approval (CFO/owner signs everything >$1k).
+2. Build 13-week cash (existing skill) with weekly **variance reporting**; stress with downside. Quantify **runway in weeks** and the first date cash <0.
+3. **Payment priorities (creditor hierarchy for survival; not legal advice):** (i) trust fund taxes (payroll withholding, sales tax collected) - responsible persons face personal liability under IRC 6672 (Trust Fund Recovery Penalty = 100% of unpaid trust fund taxes) [P]; (ii) payroll (wage claims; state wage laws can create personal liability for officers); (iii) critical vendors (those whose stoppage halts revenue); (iv) secured lender debt service as negotiated; (v) rent/leases; (vi) unsecured vendors; (vii) insiders last. Avoid insider preferences: transfers to insiders within 1 year and to others within 90 days before bankruptcy are avoidable (11 U.S.C. 547 [P]).
+4. Stop-the-bleeding actions: hiring/spend freeze, halt discretionary capex, hold distributions and bonuses, cancel unneeded subscriptions, review commitments, collect AR aggressively, stop shipping to credit-risk customers on credit.
+5. **Legal counsel and lender-lawyer:** engage restructuring counsel early (≥ 30 days before expected default if possible) - **privilege**; board/manager actions documented (business judgment). When near/in insolvency, directors/managers' duties are owed to the enterprise (Delaware: *Gheewalla* (2007) - creditors can bring derivative claims upon insolvency) [P]; avoid fraudulent transfers (distributions while insolvent).
+
+**Phase 1: Stabilize (weeks 1-4)**
+6. Diagnose root cause: revenue (volume/price/mix/customer loss), margin (cost inflation, discounting), working capital (AR/inventory), overhead, capital structure (too much debt/maturity), single-event (litigation). Use the driver tree (2.10) and a 12-month trailing contribution-margin waterfall by product/customer/location - find the 20% of activities causing >100% of losses.
+7. Create the **turnaround plan** with quantified levers: revenue actions, gross margin actions, SG&A/headcount, working capital release, asset sales; each with owner/date/annualized and in-year savings and execution cost; track weekly on a "savings tracker" vs plan; target EBITDA run-rate bridge.
+8. **Stakeholder communication map (cadence and owner):**
+
+| Stakeholder | What they need | Cadence | Messenger |
+|---|---|---|---|
+| Lenders | Honest 13-week, plan, ask | Weekly call + written report | CEO + CFO |
+| Employees | Job security facts, plan, behavior expectations | At least weekly short update; all-hands at major decisions | CEO |
+| Key customers | Continuity assurance, service levels | Direct calls within 48 hrs of decision | Sales leader/CEO |
+| Critical vendors | Payment plan, COD/cash-in-advance if needed | Direct calls; written terms | CFO/COO |
+| Investors/board | Cash, plan, decisions needed | Weekly written; board call every 1-2 weeks | CEO |
+| Landlords/lessors | Rent deferral/abatement | As needed | CFO |
+| Tax authorities | Installment agreement, penalty abatement | As needed | CFO/tax counsel |
+
+   Principles: be first with bad news; say what is known/unknown/next step/when you'll update; never promise what cannot be funded; one source of truth (CFO's weekly report).
+
+**Phase 2: Negotiate (weeks 2-8)**
+9. **Lender negotiation sequence:** (a) know the documents: covenants, defaults, cross-defaults, collateral/liens, guarantees, cash dominion/DACA, rights on default (acceleration, default interest typically +2%), cure periods, reservation-of-rights letters; (b) approach **before** breach if possible (60-90 days ahead); (c) deliver: 13-week cash, turnaround plan, covenant forecast, collateral coverage view (liquidation analysis: AR 70-85%, inventory 30-60%, equipment 20-50% of book [B]), management credibility plan (possibly hire a CRO); (d) request: waiver/amendment (covenant reset or holiday), PIK interest, term-out, payment deferral, additional collateral/guarantee from owner (be careful), overadvance; (e) lender's likely asks: fees (1-2%), higher rate, milestones (CRO, sale process, minimum liquidity, weekly variance ≤10-15% by disbursements), cash dominion, tighter reporting, equity infusion (equity cure), personal guarantees, board observer.
+10. **Forbearance agreement key terms:** acknowledgment of debt and defaults (no defenses/counterclaims); lender agrees not to exercise remedies for a **forbearance period** (30-120 days) conditioned on performance; milestones (13-week variance ≤15%/cumulative; delivery of plan, sale process steps, minimum liquidity); fees; default interest; budget approval; borrowing availability; **general release of lender claims** (company releases lender; counsel review); termination events; reservation of rights; cross-default alignment with other creditors; no waiver unless in writing. Lender counsel will draft; your counsel negotiates; do not sign without restructuring counsel.
+11. **Other creditors:** critical-vendor agreements (pay arrears over 8-26 weeks in exchange for terms), landlord concessions, IRS installment agreement (Form 433-F/433-A; payment plans up to 72 months for balances under certain thresholds [V]), sales-tax payment plan, settlements at discount (typically 40-70 cents on dollar for unsecured trade [B]).
+12. **Capital options:** owner/insider subordinated loans (with intercreditor/subordination), new money from existing investors with seniority/premium, asset-based loans, sale-leaseback, factoring, equity at lower valuation (anti-dilution effects), government/state programs.
+
+**Phase 3: Decide the path (weeks 4-12) - Options tree**
+- **Operational turnaround** (cash-flow positive within 13 weeks plan) - continue with forbearance/amendment.
+- **Sale of company** (out-of-court M&A, 3-6 months timeline; consider 363 sale if needed).
+- **Out-of-court restructuring/exchange** (debt-for-equity; requires near-unanimous holders).
+- **ABC (assignment for the benefit of creditors)** - state-law liquidation alternative, faster/cheaper than bankruptcy.
+- **Chapter 11** - reorganization; **Subchapter V** for small business debtors (debt limit reverted to $3.0M in June 2024 then CPI-adjusted to about $3.4M in April 2025; Congress considered restoring $7.5M in 2025) [V - confirm current threshold]; Section 363 sale; DIP financing; plan confirmation timelines 3-9 months.
+- **Chapter 7** liquidation.
+ Decision rule: pursue the path with highest recovery net of time and cost; compare plan NPV vs liquidation value; engage investment banker early if sale is an option; **kill criteria**: if two consecutive weeks of >20% negative variance to 13-week or lender milestone missed → escalate to options decision within 7 days.
+
+**Phase 4: Execute and rebuild**
+- Weekly turnaround steering committee (CEO, CFO, COO, counsel as needed); KPI scorecard (cash, EBITDA run-rate, savings achieved, customer retention, headcount); governance of lenders (weekly reports).
+- Exit criteria: 13-week cash positive 4+ consecutive weeks; covenants met 2 consecutive quarters; liquidity ≥ minimum cash policy; restructure plan done; rebuild: capex backlog, retention bonuses (key employee retention plans with cliff-vesting), customer repair, relationships.
+
+**Roles:** CFO leads cash, lender, reporting; CEO leads strategy and people; consider **Chief Restructuring Officer (CRO)** if lender requires or leadership credibility is low (typical CRO fee $25k-$75k/month [B]); restructuring counsel; investment banker for sale; tax counsel.
+
+**Deliverables:** triage checklist, creditor payment-priority ladder, 13-week cash (existing), lender package, forbearance term sheet checklist, stakeholder comms plan and scripts, savings tracker, options tree memo. **Red flags:** paying insiders first; moving cash to owner; late payroll taxes; hiding covenant breach; giving personal guarantees without counsel; missing the lender's reporting dates; relying on hope-based forecasts; forbearance without a release/milestone check.
+
+---
+
+## 3. Existing skills/repos found
+
+Search results only (file content reads returned HTTP 403 - repo access not enabled in this session; none were read). All are third-party/community skills; quality unverified.
+
+| Repo / path | Relevance | Notes |
+|---|---|---|
+| `LeoYeAI/agent-master-skills` skills/fractional-cfo-playbook/SKILL.md | Fractional CFO playbook | Closest topical match; review before borrowing structure; unverified depth |
+| `borghei/Claude-Skills` c-level-advisor/cfo-advisor/SKILL.md | Generic CFO advisor | Likely persona-level; check if it has frameworks vs fluff |
+| `hermes-hq/hodios-dist` skills/fractional-cfo/SKILL.md | Fractional CFO | Multi-agent (Codex/Gemini) distribution |
+| `anthomakr/finance-team-template` | "Repo template for CFOs and fractional CFOs building with AI: skills, FINANCE.md conventions, tie-out checks, review loop, company data kept out by design" | Worth reading for tie-out check and review-loop conventions; 1 star |
+| `shawnpang/startup-founder-skills` skills/board-update/SKILL.md; `GTMify/aigtm` skills/board-update; `majiayu000/claude-skill-registry-data` startup-board-update, board-deck-builder; `mohitagw15856/pm-claude-skills` board-deck-narrative; `komunite/kalfa` startup/board-deck; `rootcastleco/rei-skills` board-deck-builder | Board update/deck skills | Startup-focused; likely missing lender/covenant, pre-read discipline, audit committee |
+| `lebobo88/ExecutiveSuite` scenario-planning; `ashutoshsrivastava17/skill-library` finance/skills/financial-scenario-planning; `ricneves-ai/flowgrammers-skills` c-level-advisor/scenario-war-room | Scenario planning | Check for reverse stress and trigger-action plans (likely missing) |
+| `theneoai/awesome-skills` skills/persona/executive/cfo | CFO persona | Persona-style, likely low operational precision |
+
+**Also available in the user's Claude environment (from the skill list):** `anthropic-skills:fpa-analyst`, `annual-budget`, `cash-flow-model-builder`, `cfo-cash-dashboard`, `cb5-client-report`, `advisory:*` (benchmark, cashflow, dashboard, flux, management-report), `close:*`, `private-equity:portfolio / value-creation-plan / returns`, `corporate-legal:board-minutes / written-consent / entity-compliance`, `human-resources:comp-analysis / org-planning`, `finance:*`. New skills should **call into these** rather than duplicate: `portfolio-review-keep-fix-sell` → `private-equity:portfolio`; `board-governance-cadence` → `corporate-legal:board-minutes`; `compliance-calendar-entities` → `corporate-legal:entity-compliance`; `exec-comp-equity-design` → `human-resources:comp-analysis`; `business-case-evaluator` → `private-equity:returns` for IRR sensitivity; `finance-org-design` → `human-resources:org-planning`.
+
+**Gaps across all found repos (what the new stack must supply):** rubric-scored finance diagnostic, engagement scoping/change control, multi-client calendar and capacity plan, covenant map with headroom math, hold-vs-sell IRR test, holdco intercompany/management-fee documentation, 409A/profits-interest mechanics by entity type, reverse stress and trigger-action plans, forbearance term checklist.
+
+---
+
+## 4. Open questions / items not verified
+
+1. **Live source verification not completed this session.** No primary-source fetches (IRS, Deloitte, McKinsey, Gartner, APQC, Hackett, Carta) succeeded; GitHub skill file reads were blocked (403). All [B]/[V] tags above need confirmation before external use. Recommended verification pass: IRS Pub 535/946, Rev. Proc. 93-27 & 2001-43, Treas. Reg. 1.409A-1(b)(5), 1.482-9(b), IRC 1202 as amended by P.L. 119-21, FinCEN CTA status page, Delaware Division of Corporations fee schedule, SBA/Bankruptcy Subchapter V threshold notice.
+2. **OBBBA specifics to confirm:** 2026 indexed values for Section 179 ($2.5M/$4.0M for 2025), QSBS $15M cap and $75M asset test indexing, 199A modifications, treatment of bonus depreciation effective date (property acquired after Jan 19, 2025), domestic R&E (new IRC 174A) - relevant to business-case after-tax cash flow modeling.
+3. **Gartner/McKinsey CFO survey figures:** I could not confirm 2025-2026 percentages; skills must not quote numbers from them.
+4. **Constellation Software hurdle rate and leadership status:** current hurdle statements (20% vs lower) and Mark Leonard's 2025 transition should be confirmed from the latest annual report/letters.
+5. **APQC/Hackett cost-of-finance and FTE-per-$1B figures:** my ranges are approximate; the actual benchmark tables are paywalled; also, SMB (<$100M) benchmarks are practitioner-derived and have no authoritative published source.
+6. **Fractional CFO pricing and market rate ranges:** practitioner ranges only; recommend validating against the user's own historical rates and local market.
+7. **Vendor facts:** Brex/Capital One transaction status, Causal/LucaNet, new AI-native ERPs, and NetSuite/Intacct pricing/implementation ranges must be rechecked at selection time.
+8. **BOI/CTA reporting:** status of the March 2025 FinCEN interim final rule and any subsequent final rule or litigation outcome as of December 2026.
+9. **Subchapter V debt limit** current figure (reverted June 2024; Congress considered restoration); confirm before advising a small-business debtor.
+10. **Board deck template attributions:** the deck order is a synthesis; if the skill cites "Sequoia/a16z/Bessemer template," verify the exact current template pages before quoting.
+11. **State-specific compliance dates and fees (CA, TX, NY, DE):** treat as templates; each client state needs a verified calendar.
+12. **Legal/tax boundaries:** profits interests, 409A, intercompany pricing, forbearance/release terms, preference/fraudulent transfer analysis, and entity structuring require attorney/CPA sign-off; the skills should state this explicitly in outputs.
+
+### Suggested sources (URLs to verify and cite in the final SKILL.md files)
+- Deloitte, "The Four Faces of the CFO": https://www2.deloitte.com (search the title)
+- Gartner CFO research: https://www.gartner.com/en/finance
+- McKinsey Finance Practice/CFO insights: https://www.mckinsey.com/capabilities/strategy-and-corporate-finance
+- AFP: https://www.afponline.org
+- APQC Finance benchmarking: https://www.apqc.org/
+- Hackett Group finance benchmarks: https://www.thehackettgroup.com
+- IRS: Rev. Proc. 93-27 (irs.gov/pub/irs-drop/rp-93-27.pdf), Rev. Proc. 2001-43, Treas. Reg. 1.409A-1, IRC 1202, 482, 7872, 6672 (law.cornell.edu/uscode/text/26/XXXX)
+- OBBBA (P.L. 119-21): https://www.congress.gov/bill/119th-congress/house-bill/1 ; IRS summary: irs.gov newsroom/OBBBA provisions
+- FinCEN BOI: https://www.fincen.gov/boi
+- Delaware franchise tax: https://corp.delaware.gov/paytaxes/
+- COSO Internal Control Integrated Framework (2013): https://www.coso.org
+- AICPA AU-C 260/265, AR-C 80/90: https://www.aicpa-cima.com
+- Thorndike, *The Outsiders*; Feld & Ramsinghani, *Startup Boards*; Wickman, *Traction*; Doerr, *Measure What Matters*; McChesney/Covey/Huling, *The 4 Disciplines of Execution*; Bryar & Carr, *Working Backwards*; Koller et al., *Valuation* (McKinsey); Damodaran datasets: https://pages.stern.nyu.edu/~adamodar/
+- Constellation Software shareholder letters: https://www.csisoftware.com/
