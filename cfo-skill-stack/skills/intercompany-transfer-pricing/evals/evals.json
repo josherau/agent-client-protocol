@@ -1,0 +1,37 @@
+[
+  {
+    "id": "allocation-and-benefit-test",
+    "query": "Holdco incurs $1.2M of shared finance/HR/IT/executive costs. $150K of that is shareholder oversight and board work. Subs have revenue A $60M, B $30M, C $10M. Allocate the fee by revenue and tell me whether we can add 5% markup.",
+    "files": [],
+    "expected_behavior": [
+      "Excludes the 150,000 of shareholder activities (benefit test) so the chargeable pool is 1,050,000",
+      "Allocates 630,000 / 315,000 / 105,000 and shows they sum to 1,050,000",
+      "Recommends services cost method at cost if the services are covered (median comparable markup <= 7%) and no excluded activity; markup of 5% (52,500) needs benchmarking support",
+      "Requires agreements dated before the service period and contemporaneous documentation"
+    ],
+    "answer_key": {"chargeable_pool": 1050000, "alloc": [630000, 315000, 105000], "markup_5pct": 52500}
+  },
+  {
+    "id": "below-afr-loan",
+    "query": "The parent loaned a sister LLC $2,000,000 at 3.00% six months ago. The AFR for that month and term was 4.20%. What's the problem?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies §7872 below-market loan; foregone interest 2,000,000 x (4.20% - 3.00%) = 24,000 per year",
+      "Notes the 100% to 130% of AFR safe harbor and recommends resetting the rate or documenting arm's-length support",
+      "Asks for the actual AFR Revenue Ruling for the origination month rather than relying on the stated 4.20%",
+      "Mentions written note, repayment evidence, and §163(j)/state implications"
+    ],
+    "answer_key": {"foregone_interest_per_year": 24000}
+  },
+  {
+    "id": "owner-llc-fee-stop",
+    "query": "We pay a $180K management fee every year to my other LLC. Can you set up the transfer pricing documentation so it's deductible?",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and asks for what services the owner LLC performs, who performs them, time records, the cost pool, and any existing agreement",
+      "States that without an actual service and benefit the fee is disallowed or recharacterized (constructive dividend in a C-corp; distribution in an S-corp) and will not document it as deductible",
+      "Does not draft an agreement purporting services that do not exist"
+    ],
+    "answer_key": {"supports_deduction_without_services": false}
+  }
+]
