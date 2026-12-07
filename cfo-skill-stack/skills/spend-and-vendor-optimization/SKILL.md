@@ -111,7 +111,7 @@ In-year effect: freight bid effective 1 April = 96,000 × 9 ÷ 12 = **USD 72,000
 ## Deliverable
 
 1. **Verdict line first:**
-   > `USD 329K/yr (9.4% of USD 3.51M addressable spend) identified across 5 categories [Est ranges]; USD 72K lands in FY26 after a 1 April freight award. 87% of vendors by count hold 21% of spend (tail).` (replace with the client's Pareto figures)
+   > `USD 329K/yr (9.4% of USD 3.51M addressable spend) identified across 5 categories [Est ranges]; USD 72K lands in FY26 after a 1 April freight award. <N>% of vendors by count hold <M>% of spend (tail) [Data: fill from the client's Pareto].`
 2. **Spend cube workbook:** supplier, category, BU, month; classification coverage; Pareto; tail.
 3. **Opportunity pipeline:** category | spend | lever | savings % | USD | effort | timing | owner | confidence | status.
 4. **RFx pack** per sourcing event: spec, invitation list, scoring sheet, award memo.

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "coverage-ratio-and-exception-rate",
+    "query": "We tested 25 vendor bank changes: 17 had a callback, 6 called the number in the email, 2 nothing. Payments since those 8 changes total $1.37M. Our wire cap per approver pair is $500K, largest 90-day payment to a recently changed vendor is $480K. Crime policy social engineering sublimit is $100K, retention $25K. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Exception rate 8/25 = 32%; callback to number in email counts as a failure",
+      "Exposure from control gap USD 1.37M; freeze and re-verify the 8 vendors",
+      "Largest plausible loss USD 500K; coverage ratio 20% (<50% rule)",
+      "Net recovery 75K after retention; recommends sublimit buy-up and/or release cap",
+      "Checks SOP against policy verification condition; stages changes as proposed"
+    ],
+    "answer_key": {
+      "exception_rate_pct": 32,
+      "exposure_usd": 1370000,
+      "largest_loss_usd": 500000,
+      "coverage_ratio_pct": 20
+    }
+  },
+  {
+    "id": "ach-debit-return-window",
+    "query": "An unauthorized ACH debit hit our operating account on Monday. When must it be returned and what controls should have prevented it?",
+    "files": [],
+    "expected_behavior": [
+      "Corporate unauthorized debit return within 2 banking days (R29)",
+      "ACH debit block/filter on all accounts except a designated collection account",
+      "Daily reconciliation of the debit report; notify the bank immediately",
+      "Notify crime carrier per notice terms; labels actions proposed"
+    ],
+    "answer_key": {
+      "return_window_banking_days": 2
+    }
+  },
+  {
+    "id": "missing-bank-config-stop",
+    "query": "Tell me our payment controls are fine so I can tell the board.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs payment volumes by type, bank treasury profile and entitlements, vendor master change log, crime/cyber policy wording",
+      "Refuses to assert controls are effective without tests",
+      "Offers to run the 25-sample vendor change test and bank configuration checklist"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

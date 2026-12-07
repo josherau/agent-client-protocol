@@ -16,7 +16,7 @@
 | BATNA | Do we hold a written alternative quote? | The one who can walk away wins |
 | Timing | Vendor quarter-end or fiscal year-end? | SaaS and equipment vendors discount most at period end |
 | Growth | Can we credibly offer more volume or a longer term? | Trade for price, with termination rights |
-| Referencability | Will we be a reference customer? | Worth 2-5 points in some categories `[Est]` |
+| Referencability | Will we be a reference customer? | Offer only if the vendor values it; do not promise without approval |
 | Performance | SLA misses, invoice errors, support tickets | Documented failure supports price credits |
 
 ## 2. Data pack (bring to the table)
