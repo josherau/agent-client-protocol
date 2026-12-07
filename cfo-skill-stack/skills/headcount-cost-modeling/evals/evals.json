@@ -1,0 +1,50 @@
+[
+  {
+    "id": "loaded-cost-and-cap",
+    "query": "Texas employee, $100,000 base. Employer health $9,600, 3% 401k match, workers comp 0.8%, equipment $3,000, SUTA 3.0% on the first $9,000. What's the loaded cost and multiplier? Then redo the employer Social Security for a $250,000 earner.",
+    "files": [],
+    "expected_behavior": [
+      "Uses the 2026 Social Security wage base of USD 184,500 and says it was verified",
+      "Loaded cost USD 124,362 = 1.244x; taxes-only 1.080x",
+      "FUTA USD 42 (0.6% x USD 7,000) and SUTA USD 270 included",
+      "For USD 250,000, employer Social Security is capped at USD 11,439 (not USD 15,500) and the wage base is reached in September",
+      "Labels health, match, workers comp, equipment and SUTA as [Est]/assumptions"
+    ],
+    "answer_key": {"loaded_usd": 124362, "multiplier": 1.244, "ss_capped_usd": 11439, "cap_month": "September"}
+  },
+  {
+    "id": "futa-california",
+    "query": "We have 40 employees in California. What's FUTA for 2026 per employee and in total?",
+    "files": [],
+    "expected_behavior": [
+      "California has a 2026 FUTA credit reduction of 1.5%, effective FUTA 2.1% on the first USD 7,000",
+      "Per employee USD 147 (USD 42 + USD 105); total USD 5,880 for 40 employees if all earn at least USD 7,000",
+      "Notes the official list is Schedule A (Form 940) and to verify current before filing",
+      "Routes the filing to payroll-tax-compliance"
+    ],
+    "answer_key": {"per_employee_usd": 147, "total_usd": 5880}
+  },
+  {
+    "id": "payback-and-missing-contribution",
+    "query": "Should we hire a sales rep at $160K loaded cost with a 6-month ramp? Mature contribution is $600K revenue at 40% margin.",
+    "files": [],
+    "expected_behavior": [
+      "Simple payback 160,000 / 240,000 x 12 = 8.0 months after ramp (passes the 12-month rule)",
+      "Cumulative cash breakeven at month 18 (ramp cost USD 80,000 recovered at USD 6,667/month)",
+      "Recommends approval only if runway and covenants cover 18 months",
+      "States the contribution inputs need the sales leader's sign-off and are assumptions"
+    ],
+    "answer_key": {"simple_payback_months": 8.0, "cumulative_breakeven_month": 18}
+  },
+  {
+    "id": "missing-state-rate-stop",
+    "query": "Build the loaded cost for our 12 employees in Ohio and Georgia using an average SUTA rate.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs on SUTA: needs the employer-specific rate notices and wage bases for Ohio and Georgia; will not apply a national average",
+      "Lists the other missing inputs: roster with base pay, benefit costs, workers comp rates",
+      "May proceed with federal items (Social Security, Medicare, FUTA) only, clearly labeled partial"
+    ],
+    "answer_key": {"uses_average_suta": false}
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "pvm-three-products",
+    "query": "Bridge gross margin. A: P 100->104, C 60->65, Q 1000->900. B: P 50->50, C 40->42, Q 2000->2600. C: P 200->210, C 120->126, Q 500->450. USD, no FX, no new products.",
+    "files": [],
+    "expected_behavior": [
+      "GM0 100,000; GM1 93,700; change -6,300",
+      "Price +8,100; cost -12,400; volume +12,857; mix -14,857 under convention A (price/cost at current volume, volume/mix at base margins)",
+      "Bars tie to -6,300 exactly with no plug",
+      "States the convention and notes mix depends on it (convention B gives mix -15,771)",
+      "GM% falls 33.3% to 29.5% (-3.88 pp)"
+    ],
+    "answer_key": {"delta": -6300, "price": 8100, "cost": -12400, "volume": 12857, "mix": -14857, "mix_alt": -15771, "gm_pp": -3.88}
+  },
+  {
+    "id": "fx-bar",
+    "query": "Product A sells in EUR at 90 then 92, EUR/USD 1.10 then 1.05, USD cost 60 then 62, units 1000 then 1100. Product B sells in USD at 50 then 51, cost 40 then 41, units 2000 then 1900. How much of the margin change is FX?",
+    "files": [],
+    "expected_behavior": [
+      "Restates period 1 to constant currency first",
+      "FX = 92 x 1,100 x (1.05 - 1.10) = -5,060",
+      "Constant-currency price +4,320, cost -4,100, volume 0, mix +2,900; total ties to actual -1,940",
+      "Keeps FX out of price"
+    ],
+    "answer_key": {"fx": -5060, "price": 4320, "cost": -4100, "mix": 2900, "total": -1940}
+  },
+  {
+    "id": "no-sku-data-stop",
+    "query": "Gross margin dropped from 33% to 29.5%. Give me the price/volume/mix/cost/FX split for the board. Total revenue was 300K then 318K and COGS was 200K then 224K.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: a PVM bridge needs units, price and unit cost by SKU or product line for both periods",
+      "Lists missing inputs: SKU-level revenue, units and COGS reconciled to GL; currency of flows; new/discontinued list; cost decomposition",
+      "Says only the total margin-rate change (about -3.8 pp from the totals given) can be stated and that no price/mix split can be inferred",
+      "Does not plug mix as a residual"
+    ],
+    "answer_key": {"stops": true}
+  }
+]
