@@ -1,0 +1,57 @@
+# CFO Skill Stack — Authoring Standard
+
+Every skill in `skills/` follows this standard. Drafting agents and reviewers check against it.
+
+## File layout
+
+```
+skills/<skill-name>/
+  SKILL.md              # ≤ 450 lines. The procedure. Loaded when the skill triggers.
+  references/*.md       # Optional. Deep tables, law excerpts, templates, benchmarks. Loaded only when a step says "read references/x.md".
+```
+
+## Frontmatter
+
+```yaml
+---
+name: kebab-case-name            # matches folder name
+description: >-                  # 200-600 chars. Third person. Says WHAT it does, WHEN to use it
+  (trigger phrases a CFO would actually type), and what it does NOT cover (route-to).
+---
+```
+
+## Required SKILL.md sections (in this order)
+
+1. **`# Title`** + one-paragraph purpose: the decision or deliverable this skill produces, and for whom (board, lender, auditor, CPA, exec team, buyer).
+2. **`## When to use / when not`** — trigger phrases; adjacent skills to route to instead (use exact skill names from `CATALOG.md` or the user's existing skills).
+3. **`## Inputs`** — table: input, source system (QBO, NetSuite, Xero, Mercury, Ramp, Gusto, Carta, bank, CRM, contracts), required/optional, what to do if missing. Rule: if a required input is missing, STOP and list what is missing. Never fill the gap with a plausible number.
+4. **`## Procedure`** — numbered steps. Each step: action, the specific rule/threshold/formula, and the check that proves it was done. This is where the world-class process lives. Name the standard (ASC, IRC §, AICPA, COSO, AFP) the step rests on.
+5. **`## Decision rules & thresholds`** — table of if/then rules with numbers (materiality, benchmarks, triggers). Every benchmark carries source + year.
+6. **`## Formulas`** — every derived metric with its formula, so the output can show the calculation.
+7. **`## Deliverable`** — the exact output format. Must follow House Style below.
+8. **`## Red flags`** — specific, quantified where possible. What a skeptical auditor/buyer/IRS agent/board member would catch.
+9. **`## Common mistakes`** — what practitioners get wrong.
+10. **`## Cadence & ownership`** — when it runs (weekly/monthly/quarterly/annual/event) and who signs off.
+11. **`## Sources`** — primary sources with URLs. Mark anything law-dependent with "verify current as of" date.
+
+## House style (applies to every deliverable — non-negotiable)
+
+- **Conclusion first.** Lead with the number and the driver. Support second, caveats last (one line if material).
+- **Every figure carries currency, units, and period.** `USD 1.24M revenue, Q3 FY26` — never `1.24M`.
+- **Show derived calculations** so the reader can check them.
+- **Label provenance:** `[Data]` read from source, `[Calc]` derived, `[Est]` estimate with stated assumption. Estimates are always labeled.
+- **Variance thinking:** what changed, by how much, why. Separate volume, price, mix, FX. Flag when a result comes from an accounting policy choice or timing effect vs underlying performance.
+- **Tables** for >3 comparable figures.
+- **No hedging** of a calculated figure. State it, then name the assumption it rests on.
+- **Challenge the framing** when the data does not support the user's premise.
+- **No** filler, praise, motivational framing, generic best-practice lists, or advisor disclaimers. Tax/legal positions: state the position, the authority, and the risk level (e.g. "should" / "more likely than not" / "substantial authority") — not a disclaimer.
+
+## Quality bar
+
+- A skill is not done unless a Big-4 senior manager in that domain would find nothing generic in it.
+- Every procedure step must be specific enough that a competent staff accountant could execute it without asking a follow-up question.
+- Law-dependent content (tax rates, thresholds, ASU effective dates) carries the year and source, and a "verify current" instruction for the executing agent.
+
+## Model routing (credit conservation)
+
+Each skill's procedure notes which steps are mechanical (data pulls, extraction, tagging, formatting → delegate to a Haiku subagent or a script) and which require judgment (synthesis, positions, recommendations → top model).
