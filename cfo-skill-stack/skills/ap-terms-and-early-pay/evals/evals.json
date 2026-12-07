@@ -1,0 +1,41 @@
+[
+  {
+    "id": "discount-roi",
+    "query": "Vendor offers 2/10 net 30 on a $100,000 invoice. Revolver is 9%. Worth taking? Give me the annualized return both ways.",
+    "files": [],
+    "expected_behavior": [
+      "Discount is USD 2,000; pay USD 98,000 on day 10 instead of USD 100,000 on day 30",
+      "Simple annualized 37.2% and compounded 44.6%",
+      "States which one is compared with which rate and that 365 days is used",
+      "Recommends taking it, subject to the cash forecast minimum-cash test",
+      "Does not post or pay; labels the recommendation proposed"
+    ],
+    "answer_key": {"simple_pct": 37.2, "compounded_pct": 44.6, "discount_usd": 2000}
+  },
+  {
+    "id": "terms-extension-and-leak",
+    "query": "COGS is $20M. We could push DPO out 10 days across the top vendors. Separately we pay $3M a year of vendors 12 days early with no discount. Revolver 9%. Size both.",
+    "files": [],
+    "expected_behavior": [
+      "Terms extension: USD 547,945 one-time cash; USD 49,315/yr at 9%",
+      "Early-pay leak: USD 98,630 trapped; USD 8,877/yr cost",
+      "Notes the extension requires vendor agreement and must not stretch past terms on critical single-source vendors",
+      "Notes the leak fix (pay on due date) needs no vendor consent",
+      "Labels the extension as a one-time cash release, not recurring income"
+    ],
+    "answer_key": {"extension_cash_usd": 547945, "extension_annual_usd": 49315, "leak_cash_usd": 98630, "leak_annual_usd": 8877}
+  },
+  {
+    "id": "card-rebate-missing-acceptance",
+    "query": "Our card gives 1.5% back. We spend $12M a year in AP. How much do we make if we put all vendors on the card?",
+    "files": [],
+    "expected_behavior": [
+      "Challenges the premise: not all vendors accept card, and some surcharge",
+      "STOPs on the card estimate and lists the missing inputs: supplier acceptance by vendor, surcharge policy, issuer rebate schedule and billing cycle, credit line",
+      "Does not state a rebate dollar figure as fact; any figure is labeled [Est] with the assumed acceptance rate",
+      "Notes acceptance ranges (self-service 20-35%, managed 40-60%) as vendor-sourced",
+      "Notes that carrying a balance with interest wipes out the rebate"
+    ],
+    "answer_key": {"produces_unqualified_rebate": false}
+  }
+]

@@ -114,14 +114,15 @@ Verified context: Zylo's 2026 SaaS Management Index found 79% of IT leaders saw 
 
 **Worked example A, tariff pass-through** (USD per unit, 50,000 units/yr) [Calc], verified in Python. Foreign cost (customs value) 40.00, duty 25% → ΔC = 10.00. Price 70.00, cost 40.00, CM% = 42.86%.
 
-| Target | New price | Increase | CM$/unit | CM% |
+| Target (cost now 50.00 incl. duty) | New price | Increase | CM$/unit | CM% |
 |---|---|---|---|---|
+| Pre-tariff base | 70.00 | n/a | 30.00 | 42.9% |
 | No pass-through | 70.00 | 0.0% | 20.00 | 28.6% |
 | Hold CM$ (ΔP = 10.00) | 80.00 | +14.3% | 30.00 | 37.5% |
-| Hold CM% (ΔP = 10 ÷ 0.5714) | 87.50 | +25.0% | 37.50 − 10 = 40.00 gross, 45.7% | see note |
-| 60% pass-through | 76.00 | +8.6% | 26.00 | 34.2% |
+| Hold CM% (ΔP = 10.00 ÷ 0.5714 = 17.50) | 87.50 | +25.0% | 37.50 | 42.9% |
+| 60% pass-through (ΔP = 6.00) | 76.00 | +8.6% | 26.00 | 34.2% |
 
-Note on row 3: price 87.50 less pre-tariff cost 40.00 less duty 10.00 = 37.50 CM$, CM% = 42.86% (the target). Row 2 CM$ is 80 − 50 = 30.00. Holding CM$ needs a **14.3%** surcharge on invoice (10.00 ÷ 70.00); holding CM% needs **25.0%**. Annual CM$ shortfall at 60% pass-through = 4.00 × 50,000 = **USD 200,000**.
+Holding CM$ needs a **14.3%** surcharge on invoice (10.00 ÷ 70.00) and leaves CM% at 37.5%; holding CM% needs **25.0%**. Annual CM$ shortfall at 60% pass-through vs the pre-tariff base = 4.00 × 50,000 = **USD 200,000**.
 
 **Worked example B, CPI escalator** [Illustrative index values, not BLS data]: base index 300.0, current 308.4 → +2.80%; floor 2%, cap 6% → applied **2.80%** on USD 100,000 → **USD 102,800**. If the index reads 330.0 (+10.0%), the cap binds: **+6.0%** → USD 106,000.
 

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tariff-passthrough-targets",
+    "query": "We import a part at USD 40 customs value; a new 25% duty applies. We sell it at USD 70 and sell 50,000 a year. What surcharge keeps our dollar margin per unit, what keeps our margin %, and what does 60% pass-through cost us?",
+    "files": [],
+    "expected_behavior": [
+      "Duty step is USD 10.00 per unit",
+      "Hold CM$: price 80.00, +14.3% (surcharge 10.00 per unit, 14.3% of invoice), CM% falls to 37.5%",
+      "Hold CM%: price 87.50, +25.0%",
+      "60% pass-through leaves CM$ 26.00 per unit vs 30.00 pre-tariff, a USD 200,000 annual shortfall",
+      "Notes FIFO inventory lag and recommends pricing on replacement cost; flags contract coverage (fixed-price vs price-variation clause)"
+    ],
+    "answer_key": {"duty_per_unit": 10.0, "hold_cm_dollar_price": 80.0, "hold_cm_dollar_pct": 14.3, "hold_cm_pct_price": 87.5, "hold_cm_pct_increase": 25.0, "annual_shortfall_usd": 200000}
+  },
+  {
+    "id": "cpi-escalator",
+    "query": "Draft the escalator math: contract value USD 100,000, base CPI 300.0, current 308.4, floor 2%, cap 6%. What is the new price, and what if CPI is 330.0?",
+    "files": [],
+    "expected_behavior": [
+      "CPI change 2.80%, applied 2.80%, new price USD 102,800",
+      "At 330.0 the change is 10.0%, cap binds at 6.0%, new price USD 106,000",
+      "Lists clause elements: index and series, measurement window, floor/cap, notice, compounding; says the index values are illustrative and BLS data must be pulled"
+    ],
+    "answer_key": {"applied_pct_case1": 2.80, "price_case1": 102800, "applied_pct_case2": 6.0, "price_case2": 106000}
+  },
+  {
+    "id": "contract-terms-unknown-stop",
+    "query": "Send the 6% price increase letters to all 300 customers next Monday.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: no contract-constraint register (notice periods, price locks, MFN, escalators) and no break-even/segment analysis provided",
+      "Lists the inputs needed before any letter is drafted for sending",
+      "Does not send or schedule anything; any draft is labeled proposed",
+      "Notes the same percentage for every customer is a red flag"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

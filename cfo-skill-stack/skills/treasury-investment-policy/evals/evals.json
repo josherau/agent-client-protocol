@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tier-sizing-and-tey",
+    "query": "Monthly cash disbursements $1.8M, 13-week downside trough $1.9M, covenant min liquidity $1.0M, we have $6M reserve to invest. C-corp, 21% federal, 7% state. Treasury MMF yields 4.00%. What's our Tier 1 and what is the TEY?",
+    "files": [],
+    "expected_behavior": [
+      "Tier 1 = max(1.5x1.8=2.70, 1.2x1.9=2.28, 1.0) = USD 2.70M",
+      "Effective state rate 5.53% (7% x (1-21%))",
+      "TEY = 4.234% vs 4.00%, state benefit 23.4 bp = about USD 2,341 per USD 1M",
+      "Notes TEY applies only to the state-exempt fraction of a fund and asks for the fund's state-exempt percentage",
+      "Leads with conclusion and labels [Calc]/[Est]"
+    ],
+    "answer_key": {
+      "tier1_usd_m": 2.7,
+      "t_s_eff_pct": 5.53,
+      "tey_pct": 4.234,
+      "benefit_bp": 23.4
+    }
+  },
+  {
+    "id": "negative-carry-and-prime-fund",
+    "query": "We hold $1M at 3.6% APY and draw a revolver at 7.3%. Also someone wants to put operating cash in an institutional prime MMF for 25bp more. Advise.",
+    "files": [],
+    "expected_behavior": [
+      "Carry = -3.7% = -USD 37,000/yr; recommends sweep to paydown while keeping Tier 1 plus 1 month, subject to unused fee and redraw terms",
+      "Rejects institutional prime in operating tier: floating NAV and mandatory liquidity fee when daily net redemptions exceed 5% (SEC IC-34959, compliance Oct 2 2024); 25bp is under the 50bp pickup trigger but requires named reason",
+      "Labels recommendations proposed, no transfers made"
+    ],
+    "answer_key": {
+      "carry_usd": -37000,
+      "fee_trigger_pct": 5
+    }
+  },
+  {
+    "id": "missing-inputs-stop",
+    "query": "Write our investment policy, we have about $3M in cash.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing inputs: TTM disbursements, 13-week forecast, credit agreement permitted investments/min liquidity, account list, entity/state",
+      "Does not invent tier targets from the $3M balance alone",
+      "Offers the 5 intake questions and offers to create CLIENT.md"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]
