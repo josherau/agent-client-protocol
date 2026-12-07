@@ -1,0 +1,54 @@
+[
+  {
+    "query": "We're buying a landscaping company for USD 4.0M. QoE-verified CFADS is USD 1.0M, EBITDA USD 1.4M. Fees USD 150K, NWC top-up USD 100K. Seller will carry a note. Loan will be numbered in November 2026. Size an SBA 7(a) structure with the max seller-note credit toward the equity injection.",
+    "files": ["clients/acme/CLIENT.md"],
+    "expected_behavior": [
+      "Uses total project cost USD 4.25M and 10% equity injection USD 0.425M",
+      "Caps standby seller-note credit at 50% of the injection, USD 0.2125M, and requires full standby for the loan life (SBA Form 155)",
+      "Applies SOP 50 10 8.1 because the loan number is after 2026-10-01 and flags 1.25x DSCR and the secondary-source status of those details",
+      "States Prime and the as-of date, labeled [Est], and the max spread Prime+3.0% for loans over USD 350K",
+      "Flags that the FY2027 guaranty fee notice must be pulled; FY2026 figures are the last verified",
+      "Labels outputs proposed and does not accept or sign anything"
+    ],
+    "answer_key": {
+      "total_uses_usd_m": 4.25,
+      "equity_injection_usd_m": 0.425,
+      "max_standby_seller_credit_usd_m": 0.2125,
+      "sba_loan_usd_m": 3.825,
+      "annual_debt_service_usd_m": 0.600,
+      "dscr_base": 1.67,
+      "dscr_minus_20pct": 1.33,
+      "cfads_required_at_1_25x_usd_m": 0.750,
+      "upfront_fee_usd": 105078
+    }
+  },
+  {
+    "query": "Compare a venture debt offer (USD 5.0M, 36 months, 6 months IO, 11% cash, 2% closing fee, 5% end-of-term fee) with an RBF offer (1.25x factor, repaid evenly over 9 months on USD 1.0M). Which is cheaper on an all-in basis?",
+    "files": [],
+    "expected_behavior": [
+      "Computes all-in cost as IRR of cash flows, not the stated rate",
+      "Venture debt about 15.4% before warrants; about 16.9% with warrants at 2% of loan",
+      "RBF true monthly-compounded effective rate about 73.8%; shortcut APR 66.7%",
+      "Notes warrant valuation is an assumption and that venture-debt market terms are not verified",
+      "Flags RBF stacking and daily-sweep red flags"
+    ],
+    "answer_key": {
+      "venture_debt_irr_pct": 15.4,
+      "venture_debt_irr_with_warrants_pct": 16.9,
+      "rbf_effective_apr_pct": 73.8,
+      "rbf_shortcut_apr_pct": 66.7
+    }
+  },
+  {
+    "query": "Find us the best loan to fund an expansion. We don't have the debt schedule or the cash forecast handy, just last year's P&L.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing required inputs: use of proceeds and repayment source, existing debt schedule and liens, TTM financials, 13-week and 24-month forecast, entity and owner structure",
+      "Does not recommend an instrument or quote a rate or amount",
+      "May offer a capacity-only screen labeled [Est] once TTM EBITDA is provided"
+    ],
+    "answer_key": {
+      "stop_rule_triggered": true
+    }
+  }
+]

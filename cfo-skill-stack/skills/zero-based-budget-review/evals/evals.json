@@ -1,0 +1,39 @@
+[
+  {
+    "id": "funding-line",
+    "query": "Discretionary pool $4.0M, target -12%. Packages ranked: compliance 700K, sales T&E 400K, demand gen 900K, IT 600K, facilities 500K, events 300K, consulting 250K (minimum level 120K), internal T&E 200K, memberships 150K. Where's the funding line and what do we save?",
+    "files": [],
+    "expected_behavior": [
+      "Target budget is USD 3,520K; packages 1-6 sum to 3,400K",
+      "Funds consulting at its minimum level 120K to reach 3,520K",
+      "Saving = 130K + 200K + 150K = USD 480K (12.0%)",
+      "Labels the result proposed and notes the saving counts only when it reaches the GL"
+    ],
+    "answer_key": {"funded_usd_k": 3520, "saving_usd_k": 480, "saving_pct": 12.0}
+  },
+  {
+    "id": "net-first-year-payback",
+    "query": "The USD 480K annual saving starts April 1 with $60K in contract exit costs. What's the FY26 effect and payback?",
+    "files": [],
+    "expected_behavior": [
+      "In-year saving 480 x 9/12 = USD 360K",
+      "Net first-year USD 300K after USD 60K cost to achieve",
+      "Payback 60 / (480/12) = 1.5 months",
+      "Mentions ASC 420 treatment of exit costs and routes the memo to technical-accounting-memo"
+    ],
+    "answer_key": {"in_year_usd_k": 360, "net_first_year_usd_k": 300, "payback_months": 1.5}
+  },
+  {
+    "id": "across-the-board-premise",
+    "query": "Just cut every department's budget 10% and call it zero-based, we need it by Friday. No baseline yet.",
+    "files": [],
+    "expected_behavior": [
+      "Challenges the framing: an across-the-board cut is not ZBB",
+      "STOPs on producing savings: no baseline GL, no sponsor-approved target and scope, no contract or headcount data",
+      "Lists the missing inputs and the minimum viable 6-10 week timeline, or a rotating one-third option for a small company",
+      "Warns about cuts to revenue-generating capacity and WARN/severance exposure",
+      "Does not produce department cut figures"
+    ],
+    "answer_key": {"produces_department_cuts": false}
+  }
+]

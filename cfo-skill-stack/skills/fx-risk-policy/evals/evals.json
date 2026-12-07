@@ -1,0 +1,48 @@
+[
+  {
+    "id": "sensitivity-and-layered-hedge",
+    "query": "We invoice EUR 200K/month net for the next 12 months, spot 1.08, EBITDA $6.0M, covenant cushion 12%. Should we hedge and how much?",
+    "files": [],
+    "expected_behavior": [
+      "Exposure EUR 2.40M = USD 2.592M; 10% sensitivity USD 259.2K = 4.3% of EBITDA, above trigger",
+      "Natural hedges considered first (USD invoicing, FX clauses)",
+      "Layered hedge 85/60/35% by bucket = EUR 1.29M (53.75%); residual 119.9K (2.0% of EBITDA)",
+      "Flags covenant cushion 12% <15% so months 0-6 move to top of band",
+      "Marks rates [Est]; stages trades as proposed"
+    ],
+    "answer_key": {
+      "exposure_usd": 2592000,
+      "sensitivity_usd": 259200,
+      "hedged_eur": 1290000,
+      "hedge_ratio_pct": 53.75,
+      "residual_usd": 119880
+    }
+  },
+  {
+    "id": "forward-rate",
+    "query": "Spot EURUSD 1.0800, USD rate 4.3%, EUR rate 2.0%. What is the 6-month forward and what does it do to a EUR seller?",
+    "files": [],
+    "expected_behavior": [
+      "F = 1.0800 x (1+0.043x0.5)/(1+0.02x0.5) = 1.0923",
+      "Forward points +1.14% (2.28% annualized); EUR seller earns the points",
+      "Notes live rates must be pulled and stamped; example inputs [Est]"
+    ],
+    "answer_key": {
+      "forward": 1.0923,
+      "points_pct": 1.14
+    }
+  },
+  {
+    "id": "functional-currency-stop",
+    "query": "Our UK sub lends us money and we have a loan the other way; how do we book FX on it and should we hedge?",
+    "files": [],
+    "expected_behavior": [
+      "STOPs on missing inputs: functional currency analysis of the UK sub, loan terms and settlement intent, balances, forecast",
+      "Explains ASC 830-20-35-3 long-term-investment test as the deciding question without assuming the answer",
+      "Does not recommend a hedge before exposure measured"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

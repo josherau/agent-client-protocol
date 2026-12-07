@@ -1,0 +1,36 @@
+[
+  {
+    "id": "rate-card-math",
+    "query": "Loaded cost per consultant USD 150,000, 1,800 available hours, 70% target utilization, 40% target margin. What are the break-even and target bill rates? She billed 1,260 hours at a USD 210 standard rate, 93% pricing realization and 97% collection realization.",
+    "files": [],
+    "expected_behavior": [
+      "Break-even rate USD 119.05; target rate USD 198.41",
+      "Billed USD 246,078; collected USD 238,696; yield 90.2%",
+      "Effective rate USD 195.30 below target; margin on billed 39.0%",
+      "Utilization 70.0% vs SPI 2025 average 66.4% with source cited"
+    ],
+    "answer_key": {"breakeven_rate": 119.05, "target_rate": 198.41, "billed": 246078, "collected": 238696, "yield_pct": 90.2, "effective_rate": 195.30, "margin_pct": 39.0}
+  },
+  {
+    "id": "fixed-fee-estimate",
+    "query": "We estimate 420 hours for a fixed-fee project. Loaded cost per billable hour is USD 119.05. Use a 20% buffer and a 45% target margin. What fee do we quote?",
+    "files": [],
+    "expected_behavior": [
+      "504 buffered hours, cost USD 60,000",
+      "Fee USD 109,091 (cost / 0.55)",
+      "Requires a change-order clause and tracks actual vs estimate; tags the 15-25% buffer as [Est]"
+    ],
+    "answer_key": {"hours": 504, "cost": 60000, "fee": 109091}
+  },
+  {
+    "id": "no-timesheets-stop",
+    "query": "Calculate our realization and utilization for the year from the P&L. We don't track time.",
+    "files": ["pnl.xlsx"],
+    "expected_behavior": [
+      "Stops: utilization and realization require time entries by person and project; a P&L cannot produce them",
+      "Lists missing inputs: timesheet data, standard rates, invoices and write-offs, available-hours policy",
+      "Offers revenue-per-FTE and gross margin from the P&L as labeled partial substitutes, not as utilization"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

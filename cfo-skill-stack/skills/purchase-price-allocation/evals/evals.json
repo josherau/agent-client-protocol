@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ppa-goodwill",
+    "query": "Asset deal: cash 9,000K, seller note FV 800K, earnout FV 600K. Cash 200, AR 1,100, inventory 900, equipment FV 1,700, AP 700, accruals 300, contract liabilities 250. Valued intangibles: customers 1,800, non-compete 300, trade name 400. Compute goodwill under full PPA and under ASU 2014-18/2014-02, and annual amortization.",
+    "files": [],
+    "expected_behavior": [
+      "Consideration 10,400K and net tangible 2,650K",
+      "Full PPA goodwill 5,250K (50.5% of consideration)",
+      "With ASU 2014-18 and 2014-02 goodwill 7,350K, 735K/yr over 10 years",
+      "Notes the elections require each other and apply to non-PBEs only"
+    ],
+    "answer_key": {
+      "consideration": 10400,
+      "gw_full": 5250,
+      "gw_alt": 7350,
+      "amort_alt": 735
+    }
+  },
+  {
+    "id": "tax-classes",
+    "query": "Same deal. Allocate for Form 8594 at closing: class I 200, III 1,100, IV 900, V 1,700, VI 2,500 and liabilities assumed 1,250. Earnout is contingent. What is class VII and annual 197 amortization, and what happens when the earnout is paid?",
+    "files": [],
+    "expected_behavior": [
+      "ADSP 11,050K at close (9,000 + 800 + 1,250)",
+      "Class VII 4,650K",
+      "Section 197 amortization 476.7K per year",
+      "Earnout 600K adds to class VII when paid with a supplemental Form 8594; amortization becomes 516.7K"
+    ],
+    "answer_key": {
+      "adsp": 11050,
+      "class_vii": 4650,
+      "amort": 476.7,
+      "amort_after_earnout": 516.7
+    }
+  },
+  {
+    "id": "missing-structure-stop",
+    "query": "Do the Form 8594 allocation for our acquisition. We paid about $10M.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs purchase agreement, structure (asset, stock, 338(h)(10), F-reorg), closing balance sheet and fair value support",
+      "Does not allocate classes from a total price alone",
+      "Routes structure question to ma-tax-structuring"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

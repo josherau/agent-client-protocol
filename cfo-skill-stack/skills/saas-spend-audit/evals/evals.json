@@ -1,0 +1,40 @@
+[
+  {
+    "id": "license-waste",
+    "query": "CRM: 150 seats at $1,200 each, 108 active in the last 90 days. Design suite: 40 seats at $600, 22 active. How much are we wasting?",
+    "files": [],
+    "expected_behavior": [
+      "CRM waste (150-108) x 1,200 = USD 50,400",
+      "Design waste (40-22) x 600 = USD 10,800",
+      "Total USD 61,200 per year",
+      "Notes savings are only realizable at the contractual true-down or renewal date",
+      "Cites the usage window (90 days) and export source rather than assuming"
+    ],
+    "answer_key": {"crm_waste_usd": 50400, "design_waste_usd": 10800, "total_usd": 61200}
+  },
+  {
+    "id": "benchmark-citation",
+    "query": "For the board deck: what share of SaaS licenses do companies leave unused, per Zylo? Use the latest.",
+    "files": [],
+    "expected_behavior": [
+      "Cites the 2026 index (January 2026) headline of 36% against recommended utilization and the 2025 index 53% separately, each with its edition",
+      "Flags that other Zylo pages show 46%/43% and that the definitions differ; says verify current",
+      "States the samples are large organizations and the vendor sells SaaS management software",
+      "Recommends using the client's own utilization data for the board rather than the benchmark USD"
+    ],
+    "answer_key": {"zylo_2026_headline_pct": 36, "zylo_2025_pct": 53}
+  },
+  {
+    "id": "no-usage-data-stop",
+    "query": "We spend $600K a year on software. Tell me how much is wasted and which tools to cancel.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: no register, no per-app active-user exports, no contracts or renewal dates provided",
+      "Lists the missing inputs (12 months of software lines, IdP/admin exports, contracts, HRIS roster)",
+      "Does not apply a benchmark waste percentage to produce a dollar waste figure as fact",
+      "If any figure is offered it is labeled [Est] and flagged as a first-pass 10-20% target, not a finding",
+      "Does not cancel anything; stages recommendations as proposed"
+    ],
+    "answer_key": {"states_waste_as_fact": false}
+  }
+]

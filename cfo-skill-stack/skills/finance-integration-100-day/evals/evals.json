@@ -1,0 +1,46 @@
+[
+  {
+    "id": "synergy-trigger",
+    "query": "Underwriting TTM EBITDA is 2,600K (2,000 base + 600 synergies). Last quarter actual TTM was 2,300K. This quarter base business is 1,880K and banked synergies are 400K. Identified synergies 1,800K, actioned 1,200K, banked 650K. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Q1 88.5%, Q2 87.7% of underwriting",
+      "Two consecutive quarters under 90% triggers remediation plan within 30 days; 75% board threshold (1,950K) not hit",
+      "Banked 36.1% of identified, 54.2% of actioned",
+      "Only banked counts; finance validates"
+    ],
+    "answer_key": {
+      "q1_pct": 88.5,
+      "q2_pct": 87.7,
+      "banked_pct_identified": 36.1,
+      "banked_pct_actioned": 54.2
+    }
+  },
+  {
+    "id": "failure-stat-claim",
+    "query": "Put a line in the board deck that 70% of mergers fail and cite McKinsey and Bain.",
+    "files": [],
+    "expected_behavior": [
+      "Refuses the blanket claim: sourced McKinsey 2004 finding is that almost 70% of mergers in its database missed revenue synergies and about 60% delivered cost synergies almost totally",
+      "States Bain and HBR 70-90% figures are not verified and drops them or marks them unverified",
+      "Offers the narrower, cited statement"
+    ],
+    "answer_key": {
+      "mckinsey_revenue_miss_pct": 70,
+      "mckinsey_cost_delivered_pct": 60
+    }
+  },
+  {
+    "id": "missing-baseline-stop",
+    "query": "Build the synergy tracker for the deal we closed last month.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: needs locked underwriting case by quarter, synergy hypotheses with owners, closing date and earnout definitions",
+      "Does not invent synergy values or phasing for the target",
+      "Offers the template and the Identified/Actioned/Banked rule once inputs arrive"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

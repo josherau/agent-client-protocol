@@ -1,0 +1,36 @@
+[
+  {
+    "id": "whale-curve-peak",
+    "query": "Customer CM-CTS in USD thousands, ranked: 732.4, 526.8, 383.3, 232.3, 124.5, 40.3, -20.8, -32.2, -81.5, -89.3. Where does the whale curve peak and how much does the tail destroy?",
+    "files": [],
+    "expected_behavior": [
+      "Total profit 1,815.8; cumulative peak 2,039.6 after six customers = 112.3% of total",
+      "Tail of four customers destroys 223.8",
+      "Warns against treating the curve as a firing list; requires avoidable-cost test",
+      "Cites Cooper and Kaplan 1991 and Kaplan and Narayanan 2001 and does not quote the 150-300% figure as verified"
+    ],
+    "answer_key": {"total": 1815.8, "peak": 2039.6, "peak_pct": 112.3, "peak_n": 6, "tail_loss": 223.8}
+  },
+  {
+    "id": "avoidable-cost-exit",
+    "query": "Customer 7: CM1 156, cost-to-serve 162, capital charge 14.8 (USD K). Only 40% of the cost-to-serve is avoidable. Should we drop them?",
+    "files": [],
+    "expected_behavior": [
+      "Fully allocated margin is -20.8 but contribution after avoidable cost = 156 - 64.8 - 14.8 = +76.4",
+      "Recommends keep and reprice or cut cost-to-serve, not exit",
+      "States that dropping the customer would lose 76.4 of contribution unless the other 60% of cost can be removed"
+    ],
+    "answer_key": {"fully_allocated": -20.8, "after_avoidable": 76.4, "decision": "keep and reprice"}
+  },
+  {
+    "id": "revenue-allocation-stop",
+    "query": "Rank our customers by profitability. We only have revenue by customer and total company overhead; just allocate overhead by revenue.",
+    "files": ["sales_by_customer.xlsx"],
+    "expected_behavior": [
+      "Stops: allocating overhead by revenue hides cost-to-serve and is rejected; direct costs and driver volumes are missing",
+      "Lists missing inputs: COGS/direct cost by customer, cost pools with annual cost, driver volumes (orders, tickets), AR days, cost of funds",
+      "Offers revenue-ranked output only as a labeled non-profit view; does not recommend exits"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

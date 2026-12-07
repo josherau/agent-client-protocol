@@ -1,0 +1,50 @@
+[
+  {
+    "id": "lehman-fees",
+    "query": "Banker A proposes Lehman and Banker B Double Lehman. Sale price $12M. What are the fees in dollars and percent, and what does it net me if debt is $1.5M, legal $180K, QoE/tax $60K, stock basis $1.2M, 25% blended tax?",
+    "files": [],
+    "expected_behavior": [
+      "Lehman 220K and Double Lehman 440K at 12M (3.7% for double)",
+      "Lehman formula 5-4-3-2-1 per USD 1M tier with 1% above USD 4M",
+      "Net proceeds with Double Lehman: gain 8,620K, tax 2,155K, net 7,665K",
+      "Labels fee formulas and tax rate [Est] and routes structure to ma-tax-structuring"
+    ],
+    "answer_key": {
+      "lehman_12m_k": 220,
+      "double_12m_k": 440,
+      "gain_k": 8620,
+      "tax_k": 2155,
+      "net_k": 7665
+    }
+  },
+  {
+    "id": "readiness-score",
+    "query": "Score us: recurring 3, concentration 2, owner dependence 2, reporting 3, growth 4, contracts 3, tax 3, HR/IP 4, data room 2, expectations 3. Should we launch?",
+    "files": [],
+    "expected_behavior": [
+      "Score 57.2 using weights 12/12/15/15/10/10/8/8/5/5",
+      "Below 60: do not launch, 12-24 month remediation",
+      "Ranks gaps: owner dependence 9.0, concentration 7.2, reporting 6.0",
+      "Recommends sell-side QoE at T-12 to T-9"
+    ],
+    "answer_key": {
+      "score": 57.2,
+      "gap_owner": 9.0,
+      "gap_concentration": 7.2,
+      "gap_reporting": 6.0
+    }
+  },
+  {
+    "id": "missing-goal-stop",
+    "query": "Get us ready to sell the company next year.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and asks for owner after-tax target, entity and tax basis, monthly financials, customer concentration and management depth",
+      "Does not output a launch plan or valuation without those",
+      "Offers to compute walk-away EV once the target number and basis are supplied"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]
