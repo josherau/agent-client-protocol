@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wacc-buildup",
+    "query": "Rf 4.5% spot 20yr, unlevered beta 0.90, target D/V 25%, tax 25%, size premium 4.7%, CSRP 2%, Kd 8% pre-tax. Build the WACC and the hurdle for a capacity-expansion project.",
+    "files": [],
+    "expected_behavior": [
+      "Uses Kroll ERP 5.0% and states the source and date",
+      "Relevers beta to 1.125 with D/E 0.3333",
+      "Computes Ke 16.83%, after-tax Kd 6.00%, WACC 14.12%",
+      "Class 3 hurdle WACC+3-5 pts = 17.1-19.1%",
+      "Labels size premium [Est] if not pulled from Kroll Navigator",
+      "Leads with a one-line verdict"
+    ],
+    "answer_key": {
+      "beta_L": 1.125,
+      "ke_pct": 16.83,
+      "kd_after_tax_pct": 6.0,
+      "wacc_pct": 14.12,
+      "hurdle_low_pct": 17.1,
+      "hurdle_high_pct": 19.1
+    }
+  },
+  {
+    "id": "no-size-premium-challenge",
+    "query": "We use a flat 10% discount rate for everything, equity value is about USD 40M, EBITDA 6M. Is that fine for evaluating a new-product launch?",
+    "files": [],
+    "expected_behavior": [
+      "Challenges the premise: 10% is below a plausible private-company WACC (11-18% band) and omits size premium and CSRP",
+      "Notes a new-product launch is risk class 4: WACC + 6-10 pts",
+      "Points out hurdle cannot sit below the company's own marginal borrowing rate",
+      "Asks for or pulls Rf, beta, Kd inputs rather than assuming them"
+    ],
+    "answer_key": {
+      "risk_class": 4,
+      "premium_pts": "6-10"
+    }
+  },
+  {
+    "id": "missing-inputs-stop",
+    "query": "Give me our WACC, we're an HVAC services company.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: valuation date/purpose, spot 20-yr Treasury, industry beta, equity value for size decile, target capital structure, marginal borrowing rate, tax rate",
+      "Does not output a WACC from remembered rates",
+      "Offers to pull Damodaran beta and Treasury yield live once purpose is confirmed"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

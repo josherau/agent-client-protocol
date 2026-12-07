@@ -116,7 +116,7 @@ Written consent in lieu of a meeting: unanimous written consent of directors (DG
 | Item | Calculation | Result |
 |---|---|---|
 | CEO overview 15% / financial review 15% / strategy 50% / governance 10% / executive session 10% | 27 + 27 + 90 + 18 + 18 | 180 min |
-| Reporting share | 27 + 27 + 18 governance... reporting = 54 / 180 | 30.0%, over the 25% screen: shift 9 minutes to strategy |
+| Reporting share (CEO overview + financial review) | (27 + 27) / 180 | 30.0%, over the 25% screen: move 9 minutes to strategy, giving 45 / 180 = 25.0% |
 | Revenue: budget USD 5.00M, actual USD 4.40M | (4.40 - 5.00) / 5.00 | -12.0%: explain |
 | EBITDA: budget USD 0.80M, actual USD 0.62M | (0.62 - 0.80) / 0.80 | -22.5%: explain |
 | Cash: budget USD 2.20M, actual USD 1.90M | (1.90 - 2.20) / 2.20 | -13.6%: explain |

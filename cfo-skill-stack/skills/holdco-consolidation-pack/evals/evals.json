@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nci-attribution",
+    "query": "Holdco owns 80% of Sub A. Sub A NI before IC charges 1.2M, pays holdco a 100k fee and 80k interest. Holdco own costs 150k. Compute consolidated NI and the NCI share.",
+    "files": [],
+    "expected_behavior": [
+      "Sub A reported NI 1,020,000",
+      "NCI 20% = 204,000",
+      "Consolidated NI 1,050,000 with IC fee and interest eliminated",
+      "NI to parent 846,000 and proof via 816,000 + 30,000",
+      "States NCI is presented in equity separate from parent equity"
+    ],
+    "answer_key": {
+      "sub_ni": 1020000,
+      "nci": 204000,
+      "consolidated_ni": 1050000,
+      "parent_ni": 846000
+    }
+  },
+  {
+    "id": "asu-2018-17-election",
+    "query": "Our owner's real estate LLC leases the building to our operating company. Same owner controls both, we're private. Do we have to consolidate it as a VIE?",
+    "files": [],
+    "expected_behavior": [
+      "Describes ASU 2018-17 private-company common-control alternative with the four criteria",
+      "Notes criterion that reporting entity lacks a controlling financial interest under the voting model",
+      "States election is a policy applied to all qualifying entities and requires disclosure",
+      "Notes ASC 842 lease accounting for the operating company still applies",
+      "Asks for lease, guarantee and voting documents before concluding"
+    ],
+    "answer_key": {
+      "election_available": "if criteria met"
+    }
+  },
+  {
+    "id": "missing-tb-stop",
+    "query": "Consolidate the three entities for November, I only have Entity A's trial balance.",
+    "files": [
+      "entityA_tb.xlsx"
+    ],
+    "expected_behavior": [
+      "Stops and lists missing trial balances, ownership percentages, COA mapping, IC detail",
+      "Does not estimate Entities B and C",
+      "Does not plug the elimination column"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

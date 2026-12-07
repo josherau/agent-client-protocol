@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fee-and-cap",
+    "query": "Holdco shared-service cost pool is 600k. Opcos A/B/C revenue 12M/8M/5M. We want an 8% markup. Opco A's lender caps affiliate fees at 3% of revenue. Set the fee and check the cap.",
+    "files": [],
+    "expected_behavior": [
+      "Fee pool 648,000 = 2.59% of 25M revenue",
+      "Opco A share 311,040/yr (25,920/mo)",
+      "Cap 360,000 -> headroom 48,960, compliant",
+      "Notes buyer QoE normalization and need for MSA"
+    ],
+    "answer_key": {
+      "fee_pool": 648000,
+      "fee_pct": 2.59,
+      "a_share": 311040,
+      "headroom": 48960
+    }
+  },
+  {
+    "id": "zero-interest-loan",
+    "query": "Holdco lent opco B USD 2M for 5 years at 0% last March with no note. Mid-term AFR then was about 4%. What's the issue?",
+    "files": [],
+    "expected_behavior": [
+      "Flags undocumented loan and below-AFR rate; cites IRC 7872 and Reg 1.482-2(a) range of 100-130% of AFR",
+      "Foregone interest about 80,000 per year at 4%",
+      "Says AFR must be pulled for the month of origination and term bucket",
+      "Recommends note, repricing, board consent; recharacterization risk; stages only"
+    ],
+    "answer_key": {
+      "foregone_interest": 80000
+    }
+  },
+  {
+    "id": "missing-credit-agreement-stop",
+    "query": "Set up a daily cash sweep from all our opcos to the holdco account.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: credit agreements (cash dominion, affiliate payments, restricted payments) and entity/ownership list not provided",
+      "Notes different lenders require consent before mixing cash",
+      "Does not configure or propose a sweep without them"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

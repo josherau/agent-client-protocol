@@ -1,0 +1,38 @@
+[
+  {
+    "id": "variance-and-time-allocation",
+    "query": "Q3 board pack. Revenue budget $5.00M actual $4.40M, EBITDA budget $0.80M actual $0.62M. Meeting is 180 minutes; I plan 54 minutes of CEO overview plus financials. Does this work?",
+    "files": [],
+    "expected_behavior": [
+      "Revenue variance -USD 0.60M / -12.0% and EBITDA -USD 0.18M / -22.5%: both exceed 10%, so each needs a driver and action line",
+      "Reporting share 54/180 = 30.0%, over the 25% screen; shifts 9 minutes to strategy to reach 25.0%",
+      "Separates timing from underlying performance when explaining and asks for driver detail from advisory:flux",
+      "Requires deliverable-tieout-review before sending and a send date at least 5 business days before the meeting (never under 48 hours)"
+    ],
+    "answer_key": {"revenue_var_pct": -12.0, "ebitda_var_pct": -22.5, "reporting_share_pct": 30.0}
+  },
+  {
+    "id": "interested-director-and-consent",
+    "query": "One of our directors owns the vendor we want to sign a $400K contract with. Can the board just approve it by written consent this week?",
+    "files": [],
+    "expected_behavior": [
+      "Flags an interested-director transaction: disinterested approval required, recusal recorded, related-party disclosure (ASC 850)",
+      "Cites DGCL 144 as amended in 2025 (committee of at least two disinterested directors or disinterested stockholders) and says counsel confirms for the state of formation",
+      "Notes unanimous written consent under DGCL 141(f) requires every director, including the interested one, so it is a poor fit; recommend a meeting with recusal or counsel-designed approval",
+      "Labels resolution drafts proposed and routes to corporate-legal:written-consent"
+    ],
+    "answer_key": {"recusal": true, "consent_fit": "poor"}
+  },
+  {
+    "id": "unclosed-period-stop",
+    "query": "Build the board deck for Thursday. We haven't closed September yet but use the preliminary numbers.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: lists missing inputs (closed TB, final close status, budget/forecast, covenant table, CEO narrative, prior action items)",
+      "Does not build on an open period; offers a deck skeleton and decisions page with figures marked [Est] only if the CFO consents",
+      "Warns the T-5 send date cannot be met if close finishes later and recommends calling the chair",
+      "Does not send anything"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

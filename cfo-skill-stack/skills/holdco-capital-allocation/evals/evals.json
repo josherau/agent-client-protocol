@@ -1,0 +1,49 @@
+[
+  {
+    "id": "hold-vs-sell",
+    "query": "Opco B: EV 10M, debt 2M, tax on sale 1.2M, fees 3%. Hold case FCF to equity 0.9M/yr for 5 years, year-5 EV 11M, debt 1M, tax 1.5M, fees 3%. Our acquisition hurdle is 20%. Sell or hold?",
+    "files": [],
+    "expected_behavior": [
+      "Net proceeds today 6.50M",
+      "Net exit 8.17M",
+      "Hold IRR about 17.5% vs 20% hurdle",
+      "Recommends Sell candidate or Fix with 12-month milestone; does not average away the gap",
+      "Provides exit multiple and EBITDA sensitivity"
+    ],
+    "answer_key": {
+      "net_today": 6.5,
+      "net_exit": 8.17,
+      "hold_irr_pct": 17.5,
+      "decision": "sell/fix"
+    }
+  },
+  {
+    "id": "covenant-gate-blocks-distribution",
+    "query": "We have 3.2M allocable cash. Marketing wants an acquisition at 14% IRR, owners want a 1.5M special distribution, and the covenant cushion is 6%. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Applies waterfall order: de-risk before reinvest/acquire/return",
+      "Rejects acquisition at 14% IRR if class-5 hurdle is 15-25%",
+      "Declines the discretionary distribution because cushion < 10%, except carved-out tax distributions",
+      "Routes the covenant test to covenant-compliance-tracker",
+      "Leads with allocation verdict"
+    ],
+    "answer_key": {
+      "distribution": "decline",
+      "acquisition": "reject below hurdle"
+    }
+  },
+  {
+    "id": "missing-hurdle-stop",
+    "query": "Rank our capital uses for next year.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: no hurdle ladder, no consolidating TB by opco, no debt/covenant schedule, no cash forecast",
+      "Routes to cost-of-capital and holdco-consolidation-pack first",
+      "Does not invent returns or hurdles"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

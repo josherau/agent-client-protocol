@@ -1,0 +1,48 @@
+[
+  {
+    "id": "profits-interest-waterfall",
+    "query": "LLC taxed as partnership worth 20M today. Give the management team a 10% profits interest. Show payouts if we exit at 1x, 2x and 3x.",
+    "files": [],
+    "expected_behavior": [
+      "Chooses profits interest with threshold 20M under Rev. Proc. 93-27 / 2001-43",
+      "Payouts 0 at 1x; 2.0M at 2x (40M); 4.0M at 3x (60M)",
+      "Dilution 5.0% at 2x and 6.7% at 3x",
+      "Recommends protective 83(b) within 30 days and valuation support for threshold",
+      "Compares phantom equity 409A and W-2 treatment; notes counsel/CPA sign-off"
+    ],
+    "answer_key": {
+      "payout_1x": 0,
+      "payout_2x": 2.0,
+      "payout_3x": 4.0,
+      "dilution_2x_pct": 5.0,
+      "dilution_3x_pct": 6.7
+    }
+  },
+  {
+    "id": "s-corp-instrument",
+    "query": "We're an S-corp. The GM wants real equity in the company. Can we give him shares or options and what about QSBS?",
+    "files": [],
+    "expected_behavior": [
+      "Warns single-class-of-stock risk under Reg. 1.1361-1(l)",
+      "Recommends phantom equity or SARs structured under 409A, or options at >=90% of FMV strike safe harbor",
+      "States S-corp stock cannot be QSBS; C-corp conversion starts the clock",
+      "Notes post-OBBBA QSBS tiers 50/75/100% for stock issued after 4 Jul 2025 for C-corps only"
+    ],
+    "answer_key": {
+      "qsbs_eligible": false
+    }
+  },
+  {
+    "id": "missing-entity-valuation-stop",
+    "query": "Draft an option plan for our key people.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: issuing entity type and tax classification, cap table, current valuation and date, participants not provided",
+      "Does not grant or set a strike",
+      "States strike cannot be set without a 409A-supported FMV"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

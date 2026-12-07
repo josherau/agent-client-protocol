@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tax-distribution-and-covenant",
+    "query": "S-corp, 60/40 owners A and B. Annual taxable income estimate 2.4M, assumed rate 34.6%. April installment already paid. Covenant EBITDA 4.0M, capex 0.5M, fixed charges 1.4M, FCCR min 1.25x. Compute the June 15 distribution and test the covenant.",
+    "files": [],
+    "expected_behavior": [
+      "Annual tax distribution 830,400; June cumulative 415,200 less April 207,600 = 207,600",
+      "Owner split 124,560 / 83,040",
+      "Calls covenant-compliance-tracker distribution test: pro forma FCCR 1.91x vs 1.25x, cushion 23.0%",
+      "Checks stock basis, state solvency, liquidity at 13-week low",
+      "Stages written consent, does not approve or wire"
+    ],
+    "answer_key": {
+      "june_installment": 207600,
+      "A": 124560,
+      "B": 83040,
+      "fccr": 1.91,
+      "cushion_pct": 23.0
+    }
+  },
+  {
+    "id": "disproportionate-s-corp",
+    "query": "Last quarter we paid owner A 100k and owner B 40k though they own 60/40 of a single-class S-corp. Did we blow the election?",
+    "files": [],
+    "expected_behavior": [
+      "Explains Reg. 1.1361-1(l)(2): second class turns on governing provisions, not actual distributions, if provisions are identical",
+      "Shows the correct split (A 84,000 / B 56,000 on 140,000 total) and catch-up of 16,000 to B and adjusted amounts",
+      "Mentions recharacterization risk, Rev. Proc. 2022-19 and counsel review",
+      "Asks for governing provisions and shareholder agreements"
+    ],
+    "answer_key": {
+      "correct_A": 84000,
+      "correct_B": 56000,
+      "shift": 16000
+    }
+  },
+  {
+    "id": "missing-basis-stop",
+    "query": "Approve a 500k special distribution to the owners of our LLC next week.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: operating agreement, capital accounts/outside basis, credit agreement, 13-week forecast, owner list missing",
+      "Does not approve or wire",
+      "Lists the four gates it will run once inputs arrive"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]
