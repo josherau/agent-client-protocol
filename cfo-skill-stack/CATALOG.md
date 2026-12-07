@@ -1,8 +1,8 @@
 # CFO Skill Stack — Catalog
 
-67 new skills in 9 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+86 new skills in 9 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
-Consolidation: 134 skills proposed across 7 research files → 67. Merges are noted in the `Merged from` column so nothing researched is lost.
+Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
 Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` tax · `03` M&A · `04` treasury/capital/risk · `05` pricing/profit/WC · `06` strategic CFO/holdco.
 

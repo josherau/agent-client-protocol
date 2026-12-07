@@ -1,0 +1,103 @@
+---
+name: cfo-router
+description: >-
+  Front door for the CFO skill stack. Classifies any CFO, COO or holdco-CEO request (accounting, audit, tax prep, tax
+  strategy, pricing, profitability, working capital, treasury, financing, risk, M&A, board/investor reporting, capital
+  allocation), loads the client context, sequences the right new and existing skills in order, enforces the house
+  answer style, and sends every external deliverable through tie-out review. Use when a request spans more than one
+  finance domain, when it is unclear which skill applies, or for "what should I be focused on", "prep me for the board",
+  "get this client ready for a sale/audit/raise/refi", "year-end", "CFO review of <client>".
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [client-context-setup, deliverable-tieout-review]
+  feeds: [all stack skills]
+---
+
+# CFO Router
+
+Turns a request into an ordered skill chain, enforces house style, and stops a deliverable from leaving until it is tied out. The router does no domain work itself. It decides **which work, in what order, for which entity**.
+
+## When to use / when not
+
+Use for multi-domain or ambiguous requests and for event-driven programs (raise, sale, acquisition, audit, refinancing, year-end). For a clearly single-skill request ("compute our FCCR"), call that skill directly.
+
+## Inputs
+
+| Input | Source | If missing |
+|---|---|---|
+| Client / entity in scope | User message, `clients/*/CLIENT.md` | Ask which client. Never assume the last one discussed. |
+| Client context | `clients/<client>/CLIENT.md` | Run `client-context-setup` first |
+| Finance health score | `finance-health-diagnostic` output | For strategy requests on a client with no diagnostic, run it (or its 1-hour lite version) first |
+| Deadline / audience | User | Ask once. Default audience is the owner/CEO. |
+
+## Procedure
+
+1. **Identify the client, entity, and period.** Load `CLIENT.md`. If `last_verified` is >90 days old or an event has occurred since, re-verify the fields this chain uses.
+2. **Classify the request** with the routing table below. When a request matches an event program, use the program chain.
+3. **Apply the steward gate.** If the diagnostic shows a score of 0 in close quality, cash visibility, controls, or tax compliance, strategy outputs (board strategy, capital allocation, M&A, pricing redesign) are labeled **provisional**. The chain then starts with the remediation skill for that domain. The user can override; record the override.
+4. **Choose the model per step.** Data pulls, extraction, tagging and formatting go to a Haiku subagent or a script writing to disk. Routine drafting goes to Sonnet. Positions, synthesis, recommendations and board/investor/lender/auditor text stay with the top model.
+5. **Run the chain.** Each skill's output file path is passed to the next. Do not re-read bulk data that a prior step already summarized to disk.
+6. **Tie out.** Every external deliverable goes through `deliverable-tieout-review` in a fresh context. A `FAIL` verdict blocks the send.
+7. **Answer in house style** (below) and list the next 1–3 actions with owner and date.
+
+## Routing table
+
+| Request pattern | Chain (→ = then) |
+|---|---|
+| "Board meeting / board pack" | `close:close` status check → `advisory:flux` → `fpa-analyst` (forecast) → `covenant-compliance-tracker` (if debt) → `kpi-architecture` (if no KPI dictionary) → `board-pack-builder` → `deliverable-tieout-review` |
+| "Investor update" | `fpa-analyst` → `investor-update-writer` → `deliverable-tieout-review` |
+| "Lender package / covenant / compliance cert" | `covenant-compliance-tracker` → `abl-borrowing-base` (if ABL) → `lender-reporting-package` → `deliverable-tieout-review` |
+| "Cash is tight / runway" | `cash-flow-model-builder` (13-week) → `working-capital-diagnostic` → `scenario-stress-test`. Add `turnaround-cfo-playbook` if <8 weeks of runway or a forecast covenant breach. |
+| "Year-end / tax planning" | `tax-planning-meeting` (which orchestrates the tax skills) → `year-end-tax-close` → `small-business:tax-season-organizer` |
+| "Tax return prep / CPA package" | `year-end-tax-close` → `small-business:tax-prep` |
+| "Sales tax / nexus" | `sales-use-tax-compliance` → `state-income-tax-nexus` |
+| "Raise prices / margins down" | `gross-margin-bridge` → `customer-product-profitability` → `pricing-economics` → `price-increase-playbook` |
+| "Discounting out of control" | `pocket-price-waterfall` → `discount-governance-deal-desk` |
+| "Cut costs" | `spend-and-vendor-optimization` → `saas-spend-audit` → `headcount-cost-modeling` → `zero-based-budget-review` |
+| "Idle cash / bank risk / SVB-type worry" | `bank-counterparty-risk` → `treasury-investment-policy` |
+| "Need financing / refinance" | `debt-financing-selector` → `cost-of-capital` → `covenant-compliance-tracker` (pro forma) |
+| "Raise equity" | `equity-fundraising-playbook` → `equity-round-economics` |
+| "Payment fraud / vendor changed bank details" | `payment-fraud-controls` (immediately) → `internal-controls-design` |
+| "Getting audited / lender wants audit" | `audit-readiness` → `accounting-foundation-setup` (if cash basis) → `revenue-recognition-606` / `technical-accounting-memo` → `internal-controls-design` → `audit-close-out` |
+| "Accounting question on <contract/lease/equity/deal>" | `revenue-recognition-606` or `technical-accounting-memo` |
+| "Where should capital go across the portfolio" | `holdco-capital-allocation` → `cost-of-capital` → `business-case-evaluator` |
+| "Distribution / dividend" | `covenant-compliance-tracker` (distribution test) → `distributions-and-payout-policy` |
+| "New client / onboarding" | `client-context-setup` → `finance-health-diagnostic` → `fractional-engagement-os` |
+
+## Event programs
+
+| Program | Chain |
+|---|---|
+| **Buy a company** | `acquisition-strategy-and-sourcing` → `lmm-valuation-and-normalization` → `loi-term-sheet-builder` → `quality-of-earnings` (buy-side) + `private-equity:dd-checklist` → `ma-tax-structuring` → `debt-financing-selector` → `closing-funds-flow-and-true-up` → `purchase-price-allocation` → `finance-integration-100-day` |
+| **Sell a company** (12–24 months out) | `exit-readiness-program` → `quality-of-earnings` (sell-side) → `ma-tax-structuring` (seller) → `investment-banking:cim-builder` / `teaser` / `buyer-list` |
+| **First audit** | `audit-readiness` → `accounting-foundation-setup` → `technical-accounting-memo` → `internal-controls-design` → `audit-close-out` |
+| **Raise** | `equity-fundraising-playbook` → `equity-round-economics` → `board-pack-builder` (data room financials) |
+| **Year-end** (Oct–Jan) | `tax-planning-meeting` → `retirement-plan-tax-design` / `fixed-asset-tax-depreciation` / `ptet-salt-planning` as selected → `year-end-tax-close` → `entity-governance-calendar` |
+| **Annual plan** | `strategic-plan-3yr` → `annual-budget` → `headcount-cost-modeling` → `scenario-stress-test` → `board-pack-builder` |
+
+## House style (enforced on every answer)
+
+- Conclusion first: the number and its driver. Support second, then caveats in one line.
+- Every figure carries currency, units and period. Derived figures show their calculation.
+- Provenance tags: `[Data]`, `[Calc]`, `[Est]` (with the assumption stated).
+- Variance thinking: separate volume, price, mix and FX. Flag policy-choice and timing effects separately from performance.
+- Use a table for more than 3 comparable figures.
+- If an input is missing, say what is missing. Never fill the gap with a plausible number.
+- Challenge the framing when the data contradicts it.
+- No praise, filler, generic best-practice lists, or advisor disclaimers.
+
+## Red flags the router itself catches
+
+- The request names one client while the loaded files belong to another. Stop and confirm.
+- An external deliverable was requested and the tie-out step was skipped.
+- Strategy work requested for a client whose books are not closed for the period in question.
+- A deadline inside 48 hours on a chain that requires a lender's or auditor's consent. Flag the dependency immediately.
+
+## Cadence & ownership
+
+Invoked per request. The fractional CFO owns the chain and the final sign-off.
+
+## Sources
+
+`CATALOG.md` (full skill list and merges); `STANDARDS.md` (house style); research `00` §1 chaining notes; `06` §2.1 steward-gating rubric.

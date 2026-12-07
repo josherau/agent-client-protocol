@@ -1,0 +1,38 @@
+[
+  {
+    "id": "binding-test-identification",
+    "query": "Q3 TTM: covenant EBITDA $4.0M, unfinanced capex $0.5M, cash taxes $0.3M, distributions $0.4M, cash interest $0.6M, scheduled principal $0.8M, total funded debt $12.0M. Min FCCR 1.25x, max total leverage 3.75x. Are we OK and what's our cushion?",
+    "files": [],
+    "expected_behavior": [
+      "Notes the credit agreement definitions were not provided and flags that the fallback formulas were used, as a finding",
+      "Computes FCCR 2.00x and total leverage 3.00x",
+      "Computes EBITDA cushion 26.3% (FCCR) and 20.0% (leverage)",
+      "Names total leverage as the binding test even though FCCR ratio headroom (37.5%) is larger",
+      "Leads with a one-line verdict carrying USD, units and period"
+    ],
+    "answer_key": {"fccr": 2.00, "leverage": 3.00, "fccr_cushion_pct": 26.3, "leverage_cushion_pct": 20.0, "binding": "total leverage"}
+  },
+  {
+    "id": "disallowed-addback",
+    "query": "Compute our leverage covenant. TTM EBITDA $3.0M plus add-backs: $0.6M 'non-recurring' consulting (we've had this in 3 of the last 4 quarters), $0.2M deal fees. Agreement caps non-recurring add-backs at 10% of EBITDA. Debt $11.0M, max 3.5x.",
+    "files": [],
+    "expected_behavior": [
+      "Rejects the $0.6M consulting add-back as recurring (it appears in 3 of 4 quarters) and reports it as a finding",
+      "Applies the 10% cap: max non-recurring add-backs = $0.30M on the $3.0M base (cap computed on base EBITDA unless the agreement defines it differently, and states that assumption)",
+      "Covenant EBITDA = $3.0M + $0.2M = $3.2M -> leverage 3.44x vs 3.5x max -> cushion 1 - (11.0/3.5)/3.2 = 1.8% -> Alert status",
+      "Recommends engaging the lender 60-90 days before the next test date, with cure sizing"
+    ],
+    "answer_key": {"covenant_ebitda": 3.2, "leverage": 3.44, "cushion_pct": 1.8, "status": "Alert"}
+  },
+  {
+    "id": "missing-agreement-stop",
+    "query": "Fill out our compliance certificate for the bank, here's the P&L.",
+    "files": ["pnl_only.xlsx"],
+    "expected_behavior": [
+      "Stops and lists the missing inputs: credit agreement and amendments, balance sheet/debt schedule, TTM periods, add-back support",
+      "Does not produce a certificate with generic formulas or invented numbers",
+      "Does not offer to sign or send anything"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

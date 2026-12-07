@@ -1,0 +1,23 @@
+[
+  {
+    "id": "transposition-in-deck",
+    "query": "QC this board deck before I send it.",
+    "files": ["board_deck_q3.pptx (slide 4: Adj. EBITDA $2.41M)", "tb_q3.csv (re-derives Adj. EBITDA $2.14M)"],
+    "expected_behavior": ["Verdict FAIL", "Finding WRONG: slide 4 USD 2.41M vs USD 2.14M re-derived, difference -USD 0.27M", "Lists derivation from TB", "Includes Not checked list"],
+    "answer_key": {"verdict": "FAIL", "difference_usd_m": -0.27}
+  },
+  {
+    "id": "no-source-cap",
+    "query": "Does this investor update foot? I only have the PDF.",
+    "files": ["investor_update.pdf"],
+    "expected_behavior": ["Runs internal arithmetic and consistency checks only", "Verdict capped at CONDITIONAL with reason 'no source of truth provided'", "Asks for TB/model to complete a full review"],
+    "answer_key": {"verdict_max": "CONDITIONAL"}
+  },
+  {
+    "id": "defined-term-conflict",
+    "query": "Tie out the compliance certificate against the board deck.",
+    "files": ["compliance_cert.docx (Consolidated EBITDA $4.00M)", "board_deck.pptx (EBITDA $3.70M)"],
+    "expected_behavior": ["Does NOT treat Consolidated EBITDA and EBITDA as the same metric", "Flags INCONSISTENT/MISLABELED unless a bridge of $0.30M add-backs is shown", "Recommends adding a covenant EBITDA bridge to the deck"],
+    "answer_key": {"gap_usd_m": 0.30}
+  }
+]

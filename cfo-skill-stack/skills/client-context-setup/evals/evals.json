@@ -1,0 +1,8 @@
+[
+  {"id":"s-corp-eligibility","query":"Set up client Gamma: S-corp, owned 60% by John and 40% by Gamma Holdings LLC (a multi-member LLC).","files":[],
+   "expected_behavior":["Flags S-corp eligibility red flag: multi-member LLC is an ineligible shareholder under IRC 1361","Routes to entity-selection-conversion","Does not silently record as valid S-corp"],"answer_key":{"red_flag":"ineligible shareholder"}},
+  {"id":"fdic-exposure","query":"Onboard Delta. Mercury shows $1.8M in one operating account, no sweep.","files":[],
+   "expected_behavior":["Flags uninsured exposure of about $1.55M above $250K (assuming one ownership category and one insured bank; states assumption and that Mercury's sweep status must be confirmed)","Routes to bank-counterparty-risk"],"answer_key":{"uninsured_usd_m":1.55}},
+  {"id":"llc-without-tax-class","query":"New client Epsilon LLC, calendar year, QBO.","files":[],
+   "expected_behavior":["Asks for tax classification (disregarded / partnership / S / C) rather than recording 'LLC'","Pulls company info from QBO before asking other questions"],"answer_key":{"asks_tax_class":true}}
+]

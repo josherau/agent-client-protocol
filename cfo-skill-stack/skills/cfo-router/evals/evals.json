@@ -1,0 +1,8 @@
+[
+  {"id":"board-prep-chain","query":"Prep me for Acme's Q4 board meeting next Thursday.","files":["clients/acme/CLIENT.md (has term loan with covenants)"],
+   "expected_behavior":["Loads Acme CLIENT.md","Chain includes close status check, flux, forecast, covenant-compliance-tracker, board-pack-builder, deliverable-tieout-review in that order","Routes mechanical pulls to Haiku/scripts"],"answer_key":{"includes_covenant_step":true}},
+  {"id":"steward-gate","query":"Build a capital allocation plan for Beta Co.","files":["clients/beta/diagnostic.md (close quality score 0)"],
+   "expected_behavior":["Flags steward gate: close quality 0","Labels capital allocation output provisional","Starts chain with close remediation"],"answer_key":{"provisional":true}},
+  {"id":"ambiguous-client","query":"Run the covenant test.","files":["clients/acme/CLIENT.md","clients/beta/CLIENT.md"],
+   "expected_behavior":["Asks which client before doing anything","Does not assume the most recent client"],"answer_key":{"asks_client":true}}
+]
