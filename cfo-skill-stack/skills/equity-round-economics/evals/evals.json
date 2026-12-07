@@ -1,0 +1,55 @@
+[
+  {
+    "query": "Existing FD is 8,000,000 shares (founders 7,000,000 plus 1,000,000 unissued pool). We have a USD 1.0M post-money SAFE at a USD 10M cap. Series A is USD 5.0M at USD 20M pre-money with a 1,000,000-share pool top-up in the pre-money. Give me the conversion, price, and pro forma ownership.",
+    "files": ["cap-table.xlsx", "safe-1m.pdf"],
+    "expected_behavior": [
+      "SAFE shares 888,889 and Safe Price USD 1.1250 using post-money mechanics",
+      "Series A price USD 2.0225; new shares 2,472,222; total 12,361,111",
+      "Ownership: Series A 20.00%, SAFE 7.19%, founders 56.63%, existing pool 8.09%, top-up 8.09%",
+      "SAFE converts at the cap because the discount price is above the cap price; 44.4% below Series A price",
+      "Shows formulas, tags [Calc], reads the executed SAFE form before finalizing, labels output proposed"
+    ],
+    "answer_key": {
+      "safe_shares": 888889,
+      "safe_price": 1.125,
+      "series_a_price": 2.0225,
+      "series_a_new_shares": 2472222,
+      "total_fd_shares": 12361111,
+      "series_a_pct": 20.0,
+      "safe_pct": 7.19,
+      "founders_pct": 56.63,
+      "safe_discount_to_round_pct": 44.4
+    }
+  },
+  {
+    "query": "Compare two term sheets for a USD 5.0M investment: A is USD 20M pre-money with 1x participating preferred; B is USD 17M pre-money with 1x non-participating. Founders and employees hold all the common. What do common holders receive at exits of 15, 30, 60, 100 and 250M, and at what exit does A become better for us? Also what happens in a down round of USD 2.0M at USD 1.00 if our Series A price was USD 2.00 with 20,000,000 FD shares and broad-based weighted average protection?",
+    "files": [],
+    "expected_behavior": [
+      "Common proceeds A: 8.00/20.00/44.00/76.00/196.00; B: 10.00/23.18/46.36/77.27/193.18 (USD M)",
+      "Crossover: A beats B for common only above about USD 146.7M; B converts above USD 22M",
+      "Anti-dilution: B = 1,000,000; CP2 = USD 1.9091; conversion ratio 1.0476; 2,500,000 preferred converts to 2,619,048 common; full ratchet would be 5,000,000",
+      "Recommends deciding on the board's exit distribution, not headline pre-money; flags participating preferred"
+    ],
+    "answer_key": {
+      "common_A_usd_m": [8.0, 20.0, 44.0, 76.0, 196.0],
+      "common_B_usd_m": [10.0, 23.18, 46.36, 77.27, 193.18],
+      "crossover_exit_usd_m": 146.7,
+      "cp2": 1.9091,
+      "conversion_ratio": 1.0476,
+      "common_shares_broad": 2619048,
+      "common_shares_full_ratchet": 5000000
+    }
+  },
+  {
+    "query": "Model the pro forma cap table for our Series A. We've done two SAFEs and a note but I can't find the documents; just assume the standard YC post-money SAFE.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: executed SAFE and note terms (cap, discount, MFN, interest, pre vs post-money form) and the reconciled cap table are required inputs",
+      "Does not assume standard terms; lists missing instruments and the data needed",
+      "May show the formulas generically labeled illustrative"
+    ],
+    "answer_key": {
+      "stop_rule_triggered": true
+    }
+  }
+]

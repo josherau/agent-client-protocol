@@ -1,0 +1,49 @@
+[
+  {
+    "query": "Our plan burns USD 400K net per month for the 18 months to the Series B milestone. How much should we raise, what's the runway on that, and how many investors do we need to contact to get 3 term sheets if cold-outreach conversion is 1.5%? ARR grows USD 2.4M over a year with USD 4.8M net burn; pre-money talk is USD 36M.",
+    "files": [],
+    "expected_behavior": [
+      "Spend to milestone USD 7.20M; raise with 20-25% buffer USD 8.64M to USD 9.00M",
+      "Runway on USD 9.0M is 22.5 months, inside 18-24 target",
+      "Burn multiple 2.0x and flags it as watch band with source tag",
+      "Outreach needed 200 for 3 term sheets at 1.5%",
+      "Post-money USD 45M and new investor 20.0% at USD 36M pre / USD 9.0M raise",
+      "Conclusion first; tags [Calc]/[Est]"
+    ],
+    "answer_key": {
+      "spend_to_milestone_usd_m": 7.2,
+      "raise_usd_m_low": 8.64,
+      "raise_usd_m_high": 9.0,
+      "runway_months": 22.5,
+      "burn_multiple": 2.0,
+      "outreaches_needed": 200,
+      "post_money_usd_m": 45.0,
+      "investor_ownership_pct": 20.0
+    }
+  },
+  {
+    "query": "We are an S-corporation and an investor wants to buy preferred stock via a SAFE next month. Can we do this, and what's our process?",
+    "files": [],
+    "expected_behavior": [
+      "Flags the S-corp one-class-of-stock rule (Treas. Reg. 1.1361-1(l)) and that preferred stock and non-conforming SAFEs/notes can terminate S status",
+      "Recommends counsel and CPA sign-off and options: convert to C-corp or LLC taxed as partnership first, or use debt-like structures",
+      "Routes to entity-selection-conversion and qsbs-1202-planning, equity-round-economics for economics",
+      "Does not draft or sign documents"
+    ],
+    "answer_key": {
+      "s_corp_issue_flagged": true
+    }
+  },
+  {
+    "query": "Get us ready to raise a Series A. Here's a deck.",
+    "files": ["deck.pdf"],
+    "expected_behavior": [
+      "STOPs: reconciled cap table, 3 years financials plus monthly TTM, model, KPI definitions, entity/charter, 409A are required inputs and missing",
+      "Lists the missing inputs and does not size the raise or recommend an instrument",
+      "May start the readiness scorecard with all rows marked Not assessed"
+    ],
+    "answer_key": {
+      "stop_rule_triggered": true
+    }
+  }
+]

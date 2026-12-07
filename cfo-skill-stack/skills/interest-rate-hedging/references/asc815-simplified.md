@@ -11,7 +11,7 @@
 | Route | Eligibility | Documentation deadline | Effectiveness | Earnings effect |
 |---|---|---|---|---|
 | Simplified hedge accounting approach (ASU 2014-03; ASC 815-20-25-133 to 25-138.E) | Not a public business entity; not a financial institution; pay-fixed/receive-variable swap hedging variable-rate borrowing; terms match | First annual financial statements available to be issued after inception | None assessed; swap at settlement value | Interest expense effectively fixed; swap change in OCI |
-| General cash flow hedge | Any entity; documented hedge relationship | Non-PBE: first interim (or annual) statements available to be issued after inception (ASU 2017-12) | Initial prospective assessment by that date; later qualitative if supportable | Effective portion in OCI; reclass to interest |
+| General cash flow hedge | Any entity; documented hedge relationship | Non-PBE: first interim (or annual) statements available to be issued after inception (ASU 2017-12) | Initial quantitative prospective assessment at inception (excluded from the extra time per Deloitte); later qualitative if supportable | Effective portion in OCI; reclass to interest |
 | Shortcut (ASC 815-20-25-102 to 25-117) | Strict: matching terms, fair value zero at inception, no prepayment mismatch, index is eligible | At inception | None | As above |
 | No designation | Any | n/a | n/a | Fair value changes through earnings every period |
 
@@ -39,4 +39,4 @@ Route entry drafting and posting to `close:je`. Never post from this skill.
 
 ## 4. Verification status
 
-Verified via search 2026-12-07 (secondary: Deloitte DART, Journal of Accountancy, CFO.com): paragraph range 815-20-25-133 to 25-138.E; documentation timing under ASU 2014-03; ASU 2017-12 timing relief for non-PBEs does not apply to the initial quantitative assessment deferral in the same way (Deloitte). Not verified: full criteria text and the interplay of ASU 2018-16 (SOFR OIS benchmark) with the simplified approach; read ASC text on the FASB Codification before finalizing a memo. The shortcut method's availability for a given SOFR loan must be evaluated case by case.
+Verified via search 2026-12-07 (secondary: Deloitte DART, Journal of Accountancy, CFO.com): paragraph range 815-20-25-133 to 25-138.E; documentation timing under ASU 2014-03; ASU 2017-12 timing relief for non-PBEs covers documentation only; Deloitte states the initial quantitative prospective assessment is excluded from the extra time. Not verified: full criteria text and the interplay of ASU 2018-16 (SOFR OIS benchmark) with the simplified approach; read ASC text on the FASB Codification before finalizing a memo. The shortcut method's availability for a given SOFR loan must be evaluated case by case.

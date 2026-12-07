@@ -23,7 +23,7 @@ Produces a readiness scorecard (0-100) with owners and dates, the 12-24 month re
 | Use | Route instead |
 |---|---|
 | "Should I sell and when?" 12-24 months out | Buy-side diligence → `quality-of-earnings` (buy-side mode) |
-| Pre-launch clean-up, data room, banker RFP | Writing the CIM, teaser, buyer list, process letter → `investment-banking:cim-builder`, `teaser`, `buyer-list`, `process-letter` |
+| Pre-launch clean-up, data room, banker RFP | Writing the CIM, teaser, buyer list, process letter → `investment-banking:cim-builder`, `investment-banking:teaser`, `investment-banking:buyer-list`, `investment-banking:process-letter` |
 | Net proceeds and walk-away number | Asset vs stock vs F-reorg structure and tax law → `ma-tax-structuring` |
 | C-corp stock holding period and §1202 | `qsbs-1202-planning` |
 | Entity conversion before sale | `entity-selection-conversion` |

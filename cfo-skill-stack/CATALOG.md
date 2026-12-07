@@ -154,3 +154,12 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 | Valuation models | `financial-analysis:dcf-model`, `lbo-model`, `comps-analysis`, `3-statement-model` |
 | PE deal work | `private-equity:*` (dd-checklist, ic-memo, returns, unit-economics, value-creation-plan) |
 | Sell-side documents | `investment-banking:cim-builder`, `teaser`, `buyer-list`, `process-letter`, `merger-model` |
+
+## Install
+
+The stack ships as a Claude Code plugin (`.claude-plugin/plugin.json`, skills in `skills/`).
+
+- Claude Code: run `/plugin marketplace add <path-or-git-url-to-this-repo>`, then `/plugin install cfo-stack`. Or copy `skills/*` into `~/.claude/skills/`.
+- Claude.ai / Cowork: zip a skill folder (for example `skills/covenant-compliance-tracker/`) and upload it under Settings → Capabilities → Skills.
+- Start every engagement with `client-context-setup` (it writes `clients/<client>/CLIENT.md`), then route through `cfo-router`.
+- Each January: update `scripts/check_canonical_facts.py` to the new tax year, run it, and fix every flagged skill. Then run `python3 scripts/lint_skills.py`.

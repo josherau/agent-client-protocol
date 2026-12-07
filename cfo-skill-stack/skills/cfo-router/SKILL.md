@@ -70,7 +70,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | Program | Chain |
 |---|---|
 | **Buy a company** | `acquisition-strategy-and-sourcing` → `lmm-valuation-and-normalization` → `loi-term-sheet-builder` → `quality-of-earnings` (buy-side) + `private-equity:dd-checklist` → `ma-tax-structuring` → `debt-financing-selector` → `closing-funds-flow-and-true-up` → `purchase-price-allocation` → `finance-integration-100-day` |
-| **Sell a company** (12–24 months out) | `exit-readiness-program` → `quality-of-earnings` (sell-side) → `ma-tax-structuring` (seller) → `investment-banking:cim-builder` / `teaser` / `buyer-list` |
+| **Sell a company** (12–24 months out) | `exit-readiness-program` → `quality-of-earnings` (sell-side) → `ma-tax-structuring` (seller) → `investment-banking:cim-builder` / `investment-banking:teaser` / `investment-banking:buyer-list` |
 | **First audit** | `audit-readiness` → `accounting-foundation-setup` → `technical-accounting-memo` → `internal-controls-design` → `audit-close-out` |
 | **Raise** | `equity-fundraising-playbook` → `equity-round-economics` → `board-pack-builder` (data room financials) |
 | **Year-end** (Oct–Jan) | `tax-planning-meeting` → `retirement-plan-tax-design` / `fixed-asset-tax-depreciation` / `ptet-salt-planning` as selected → `year-end-tax-close` → `entity-governance-calendar` |
