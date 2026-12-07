@@ -32,7 +32,7 @@ ENT entity-level; FIN close and financial reporting; REV revenue/O2C; P2P procur
 12. Lease register, contracts, ROU and liability schedules, discount-rate election memo; sale-leaseback documents. [LSE]
 13. Goodwill and intangibles: acquisition documents, PPA, amortization/impairment. [FA]
 **F. Liabilities**
-14. AP aging tied; unrecorded-liabilities search (60 days of disbursements; invoices received after year-end); top-10 vendor statements; accrual detail with support; PTO and bonus accruals; related-party AP. [P2P]
+14. AP aging tied; unrecorded-liabilities search (60 days of disbursements; invoices received after year-end); top-10 vendor statements; accrual detail with support; PTO and bonus accruals; related-party AP; vendor-master change log and bank-detail callback log. [P2P]
 15. Debt agreements and amendments, lender statements, amortization schedules, covenant calculations and compliance certificates, waivers, fee schedules, interest tie. [DEB]
 16. Attorney list and letters; contingencies; legal spend; settlements; insurance claims. [ENT]
 17. Federal and state returns, provision and deferred schedules, IRS notices, nexus filings, payroll tax filings, sales-tax returns, PTET election filings. [TAX]

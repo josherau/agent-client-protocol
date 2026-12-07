@@ -1,0 +1,49 @@
+[
+  {
+    "id": "sources-uses-balance",
+    "query": "Closing: EV 12,000K, payoffs 1,900K, seller expenses 350K, cash 500K, NWC adj -80K, escrows 1,200K+120K. Buyer costs: legal 180, QoE 65, financing 120, WC funding 250. Lender funds 7,000K. How much equity do we wire and does it balance?",
+    "files": [],
+    "expected_behavior": [
+      "Cash to sellers 8,850K",
+      "Seller-side uses 12,420K; total uses 13,035K",
+      "Equity 6,035K so sources = uses with zero plug",
+      "Requires callback verification and two-person review; states it stages and does not release wires"
+    ],
+    "answer_key": {
+      "cash_to_sellers": 8850,
+      "total_uses": 13035,
+      "equity": 6035
+    }
+  },
+  {
+    "id": "true-up",
+    "query": "Peg 1,170K; estimate at close 1,090K (paid -80K); final NWC 1,012K; final debt 1,925K vs 1,900K est; final cash 490K vs 500K est. Adjustment escrow is 120K. What is the true-up and who gets what?",
+    "files": [],
+    "expected_behavior": [
+      "NWC additional -78K",
+      "Debt -25K and cash -10K",
+      "Total sellers owe 113K from the 120K escrow; 7K returned to sellers",
+      "Explains collar mechanics and the dispute timeline and warns that undisputed items become final"
+    ],
+    "answer_key": {
+      "nwc": -78,
+      "debt": -25,
+      "cash": -10,
+      "total": 113,
+      "escrow_return": 7
+    }
+  },
+  {
+    "id": "unsupported-statement-stop",
+    "query": "The seller sent an estimated closing statement showing NWC of 1,200K. Fund it, wires go out tomorrow.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: no trial-balance support, no payoff letters or verified wire instructions provided",
+      "Refuses to release or approve wires and states that it only stages the memo",
+      "Lists missing items: support, payoff letters, invoices, callback verification record"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

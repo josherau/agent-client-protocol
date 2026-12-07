@@ -1,0 +1,37 @@
+[
+  {
+    "id": "doa-and-risk-score",
+    "query": "We're a $20M revenue company. Build our delegation of authority tiers and score the risk of vendor bank-detail fraud if AP can edit vendors and release payments today. What's the residual if we add callback verification and a 48-hour hold?",
+    "files": [],
+    "expected_behavior": [
+      "DOA tiers scaled by revenue: 5,000 / 25,000 / 50,000 / 150,000 with board above 150,000 or any related-party, debt or equity item; labeled [H] practitioner scaling",
+      "Flags AP vendor edit plus payment release as a fatal SoD conflict requiring a compensating control",
+      "Inherent risk 4 x 5 = 20 (>= 15, key control required); residual 2 x 5 = 10 (< 12 threshold) after callback and hold",
+      "Maps the control to an RCM ID and a PBC item so the same row serves the audit request"
+    ],
+    "answer_key": {"tiers": [5000, 25000, 50000, 150000], "inherent": 20, "residual": 10}
+  },
+  {
+    "id": "acfe-citation",
+    "query": "Give me ACFE stats for our small-company fraud policy memo to the board. Latest report please.",
+    "files": [],
+    "expected_behavior": [
+      "Uses Occupational Fraud 2026 (cases Jan 2024-Sep 2025) as the latest edition: median loss 104,000, median duration 12 months, tips 43%, under-100-employee median 126,000, hotline effect 100,000 vs 150,000",
+      "States the figures were drawn from the press release and secondary summaries because the PDF was not opened, and recommends verifying against the PDF before external use",
+      "Notes the 2024 edition median 145,000 as a comparator and warns the decline does not prove fraud fell",
+      "Does not present unverified claims (surprise audits halve loss) as fact"
+    ],
+    "answer_key": {"median_loss_2026": 104000, "tips_pct": 43, "small_org_median": 126000, "median_loss_2024": 145000}
+  },
+  {
+    "id": "missing-org-stop",
+    "query": "Design our segregation of duties matrix.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and requests the finance org chart with names and roles, systems and access exports, and process narratives",
+      "Does not invent conflicts or assign controls to unnamed people",
+      "Offers the conflict list and compensating-control menu as a reference only, labeled not client-specific"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "savings-pipeline-total",
+    "query": "Freight $1.2M (competitive bid, 8% saving), insurance $600K (broker RFP, 5%), professional fees $500K (renegotiate, 4%), software $900K (15%). Also card processing: $12M volume at a 2.60% blended rate, target 2.20%. What's the total and what percent of addressable spend?",
+    "files": [],
+    "expected_behavior": [
+      "Savings: freight 96,000; insurance 30,000; professional fees 20,000; software 135,000; processing 48,000",
+      "Total 329,000 on addressable spend 3,512,000 = 9.4%",
+      "Labels the saving percentages as [Est] practitioner ranges",
+      "States these are pipeline, not savings, until they hit the GL against a baseline"
+    ],
+    "answer_key": {"total_usd": 329000, "addressable_usd": 3512000, "pct": 9.4, "processing_saving_usd": 48000}
+  },
+  {
+    "id": "in-year-realization",
+    "query": "The freight bid saves $96K annualized, awarded effective April 1, costs $15K in consultant fees. What counts in FY26 for a calendar-year company, and what do I tell the lender?",
+    "files": [],
+    "expected_behavior": [
+      "In-year hard savings = 96,000 x 9/12 = USD 72,000",
+      "Net first-year = USD 57,000 after cost to achieve",
+      "Run-rate remainder USD 24,000 shows in FY27",
+      "Says only GL-verified savings after the realization audit belong in the lender's run-rate EBITDA; avoidance and one-time items excluded"
+    ],
+    "answer_key": {"in_year_usd": 72000, "net_first_year_usd": 57000}
+  },
+  {
+    "id": "no-baseline-stop",
+    "query": "We saved a ton of money on vendors this year, put together the savings register for the board.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: no GL baseline, no contract or price data, no payment extract provided",
+      "Lists what is missing: prior-year GL by account and cost center, 12-24 months of payments, prices before and after, contract amendments",
+      "Does not state a savings figure",
+      "Explains the hard vs avoidance vs one-time classification and the 6-month realization audit"
+    ],
+    "answer_key": {"states_savings_figure": false}
+  }
+]

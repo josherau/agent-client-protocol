@@ -1,0 +1,37 @@
+[
+  {
+    "id": "evc-target-price",
+    "query": "Best alternative costs USD 1,000/month. Our product saves customers USD 600/month in labor but lacks an integration worth USD 150/month. Variable cost 380, cost to serve 70, minimum CM 40%. Customers should keep 40% of the surplus. Where do we price and what is the floor?",
+    "files": [],
+    "expected_behavior": [
+      "Differentiation 450, EVC 1,450",
+      "Target price 1,000 + 0.6 x 450 = 1,270",
+      "Floor 450 / 0.6 = 750",
+      "Labels customer-share as an assumption and the labor-savings figure as needing customer evidence"
+    ],
+    "answer_key": {"evc": 1450, "target_price": 1270, "floor": 750}
+  },
+  {
+    "id": "tier-mix-arpa",
+    "query": "Tiers at 100/180/280 per user per month. Plan assumes 20/55/25 mix. What is ARPA, and what if mix is 30/55/15?",
+    "files": [],
+    "expected_behavior": [
+      "ARPA 189 at 20/55/25",
+      "ARPA 171 at 30/55/15, down 9.5%",
+      "Notes best tier is 2.8x good, inside the 2-3x anchor heuristic, tagged [Est]",
+      "Recommends modeling mix sensitivity and testing with new customers"
+    ],
+    "answer_key": {"arpa_base": 189, "arpa_downside": 171, "downside_pct": -9.5}
+  },
+  {
+    "id": "no-cost-data-stop",
+    "query": "Price our new analytics add-on. We think customers will pay about $500 a month.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: cost to serve, reference alternatives and prices, customer value drivers with evidence, usage data",
+      "Does not accept USD 500 as value-based; says it is an unsupported assertion",
+      "Offers a research plan (Van Westendorp or Gabor-Granger) and labels any range [Est]"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

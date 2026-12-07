@@ -1,0 +1,46 @@
+[
+  {
+    "id": "score-and-payback",
+    "query": "Score this target: strategic fit 4, customer quality 3, recurring 5, margin/cash 4, management 2, market 3, price 3, integration 4, financing 4. Price is $6.0M, EBITDA $1.0M, maintenance capex $80K, cash taxes $190K. Do we pursue?",
+    "files": [],
+    "expected_behavior": [
+      "Computes weighted score 69.0 using the 15/15/10/15/15/10/10/5/5 weights",
+      "Classifies 60-74 as pursue only with structural protection",
+      "Computes payback 6,000/730 = 8.2 years, above the 7-year limit; max price 5,110K",
+      "Names management depth as the gap and proposes retention pool/transition"
+    ],
+    "answer_key": {
+      "score": 69.0,
+      "payback_years": 8.2,
+      "max_price_k": 5110
+    }
+  },
+  {
+    "id": "funnel-math",
+    "query": "We sent 1,000 owner letters/emails. Reply rate was 1.5%. What does that tell us and what should we change?",
+    "files": [],
+    "expected_behavior": [
+      "1.5% reply rate is below the 2% threshold so message must change",
+      "Notes 3-6% priors are [Est] folklore and should be replaced by the client's own log after 50+ contacts",
+      "Computes 15 replies and expected closes using client rates only if provided; otherwise states priors are labeled estimates",
+      "Recommends A/B testing two messages and logging pass reasons"
+    ],
+    "answer_key": {
+      "replies": 15,
+      "threshold_pct": 2
+    }
+  },
+  {
+    "id": "missing-capacity-stop",
+    "query": "Build me a buy box for acquiring HVAC companies.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and asks for holdco equity capacity, leverage ceiling, hurdle rate, operating bench and right-to-win",
+      "Does not output a numeric buy box without client capacity",
+      "May offer the template with [Est] defaults clearly labeled once inputs are supplied"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

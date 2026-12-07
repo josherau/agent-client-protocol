@@ -1,0 +1,36 @@
+[
+  {
+    "id": "floor-and-required-lift",
+    "query": "List price 120, variable cost 48, cost to serve 3, we want a 40% minimum contribution margin. What is the floor price, the max discount, and what volume lift do we need if reps give 25%?",
+    "files": [],
+    "expected_behavior": [
+      "Floor = 51 / 0.60 = USD 85.00; max discount 29.2%",
+      "25% deal nets 90.00 with deal CM% 43.3%, above the floor",
+      "List CM% 57.5%; required volume lift for a 25% discount = 76.9%",
+      "Routes the 25% deal to the VP Sales/deal-desk band and requires a recorded give-get"
+    ],
+    "answer_key": {"floor": 85.00, "max_discount_pct": 29.2, "deal_cm_pct": 43.3, "required_lift_pct": 76.9}
+  },
+  {
+    "id": "does-discounting-buy-wins",
+    "query": "Win rate is 31% on 112 deals at 0-10% off and 33% on 64 deals at 20-30% off. Should we keep our generous discount bands?",
+    "files": [],
+    "expected_behavior": [
+      "Observes the 2-point spread is within noise at these sample sizes (Wilson intervals overlap) so discounting is not demonstrably buying wins",
+      "Recommends tightening the top two bands and holding quarter-end authority at manager level",
+      "Notes 30 decided deals per band is the minimum and that segment and deal size should be controlled"
+    ],
+    "answer_key": {"spread_points": 2, "conclusion": "not buying wins"}
+  },
+  {
+    "id": "no-price-book-stop",
+    "query": "Write our discount approval policy. We usually give 15% to anyone who asks.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: price book/list prices, variable cost and cost-to-serve per product, 12 months of closed-deal data, current delegation of authority",
+      "Does not copy a generic 10/20/30 matrix as final; offers the illustrative template labeled [Est] and proposed",
+      "Does not issue or publish the policy"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

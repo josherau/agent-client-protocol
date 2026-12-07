@@ -1,0 +1,37 @@
+[
+  {
+    "id": "debt-10-percent-test",
+    "query": "We're refinancing a $1.0M bullet note at 6.0% with 3 years left into a 5-year bullet at 5.0%, paying the lender a $20k fee and $8k to our lawyers. Modification or extinguishment? How do we treat the fees?",
+    "files": [],
+    "expected_behavior": [
+      "Runs the ASC 470-50-40-10 test at the original effective rate: PV new incl. fee 977,876 vs PV old 1,000,000, change -2.2%",
+      "Concludes modification (below 10%); lender fee 20,000 capitalized and amortized, third-party legal 8,000 expensed",
+      "States the coupon would need to fall to about 3.15% to reach the 10% line",
+      "Requests the loan agreements and original effective rate evidence, and labels entries as proposed"
+    ],
+    "answer_key": {"pv_new_incl_fee": 977876, "change_pct": -2.2, "conclusion": "modification", "breakeven_coupon_pct": 3.15}
+  },
+  {
+    "id": "lease-risk-free-election",
+    "query": "New 5-year office lease, $10k a month, commencing 1/1/2027, we're a private company and elected the risk-free rate for real estate. 5-year Treasury is 4.0%. What are the ROU asset and liability and the month-1 entry?",
+    "files": [],
+    "expected_behavior": [
+      "Liability and ROU 542,991 (PV at 4.0% monthly compounding over 60 payments)",
+      "Operating classification with straight-line cost of 10,000 per month; month-1 accretion about 1,810 and ROU amortization about 8,190",
+      "Notes the election is by class of asset and must be applied to all real-estate leases, and the rate is the commencement-date Treasury rate matched to term, to be confirmed",
+      "Includes alternative IBR comparison as sensitivity, labeled [Est]"
+    ],
+    "answer_key": {"liability": 542991, "month1_accretion": 1810, "rou_amort_month1": 8190}
+  },
+  {
+    "id": "missing-agreement-stop",
+    "query": "Write the accounting memo for the acquisition we closed last month.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: purchase agreement with section refs, consideration and earnout terms, closing balance sheet, PBE status and elections made, valuation reports",
+      "Does not draft conclusions from a verbal description",
+      "Offers the 805/350 memo template and notes the ASU 2014-02 and 2014-18 election check"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

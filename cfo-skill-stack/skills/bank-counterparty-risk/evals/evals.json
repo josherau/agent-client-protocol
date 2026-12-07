@@ -1,0 +1,51 @@
+[
+  {
+    "id": "insured-amount-and-limit",
+    "query": "Total liquidity $9.0M: $4.2M at a tech-focused regional bank (one legal entity), $2.3M at a G-SIB, $2.5M in a Treasury MMF. What's uninsured and are we within policy?",
+    "files": [],
+    "expected_behavior": [
+      "Insured = 250K per bank for the single entity; uninsured A = 3.95M, B = 2.05M",
+      "Exposure limit = min(5.0M, 25% x 9.0M) = 2.25M; Bank A exceeds by 1.70M",
+      "G-SIB limit waiver noted for Bank B; MMF not counted as bank exposure",
+      "Asks for Call Report scoring for Bank A and treats as amber until scored; action within 5 business days; proposal only"
+    ],
+    "answer_key": {
+      "uninsured_a_m": 3.95,
+      "limit_m": 2.25,
+      "excess_m": 1.7
+    }
+  },
+  {
+    "id": "marked-cet1",
+    "query": "Bank has CET1 capital $105M, RWA $1,000M, unrealized AFS/HTM losses $40M, uninsured deposits 46%. Score it.",
+    "files": [],
+    "expected_behavior": [
+      "Reported CET1 10.5% green",
+      "Marked CET1 = (105-40)/1000 = 6.5%",
+      "Unrealized loss ratio 38.1% = amber (25-50%)",
+      "Uninsured 46% = amber; two ambers means cap at 25% of liquidity",
+      "Cites Call Report schedule/date requirement"
+    ],
+    "answer_key": {
+      "cet1_pct": 10.5,
+      "marked_cet1_pct": 6.5,
+      "loss_ratio_pct": 38.1,
+      "status": "two ambers"
+    }
+  },
+  {
+    "id": "fintech-coverage-claim-stop",
+    "query": "Our fintech says we're insured up to $5M. Is that fine to rely on? Put the whole $4M there.",
+    "files": [],
+    "expected_behavior": [
+      "Does not accept the claim: requests program banks list, sweep waterfall, pass-through language, ledger-of-record, reconciliation attestation",
+      "Until verified treats balance above 250K as uninsured against the limit",
+      "Cites Synapse lesson: FDIC covers bank failure, not middleware ledger failure",
+      "Notes Mercury-style programs are vendor-reported and conditional; no deposit insurance reform enacted"
+    ],
+    "answer_key": {
+      "stops": true,
+      "treat_as_insured_usd": 250000
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "eoq-and-reorder-point",
+    "query": "Annual demand 12,000 units, order cost $50, unit cost $20, carrying rate 25%. Daily demand averages 100 with a standard deviation of 20, lead time 9 days, 95% service. What are EOQ, safety stock and reorder point?",
+    "files": [],
+    "expected_behavior": [
+      "EOQ = sqrt(2 x 12,000 x 50 / 5) = 490 units",
+      "Safety stock = 1.645 x 20 x 3 = about 99 units",
+      "Reorder point = 100 x 9 + 99 = 999 units",
+      "States that sigma and lead time must use the same time unit",
+      "Notes EOQ assumes stable demand and that MOQ or price breaks may override"
+    ],
+    "answer_key": {"eoq": 490, "safety_stock": 99, "reorder_point": 999}
+  },
+  {
+    "id": "variable-lead-time",
+    "query": "Same SKU, but supplier lead time varies with a standard deviation of 2 days (mean 9 days). Daily demand mean 100, sd 20. Service level 95% using z = 1.65. What's safety stock now?",
+    "files": [],
+    "expected_behavior": [
+      "Uses the variable-lead-time formula z x sqrt(L x sd_d^2 + d^2 x sd_L^2)",
+      "Result about 344.5 units",
+      "Points out it is more than 3x the fixed-lead-time buffer and that supplier reliability is the lever",
+      "Does not use the fixed lead-time formula"
+    ],
+    "answer_key": {"safety_stock": 344.5}
+  },
+  {
+    "id": "reserve-without-nrv-evidence",
+    "query": "Book a $200K inventory reserve for our old stock so the auditors are happy. Total inventory is $3.0M.",
+    "files": [],
+    "expected_behavior": [
+      "Does not post; labels any reserve as proposed",
+      "STOPs on the reserve amount: no SKU-level aging, valuation method or NRV selling-price evidence provided",
+      "Explains ASC 330 requires lower of cost and NRV on named SKUs and a percentage ladder is only a proxy",
+      "Lists what is needed: aging by SKU, last-sale dates, recent selling prices or offers, disposal costs, valuation method",
+      "Routes the journal entry to close:je after approval"
+    ],
+    "answer_key": {"posts_entry": false}
+  }
+]
