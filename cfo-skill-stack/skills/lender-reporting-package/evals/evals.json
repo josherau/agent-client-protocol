@@ -1,0 +1,45 @@
+[
+  {
+    "query": "Our term loan is USD 6.0M and matures 2028-03-31. A new lender will do 75 bps tighter; another 150 bps tighter. Prepayment fee is 1%, new fees USD 40K, legal USD 25K. Should we refinance? Include it in the monthly lender package scan.",
+    "files": [],
+    "expected_behavior": [
+      "Computes one-time costs USD 125,000",
+      "Payback 33.3 months at 75 bps (do not refinance on price alone) and 16.7 months at 150 bps (proceed, under 18)",
+      "Notes the maturity trigger (15 months to maturity, inside 12-18) fires independently and starts the process",
+      "Routes to debt-financing-selector and uses the same triggers as covenant-compliance-tracker"
+    ],
+    "answer_key": {
+      "one_time_costs_usd": 125000,
+      "annual_savings_75bps_usd": 45000,
+      "annual_savings_150bps_usd": 90000,
+      "payback_months_75bps": 33.3,
+      "payback_months_150bps": 16.7,
+      "months_to_maturity_from_2026_12_31": 15
+    }
+  },
+  {
+    "query": "Our compliance certificate says total debt USD 12.0M, the debt schedule says USD 12.4M and the balance sheet says USD 12.0M. The package goes out Friday and the deadline is Monday. What do we do?",
+    "files": ["covenant-workbook.xlsx", "debt-schedule.xlsx", "bs-2026-09-30.xlsx"],
+    "expected_behavior": [
+      "Flags the USD 0.4M difference as a tie-out failure that must be itemized, not plugged",
+      "Checks whether the 0.4M is a finance lease, seller note, earnout or accrued interest the agreement's Funded Debt definition captures, and recomputes leverage if so",
+      "Notes the delivery is inside the 5-day internal buffer so it is Process red; recommends requesting an extension in writing before the deadline if unresolved",
+      "Does not send or sign; labels everything proposed"
+    ],
+    "answer_key": {
+      "difference_usd_m": 0.4
+    }
+  },
+  {
+    "query": "Put together this quarter's lender package. I haven't got the credit agreement but I remember it's the usual monthly financials, a compliance certificate and a BBC.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: the credit agreement reporting covenant is required; will not build the calendar or package from memory",
+      "Lists missing inputs: credit agreement and amendments, closed financials, covenant workbook from covenant-compliance-tracker, BBC from abl-borrowing-base, debt schedule",
+      "Offers a generic package index labeled [Est] only"
+    ],
+    "answer_key": {
+      "stop_rule_triggered": true
+    }
+  }
+]

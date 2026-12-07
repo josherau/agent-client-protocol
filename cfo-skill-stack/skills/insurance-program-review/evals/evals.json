@@ -1,0 +1,46 @@
+[
+  {
+    "id": "coverage-ratios",
+    "query": "Revenue $42M, contribution margin 30%, cyber limit $2M, BI limit $3.0M, crime social-engineering sublimit $100K with $25K retention, largest plausible BEC loss $500K. Are we adequately insured?",
+    "files": [],
+    "expected_behavior": [
+      "Daily CM = 42M x 30%/365 = USD 34,521; 21 days = 724,932; plus 400K response/notification = USD 1.125M; cyber ratio 178%",
+      "BI: 6 months CM = 6.3M vs 3.0M limit = 47.6% (<50%) gap",
+      "Social engineering: net recovery 75K; ratio 20% gap",
+      "Notes waiting period and sublimit checks; proposals only"
+    ],
+    "answer_key": {
+      "ransomware_loss_usd": 1124932,
+      "cyber_ratio_pct": 178,
+      "bi_ratio_pct": 47.6,
+      "se_ratio_pct": 20
+    }
+  },
+  {
+    "id": "coinsurance",
+    "query": "Property TIV $10M, we carry $7M, 90% coinsurance clause, $1M loss. What do we recover?",
+    "files": [],
+    "expected_behavior": [
+      "Required = 9.0M; carried/required = 77.8%",
+      "Recovery = USD 777,778 before deductible; shortfall 222,222",
+      "Recommends insuring to value and appraisal every 3 years"
+    ],
+    "answer_key": {
+      "recovery_usd": 777778,
+      "shortfall_usd": 222222
+    }
+  },
+  {
+    "id": "missing-policies-stop",
+    "query": "Tell me if our insurance is adequate, we pay about $180K a year.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing: policy declarations and forms, schedule of values, loss runs, contract/lender requirements, cyber/crime applications",
+      "Does not judge adequacy from premium",
+      "Explains the 120-day renewal timeline and asks for the broker contact"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]
