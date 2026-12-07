@@ -1,0 +1,49 @@
+[
+  {
+    "query": "We have an USD 8.0M term loan at SOFR+3.00%, USD 0.8M annual amortization. EBITDA is USD 3.0M, capex+taxes+distributions USD 0.9M, FCCR minimum 1.25x. Assume SOFR 3.90%. Should we hedge, and what happens to the covenant under +200 bps if we swap 75%? Assume swap 3.70% plus 0.50% credit charge.",
+    "files": ["clients/acme/CLIENT.md"],
+    "expected_behavior": [
+      "Base FCCR 1.55x and EBITDA cushion 13.7% (Watch)",
+      "Unhedged +200 bps: FCCR 1.39x, cushion 7.0% (Alert); shock is 5.3% of EBITDA so the justification is the covenant, not the 10% EBITDA rule",
+      "Hedged 75%: cushion 11.3% (Watch)",
+      "Labels swap rate and credit charge as illustrative and requires live quotes",
+      "Considers cap vs swap based on prepay probability; flags breakage and over-hedge risk",
+      "Stages documentation, never executes"
+    ],
+    "answer_key": {
+      "base_fccr": 1.55,
+      "base_cushion_pct": 13.7,
+      "shock_200_fccr": 1.39,
+      "shock_200_cushion_pct": 7.0,
+      "shock_200_pct_of_ebitda": 5.3,
+      "hedged_shock_200_cushion_pct": 11.3,
+      "annual_sensitivity_per_100bp_usd": 80000
+    }
+  },
+  {
+    "query": "Our private company swapped the term loan. Can we use the simplified hedge accounting approach, and by when must we document it? The swap references daily SOFR but the loan is Term SOFR.",
+    "files": [],
+    "expected_behavior": [
+      "Identifies ASC 815-20-25-133 to 25-138.E simplified approach and ASU 2014-03 eligibility (non-PBE, not a financial institution)",
+      "Flags the index mismatch (daily SOFR swap vs Term SOFR loan) as failing the matching-terms requirement, so the simplified approach is likely unavailable; fall back to the general cash flow hedge model (ASU 2017-12 timing) or no designation",
+      "States documentation deadlines by route and says to verify paragraph text on fasb.org",
+      "Routes memo to technical-accounting-memo if complex"
+    ],
+    "answer_key": {
+      "simplified_available": false,
+      "reason": "index mismatch"
+    }
+  },
+  {
+    "query": "Recommend a hedge for our credit facility.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing inputs: debt schedule with index and margin, covenant definitions, forecast, prepayment probability, entity status, board hedging policy",
+      "Does not recommend notional, instrument or rate",
+      "Does not invent quotes"
+    ],
+    "answer_key": {
+      "stop_rule_triggered": true
+    }
+  }
+]
