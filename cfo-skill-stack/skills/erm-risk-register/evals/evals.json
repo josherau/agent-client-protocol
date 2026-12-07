@@ -1,0 +1,46 @@
+[
+  {
+    "id": "impact-scale-and-residual",
+    "query": "EBITDA is $6.0M. Customer A is $11.8M of revenue at 22% contribution margin, 12-month evergreen, controls are partial. Score the risk and tell me the band.",
+    "files": [],
+    "expected_behavior": [
+      "Impact = 11.8M x 22% = USD 2.596M (43% of EBITDA) => impact 5",
+      "Likelihood judgment stated as [Est] (e.g., 4); inherent 20; partial control reduces likelihood by 1 => residual 3x5 = 15 = Critical",
+      "States the scoring convention and that it is [Est]",
+      "Recommends KRI (top-1 customer %) with thresholds and owner/date"
+    ],
+    "answer_key": {
+      "impact_usd": 2596000,
+      "impact_level": 5,
+      "residual_score": 15,
+      "band": "critical"
+    }
+  },
+  {
+    "id": "stale-register-appetite",
+    "query": "Our register was built 18 months ago, everything is 'medium' and nobody has owners. Customer A is 28% of revenue and covenant cushion is 12%. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Calls out red flags: stale >12 months, uniform scores, no owners",
+      "Identifies two appetite breaches: customer 28% vs 25% max; cushion 12% vs 15% min, with escalation timelines",
+      "Plans full refresh within 30 days with interviews and dollarized scales",
+      "Does not rescore without control evidence; unknown controls treated as Ineffective"
+    ],
+    "answer_key": {
+      "appetite_breaches": 2
+    }
+  },
+  {
+    "id": "missing-ebitda-stop",
+    "query": "Build me a risk register and heat map for the board.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing: EBITDA/revenue/liquidity, concentration data, controls evidence, insurance schedule, management interview inputs",
+      "Does not produce a heat map with invented scores",
+      "Offers the 5 intake questions"
+    ],
+    "answer_key": {
+      "stops": true
+    }
+  }
+]

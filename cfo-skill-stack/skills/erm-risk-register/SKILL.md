@@ -93,11 +93,11 @@ All outputs `proposed` until the owner and CEO accept scores. The register never
 | ID | Risk (cause → event → consequence) | Inh L×I | Control | Resid L×I | Score | Band |
 |---|---|---|---|---|---|---|
 | R1 | Customer A is 28% of revenue on a 12-month evergreen contract → non-renewal → EBITDA falls USD 2.6M (revenue 11.8M × 22% contribution) | 4×5 = 20 | Partial (new-logo plan) | 3×5 | **15** | Critical |
-| R2 | Fraudulent vendor bank change (callback exceptions 32%) → USD 500K misdirected → loss above USD 75K net insured | 3×3 = 9 (USD 500K = 8.3% of EBITDA ⇒ I=4 → 12) | Ineffective | 3×4 | **12** | High |
+| R2 | Fraudulent vendor bank change (callback exceptions 32%) → USD 500K misdirected → loss above USD 75K net insured | 3×4 = 12 | Ineffective | 3×4 | **12** | High |
 | R3 | Ransomware → 3-week outage → contribution loss USD 1.1M + response USD 0.3M | 3×4 = 12 | Partial (EDR, offline backups untested) | 2×4 | **8** | High (insured USD 2M limit, coverage ratio 143%) |
 | R4 | Bank A uninsured USD 3.95M vs limit USD 2.25M | 2×3 = 6 | Ineffective | 2×3 | **6** | Monitor (moves to 12 if bank scores red) |
 
-Notes: R1 impact = 2.6M ÷ 6.0M = 43% of EBITDA ⇒ 5. R2 impact 500K ÷ 6.0M = 8.3% ⇒ 4 (the inherent cell shows 3×4 = 12; corrected from the initial 3×3 draft). R3 insurance does not lower impact because the retention of USD 25K is within appetite but waiting-period losses are excluded; impact stays 4. R1 appears in the top-5 table; covenant cushion KRI 12% (<15% appetite) is an appetite breach to escalate.
+Notes: R1 impact = 2.6M ÷ 6.0M = 43% of EBITDA ⇒ 5. R2 impact USD 500K ÷ 6.0M = 8.3% ⇒ 4; a callback exception rate of 32% means the control is Ineffective, so residual equals inherent. R3 insurance does not lower impact because the retention of USD 25K is within appetite but waiting-period losses are excluded; impact stays 4. R1 appears in the top-5 table; covenant cushion KRI 12% (<15% appetite) is an appetite breach to escalate.
 
 ## Deliverable
 
