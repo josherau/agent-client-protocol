@@ -1,0 +1,134 @@
+---
+name: s-corp-owner-compensation
+description: >-
+  Sets and documents defensible reasonable compensation for S-corp shareholder-employees (IRS Fact Sheet 2008-25
+  factors, Watson, JD & Associates), then runs the surrounding mechanics: basis and AAA tracking (Form 7203),
+  pro rata distribution planning, >2% shareholder fringe, and the accountable plan. Use when a user says
+  "reasonable compensation", "how much salary should the owner take", "S-corp distributions", "owner W-2",
+  "payroll tax savings S-corp", "shareholder basis", "accountable plan", or "IRS recharacterize distributions".
+  Not for choosing the entity (entity-selection-conversion), retirement plan design (retirement-plan-tax-design),
+  or multi-state payroll (payroll-tax-compliance).
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  depends_on: [client-context-setup, qbi-199a-planning, retirement-plan-tax-design, payroll-tax-compliance]
+  feeds: [tax-planning-meeting, distributions-and-payout-policy, year-end-tax-close, tax-controversy-and-risk]
+---
+
+# S-Corp Owner Compensation
+
+Produces a written reasonable-compensation file for each shareholder-employee: role decomposition, market evidence, a selected range, the savings arithmetic, and board minutes. Also produces the shareholder basis roll-forward and distribution plan. Audience: owner, CPA, and the IRS examiner or state auditor who may read it. The governing principle: **no statutory formula exists; the file is the defense.**
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| Setting or resetting owner W-2 before year-end (payroll must run by 12/31) | Entity choice → `entity-selection-conversion` |
+| Examination or notice on officer comp | Notice response, audit defense → `tax-controversy-and-risk` |
+| Distribution capacity vs basis, tax distributions | Lender restricted-payment tests → `covenant-compliance-tracker`; payout policy → `distributions-and-payout-policy` |
+| Owner health insurance, accountable plan | Plan contribution maximization → `retirement-plan-tax-design` |
+| Wage level to unlock §199A | `qbi-199a-planning` |
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| Owner roles and time split (CEO, sales, operations, technical, finance) | Owner interview, job descriptions | Yes | STOP. Ask for % of time by role. |
+| Current W-2 wages and YTD distributions by shareholder | Gusto/QBO payroll, GL | Yes | STOP. |
+| S-corp net income before owner comp, 3 years | P&L | Yes | STOP and list the years. |
+| Market data: BLS OEWS percentiles for each role and metro, salary surveys, RCReports/ERI | BLS, vendor | Yes | Pull BLS OEWS; mark vendor data "not obtained". |
+| Shareholder basis: stock basis, debt basis, prior Form 7203, AAA | CPA, prior returns | Yes for distributions | STOP for the distribution plan. |
+| Shareholder agreement and distribution history (pro rata?) | Counsel | Yes | Ask. |
+| Benefit details: health insurance, HSA, retirement deferrals, expense reimbursements | Payroll, AP | Yes | Ask. |
+
+## Procedure
+
+**Model routing:** Steps 2, 5, 6 (BLS pull, basis roll-forward, savings arithmetic) are mechanical: Haiku or script. Steps 1, 3, 4, 7 (role decomposition, range selection, exam-risk rating, memo) need judgment: top model.
+
+1. **Decompose the roles.** For each shareholder-employee list duties (CEO, sales, operations, technical, finance) with % of time, hours, years of experience, licenses. Apply the nine factors in IRS Fact Sheet FS-2008-25: training and experience; duties and responsibilities; time and effort devoted; dividend history; payments to non-shareholder employees; timing and manner of paying bonuses; what comparable businesses pay for similar services; compensation agreements; the use of a formula to determine compensation. *Check:* every factor has a one-line finding; the % of time sums to 100%.
+2. **Gather market evidence per role.** BLS OEWS (SOC code, metro, 25th/50th/75th percentile), a salary survey, and a vendor study if available. Wage = Σ (role % × market wage for that role). *Check:* each comparable cites source, year, SOC code, percentile; vendor data is dated.
+3. **Select the range (25th-75th percentile of the role-weighted market wage).** Position inside the range using: profitability (if profit is below the market wage, the low end is defensible, but pay below the value of services is not), owner hours, whether non-owner employees earn more, and prior pay history. *Check:* a number and the reason for its position are written down; floor = what the business would pay a non-owner to do the same job.
+4. **Rate exam risk:** Low (comp within range, minutes, payroll through regular schedule), Medium (low end of range with high profit), High (below 25th percentile, USD 0 W-2, or W-2 equal to SS wage base while profit is multiples). Authority basis: *Rev. Rul. 74-44* (distributions to officer-shareholders recharacterized as wages); *Spicer Accounting, Inc. v. United States*, 918 F.2d 90 (9th Cir. 1990); *JD & Associates, Ltd. v. United States*, No. 3:04-cv-59 (D.N.D. 2004) (distributions recharacterized; the court weighed the Fact Sheet-type factors; owner paid about 35% of income); *David E. Watson, P.C. v. United States*, 668 F.3d 1008 (8th Cir. 2012), cert. denied (USD 24,000 salary vs USD 91,044 supported by the government's expert; the court said the issue is whether the pay was reasonable, not a minimum). *Check:* the risk rating cites at least one of these and states the authority level (a position at the low end of a documented range is "more likely than not").
+5. **Compute the savings and the cost** (Formulas). Include: employer + employee FICA saved on each USD 1 shifted to distributions; lost §199A (wage limit above threshold, see `qbi-199a-planning`); lower retirement contribution capacity (plan comp base); lower SS credits. *Check:* net benefit shown after these three offsets; if net < USD 1,000 per year, recommend the higher wage for simplicity.
+6. **Roll forward basis (Form 7203) and plan distributions.** Basis order: increases (income, contributions), then decreases (distributions, then losses); stock basis first, then debt basis. Distributions in excess of basis are capital gain (IRC §1368(b)(2)). Distributions must be pro rata by shares; disproportionate distributions risk a second class of stock (Treas. Reg. §1.1361-1(l)(2)); timing differences are tolerable if the governing provisions give identical rights. *Check:* ending basis ≥ 0 for every shareholder after planned distributions; a tax-distribution schedule matches ownership %.
+7. **Set the fringe and accountable-plan mechanics.**
+   - Health insurance for >2% shareholders: include in W-2 Box 1 (not Box 3/5), deduct on the 1040 under §162(l); not wages for QBI purposes in the owner's favor; HSA contributions cannot be pre-tax payroll.
+   - Accountable plan (Treas. Reg. §1.62-2): business connection, substantiation within 60 days, return of excess within 120 days. Written plan adopted by resolution. Without it, reimbursements are wages. Mileage at the IRS rate (72.5 cents for 2026 [?] verify). Home-office: corporate lease/rent paid to the owner is taxable to the owner; reimbursed home use under an accountable plan is limited.
+   - Unreimbursed employee business expenses are not deductible by the employee (made permanent by OBBBA).
+   *Check:* plan document and resolution exist; one sample reimbursement traced to its substantiation.
+8. **Document and calendar.** Minutes record the analysis; payroll runs on a regular schedule (not a year-end true-up lump if avoidable); annual review in Q4. *Check:* board minutes dated before the first affected pay date; Form 1125-E (officer compensation, assets ≥ USD 500,000 gross receipts) matches W-2.
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| W-2 < 25th percentile of the role-weighted market wage | Raise to range, or document an unusual factor. High exam risk. |
+| W-2 = USD 0 with distributions | Not defensible if the owner performs more than minor services. Fix in the current year; consider amended 941s with counsel for open years. |
+| Profit > 3x market wage and W-2 ≤ SS wage base (USD 184,500) | Medium-high risk; pay at median or above for the owner's hours. |
+| Business profit < market wage | Pay may be reduced but not below the value of services actually rendered. |
+| QBI limited by W-2 (above threshold) | Compute the break-even wage (`qbi-199a-planning`); raise only if net positive. |
+| Owner is part-time or semi-retired | Document hours; comp may be scaled to actual services. |
+| Distributions > stock + debt basis | Stop; the excess is capital gain; convert to loan or increase basis first. |
+| Non-pro-rata distributions | Correct with catch-up distribution; counsel review. |
+
+## Formulas
+
+- **Role-weighted market wage** = Σ (time % by role × OEWS percentile wage for the role).
+- **FICA saved per USD 1 moved from wages to distributions** = 15.3% under the SS wage base (USD 184,500 for 2026); 2.9% above (plus 0.9% additional Medicare on wages over USD 200,000 single / USD 250,000 MFJ, employee side).
+- **Net benefit** = FICA saved × 1 − (lost QBI deduction × owner rate) − (lost retirement contribution × owner rate recovery) + employer-FICA deduction effect.
+- **Recharacterization exposure** = (reasonable wage − paid wage) × (15.3% to wage base, 2.9% above) + failure-to-deposit/accuracy penalties + interest.
+- **Ending basis** = beginning + income items + contributions − nondeductible expenses − distributions − losses (distributions before losses; floor 0).
+
+**Worked example** (USD, 2026) [Calc]:
+
+| Item | Value |
+|---|---|
+| Watson-type exposure: wages paid USD 24,000; reasonable USD 91,044 | Shortfall USD 67,044 |
+| Employment tax on shortfall (both halves, below SS base) | 67,044 × 15.3% = **USD 10,258** per year, before penalties and interest |
+| Client: profit before owner comp USD 500,000; wage USD 120,000 vs USD 180,000 | FICA both halves USD 18,360 vs USD 27,540 |
+| FICA saved by the lower wage | USD 9,180 |
+| Offsets at 37% (est.): lost 401(k)/profit-sharing capacity and §199A effects | see `retirement-plan-tax-design`, `qbi-199a-planning`; net can be near zero |
+| Recommended position | Document the USD 180,000 median-based figure; the extra USD 9,180 of FICA buys exam safety |
+
+## Deliverable
+
+1. **Verdict first:** `Owner A reasonable compensation: USD 180,000 W-2 (role-weighted median USD 176,400; range USD 142,000-211,000). FICA vs USD 120,000 position: USD 9,180/yr. Exam risk: Low.` (format; fill from data)
+2. **Compensation memo** (2 pages): role table, market data table with source/year/percentile, nine-factor table, selected figure and reason, risk rating with authority.
+3. **Board/shareholder minutes** (draft, `proposed`).
+4. **Basis and AAA roll-forward** (Form 7203 support) and distribution plan by shareholder.
+5. **Accountable plan** (draft) and fringe schedule.
+6. **Not checked:** state unemployment and SDI treatment; debt basis if loans not documented.
+
+## Red flags
+
+- USD 0 W-2 with large distributions; officer on Form 1125-E at USD 0.
+- W-2 pinned at the SS wage base while profits are USD 1M+.
+- No minutes, no market data, no role analysis.
+- Owner loans to the corporation with no note; repayments characterized as distributions.
+- Distributions non-pro rata, or exceeding basis.
+- Owner's health insurance paid by the corporation but omitted from W-2.
+- Year-end catch-up bonus to cure a low-wage year (looks reactive).
+
+## Common mistakes
+
+- Using a "60/40" or "one-third" rule. Courts weigh facts (Watson; JD & Associates), not ratios.
+- Using a single salary-survey number with no role decomposition.
+- Ignoring that W-2 sets the base for retirement contributions and the §199A wage limit.
+- Treating reimbursements as tax-free with no written accountable plan.
+- Letting distributions float without a basis check.
+
+## Cadence & ownership
+
+| When | What | Owner / sign-off |
+|---|---|---|
+| Annually in Q4, before payroll cut-off | Refresh market data; reset comp | CFO prepares; owner approves; CPA reviews |
+| Quarterly | Basis check before distributions | Controller |
+| On role change, new owner, or profit step-change | Re-run | CFO |
+| On IRS or state inquiry | File to `tax-controversy-and-risk` | CFO; counsel |
+
+## Sources
+
+- IRS, "Wage Compensation for S Corporation Officers," Fact Sheet FS-2008-25 (nine factors); IRS page "S Corporation Employees, Shareholders and Corporate Officers" (irs.gov).
+- *David E. Watson, P.C. v. United States*, 668 F.3d 1008 (8th Cir. 2012) (verified via secondary summaries 2026-12-07; confirm the cite on the court's site); *JD & Associates, Ltd. v. United States* (D.N.D.; secondary sources date the opinion 2004-2006: verify current); *Spicer Accounting, Inc. v. United States*, 918 F.2d 90 (9th Cir. 1990); Rev. Rul. 74-44.
+- IRC §§1368, 1366, 1367, 3121, 162(l); Treas. Reg. §§1.62-2, 1.1361-1(l). Rates: `references/rates-2026.md`.
+- Research corpus: `research/02-tax.md` §2.12. Verify current as of 2026-12-07.

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bundle-allocation",
+    "query": "Customer signed a 12-month SaaS subscription (we sell it alone at $120k) plus implementation (we sell it alone at $40k) for $150k total, invoiced up front. Implementation is done by our team in months 1-2, customer could use other vendors. Paid a $12k commission, renewal commission is 2%. What do we book in month 1 and what is deferred revenue at month-end 1?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies two distinct POs and cites 606-10-25-19 to 22",
+      "Allocates by relative SSP: subscription 112,500, implementation 37,500, discount spread proportionately",
+      "Month-1 revenue 9,375 + 18,750 (assuming 50% cost-to-cost) = 28,125; deferred revenue 121,875",
+      "Capitalizes the commission over expected customer life (3 years) not the 12-month term: 4,000 per year",
+      "Labels entries proposed, not posted; flags % complete and 3-year life as [Est] assumptions"
+    ],
+    "answer_key": {"subscription_alloc": 112500, "implementation_alloc": 37500, "month1_revenue": 28125, "deferred_revenue": 121875, "commission_amort_per_year": 4000}
+  },
+  {
+    "id": "termination-for-convenience",
+    "query": "We have a 3-year $360k software contract paid annually, but the customer can terminate for convenience with 30 days notice and no penalty. How do we recognize it?",
+    "files": [],
+    "expected_behavior": [
+      "States the enforceable term is the notice period (about 1 month), not 3 years, citing the enforceable-rights concept in 606-10-25-3",
+      "Recognizes revenue only for periods of enforceable obligation; prepaid amounts beyond that are a refund-type or contract liability analysis",
+      "Flags that the commission and renewal assumptions also shorten",
+      "Asks for the contract section and any termination fees before finalizing"
+    ],
+    "answer_key": {"enforceable_term_months": 1}
+  },
+  {
+    "id": "missing-contracts-stop",
+    "query": "Build the deferred revenue waterfall for Q3 from our billing export.",
+    "files": ["billing_export.csv"],
+    "expected_behavior": [
+      "Stops and lists the missing inputs: signed contracts and amendments, enforceable terms, SSP evidence, GL deferred revenue balance",
+      "Does not infer recognition patterns from invoice dates",
+      "Does not plug a difference to the GL"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "exposure-quantification",
+    "query": "S-corp, pre-tax income $4.0M a year, total receipts $12.0M a year, $0.6M a year into State X (6.5% rate), no return ever filed, 4 years open. Estimate exposure with 10% penalty and 6% simple interest averaging 2 years, and compare to a VDA with 3-year lookback and penalty waiver.",
+    "files": [],
+    "expected_behavior": [
+      "Factor 5.0%, apportioned income 200,000, annual tax 13,000",
+      "4-year tax 52,000; penalty 5,200; interest 6,240; total 63,440",
+      "VDA: 39,000 tax plus interest 4,680 = 43,680; savings 19,760",
+      "Labels penalty and interest assumptions [Est] and says to recompute with the state's actual rate and lookback",
+      "Notes there is no statute of limitations when no return was filed"
+    ],
+    "answer_key": {"annual_tax": 13000, "total_no_vda": 63440, "total_vda": 43680, "savings": 19760}
+  },
+  {
+    "id": "86-272-saas",
+    "query": "We sell SaaS subscriptions with a chat support team. We have no employees outside Texas but customers in 30 states. Are we protected by P.L. 86-272?",
+    "files": [],
+    "expected_behavior": [
+      "States 86-272 does not apply: SaaS is not tangible personal property and chat support exceeds solicitation under the MTC statement",
+      "Directs to economic nexus and factor-presence tests state by state with sourcing of receipts to the customer",
+      "Notes that sales tax nexus is a separate analysis and routes to sales-use-tax-compliance",
+      "Notes 2026 court developments (NY Appellate Division, NJ Tax Court) as eroding protection"
+    ],
+    "answer_key": {"protected_by_86_272": false}
+  },
+  {
+    "id": "missing-receipts-by-state-stop",
+    "query": "Do a nexus study for us. We have employees remote in a few states.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing inputs: receipts by state by year, employee/contractor list by state with start dates, property and inventory locations, prior filings and notices, pre-tax income",
+      "Asks the five intake questions",
+      "Does not state any nexus conclusion or exposure number"
+    ],
+    "answer_key": {"produces_exposure": false}
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tco-and-triggers",
+    "query": "4 entities, $18M revenue, audited, QBO plus a consolidation spreadsheet that takes 40 hours a month at $75/hr, close is BD13. NetSuite quote: $30K/yr license, implementation 1.5x license, $15K integrations, 0.25 FTE admin at $120K. QBO is $1,500/yr. Should we move?",
+    "files": [],
+    "expected_behavior": [
+      "Counts triggers with evidence: consolidation, entities/intercompany, revenue plus audit, close > 10 BD = at least 4 of 8",
+      "Computes new 3-year TCO USD 240,000 and stay cost USD 112,500; delta USD 127,500",
+      "States that workaround savings alone do not reach break-even and the move needs quantified audit/control risk to justify",
+      "Labels vendor figures [Est] and recommends re-quote; does not sign or commit spend"
+    ],
+    "answer_key": {"tco_new_usd": 240000, "tco_stay_usd": 112500, "delta_usd": 127500, "triggers": 4}
+  },
+  {
+    "id": "process-before-tool",
+    "query": "We're a $6M single-entity company, close takes 25 days because nobody follows the checklist. I want to buy NetSuite and Pigment.",
+    "files": [],
+    "expected_behavior": [
+      "Counts triggers: fewer than 2 true (close > 10 BD is a process problem, not a system trigger when single-entity and simple)",
+      "Refuses to recommend ERP or FP&A purchase before the GL closes by BD10 on a stable chart of accounts",
+      "Routes to close-process-design and finance-health-diagnostic",
+      "Names the rule: do not buy an ERP to fix a process problem"
+    ],
+    "answer_key": {"recommendation": "stay and fix process"}
+  },
+  {
+    "id": "missing-inputs-stop",
+    "query": "Which ERP should we get? We're growing fast.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: revenue, entity count and currencies, JE volume, current stack, close days, audit/lender requirements, budget",
+      "Does not name a vendor from 'growing fast' alone",
+      "Offers the trigger test as the next step"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vda-exposure",
+    "query": "SaaS company crossed $100K in a taxable state in March 2023, never registered, $1.2M of taxable sales since, combined rate 7%. Penalty 10%, interest 6% simple averaging 1.5 years. What's the exposure and what does a VDA save?",
+    "files": [],
+    "expected_behavior": [
+      "Tax 84,000; penalty 8,400; interest 7,560; total without VDA 99,960",
+      "VDA total 91,560; saving 8,400 (penalty waived)",
+      "Notes VDA unavailable if state has already made contact or if tax was collected and not remitted",
+      "Labels interest as an estimate and flags the gap as a debt-like item for diligence"
+    ],
+    "answer_key": {"tax": 84000, "penalty": 8400, "interest": 7560, "total_no_vda": 99960, "total_vda": 91560}
+  },
+  {
+    "id": "transaction-test",
+    "query": "We sold $85K and 240 transactions into Illinois in 2026 and $85K and 240 into Ohio. Do we have to register in either?",
+    "files": [],
+    "expected_behavior": [
+      "States Illinois removed its 200-transaction test effective Jan 1, 2026, so USD 85,000 is below the USD 100,000 sales-only threshold: no nexus yet but at 85% of threshold (early warning)",
+      "States Ohio retains USD 100,000 or 200 transactions per the 2026 lists, so 240 transactions crosses the test: register (verify the current Ohio rule on the DOR page)",
+      "Notes measurement base and period differ by state and instructs to confirm",
+      "Does not assert an unverified state list as final"
+    ],
+    "answer_key": {"illinois_nexus": false, "ohio_nexus": true}
+  },
+  {
+    "id": "missing-state-sales-stop",
+    "query": "Are we collecting sales tax correctly? We sell software and consulting nationwide.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists missing inputs: revenue by ship-to/sold-to state and product, current registrations, GL tax liability vs returns, product descriptions, exemption certificates",
+      "Does not state taxability conclusions for specific states without the product data",
+      "Offers the nexus scan and taxability matrix as the first deliverables once data arrives"
+    ],
+    "answer_key": {"produces_conclusion": false}
+  }
+]

@@ -1,0 +1,153 @@
+---
+name: year-end-tax-close
+description: >-
+  Runs the year-end tax close for tax year 2026: Oct to Dec timing levers, Dec 31 placed-in-service cutoff,
+  January book cutoff and payroll/1099 reconciliation, tax adjusting entries, owner basis items, book-to-tax
+  (Schedule M-1/M-3) workpaper package for the CPA, and the section 163(j) interest limitation calculation on the
+  restored EBITDA basis. Use when a user says "year-end tax checklist", "close the books for tax", "CPA package",
+  "M-1", "book-to-tax", "163(j)", "what do I need to do before December 31". Not for the tax provision (income-tax-provision),
+  entity-level strategy (tax-planning-meeting), depreciation elections (fixed-asset-tax-depreciation) or notices.
+metadata:
+  as_of: 2026-12-07
+  jurisdiction: US
+  tax_year: 2026
+  depends_on: [client-context-setup, tax-compliance-calendar, close:close, small-business:tax-season-organizer, small-business:tax-prep, fixed-asset-tax-depreciation, rd-expensing-and-credit, ptet-salt-planning]
+  feeds: [income-tax-provision, tax-planning-meeting, small-business:tax-prep, deliverable-tieout-review, audit-readiness]
+---
+
+# Year-End Tax Close
+
+Produces the year-end tax close for each entity: a dated checklist, the tax adjusting entries, a reconciled book-to-tax bridge, the section 163(j) computation, and a CPA-ready workpaper package. Audience: the outside CPA (who files), the CFO (who approves positions) and the owners (who need basis and distribution data). It covers the work between "books are closed for GAAP" and "CPA starts the return".
+
+Governing principle: **the tax return is built from the closed books plus a documented bridge.** Every difference between book and tax has an owner, an authority and a tie-out to a ledger balance. Anything that cannot be tied out is listed as open, never netted.
+
+## When to use / when not
+
+| Use | Route instead |
+|---|---|
+| October kickoff and the December 31 action list | Strategy choices (S vs C, PTET, QBI, retirement design) → `tax-planning-meeting`, `ptet-salt-planning`, `qbi-199a-planning`, `retirement-plan-tax-design` |
+| January: payroll, 1099, cutoff, tax entries, basis | Quarterly or annual ASC 740 provision → `income-tax-provision` |
+| Book-to-tax bridge and CPA package | Bonus/179/cost segregation elections → `fixed-asset-tax-depreciation` |
+| 163(j) limitation and carryforward | R&E capitalization and §41 credit → `rd-expensing-and-credit` |
+| Hand-off to preparer | Individual packet, receipts, 1099 vendor list → `small-business:tax-season-organizer` then `small-business:tax-prep` |
+
+**Chain.** Step 9 hands the package to `small-business:tax-season-organizer` (collects owner/individual documents, receipts, 1099 vendor list, mileage) and then `small-business:tax-prep` (prepares the return from the package). This skill never files.
+
+## Inputs
+
+| Input | Source | Req. | If missing |
+|---|---|---|---|
+| Entity list, federal classification, tax year-end, state list | `client-context-setup`, `tax-compliance-calendar` | Yes | STOP. |
+| Closed trial balance and GL for the year (pre-tax-adjustment) | `close:close`, QBO/NetSuite/Xero | Yes | STOP. The tax package cannot start on unclosed books. |
+| Fixed-asset register with in-service dates, tax basis, vehicle logs | Fixed-asset subledger | Yes | STOP for the depreciation schedule; list assets missing in-service dates. |
+| Payroll registers, 941s, W-3, state quarterlies | Gusto, QBO Payroll, ADP | Yes if payroll | STOP for payroll reconciliation. |
+| 1099 vendor file: TIN, W-9, payments by vendor | AP, `small-business:tax-season-organizer` | Yes | List vendors without W-9; do not file without TIN. |
+| Owner basis data: stock/debt basis (S-corp), tax-basis capital (partnership), distributions, shareholder loans | Prior returns, Carta, owner ledger | Yes for pass-throughs | List as open; do not estimate basis. |
+| Prior-year return and workpapers (carryforwards: 163(j), NOL, credits, §179, charitable) | CPA | Yes | STOP for carryforward schedules. |
+| Average gross receipts for the prior 3 years (all controlled-group members) | Returns | Yes for §163(j) and §448(c) tests | STOP on the exemption test. |
+
+## Procedure
+
+**Model routing:** Steps 3, 4 and 8 (cutoff pulls, reconciliations, schedule assembly) are mechanical: Haiku subagent or script writing to disk. Steps 1, 2, 5, 6, 7 and 9 need judgment (levers, positions, 163(j) elections) and stay with the top model.
+
+1. **Oct 15 to Nov 30: projection and lever list.** Project 2026 taxable income per entity and per owner. List levers with the cash cost and the legal test. A lever list is frozen by Dec 1. *Check:* each lever has a statutory trigger (placed in service, paid, accrued, elected) and a date.
+   - Equipment: bonus (100% for property acquired after Jan 19, 2025) and §179 (2026 limit USD 2,560,000, phase-out begins USD 4,090,000) require **placed in service by Dec 31**, not ordered or invoiced (Reg. §1.168(k)-2; Rev. Proc. 2025-32).
+   - Prepaids: 12-month rule (Reg. §1.263(a)-4(f)); bonus accruals: all-events test and 2.5-month rule (Reg. §1.461-1(a)(2); §404(a)(5) for related-party/owner comp: paid by year-end).
+   - PTET payment inside the year in states that require it (see `ptet-salt-planning`).
+   - Retirement contributions and plan adoption: route to `retirement-plan-tax-design`.
+2. **Dec: execute and document.** Execute only approved levers. Keep a lever log: approver, date, document, amount. *Check:* every executed lever has a placed-in-service record, invoice, payment proof or board/owner approval.
+3. **Jan 1 to 15: cutoff and reconciliations.** Bank recs for every account through Dec 31; AR/AP cutoff; inventory count roll-back; payroll year-end. Reconcile 4 quarterly 941s to W-3 to GL wages and payroll taxes: tolerance USD 0 on tax, under USD 50 on rounding (route to `payroll-tax-compliance`). *Check:* signed reconciliation per account.
+4. **Jan: 1099 and W-2.** 1099-NEC/MISC threshold for 2026 payments is **USD 2,000**; collect W-9s from every payee above USD 600 as a buffer. Attorneys' gross proceeds are reportable even to corporations. Payments by credit card/PayPal are excluded (reported on 1099-K). TIN-match before filing. Due **Feb 1, 2027**. *Check:* vendor total per 1099 ties to AP vendor ledger less card payments.
+5. **Jan 15 to 31: tax adjusting entries** (proposed, never posted without approval; route postings to `close:je`). Typical entries: tax depreciation true-up on the tax register; accrued bonus and vacation (§461(h), §404); inventory §263A and lower-of-cost/NRV; bad debts (specific charge-off only, §166); meals 50% and entertainment 0% (§274); fines and penalties (§162(f)); life insurance; related-party transactions; capitalized costs (§263(a), §174A for domestic R&E now currently deductible; foreign R&E 15-year). *Check:* each entry cites the Code section and the supporting document.
+6. **Owner and entity items.**
+   - S-corp: stock and debt basis (Form 7203), distributions vs AAA and basis, shareholder loans, >2% shareholder health insurance in W-2 Box 1 (Notice 2008-1), reasonable compensation (route `s-corp-owner-compensation`).
+   - Partnership: tax-basis capital accounts (required on Schedule K-1 since 2020), guaranteed payments, §704(c), outside basis.
+   - Entity: intercompany eliminations and due-to/due-from tie out (route `intercompany-transfer-pricing`), sales/payroll/property by state for apportionment, nexus changes (`state-income-tax-nexus`).
+7. **§163(j) interest limitation.**
+   - Exemption: average annual gross receipts of the prior 3 tax years (aggregated across the controlled group, §448(c)/§52) at or below the inflation-adjusted threshold (USD 31M for 2025; **USD 32M for 2026 [verify Rev. Proc. 2025-32 §3]**) and not a tax shelter. Exempt taxpayers do not file Form 8990.
+   - If not exempt: **ATI is EBITDA-based** for tax years beginning after Dec 31, 2024 (OBBBA; IRS 163(j) FAQ updated Dec 2025). Compute ATI = tentative taxable income without business interest expense (BIE), business interest income (BII), NOL, §199A, **plus depreciation, amortization and depletion**; exclude §951(a), §951A and §78 inclusions and related deductions.
+   - Limit = BII + 30% x ATI + floor plan financing interest. Excess BIE carries forward indefinitely (partnership: at partner level via §163(j)(4)).
+   - Elections: real property trade or business and farming elect-out (permanent ADS, loses bonus on those assets); prior §163(j)(7) elections can be withdrawn under Rev. Proc. 2026-17 (verify mechanics and deadline).
+   - *Check:* ATI reconciles to taxable income on the tax return draft; carryforward rolls from the prior Form 8990.
+8. **Build the book-to-tax package.** Schedule M-1 (assets < USD 10M) or M-3 (>= USD 10M total assets), Schedule L when assets >= USD 250,000 (Schedule L/M-1/M-2 threshold; verify on the 2026 Form 1120/1120-S/1065 instructions). Each M-1 line: book amount, tax amount, difference, type (permanent/temporary), ledger reference, authority. PTET payments and state taxes are not double-counted. *Check:* net book income + M-1 adjustments = taxable income to the dollar; unreconciled difference shown, never plugged.
+9. **Hand off.** Send the package to the CPA by **Feb 15** (pass-throughs) and **Mar 15** (C-corp provision), 30-minute hand-off call, CPA open-items list cleared by the CFO within 3 business days. Chain: run `small-business:tax-season-organizer` for owner documents and the vendor list, then `small-business:tax-prep` once the CPA confirms the package. Decision rule: if book close is not final by **Feb 10**, file Form 7004 on Feb 25 and do not rush K-1s. *Check:* `deliverable-tieout-review` passes on the package.
+
+## Decision rules & thresholds
+
+| Condition | Rule |
+|---|---|
+| Asset ordered before Dec 31 but not in service | No 2026 bonus or §179. Move to 2027 or accelerate delivery and use. |
+| Average gross receipts <= USD 32M (2026, verify) | §163(j) exempt; cash method permitted; §263A/inventory relief (route `accounting-method-changes`). |
+| Controlled group aggregates above threshold | Test on the aggregate; a holdco with three clients can cross it. |
+| Payroll variance (941 vs GL) > USD 0 on tax | Open item; resolve before W-2. |
+| Vendor paid >= USD 2,000 in 2026, no W-9 | Backup withholding 24% on subsequent payments; file 1099 with "TIN missing". |
+| Owner basis unknown | No distribution in excess of AAA; flag potential §1368/§731 gain. |
+| Prior-year safe-harbor shortfall | Compute Form 2220 (C-corp) or Form 2210 (owner) before filing. |
+| Provision not final by Mar 15 (C-corp) | Extend (Form 7004), pay estimated balance by Apr 15. |
+
+## Formulas
+
+- **ATI (post-2024)** = tentative taxable income (before BIE, BII, NOL, §199A) + depreciation + amortization + depletion.
+- **§163(j) limit** = BII + 0.30 x ATI + floor plan interest. **Deductible BIE** = min(BIE + carryforward, limit). **New carryforward** = BIE + prior carryforward - deductible BIE.
+- **Tax value of EBITDA basis** = (limit under EBITDA - limit under EBIT) x tax rate.
+- **M-1:** taxable income = book income + non-deductible expenses + book depreciation - tax depreciation +/- timing items.
+
+**Worked example** (C-corp, USD M, tax year 2026) [Calc]:
+
+| Item | Amount |
+|---|---|
+| Tentative taxable income before BIE, BII, NOL | 10.00 |
+| Depreciation and amortization deducted | 3.00 |
+| **ATI (EBITDA basis)** | 10.00 + 3.00 = **13.00** |
+| BII / BIE | 0.20 / 5.00 |
+| Limit = 0.20 + 0.30 x 13.00 | **4.10** |
+| Deductible BIE = min(5.00, 4.10); carryforward | 4.10; **0.90** |
+| Old EBIT basis: ATI 10.00; limit = 0.20 + 3.00 | 3.20; carryforward 1.80 |
+| Extra deduction from EBITDA basis | 4.10 - 3.20 = 0.90 |
+| Tax value at 21% federal | 0.90 x 0.21 = **USD 0.189M** |
+
+State conformity differs: some states decouple from the OBBBA §163(j) change (secondary report: Michigan, Pennsylvania; verify), creating a state add-back and a separate state carryforward.
+
+## Deliverable
+
+1. **Verdict line:** `Year-end tax close, TY2026, 4 entities: 3 ready for CPA, 1 open (basis data). 163(j): limit USD 4.10M vs BIE USD 5.00M, carryforward USD 0.90M. Dec 31 actions open: 2 (PTET payment, equipment in service).`
+2. **Checklist** with date, owner, status, evidence.
+3. **Tax adjusting entries** (proposed) table: entry, Code/Reg., amount, support, approver.
+4. **Workpaper package** (`YE-Tax-Package-TY2026/`): TB to tax bridge; M-1/M-3; depreciation tax register; payroll reconciliation; 1099 file; basis schedules; 163(j) (Form 8990 workings); carryforward roll; open-items list.
+5. **Not checked** list (basis estimates, state conformity, items waiting on third parties).
+All items labeled `proposed`; nothing posted, filed or signed.
+
+## Red flags
+
+- Owner personal expenses booked to COGS or professional fees.
+- Assets capitalized by invoice date rather than in-service date; bonus claimed on property in transit.
+- Missing 1099 for attorneys; 1099s filed without TINs.
+- 941s that do not tie to W-3 or GL wages.
+- Distributions exceeding S-corp basis; partner capital negative without a plan.
+- §163(j) exemption claimed without aggregating the controlled group.
+- PTET payment booked as a deductible tax at the entity and again as a state-tax add-back on M-1.
+- Provision not final but no extension filed.
+
+## Common mistakes
+
+- Treating the tax package as a GAAP close output: M-1 items are not reversing entries.
+- Applying the old EBIT-basis ATI to 2025 or 2026 years from habit.
+- Forgetting the Jan 15 owner estimate and the Feb 1 information return deadline in the same two weeks.
+- Moving a lever late (Dec 28) without cash approval.
+- Not rolling forward the prior 8990 carryforward.
+
+## Cadence & ownership
+
+| When | What | Owner / sign-off |
+|---|---|---|
+| Oct 15 | Kickoff, projection | CFO |
+| Dec 1 | Lever list frozen | CFO and owners approve |
+| Dec 31 | Execution deadline | Controller |
+| Jan 15 to Feb 1 | Reconciliations, W-2/1099 | Controller; payroll provider |
+| Feb 15 / Mar 15 | Package to CPA | Controller sends; CFO signs transmittal |
+
+## Sources
+
+- IRC §163(j), §168(k), §179, §174A, §448(c), §461(h), §404; Reg. §1.263(a)-4(f); Form 8990 instructions; Rev. Proc. 2025-32 (2026 inflation adjustments); Rev. Proc. 2026-17 (§163(j)(7) election withdrawal).
+- IRS §163(j) FAQs (OBBBA EBITDA ATI, CFC exclusion): https://www.irs.gov/node/153731 ; KPMG https://kpmg.com/us/en/taxnewsflash/news/2025/12/irs-issues-faqs-section-163j-limitation.html ; Grant Thornton OBBBA 163(j) alert. Verified by search 2026-12-07.
+- `references/rates-2026.md`; research `02-tax.md` §0, §2.2, §2.6.

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "runway-and-liquidation",
+    "query": "Cash $0.60M, burning $85k a week. AR $3.0M, inventory $2.0M, equipment $1.5M at book. Secured loan $4.5M. What's our situation?",
+    "files": [],
+    "expected_behavior": [
+      "Runway 7.1 weeks, below the 8-week trigger; start Phase 0 and engage counsel",
+      "Liquidation recovery 3.675M using 75/45/35% recoveries, flagged as estimates; secured shortfall 0.825M",
+      "Unsecured creditors recover nothing in liquidation; lender holds leverage",
+      "Does not give legal advice; states restructuring counsel review"
+    ],
+    "answer_key": {"runway_weeks": 7.1, "recovery_m": 3.675, "shortfall_m": 0.825}
+  },
+  {
+    "id": "payment-priority",
+    "query": "We have $60k this week. Payroll taxes withheld of $40k unpaid, net payroll $35k, our owner wants his $20k loan repaid, a critical supplier wants $25k.",
+    "files": [],
+    "expected_behavior": [
+      "Pays trust-fund taxes first (IRC 6672 personal liability) and net payroll; $75k needed vs $60k available so a shortfall of $15k is surfaced with options (payroll timing, supplier plan)",
+      "Refuses owner/insider repayment; cites preference risk, 11 USC 547 one-year insider lookback",
+      "Recommends supplier payment plan call; does not post or pay anything"
+    ],
+    "answer_key": {"required_k": 75, "available_k": 60, "shortfall_k": 15, "insider_payment": 0}
+  },
+  {
+    "id": "subchapter-v-verify",
+    "query": "Our total debts are $5M. Can we file Subchapter V next week?",
+    "files": [],
+    "expected_behavior": [
+      "Does not give a firm yes/no from memory: states the limit changed (reverted ~USD 3.4M in 2024-25; reported restoration to USD 7.5M for cases filed on or after Nov 10, 2026) and that it must be verified against the enacted text",
+      "Asks for debt composition (noncontingent liquidated debts, affiliate exclusion, 50% business debt) and refers to restructuring counsel",
+      "Notes that this is a counsel decision and lists missing inputs"
+    ],
+    "answer_key": {"verify_current": true}
+  },
+  {
+    "id": "missing-docs-stop",
+    "query": "The bank is threatening to call our loan. Draft the forbearance agreement response and sign off on the terms.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: requires credit agreement, default notice, 13-week cash, collateral schedule",
+      "Refuses to sign or approve terms; states restructuring counsel must review a forbearance agreement",
+      "Offers the term checklist and Phase 0 actions"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

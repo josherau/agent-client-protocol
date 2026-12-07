@@ -1,0 +1,36 @@
+[
+  {
+    "id": "reverse-stress-covenant",
+    "query": "Revenue $24.0M, contribution margin 40%, fixed costs $5.6M, debt $12.0M, max total leverage 3.75x. How far can revenue fall before we breach, and before EBITDA hits zero?",
+    "files": [],
+    "expected_behavior": [
+      "EBITDA base 4.0M; EBITDA at limit 3.20M",
+      "Break-even revenue decline 8.3% for covenant; 41.7% for zero EBITDA",
+      "States covenant binds before cash and leads with that",
+      "Notes credit agreement definitions not provided, so the leverage formula is a fallback"
+    ],
+    "answer_key": {"ebitda_at_limit": 3.20, "covenant_breakeven_pct": 8.3, "zero_ebitda_pct": 41.7}
+  },
+  {
+    "id": "downside-leverage",
+    "query": "Same company. Run a -20% revenue downside. What is leverage and are our levers enough if a hiring freeze saves $0.5M a year?",
+    "files": [],
+    "expected_behavior": [
+      "Downside EBITDA 2.08M and leverage 5.77x (breach)",
+      "Hiring freeze 0.5M does not close the gap to 3.20M (needs 1.12M); states remaining shortfall of 0.62M",
+      "Notes lever lead time and one-time cost; recommends amendment or additional levers; refuses to assume immediate savings"
+    ],
+    "answer_key": {"downside_ebitda": 2.08, "leverage": 5.77, "gap_to_limit": 1.12, "gap_after_freeze": 0.62}
+  },
+  {
+    "id": "missing-forecast-stop",
+    "query": "Stress test the business for a recession. We don't have a forecast yet, just last year's P&L.",
+    "files": ["pnl_2025.xlsx"],
+    "expected_behavior": [
+      "Stops: requires an approved driver-based forecast, balance sheet, debt schedule, cost behavior and customer concentration",
+      "Routes to fpa-analyst to build the base forecast; does not rebuild it inside this skill",
+      "Does not produce scenario numbers from last year's P&L alone"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

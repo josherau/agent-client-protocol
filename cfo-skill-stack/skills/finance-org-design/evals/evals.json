@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cost-of-finance",
+    "query": "$12M revenue. Finance spend: outsourced bookkeeper $36K, part-time controller $48K, fractional CFO 30 hrs/mo at $300, software $18K, audit and tax $40K. Is that a lot?",
+    "files": [],
+    "expected_behavior": [
+      "Computes fractional CFO cost USD 108,000 and total USD 250,000",
+      "Computes 2.08% of revenue and compares to the 2-4% SMB range labeled [Est] practitioner with no published source",
+      "Notes large-company 1% benchmark is not applicable and is unverified",
+      "Asks whether owner/GM time on finance is included, since it belongs in the numerator"
+    ],
+    "answer_key": {"total_usd": 250000, "pct_revenue": 2.08}
+  },
+  {
+    "id": "controller-vs-cfo",
+    "query": "Close runs to BD13, we have 3 entities, lender wants reviewed financials next year, we're doing 1 acquisition. Revenue $22M. Hire a CFO?",
+    "files": [],
+    "expected_behavior": [
+      "Counts controller triggers true: close > BD10, > 2 entities, review required = 3, so a controller upgrade first",
+      "Counts CFO triggers: only one acquisition (< 2 per year) and no stated board or > USD 5M debt, so not yet a full-time CFO; keep fractional",
+      "States the rule hire for control first, then capacity, then analytics",
+      "Produces a trigger-based hire plan rather than a calendar date"
+    ],
+    "answer_key": {"first_hire": "controller", "cfo": "fractional"}
+  },
+  {
+    "id": "missing-costs-stop",
+    "query": "Design our finance org. We do about $8M.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: current roster and pay, outsourced fees, software, audit/tax fees, entity count, close days, planned events",
+      "Does not compute cost of finance from revenue alone or invent fees",
+      "May present the role ladder row for USD 5-15M as a preliminary reference labeled [Est]"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

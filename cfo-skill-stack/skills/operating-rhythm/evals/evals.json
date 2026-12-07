@@ -1,0 +1,37 @@
+[
+  {
+    "id": "system-choice",
+    "query": "We're an owner-led distribution company with 11 employees and $6M revenue. Leadership meetings are chaos. What system do we run?",
+    "files": [],
+    "expected_behavior": [
+      "Recommends EOS-lite (scorecard, weekly 90-minute L10, quarterly rocks) or flash plus 4DX, not full OKRs",
+      "Requires a scorecard of 5-15 measurables with owners and asks for the KPI dictionary or runs kpi-architecture first",
+      "Specifies the Monday flash and its source map, marking lines that cannot be produced yet as not yet measurable",
+      "Gives the 12-week rollout with week 8 and week 12 checkpoints"
+    ],
+    "answer_key": {"system": "EOS-lite", "l10_minutes": 90}
+  },
+  {
+    "id": "meeting-economics",
+    "query": "Is our weekly 90-minute leadership meeting worth it? 8 people, loaded cost $75/hr. We assigned 10 to-dos and 9 got done; this quarter 28 rocks set and 21 done.",
+    "files": [],
+    "expected_behavior": [
+      "Meeting cost USD 46,800 per year (1.5 x 8 x 75 x 52)",
+      "To-do completion 90.0% meets the target",
+      "Rock completion 75.0% is below the 80% screen, so recommend scoping fewer rocks",
+      "Frames the test as decisions per meeting, not cost alone"
+    ],
+    "answer_key": {"annual_cost_usd": 46800, "todo_pct": 90.0, "rock_pct": 75.0}
+  },
+  {
+    "id": "flash-missing-feeds-stop",
+    "query": "Build me the Monday flash for this client.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: bank balances, AR/AP subledger, payroll calendar, CRM/backlog data, minimum-cash policy, 13-week model",
+      "Does not invent cash, sales or backlog numbers",
+      "Offers the template with each line marked not yet measurable"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

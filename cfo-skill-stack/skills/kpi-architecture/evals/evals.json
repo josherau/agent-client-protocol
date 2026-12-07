@@ -1,0 +1,37 @@
+[
+  {
+    "id": "roic-tree",
+    "query": "Sales $20.0M, EBIT $3.0M, tax 25%, NWC $4.0M, net PP&E $6.0M, other operating assets $0.5M, WACC 12%. Build the ROIC tree and tell me if we're creating value.",
+    "files": [],
+    "expected_behavior": [
+      "NOPAT = USD 2.25M (11.25% margin); invested capital USD 10.50M; capital turnover 1.905x",
+      "ROIC = 21.43%",
+      "Economic profit = (21.43% - 12.0%) x 10.50 = USD 0.99M, equal to 2.25 - 1.26",
+      "Labels WACC 12% as [Est] input and shows each derived calculation"
+    ],
+    "answer_key": {"nopat_musd": 2.25, "invested_capital_musd": 10.5, "roic_pct": 21.43, "economic_profit_musd": 0.99}
+  },
+  {
+    "id": "spc-noise",
+    "query": "Our weekly quote count baseline over 12 weeks has mean 100 and standard deviation 3.16. This week was 107 and two weeks ago was 104. Do I react?",
+    "files": [],
+    "expected_behavior": [
+      "Computes bands 100 +/- 2 x 3.16 = 93.7 to 106.3",
+      "107 is outside the upper band: investigate; 104 is inside: no action",
+      "Notes the run rule (3 consecutive weeks on one side of trend) as the second trigger",
+      "Says whether the direction is favorable and asks the owner to annotate the cause"
+    ],
+    "answer_key": {"upper_band": 106.3, "lower_band": 93.7, "react_107": true, "react_104": false}
+  },
+  {
+    "id": "no-model-stop",
+    "query": "Give me 15 KPIs for the board for my company.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and asks for the business model, 12-24 months of actuals, budget, source systems and KPI owners",
+      "Refuses to produce a generic list; explains metrics come from the value equation",
+      "Does not populate any targets"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

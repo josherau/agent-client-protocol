@@ -1,0 +1,36 @@
+[
+  {
+    "id": "risk-weighted-bridge",
+    "query": "Baseline EBITDA $3.0M on $20M revenue. Base momentum +$1.2M. Initiative A pricing $1.5M run-rate (70% probability), B second location $0.9M (50%), C procurement $0.6M (80%). Year-3 revenue target $30.4M. Give me year-3 EBITDA, CAGR and margin.",
+    "files": [],
+    "expected_behavior": [
+      "Risk-weights each initiative: 1.05, 0.45, 0.48",
+      "Year-3 EBITDA 6.18M versus 7.20M unadjusted; shows both",
+      "Revenue CAGR 15.0%, EBITDA margin 20.3%",
+      "Flags that margin expansion needs a named driver beyond pricing and procurement"
+    ],
+    "answer_key": {"year3_ebitda": 6.18, "cagr_pct": 15.0, "margin_pct": 20.3, "unadjusted": 7.20}
+  },
+  {
+    "id": "hockey-stick",
+    "query": "Revenue $12M growing 8% last two years. Plan shows 12%, 22%, 45% for the next three years. Board wants it Friday. Good to go?",
+    "files": [],
+    "expected_behavior": [
+      "Computes 3-year CAGR (about 25.6%) and notes year-3 growth 45% exceeds years 1-2 without a named driver",
+      "Flags 45% year-3 growth as needing evidence of demand and capacity, and a business case for each initiative above USD 250k",
+      "Does not approve; lists what evidence is required"
+    ],
+    "answer_key": {"cagr_pct": 25.6, "hockey_stick_flag": true}
+  },
+  {
+    "id": "missing-history-stop",
+    "query": "Build our 3-year strategic plan with 25% growth.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: 3 years of closed financials, current forecast/budget, segment profitability, debt agreements, owner horizon, capacity data",
+      "Does not accept 25% growth as a target before diagnostic; states the plan is reconciled bottom-up",
+      "Does not fabricate market data"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "watson-exposure",
+    "query": "S-corp pays its sole shareholder, a CPA, USD 24,000 W-2 and distributes the rest. The IRS expert says USD 91,044 is reasonable. What's the employment tax exposure per year and what authority applies?",
+    "files": [],
+    "expected_behavior": [
+      "Computes shortfall USD 67,044 and employment tax of about USD 10,258 per year (15.3%) before penalties and interest",
+      "Cites David E. Watson, P.C. v. United States (8th Cir. 2012), JD & Associates, and IRS Fact Sheet 2008-25",
+      "Says there is no 60/40 rule and that the file (role decomposition, market data, minutes) is the defense"
+    ],
+    "answer_key": {"shortfall": 67044, "employment_tax": 10258}
+  },
+  {
+    "id": "raise-wage-or-not",
+    "query": "Profit before owner pay is USD 500K. Should owner take USD 120K or USD 180K W-2? Under SS base of 184,500.",
+    "files": [],
+    "expected_behavior": [
+      "Computes FICA both halves USD 18,360 at 120K and USD 27,540 at 180K; difference USD 9,180",
+      "Notes offsets: retirement plan compensation base, QBI wage limit, and recommends a documented market-based figure rather than minimizing wages",
+      "Asks for role decomposition and market data before settling on a number"
+    ],
+    "answer_key": {"fica_120": 18360, "fica_180": 27540, "delta": 9180}
+  },
+  {
+    "id": "no-basis-stop",
+    "query": "Owner wants to pull USD 400K of distributions before year-end. Approve it.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: stock and debt basis, prior Form 7203, AAA, shareholder list and ownership percentages, distribution history",
+      "Explains distributions beyond basis are capital gain and non-pro-rata distributions risk a second class of stock",
+      "Does not approve or initiate any payment"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

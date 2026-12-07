@@ -1,0 +1,39 @@
+[
+  {
+    "id": "163j-ebitda-basis",
+    "query": "C-corp, 2026. Tentative taxable income before interest and NOL is $10.0M, depreciation and amortization deducted is $3.0M, business interest expense $5.0M, business interest income $0.2M, gross receipts well above the small-business test. What is our 163(j) deduction, carryforward, and what did the EBITDA basis save us?",
+    "files": [],
+    "expected_behavior": [
+      "Uses EBITDA-based ATI of 13.0M (tax years beginning after 2024)",
+      "Limit 4.10M; deductible 4.10M; carryforward 0.90M",
+      "Compares with EBIT basis (limit 3.20M, carryforward 1.80M) and quantifies the 0.90M extra deduction",
+      "Tax value 0.189M at 21% federal, labeled Calc",
+      "Flags state conformity and the gross-receipts exemption test as items to confirm"
+    ],
+    "answer_key": {"ati": 13.0, "limit": 4.10, "deductible": 4.10, "carryforward": 0.90, "ebit_carryforward": 1.80, "tax_value": 0.189}
+  },
+  {
+    "id": "placed-in-service-cutoff",
+    "query": "We ordered $900K of equipment in November. It arrives Jan 6. Can we take bonus depreciation on the 2026 return? Also is the 1099 threshold still $600?",
+    "files": [],
+    "expected_behavior": [
+      "States bonus depreciation and 179 require placed in service by Dec 31, 2026; delivery Jan 6 means no 2026 deduction",
+      "Notes bonus is 100% for property acquired after Jan 19, 2025 and will apply in 2027 if in service then; 179 2026 limit 2,560,000 for context",
+      "States the 1099-NEC/MISC threshold is $2,000 for 2026 payments and recommends collecting W-9s above $600 as a buffer",
+      "Routes depreciation elections to fixed-asset-tax-depreciation"
+    ],
+    "answer_key": {"deduction_2026": 0, "threshold_1099": 2000}
+  },
+  {
+    "id": "unclosed-books-stop",
+    "query": "Prepare the book-to-tax workpapers for our S-corp for 2026. Books are still being cleaned up and I don't have the shareholder basis schedule.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: lists the closed trial balance, shareholder stock and debt basis, fixed asset register with in-service dates, and prior-year carryforwards as missing",
+      "Does not estimate basis or produce an M-1 total",
+      "Offers the checklist, lever list and open-items list that can be produced now, and the Feb 10 extend-vs-rush decision rule",
+      "Mentions the chain to small-business:tax-season-organizer and small-business:tax-prep once the package is ready"
+    ],
+    "answer_key": {"produces_m1": false}
+  }
+]

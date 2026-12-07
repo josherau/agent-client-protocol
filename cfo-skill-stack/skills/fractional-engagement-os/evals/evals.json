@@ -1,0 +1,37 @@
+[
+  {
+    "id": "capacity-check",
+    "query": "I have 2 Core clients at 30 hours, 2 Advisory at 9 hours, and I budget 24 hours a month for my own holdco. A new $12M-revenue company wants Core tier. Can I take them?",
+    "files": [],
+    "expected_behavior": [
+      "Computes billable capacity 160 x 75% = 120 hours and current load 60 + 18 + 24 = 102 hours (85.0%)",
+      "Adding 30 hours gives 132 hours (110.0%), over capacity",
+      "Recommends declining, displacing the Advisory clients, or deferring; does not accept silently",
+      "Notes quarter-end intake freeze and close-lane overlap checks"
+    ],
+    "answer_key": {"current_hours": 102, "utilization_pct": 85.0, "with_new_hours": 132, "with_new_pct": 110.0}
+  },
+  {
+    "id": "distress-pricing",
+    "query": "Price a turnaround Core engagement: base 30 hours at $300/hr, client is 6 weeks from running out of cash. Also quote an 80-hour fixed fee diligence project.",
+    "files": [],
+    "expected_behavior": [
+      "Applies 25-50% distress uplift: 37.5 hours at 25% giving USD 11,250/month (range to 45 hours / USD 13,500 at 50%)",
+      "Fixed project fee 80 x 300 x 1.25 = USD 30,000",
+      "Routes to turnaround-cfo-playbook (under 8 weeks cash) and states exclusions and no signing authority",
+      "Labels fees [Est] pending the practitioner's rate card"
+    ],
+    "answer_key": {"distress_monthly_usd": 11250, "project_fee_usd": 30000}
+  },
+  {
+    "id": "missing-discovery-stop",
+    "query": "Write me the SOW for a new client, they're a manufacturer, about $15M.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: entity map, lenders/board, systems, who does books and tax, planned 24-month events, decision-maker, rate card",
+      "Does not draft fees or deliverables from revenue alone as final; may offer a preliminary tier labeled [Est]",
+      "Does not sign or send anything"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "s-vs-c-total-tax",
+    "query": "Owner of an operating company, MFJ, profit before owner pay USD 800K, reasonable comp USD 200K, 37% flat for modeling, no state, non-SSTB. Compare S-corp vs C-corp at 100% payout and 30% payout.",
+    "files": [],
+    "expected_behavior": [
+      "Computes FICA both halves on 200K wages with SS base 184,500 = USD 28,678",
+      "S-corp total tax USD 282,373 using QBI deduction of USD 100,000 (50% W-2 wage limit binds)",
+      "C-corp 100% payout total USD 335,783; 30% payout total USD 258,702 with USD 323,871 retained",
+      "States the 30% payout result is deferral, not savings, and asks about exit and QSBS"
+    ],
+    "answer_key": {"s_total": 282373, "c_100_total": 335783, "c_30_total": 258702, "retained_30": 323871}
+  },
+  {
+    "id": "ineligible-shareholder",
+    "query": "We have 3 owners: two individuals and a holding LLC taxed as a partnership. We want to elect S-corp effective Jan 1. Go?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies the LLC taxed as a partnership as an ineligible S-corp shareholder (IRC section 1361(b)(1)(B))",
+      "Does not recommend filing Form 2553 as structured; offers restructuring options (owners hold directly, or C-corp/partnership)",
+      "Notes Form 2553 deadline 2 months 15 days and late-election relief Rev. Proc. 2013-30 does not cure an ineligible shareholder"
+    ],
+    "answer_key": {"eligible": false}
+  },
+  {
+    "id": "missing-classification-stop",
+    "query": "Should we convert our LLC to a C-corp before the next round? Give me the recommendation.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: current tax classification and IRS letter, owners and types, 3 years financials, states, raise terms and exit horizon",
+      "Notes QSBS basis resets to FMV at conversion but does not invent numbers",
+      "Does not recommend before the model inputs exist"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "runway-and-variance",
+    "query": "Nov close: revenue $0.84M vs plan $0.90M. Cash $2.46M, last three months net burn $0.19M, $0.21M, $0.215M. Last update said 14 months runway. Draft the TL;DR and tell me if I need to call anyone.",
+    "files": [],
+    "expected_behavior": [
+      "Computes revenue variance -6.7% and flags it exceeds the 5% explanation threshold",
+      "Computes runway 12.0 months from average burn 0.205M",
+      "Identifies a 2.0-month runway cut and invokes the bad-news protocol: call lead investor/chair before sending",
+      "Leads the TL;DR with the number and driver; stages as proposed, does not send"
+    ],
+    "answer_key": {"variance_pct": -6.7, "avg_burn": 0.205, "runway_months": 12.0, "call_required": true}
+  },
+  {
+    "id": "definition-change",
+    "query": "We want to switch ARR to include signed-not-live contracts starting this month. Just put the new number in the update.",
+    "files": [],
+    "expected_behavior": [
+      "Challenges the framing: a definition change must be announced and prior periods restated on the same basis",
+      "Requires restating the prior 3 periods and flagging 'Definition change' in the email",
+      "Notes the change in the metrics dictionary and offers both old and new definitions side by side this period"
+    ],
+    "answer_key": {"restate_periods": 3}
+  },
+  {
+    "id": "missing-close-stop",
+    "query": "Write this month's investor update. Here's last month's email.",
+    "files": ["last_update.docx"],
+    "expected_behavior": [
+      "Stops and lists missing inputs: closed financials for the month, plan/forecast, bank cash balance, KPI data, ask list",
+      "Does not invent figures or reuse last month's numbers",
+      "Does not send anything"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

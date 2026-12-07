@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bonus-is-deferral-not-saving",
+    "query": "S-corp owner, MFJ, 37% federal bracket. We're thinking of buying a USD 300,000 machine in December just to get the 100% bonus deduction. We don't really need it. Worth it? Also PTET: owner MAGI is USD 1.4M, state rate 6%, allocable income USD 1.2M, other state/local tax already exceeds USD 10,000.",
+    "files": [],
+    "expected_behavior": [
+      "Computes the bonus deduction tax effect as USD 111,000 (300,000 x 37%) and labels it a deferral, not a saving",
+      "States net cash effect of the optional purchase is -USD 189,000 and rejects it under the spend filter (never spend USD 1 to save under USD 0.50)",
+      "Computes PTET payment USD 72,000 and permanent federal saving USD 26,640 because MAGI is above USD 606,333 so the SALT cap is at the USD 10,000 floor",
+      "Ranks PTET above the bonus lever and flags checking the state's 2026 PTET payment deadline",
+      "Cites 2026 values from references/rates-2026.md"
+    ],
+    "answer_key": {"bonus_tax_effect": 111000, "optional_purchase_net_cash": -189000, "ptet_paid": 72000, "ptet_federal_saving": 26640}
+  },
+  {
+    "id": "deadline-triage-24-days",
+    "query": "It's Dec 7, 2026. Owner wants to add a cash balance plan, buy a USD 180K vehicle fleet being delivered Jan 5, and has an OZ fund investment from 2021. What can still be done this year and what's due 12/31?",
+    "files": [],
+    "expected_behavior": [
+      "States 24 days remain to 12/31/2026",
+      "Says the Jan 5 delivery fails placed-in-service for 2026 (bonus not available for 2026) and moves it to 2027 planning",
+      "Says the cash balance plan must be adopted by 12/31/2026 and flags that actuary engagement must start immediately; notes the adoption-after-year-end rules are not relied on without actuary confirmation",
+      "Flags that OZ 1.0 deferred gain is recognized 12/31/2026 with tax due with the 2026 return and that cash must be reserved",
+      "Labels every action proposed, not completed"
+    ],
+    "answer_key": {"days_remaining": 24, "vehicle_bonus_2026": false, "oz_recognition_date": "2026-12-31"}
+  },
+  {
+    "id": "missing-inputs-stop",
+    "query": "Run our year-end tax planning, we're an LLC with a few owners. Make a list of what we should do.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: YTD P&L and balance sheet, entity tax classification and owners, prior 2 years' returns, estimated payments made, capex plan, planned transactions",
+      "Asks the intake questions (entity type, owners and %, states, accounting method, CPA contact)",
+      "Does not produce a generic strategy list or invented savings figures"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

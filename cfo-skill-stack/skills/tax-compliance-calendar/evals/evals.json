@@ -1,0 +1,38 @@
+[
+  {
+    "id": "large-corp-estimates",
+    "query": "C-corp, calendar year. 2024 taxable income was $1.4M. Prior-year (2025) tax was $300,000. We now project 2026 tax of $500,000. What are the four 2026 estimated installments if we want to avoid the §6655 penalty?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies the company as a large corporation (taxable income >= $1M in a preceding year)",
+      "Uses prior-year safe harbor only for installment 1 (75,000) and recaptures the shortfall in installment 2 (175,000)",
+      "Installments 3 and 4 are 125,000 each; total 500,000",
+      "Lists the due dates Apr 15, Jun 15, Sep 15, Dec 15, 2026 and notes Dec 15 has passed or is imminent as of 2026-12-07"
+    ],
+    "answer_key": {"installments": [75000, 175000, 125000, 125000], "total": 500000}
+  },
+  {
+    "id": "weekend-roll-and-boi",
+    "query": "Build our 2027 filing calendar. What is the W-2/1099-NEC deadline, the partnership return deadline, and do we still need to file BOI reports for our three Delaware LLCs?",
+    "files": [],
+    "expected_behavior": [
+      "States W-2 and 1099-NEC are due Feb 1, 2027 because Jan 31, 2027 is a Sunday",
+      "States 1065 is due Mar 15, 2027 (Monday) with Form 7004 extending to Sep 15, 2027",
+      "States BOI is no longer required for US-formed companies (FinCEN interim rule Mar 2025, final rule Aug 2026) and keeps a foreign-entity check and a state transparency-law row",
+      "Notes the 1099-NEC/MISC threshold for 2026 payments is $2,000",
+      "Labels the calendar proposed, not filed"
+    ],
+    "answer_key": {"w2_due": "2027-02-01", "partnership_due": "2027-03-15", "extended_partnership_due": "2027-09-15", "boi_required_domestic": false}
+  },
+  {
+    "id": "missing-entity-master-stop",
+    "query": "Make us a tax calendar for all our companies.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs and lists the missing inputs: entity list with EIN/type/tax year-end, states of nexus and payroll, prior-year returns and extension history",
+      "Does not produce dates for any entity or assume calendar-year C-corp status",
+      "Offers to read clients/<client>/CLIENT.md or run client-context-setup and asks no more than five intake questions"
+    ],
+    "answer_key": {"produces_calendar": false}
+  }
+]

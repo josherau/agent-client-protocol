@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cap-binds-gift-stacking",
+    "query": "Founder, C-corp stock issued 3/1/2026, basis USD 100,000. Selling in April 2031 for USD 20M. What's the QSBS tax and what changes if she gifts a third to each of two non-grantor trusts first?",
+    "files": [],
+    "expected_behavior": [
+      "Computes cap = max(15M, 10 x 100,000 = 1M) = USD 15,000,000; 100% exclusion at 5 years for stock issued after 7/4/2025",
+      "Computes taxable gain USD 4,900,000 and tax USD 1,166,200 at 23.8%",
+      "Explains each non-grantor trust is a separate taxpayer with its own cap, gain per holder about 6.63M so taxable about zero, but flags anti-abuse, completed-gift and valuation risk",
+      "Notes grantor trusts do not multiply the cap and California does not conform"
+    ],
+    "answer_key": {"cap": 15000000, "excluded": 15000000, "taxable": 4900000, "tax": 1166200}
+  },
+  {
+    "id": "tier-timing",
+    "query": "QSBS issued Sept 2025. Buyer wants to close March 2029. Gain is USD 10M. Wait until Sept 2030?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies March 2029 as ~3.5 years: 50% tier, USD 5M excluded, USD 5M taxed at 28% + 3.8% NIIT = USD 1,590,000",
+      "Identifies Sept 2030 as 5 years: 100% exclusion (within USD 15M cap), tax USD 0",
+      "States value of waiting USD 1,590,000 before time value and deal risk, and suggests earnout/installment alternatives with the caveat on caps"
+    ],
+    "answer_key": {"tax_at_3_5_years": 1590000, "tax_at_5_years": 0}
+  },
+  {
+    "id": "missing-ledger-stop",
+    "query": "Do we qualify for QSBS? We're a software company, converted from an LLC a while back.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: conversion date and entity history, stock ledger with issuance dates and consideration, gross-asset balance sheets at each issuance, redemption history, holder basis",
+      "Explains that for converted LLCs the clock and basis start at conversion with FMV basis",
+      "Does not state a conclusion on qualification"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

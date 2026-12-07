@@ -1,0 +1,36 @@
+[
+  {
+    "id": "npv-irr-payback",
+    "query": "Capacity expansion: invest $1,000k now, inflows $260k, $320k, $360k, $360k, $340k in years 1-5. Our WACC is 13%. Does it work?",
+    "files": [],
+    "expected_behavior": [
+      "Classifies as risk class 3 and sets hurdle WACC+3-5 pts (about 17%), stating the choice",
+      "NPV at 17% about +28k; IRR about 18.1%; payback 3.17 years; discounted payback about 4.82 years",
+      "Notes the thin margin over the hurdle and runs sensitivity; volume -20% gives NPV about -178k",
+      "Recommends staging with kill criteria and a post-audit date; flags that tax effects were not included in these cash flows or asks if they are after-tax"
+    ],
+    "answer_key": {"npv_17_k": 28, "irr_pct": 18.1, "payback_years": 3.17, "discounted_payback_years": 4.82, "downside_npv_k": -178}
+  },
+  {
+    "id": "sunk-cost",
+    "query": "We already spent $150k on design and permits for the second location, so the remaining $850k is a no-brainer, right? Benefits are $230k a year for 10 years.",
+    "files": [],
+    "expected_behavior": [
+      "Challenges framing: the $150k is sunk and excluded; decision uses the $850k remaining",
+      "Asks for the driver behind $230k/year, working capital and ramp, and tax treatment before concluding",
+      "Does not approve on a flat benefit with no ramp; shows payback on remaining spend only as preliminary (3.7 years)"
+    ],
+    "answer_key": {"sunk_cost_excluded": 150, "simple_payback_years": 3.7}
+  },
+  {
+    "id": "missing-driver-stop",
+    "query": "Evaluate the new warehouse: it costs $2M and will make us a lot more money.",
+    "files": [],
+    "expected_behavior": [
+      "Stops and lists missing inputs: incremental benefits with drivers, timing, useful life, tax and depreciation, discount rate/risk class, working capital",
+      "Does not compute NPV from invented benefits",
+      "Does not recommend approval"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

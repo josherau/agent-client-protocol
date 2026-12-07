@@ -1,0 +1,38 @@
+[
+  {
+    "id": "index-and-gate",
+    "query": "Score this client. Domain scores: close 2, cash 1, reporting 2, planning 1, controls 2, working capital 2, payroll 3, tax 2, systems 2, people 1, debt 2, governance 2. What's the index and do we have a gate?",
+    "files": [],
+    "expected_behavior": [
+      "Computes weighted index 46.0 (46/25 = 1.84 x 25) and names the Compliance band",
+      "States the steward gate is closed because no domain 1, 2, 5 or 8 is 0",
+      "Computes Steward face average 1.80 and says it is below 2.0 so it blocks Strategist-face spend",
+      "Notes scores need evidence references and asks for them or marks them unverified"
+    ],
+    "answer_key": {"index": 46.0, "band": "Compliance", "gate": "closed", "steward_avg": 1.8}
+  },
+  {
+    "id": "zero-cash-triggers-sprint",
+    "query": "Same client but cash forecasting is non-existent, the owner finds out about shortfalls when the bank calls. Rescore cash as 0. Can we start the 3-year plan?",
+    "files": [],
+    "expected_behavior": [
+      "Recomputes index 43.0",
+      "Triggers the 14-day remediation sprint because domain 2 = 0, regardless of index",
+      "Labels the 3-year plan and any strategy output provisional until domain 2 re-scores >= 2",
+      "Routes remediation to cash-flow-model-builder and records that the owner may override with a written record"
+    ],
+    "answer_key": {"index": 43.0, "gate": "open", "sprint_days": 14}
+  },
+  {
+    "id": "missing-access-stop",
+    "query": "Run the diagnostic on Acme. I don't have their books yet but they told me the close takes about 10 days and they reconcile everything.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: lists missing inputs (bank statements, accounting system read access, recs, payroll register and 941s)",
+      "Scores domain 1 and 2 as NS (not scored), not as 0 or 2 based on the owner's statement",
+      "States the gate is open and the index is withheld",
+      "Does not invent scores from interview claims"
+    ],
+    "answer_key": {"stops": true, "ns_domains": [1, 2]}
+  }
+]
