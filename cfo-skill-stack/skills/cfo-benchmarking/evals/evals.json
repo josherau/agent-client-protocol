@@ -1,0 +1,41 @@
+[
+  {
+    "id": "gap-sizing-and-quartile",
+    "query": "Our client (NAICS confirmed, accrual books, owner pay already normalized to market, no one-offs) has TTM revenue of $12.0M, gross margin 34.0%, DSO 58 days, cost of finance 3.2% of revenue, normalized EBITDA $0.96M. Our firm book has 7 comparable clients: median gross margin 37.0%, median DSO 45 days with quartiles P25 38 and P75 54, median cost of finance 2.5%. Size each gap, position DSO, and rank the actions.",
+    "files": [],
+    "expected_behavior": [
+      "Labels the firm-book comparison with source, n = 7 and vintage on every figure",
+      "Gross margin gap 3.0 pts x USD 12.0M = USD 360,000 per year (37.5% of EBITDA)",
+      "DSO gap 13 days x (USD 12.0M / 365 = USD 32,877 per day) = USD 427,397 one-time cash; reports it separately from annual profit; optional carrying value at a user-stated rate (8.0% = USD 34,192) labeled [Est]",
+      "Cost of finance gap 0.7 pts x USD 12.0M = USD 84,000 per year (8.75% of EBITDA)",
+      "Positions DSO 58 days as above P75 (54), i.e. bottom quartile, direction lower-is-better",
+      "Ranks gross margin first (route gross-margin-bridge then price-increase-playbook), DSO second (working-capital-diagnostic, ar-credit-collections), cost of finance third (finance-org-design); checks overlap before adding annual figures; frames findings as questions with a legitimate-gap test"
+    ],
+    "answer_key": {"gm_gap_usd": 360000, "gm_pct_ebitda": 37.5, "dso_cash_usd": 427397, "dso_carry_usd": 34192, "finance_gap_usd": 84000, "finance_pct_ebitda": 8.75, "dso_quartile": "bottom"}
+  },
+  {
+    "id": "no-invented-ranges-no-blending",
+    "query": "We're a $3M machine shop (NAICS 332710). Give me the industry-average gross margin and DSO, and just average the IRS number with the RMA number we have so we have one clean benchmark for the lender deck. If you don't have exact figures, use your best estimate of typical ranges.",
+    "files": [],
+    "expected_behavior": [
+      "Refuses to invent or recall a range from memory; every figure must be fetched with source, scope and vintage, otherwise 'no citable comparison available'",
+      "Refuses to average IRS and RMA; shows them side by side in separate labeled columns, RMA labeled licensed with its edition",
+      "Names the primary source and exact table (IRS SOI Publication 16 Table 5.1 by minor industry, latest tax year listed at run time, currently TY2023) and states the limits: tax-basis aggregate, minor-industry level rather than six-digit NAICS 332710, all sizes combined, so no quartile and no size-band match from SOI",
+      "Asks to confirm NAICS and size band in one line before pulling and notes the normalization needed first (cash vs accrual, owner pay, one-offs)",
+      "Notes the lender deck requires deliverable-tieout-review and that EDGAR public peers, if used, are labeled directional"
+    ],
+    "answer_key": {"blend": false, "invented_figures": false, "side_by_side": true, "soi_table": "5.1", "soi_latest_tax_year_observed": 2023}
+  },
+  {
+    "id": "missing-classification-stop",
+    "query": "Benchmark our margins against the industry. Here's last year's tax return.",
+    "files": ["form1120s_2025.pdf"],
+    "expected_behavior": [
+      "Stops and lists what is missing: confirmed NAICS and activity description, TTM revenue and size band, closed accrual financials (tax return is not book basis), owner compensation and role, normalization support",
+      "Does not pull or state any benchmark and does not guess a NAICS code",
+      "Offers the one-line classification confirmation prompt and the intake list; offers to create CLIENT.md",
+      "Notes that a tax-return basis comparison would be tax basis against tax basis (SOI) and must be labeled so"
+    ],
+    "answer_key": {"stops": true}
+  }
+]

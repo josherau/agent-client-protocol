@@ -64,6 +64,8 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Where should capital go across the portfolio" | `holdco-capital-allocation` → `cost-of-capital` → `business-case-evaluator` |
 | "Distribution / dividend" | `covenant-compliance-tracker` (distribution test) → `distributions-and-payout-policy` |
 | "New client / onboarding" | `client-context-setup` → `finance-health-diagnostic` → `fractional-engagement-os` |
+| "Reporting calendar / what do we send whom / monthly package for a client" | `client-context-setup` → `kpi-architecture` (if no dictionary) → `reporting-package-system` → builder per audience (`anthropic-skills:cb5-client-report`, `advisory:management-report` / `advisory:dashboard` / `advisory:flux` then `advisory:brand`, `board-pack-builder`, `lender-reporting-package`, `investor-update-writer`) → `deliverable-tieout-review` |
+| "How do we compare / are our margins normal / what is the gap worth" | `client-context-setup` → `cfo-benchmarking` → `advisory:benchmark` → lever skill for the top gaps (`working-capital-diagnostic`, `gross-margin-bridge`, `price-increase-playbook`, `spend-and-vendor-optimization`, `headcount-cost-modeling`) → `deliverable-tieout-review` |
 
 ## Event programs
 

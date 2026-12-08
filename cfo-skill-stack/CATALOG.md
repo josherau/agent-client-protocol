@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-86 new skills in 9 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+88 new skills in 10 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -138,6 +138,13 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 | `purchase-price-allocation` | ASC 805 PPA, opening balance sheet, §1060/Form 8594 | purchase-accounting-and-opening-balance-sheet | 03 |
 | `finance-integration-100-day` | Day-1 to Day-100 finance integration, synergy tracking scorecard | finance-integration-100-day, synergy-tracking-and-integration-scorecard | 03, 00 |
 | `exit-readiness-program` | 12–24 month exit readiness, value-driver scorecard, data room, banker selection | — | 03 |
+
+## 9 · Reporting & benchmarking
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `reporting-package-system` | Audience matrix (owner, management, board, lender, investor, holdco) with cadence, due BD, KPI pack and sign-off; commentary standard; brand/builder routing (Closed by Five, Koen Advisors, board/lender/investor skills); tie-out gate; per-client reporting calendar, version and send log | — | 06, 00 |
+| `cfo-benchmarking` | Benchmark program: families, source hierarchy with vintage and access route, normalization, quartile position, gap-to-USD sizing, prioritized action plan routed to lever skills (`advisory:benchmark` retrieves and renders) | — | 05, 06 |
 
 ## Routing to existing skills (not rebuilt)
 

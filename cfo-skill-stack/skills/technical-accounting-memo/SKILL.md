@@ -91,14 +91,14 @@ Topic-specific templates and decision trees live in the reference files. Length:
 
 | Condition | Rule | Authority |
 |---|---|---|
-| Debt PV change ≥ 10% | Extinguishment | ASC 470-50-40-10 |
-| Lease term ≤ 12 months, no reasonably certain purchase option | Short-term election available by class | ASC 842-20-25-2 |
-| Substantially all FV of gross assets in one asset or group | Asset acquisition, not a business | ASC 805-10-55-5A |
+| Debt PV change ≥ 10% | Extinguishment | ASC 470-50-40-10 [unverified at primary source: ASC login-only; fasb.org unreachable] |
+| Lease term ≤ 12 months, no reasonably certain purchase option | Short-term election available by class | ASC 842-20-25-2 [unverified at primary source: ASC login-only; fasb.org unreachable] |
+| Substantially all FV of gross assets in one asset or group | Asset acquisition, not a business | ASC 805-10-55-5A [unverified at primary source: ASC login-only; fasb.org unreachable] |
 | Goodwill amortization elected | Up to 10 years; test only on triggering event | ASC 350-20 (ASU 2014-02, 2021-03) |
-| 409A appraisal > 12 months old or material event since | Not safe harbor | Treas. Reg. 1.409A-1(b)(5)(iv)(B) |
+| 409A appraisal > 12 months old or material event since | Not safe harbor | Treas. Reg. §1.409A-1(b)(5)(iv)(B)(1), (2)(i) |
 | Capitalized engineering cost > 60% of engineering payroll | Audit flag [H] | ASC 350-40 |
 | Allowance > 5% of gross B2B AR or flat for years | Review method [H] | ASC 326-20 |
-| Auditor-drafted statements, management lacks SKE | Independence and deficiency issue | AICPA ET 1.295 |
+| Auditor-drafted statements, management lacks SKE | Independence and deficiency issue | AICPA ET 1.295 [unverified at primary source: AICPA host unreachable] |
 
 ## Formulas
 
@@ -155,7 +155,7 @@ Less than 10%: **modification**. No gain or loss. Lender fee USD 20,000 is capit
 
 ## Sources
 
-- FASB ASC 842, 718, 805, 350, 326, 810, 470, 205-40, 855, 250; ASUs as cited in each reference file. Verify paragraph cites against the Codification (law as of 2026-12-07).
-- AICPA Valuation of Privately-Held-Company Equity Securities Issued as Compensation; AICPA/ASA business combination valuation practice aid.
-- Treas. Reg. 1.409A-1(b)(5)(iv)(B).
+- FASB ASC 842, 718, 805, 350, 326, 810, 470, 205-40, 855, 250; ASUs as cited in each reference file. ASC paragraph cites and ASU effective dates in this skill: [unverified at primary source: ASC login-only; fasb.org ASU PDFs unreachable (HTTP 403) on 2026-12-08]. Verify against the Codification before issuing a memo.
+- AICPA Valuation of Privately-Held-Company Equity Securities Issued as Compensation; AICPA/ASA business combination valuation practice aid [unverified at primary source: AICPA host unreachable].
+- Treas. Reg. §1.409A-1(b)(5)(iv)(B) (verified 2026-12-08 at eCFR).
 - Research: `research/01-accounting-audit-controls.md` §2.2, 2.4-2.5, 2.7-2.11.
