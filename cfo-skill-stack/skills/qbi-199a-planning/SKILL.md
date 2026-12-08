@@ -159,3 +159,4 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 - IRC §199A; Treas. Reg. §§1.199A-1 to -6; Rev. Proc. 2019-38 §3.03(A)-(C) (separate books; 250 hours per year, or in any 3 of 5 consecutive years for enterprises of 4 or more years; contemporaneous records); OBBBA P.L. 119-21 (permanence, range USD 75,000/150,000, USD 400 minimum).
 - Verified 2026-12-08 at primary sources: thresholds USD 201,750 single / USD 403,500 MFJ (range tops USD 276,750 / USD 553,500) per Rev. Proc. 2025-32 §4.26; range USD 75,000/150,000 per §199A(b)(3)(B), (d)(3)(A) as amended by OBBBA §70105(a); USD 400 minimum and USD 1,000 QBI floor per §199A(i), indexed after 2026 under §199A(i)(3) (rounded to a multiple of USD 5).
 - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.14.
+- For tax years beginning in 2027, use references/rates-2027.md.

@@ -58,7 +58,7 @@ Definitions: too cheap(p) = count(TC >= p); not cheap(p) = 30 - count(C >= p); n
 | 20 | 0 | 30 | 0 | 23 | 7 | 10 |
 | 22 | 0 | 30 | 0 | 26 | 4 | 16 |
 
-Crossings (linear interpolation between USD 1 grid points): PMC 10.75, PME 19.40, OPP 14.00, IPP 14.57 (cheap and expensive cross between USD 14 and 15: at 14, 11 - 7 = +4; at 15, 8 - 10 = -2; 14 + 4 / (4 + 2) = 14.67 by rounded counts; the unrounded script value is 14.57 `[Calc]`).
+Crossings (linear interpolation between USD 1 grid points): PMC 10.75, PME 19.40, OPP 14.00, IPP 14.57 (cheap and expensive cross between USD 14 and 15: at 14, 11 - 7 = +4; at 15, 7 - 10 = -3; 14 + 4 / (4 + 3) = 14.57 `[Calc]`).
 
 ## 3. Gabor-Granger rule used to generate responses
 

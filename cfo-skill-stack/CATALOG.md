@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-111 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+113 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -57,6 +57,7 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 | `close-process-design` | Close calendar, task owners, materiality/review thresholds, recon risk-rating, days-to-close benchmark plan (executes via **[existing]** `close:*`) | close-calendar-and-thresholds | 01 |
 | `income-tax-provision` | ASC 740 private co: current/deferred, valuation allowance, uncertain positions, RTP, ASU 2023-09 disclosures | income-tax-provision-smb, income-tax-provision-asc740 | 01, 02 |
 | `audit-readiness` | Review vs audit vs compilation decision, auditor selection, first-year audit, SAS 145-ready PBC list & timeline | assurance-level-and-auditor-selection, audit-readiness-pbc | 01 |
+| `related-party-and-concentration` | Related-party register (ASC 850, §482, §267, §4958 tests kept separate); price-defence file (comparable price, cost plus, Reg. §1.482-1/-9); disinterested-approval record; disclosure and audit checklist (Reg. S-X 4-08(k), Item 404, AS 2410/AU-C 550 tagged); §482/§267/§4958 exposure in USD; concentration scorecard (top-customer %, HHI, revenue and contribution at risk, runway after loss, valuation and lender view); de-concentration plan with quarterly targets | — | new |
 | `audit-close-out` | Fieldwork management, summary of unadjusted differences, AJE/PAJE handling, management rep letter, auditor comms | audit-adjustments-and-reps, audit-fieldwork-and-adjustments | 01, 00 |
 | `internal-controls-design` | COSO-lite scorecard, one risk-and-control matrix shared with the PBC, SoD matrix with compensating controls, delegation of authority, fraud-risk assessment, SOC report reliance, SOX-readiness path | smb-controls-design, coso-controls-assessment, segregation-of-duties-and-doa, fraud-risk-and-red-flags, sox-readiness-ipo-path, soc-report-vendor-reliance | 01, 00 |
 
@@ -114,6 +115,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `customer-product-profitability` | Cost-to-serve, whale curve, SKU/customer rationalization | — | 05 |
 | `ai-and-usage-based-pricing` | AI/platform/usage rate card: per-unit cost stack (inference, human-in-the-loop p50/p90, support, compliance), value metric, rails-vs-reads split, architecture choice (hybrid, rails + service, credits, enterprise licence, outcome), automation-cannibalisation test, price books, fences, WTP research, pilots, red-team | — | pricing-research |
 | `healthcare-pricing-and-reimbursement` | Reimbursement-anchored healthcare pricing (CY2026/CY2027 PFS and OPPS AI codes, payer mix, global/professional/technical billing map, MSO-PC) with AKS safe-harbor, FMV, Stark, Florida fee-splitting, beneficiary-inducement and IRC 4958 tests and counsel sign-off gates | — | pricing-research |
+| `healthcare-entity-structuring` | MSO/friendly-PC structure and management-fee FMV (fixed vs percentage), corporate practice of medicine screen (Florida verified, others tagged), Stark and Anti-Kickback structure tests (42 CFR 411.357(d), (l); 1001.952(d)), contractor-reader classification and licensure where the patient is, Medicare reassignment (42 CFR 424.80) and billing-entity enrollment; risk-tier table (who employs readers × who bills × fee method); per-read FMV test against CPT 93010 | — | new |
 | `ai-unit-economics` | Gross margin and unit economics for an AI service: inference COGS per unit (model API, GPU, reviewer cost per read, QA sampling), cost-to-serve per customer, contribution margin by price line and break-even reviewer cost, capitalised internal-use software (ASC 350-40, ASU 2025-06), R&D credit and §174A interaction, regulated-AI overhead (21 CFR 820 QMSR, 510(k) and establishment fees) | — | pricing-research |
 | `gross-margin-bridge` | Price/volume/mix/cost/FX margin bridge | gross-margin-bridge-pvm | 05 |
 | `sales-comp-margin-design` | Commission plans tied to margin/cash, cost-of-sales benchmarks | — | 05 |

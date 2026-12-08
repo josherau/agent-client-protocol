@@ -172,4 +172,5 @@ At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is
 
 - IRC §§1361, 1362, 1363(d), 1371(e), 1374, 1375, 1377(b), 351, 357(c), 1202, 1401(b)(2), 164(f); Treas. Reg. §§1.1361-1(l), 1.1362-6, 301.7701-3; Rev. Rul. 2004-59 [unverified at primary source: text not retrieved]; Rev. Proc. 2013-30; Rev. Proc. 2022-19 §§2.03, 3.02-3.06.
 - `references/rates-2026.md` for all rates; OBBBA P.L. 119-21.
+- For tax years beginning in 2027, use references/rates-2027.md.
 - Research corpus: `research/02-tax.md` §2.10. Verify current as of 2026-12-07.

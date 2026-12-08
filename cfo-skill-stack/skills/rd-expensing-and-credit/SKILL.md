@@ -157,3 +157,4 @@ Benchmark: practitioner claim that the ASC credit is about 6-10% of qualified wa
 - Primary: IRC §§174(a)(2)(B), 174A(a), (c), (d)(3), 41(b)(3), (c), (d), (h), 280C(c)(2), 3111(f), 59(e), 448(c); Treas. Reg. §1.41-4; P.L. 119-21 §70302(f); Rev. Proc. 2025-28 §§3.02-3.04, 8.02-8.03; Form 6765 instructions (rev. Dec 2025). Verified at primary source 2026-12-08.
 - Not verified: the 1/10/2022 refund-claim supporting-statement elements; the 6-10% ASC benchmark.
 - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.5.
+- For tax years beginning in 2027, use references/rates-2027.md.

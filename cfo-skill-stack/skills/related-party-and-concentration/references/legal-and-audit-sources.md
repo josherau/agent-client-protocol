@@ -39,7 +39,7 @@ Practical use: the comparable uncontrolled price (goods) or comparable uncontrol
 
 | Rule | Quote |
 |---|---|
-| Initial tax, disqualified person | "there is hereby imposed on each excess benefit transaction a tax equal to 25 percent of the excess benefit" (§4958(a)(1)) |
+| Initial tax, disqualified person | "There is hereby imposed on each excess benefit transaction a tax equal to 25 percent of the excess benefit" (§4958(a)(1)) |
 | Manager tax | "a tax equal to 10 percent of the excess benefit, unless such participation is not willful and is due to reasonable cause" (§4958(a)(2)) |
 | Cap on manager tax | "the maximum amount of the tax imposed by subsection (a)(2) shall not exceed $20,000" (§4958(d)(2)) |
 | Additional tax | "a tax equal to 200 percent of the excess benefit involved" (§4958(b)) |

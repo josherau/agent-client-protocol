@@ -210,6 +210,7 @@ Meeting agenda (90 min): business update 10; projection 15; strategy menu 30; sc
 ## Sources
 
 - Rev. Proc. 2025-32 (2026 inflation adjustments); Notice 2025-67 and IRS IR-2025-111 (2026 plan limits); Notice 2026-11 (bonus depreciation); Rev. Proc. 2025-28 (§174A); Rev. Proc. 2026-15 (§280F). URLs in `references/rates-2026.md` status column are secondary sources; open the IRS primary before delivery.
+- For tax years beginning in 2027, use references/rates-2027.md.
 - IRC §§7701(o), 6662, 6654, 6655, 267(a)(2), 461(h), 451(c), 1400Z-2; P.L. 119-21 (OBBBA, 7/4/2025).
 - Thomson Reuters SALT planning: https://tax.thomsonreuters.com/blog/how-the-one-big-beautiful-bill-reshapes-salt-planning/
 - Research corpus: `research/02-tax.md` §0, §2.22. Verify current as of 2026-12-07.

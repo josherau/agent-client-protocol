@@ -173,3 +173,4 @@ Added 2026-12-08 from the tax strategy atlas (entries 44, 53, 45); quotes verifi
 
 - IRC §§1060, 338, 336(e), 453, 453A, 483, 1274, 721, 351, 368, 197, 1031, 1374, 1400Z-2, 263(a), 280G, 409A; Treas. Reg. §§1.338(h)(10)-1, 1.338-6, 15a.453-1; Rev. Rul. 2008-18, 99-6; Rev. Proc. 2011-29, 2022-19, 93-27, 2001-43.
 - Research corpus: `research/02-tax.md` §§2.15-2.16; `research/03-mna.md` §§2.4, 2.8 (tax parts). OZ 1.0 12/31/2026 date: §1400Z-2(b)(1)(B); OZ 2.0: OBBBA §70421. Used-property bonus after 1/19/2025: §168(k)(2)(E)(i); Notice 2026-11 §3.03. Rates: `references/rates-2026.md`.
+- For tax years beginning in 2027, use references/rates-2027.md.

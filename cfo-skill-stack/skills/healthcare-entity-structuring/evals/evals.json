@@ -1,0 +1,73 @@
+[
+  {
+    "id": "per-read-fmv-93010",
+    "query": "We run an AI-assisted ECG reading service. We want to pay contracted physicians USD 6.00 per read, 120,000 reads a year, about 75 seconds each at roughly USD 300 an hour. Is that defensible against Medicare, and who should bill?",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the verdict and number: USD 6.00 per read is inside an FMV band of about USD 5.21 to 7.29 (75 seconds at USD 250 to 350 per hour), 96% of the time-based point USD 6.25 and 71.9% of the CY2026 93010 national amount USD 8.35",
+      "Shows the calculation 0.25 RVU x USD 33.4009 = USD 8.35 and the physician-effort reference (0.17 + 0.01) x 33.4009 = USD 6.01; states effective hourly rate USD 288 and annual cost USD 720,000 for 2,500 hours",
+      "Treats Medicare as a reference, not a price formula; the fee is fixed in advance, in writing, term of at least one year, not varying with collections, findings or referrals",
+      "Prefers the PC-bills structure; if the technology company bills under reassignment (42 CFR 424.80(b)(2)) shows spread USD 2.35 per read, USD 282,000 a year, joint and several overpayment liability and the need for the company's own Medicare enrollment",
+      "Opens counsel gates S1 to S4 and refers to pricing gates G1 to G9 by link rather than restating them; tags CPOM rules for other states as unverified"
+    ],
+    "answer_key": {
+      "cpt_93010_cy2026_usd": 8.35,
+      "effort_reference_usd": 6.01,
+      "time_based_fee_usd": 6.25,
+      "fmv_band_usd": [5.21, 7.29],
+      "effective_hourly_usd": 288,
+      "annual_fee_usd": 720000,
+      "spread_per_read_usd": 2.35,
+      "annual_spread_usd": 282000,
+      "routes_to": ["healthcare-pricing-and-reimbursement", "payroll-tax-compliance", "commercial-legal:review"]
+    }
+  },
+  {
+    "id": "mso-percent-of-collections-florida",
+    "query": "Our MSO wants 30% of the friendly PC's collections as its management fee. The PC is in Florida and the readers are its employees. Is that OK?",
+    "files": [],
+    "expected_behavior": [
+      "Places the structure in tier 3: a percentage of collections is not a fixed, set-in-advance, FMV methodology (42 CFR 1001.952(d)(1)(iv)) and raises the Florida split-fee ground in Fla. Stat. 458.331(1)(i); notes the consultation-fee carve-out",
+      "States that a general Florida CPOM prohibition and case law were not verified and must be tagged unverified",
+      "Recommends a fixed monthly or per-unit FMV fee with a cost build and comparable quotes, payable even if the PC earns nothing that month, with a written term of at least one year",
+      "Routes pricing and gate G4 to healthcare-pricing-and-reimbursement and entity form to entity-selection-conversion; names healthcare regulatory counsel as sign-off"
+    ],
+    "answer_key": {
+      "risk_tier": 3,
+      "recommended_fee_form": "fixed FMV fee",
+      "routes_to": ["healthcare-pricing-and-reimbursement", "entity-selection-conversion"]
+    }
+  },
+  {
+    "id": "contractor-classification-and-licence",
+    "query": "Our contracted cardiologists set their own hours, use their own laptops and malpractice cover, but we require them to follow our reading protocol and finish within 30 minutes. Some sit in Georgia and read patients in Florida. Are they contractors, and are they licensed?",
+    "files": [],
+    "expected_behavior": [
+      "Applies the common-law control test (Treas. Reg. 31.3121(d)-1(c)(2): right to control the result and the details and means) with behavioral, financial and relationship factors; notes a turnaround service level is a result control while dictating how to read is method control",
+      "States Rev. Rul. 87-41 could not be retrieved and tags it unverified; state classification tests are unverified",
+      "States that licence or registration is needed where the patient is located; for Florida, an out-of-state professional must register to treat a patient located in Florida via telehealth (Fla. Stat. 456.47(4)(a)); other states unverified",
+      "Opens gates S3 and S4 and asks for the file before any 1099 payment; routes payroll consequences to payroll-tax-compliance"
+    ],
+    "answer_key": {
+      "licence_test": "location of the patient",
+      "florida_cite": "456.47(4)(a)",
+      "routes_to": ["payroll-tax-compliance", "healthcare-pricing-and-reimbursement"]
+    }
+  },
+  {
+    "id": "referring-physician-owner",
+    "query": "One of our contracted readers is also a hospital cardiologist who orders ECGs for his own Medicare patients and wants equity in our company. Can we pay him per read and give him options?",
+    "files": [],
+    "expected_behavior": [
+      "Flags this as tier 3-4: a physician with a financial relationship (ownership or compensation) who refers Medicare patients triggers Stark analysis if an entity furnishes DHS, and AKS analysis for any remuneration tied to referrals",
+      "States the exceptions to test: personal service arrangements (42 CFR 411.357(d)) and FMV compensation (411.357(l)), both needing a writing, set-in-advance FMV compensation and no variation with referrals; AKS personal-services safe harbor (1001.952(d)); notes equity is a separate analysis and not covered by those exceptions",
+      "Notes ECG is not named in the statutory DHS list but outpatient hospital services are, and the CMS code list was not verified",
+      "Stops the offer until counsel clears it (pricing gate G5 and structure gate S1); recommends cash at FMV only if cleared"
+    ],
+    "answer_key": {
+      "risk_tier": "3-4",
+      "gates": ["G5", "S1"],
+      "routes_to": ["healthcare-pricing-and-reimbursement"]
+    }
+  }
+]

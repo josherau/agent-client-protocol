@@ -174,3 +174,4 @@ Added 2026-12-08 from the tax strategy atlas (entry 41); quotes verified and log
 - Verified 2026-12-08 at primary sources: bonus 100% for property acquired and placed in service after 1/19/2025 (§168(k)(1), (2)(A), OBBBA §70301(c); Notice 2026-11 §3.03, 2026-6 I.R.B. 491, binding-contract rule); §179 USD 2,560,000 / 4,090,000 / SUV USD 32,000 (Rev. Proc. 2025-32 §4.24); §280F first-year USD 12,300 / 20,300 (Rev. Proc. 2026-15 Tables 2 and 1); QPP §168(n); de minimis Reg. §1.263(a)-1(f) and Notice 2015-82.
 - State conformity and cost-seg heuristics: not verified; verify current.
 - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.4.
+- For tax years beginning in 2027, use references/rates-2027.md.

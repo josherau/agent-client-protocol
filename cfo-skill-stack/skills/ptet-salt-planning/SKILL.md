@@ -159,3 +159,4 @@ If the QBI deduction is wage-limited (above the threshold), the wage limit may a
 - Verified 2026-12-08 at primary source: cap USD 40,000 (2025) and USD 40,400 (2026), then 101% a year to 2029 and USD 10,000 after 2029 (§164(b)(7)(A)); threshold USD 500,000 (2025), USD 505,000 (2026), then 101% a year (§164(b)(7)(B)); 30% reduction and USD 10,000 floor (§164(b)(7)(B)); half amounts for MFS (§164(b)(6)(B)).
 - State rules: each state's DOR page (read at the time of use). Verify current.
 - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.13.
+- For tax years beginning in 2027, use references/rates-2027.md.

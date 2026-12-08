@@ -45,6 +45,8 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to regula
 | Pilots, free trials or discounts for providers | Approval matrix for concessions → `discount-governance-deal-desk` |
 | Nonprofit buyer or seller with a related party | Entity choice for MSO/PC → `entity-selection-conversion` |
 
+Related: [`healthcare-entity-structuring`](../healthcare-entity-structuring/SKILL.md) for the MSO/PC entity map, reader employment and classification, billing and enrollment, and the structure risk tier.
+
 ## Inputs
 
 | Input | Source | Req. | If missing |

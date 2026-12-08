@@ -169,4 +169,5 @@ Added 2026-12-08 from the tax strategy atlas (entry 9, Ops "Augusta Rule"; quote
 - IRS, "Wage Compensation for S Corporation Officers," Fact Sheet FS-2008-25 (nine factors; also states there are no specific guidelines for reasonable compensation); IRS page "S Corporation Employees, Shareholders and Corporate Officers" (irs.gov); Notice 2008-1; Notice 2005-8 Q&A-3; Notice 2026-10 (mileage).
 - *David E. Watson, P.C. v. United States*, 668 F.3d 1008 (8th Cir. 2012); *JD & Associates, Ltd. v. United States* (D.N.D. 2004); *Spicer Accounting, Inc. v. United States*, 918 F.2d 90 (9th Cir. 1990); Rev. Rul. 74-44 [unverified at primary source: the case reports and the revenue ruling could not be retrieved; confirm each citation before use].
 - IRC §§1368, 1366, 1367, 3121, 162(l), 67(g)-(h); Treas. Reg. §§1.62-2(g)(2)(i), 1.1361-1(l). Rates: `references/rates-2026.md`.
+- For tax years beginning in 2027, use references/rates-2027.md.
 - Research corpus: `research/02-tax.md` §2.12. Verify current as of 2026-12-07.

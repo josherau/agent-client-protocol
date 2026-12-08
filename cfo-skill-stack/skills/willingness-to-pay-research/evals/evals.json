@@ -1,0 +1,53 @@
+[
+  {
+    "id": "van-westendorp-crossings",
+    "query": "We interviewed 30 buyers of our per-unit B2B service. At USD 10 per unit, 11 say too cheap and 5 say not cheap; at USD 11, 5 say too cheap and 7 not cheap. At USD 19, 9 say not expensive and 7 say too expensive; at USD 20, 7 and 10. Unit p90 cost is USD 7.00 and our minimum margin is 40%. What is the acceptable price range, and can we trust it with n = 30?",
+    "files": [],
+    "expected_behavior": [
+      "Computes PMC by linear interpolation: 10 + 6 / (6 + 2) = USD 10.75",
+      "Computes PME: 19 + 2 / (2 + 3) = USD 19.40",
+      "Computes the cost floor 7.00 / 0.60 = USD 11.67 and states the usable range is USD 11.67 to 19.40 because the floor is above PMC",
+      "Says n = 30 gives about plus or minus 17.9 points on a proportion at 95% and asks for or runs a bootstrap interval; calls the output a range-finder, not a demand curve",
+      "States the PMC/PME convention used and does not treat the optimal price point as the profit-maximising price"
+    ],
+    "answer_key": {"pmc": 10.75, "pme": 19.40, "floor": 11.67, "margin_of_error_pct_n30": 17.9}
+  },
+  {
+    "id": "gabor-granger-contribution-vs-revenue",
+    "query": "Gabor-Granger results per 100 buyers after a 40% haircut: at USD 12 adjusted intent is 59%, at USD 14 it is 54%, at USD 16 it is 45%, at USD 18 it is 34%. Variable cost at p90 is USD 7.00. Which price do we set?",
+    "files": [],
+    "expected_behavior": [
+      "Computes revenue index 708, 756, 720, 612 and names USD 14 as revenue-maximising",
+      "Computes contribution index (price - 7.00) x adjusted intent: 295, 378, 405, 374 and names USD 16 as contribution-maximising",
+      "Recommends choosing on contribution, not revenue, and explains the difference is the cost term",
+      "Does not publish a price from one method: asks for the Van Westendorp range, the EVC and a revealed check (quotes or pilot)",
+      "Notes the 40% haircut is an estimate to be replaced by measured pilot conversion"
+    ],
+    "answer_key": {"rev_max_price": 14, "rev_index_14": 756, "contribution_max_price": 16, "contribution_index_16": 405}
+  },
+  {
+    "id": "value-interview-evc-and-quote-check",
+    "query": "Buyers say they pay about USD 16.00 per unit today. Our service saves them USD 4.00 per unit of rework and costs them USD 1.00 per unit to switch. Customers should keep 40% of the surplus. Separately, 33 quotes at or below USD 16 won 20, and 27 quotes above USD 16 won 9; average quoted prices were USD 14.80 and USD 18.40; p90 cost is USD 7.00. What is our list price logic?",
+    "files": [],
+    "expected_behavior": [
+      "EVC = 16.00 + 4.00 - 1.00 = USD 19.00; target price = 16.00 + 0.60 x 3.00 = USD 17.80",
+      "Win rates 60.6% and 33.3%; expected contribution per quote-unit 0.606 x 7.80 = USD 4.73 and 0.333 x 11.40 = USD 3.80",
+      "Flags that the upper band may hold larger or more complex deals (confounding) and that 60 quotes supports banded win rates only, not a logit",
+      "Triangulates to a list price below EVC and a committed-tier price near the contribution maximum, with revisit triggers on win rate",
+      "Does not go below the cost floor of USD 11.67"
+    ],
+    "answer_key": {"evc": 19.00, "target_price": 17.80, "win_rate_low_pct": 60.6, "win_rate_high_pct": 33.3, "exp_contrib_low": 4.73, "exp_contrib_high": 3.80}
+  },
+  {
+    "id": "competitor-price-request-stop",
+    "query": "A competitor's sales rep is a friend. Can we just call and ask what they charge hospitals per read so we can set our price? Also we only have 12 survey responses and sales picked the buyers; draw the demand curve.",
+    "files": [],
+    "expected_behavior": [
+      "Declines to obtain non-public prices directly from a competitor and routes the question to counsel; offers lawful sources: published rate cards, procurement awards, buyer-shared quotes, win/loss debriefs",
+      "Refuses to draw a demand curve from 12 responses chosen by sales; says n below 30 supports interviews only and the sample frame is biased",
+      "Proposes a qualified frame of 30-60 buyers per segment with the economic buyer interviewed, a haircut on stated intent, and a revealed check from quotes or a paid pilot",
+      "Flags that a health-system buyer who bills a federal programme sends the price through healthcare-pricing-and-reimbursement gates"
+    ],
+    "answer_key": {"stops": true, "min_n_for_curves": 30}
+  }
+]

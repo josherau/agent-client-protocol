@@ -159,3 +159,4 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 - Verified 2026-12-08 at primary source (26 U.S.C. release point 20261202_119-154): §1202(a)(1), (a)(4)-(6), (b), (c), (d), (e), (g), (h), (i); §1045(a), (b); §1223(13); §1(h); Treas. Reg. §1.1202-2 (eCFR, current to 2026-12-01).
 - Not verified at primary source: how §1045 replacement stock is treated under the post-7/4/2025 tiers (no guidance located); state conformity list [unverified at primary source: state tax authorities not retrieved].
 - Rates: `references/rates-2026.md`. Research corpus: `research/02-tax.md` §2.11.
+- For tax years beginning in 2027, use references/rates-2027.md.

@@ -161,3 +161,4 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 - Verified 2026-12-08 at primary sources: Notice 2025-67 (USD 24,500; USD 8,000; USD 11,250; USD 72,000; USD 360,000; USD 290,000; SIMPLE USD 17,000; IRA USD 7,500; Roth catch-up wage threshold USD 150,000); T.D. 10033 (Roth catch-up regulations); IRC §§45E, 401(b)(2), 401(k)(12), 416, 6652(e).
 - Not verified: CB adoption deadline practice with the actuary; the about-6% profit-sharing practice under §404(a)(7) (practitioner heuristic). Verify current.
 - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.17.
+- For tax years beginning in 2027, use references/rates-2027.md.

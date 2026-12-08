@@ -283,3 +283,4 @@ At Full depth add a table: # | trigger | lever | figure and cite | tier | PV sav
 - Rev. Proc. 2025-32 (2026 inflation amounts); Notice 2025-67 (plan limits, QCD); Rev. Proc. 2025-19 (HSA); Rev. Proc. 2026-15 (§280F); Notice 2026-10 (mileage); Notice 2020-75 (PTET); T.D. 10029 (micro-captives); Notice 2017-10; irs.gov Listed transactions and Transactions of interest pages (fetched 2026-12-08); IR-2026-30 (Dirty Dozen).
 - IRC §§6662, 6664(c)(2), 6707A, 6662A, 6501(c)(10), 7701(o); Reg. §1.6011-4.
 - Rates: `references/rates-2026.md`. Verify current as of 2026-12-08; case citations in the atlas are unverified at primary source.
+- For tax years beginning in 2027, use references/rates-2027.md.
