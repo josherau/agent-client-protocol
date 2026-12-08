@@ -41,7 +41,7 @@ Weekday and weekend rule: §7503. Dates computed from the calendar [Calc].
 
 | Item | Rule | Source |
 |---|---|---|
-| K-1 timing | On or before the date the return was required to be filed | §6031(b); §6037(b) [V] |
+| K-1 timing | Partnership: on or before the day the return was required to be filed; S corporation: on or before the day the return was filed | §6031(b); §6037(b) [V] |
 | §199A K-1 reporting | 1065 Box 20 code Z; 1120-S Box 17 code V | K-1 instructions (2025) [V] |
 | Tax-basis capital (1065 Item L) | Tax-basis method; not required if Schedule B Q4 = Yes | Form 1065 instructions (2025) [V] |
 | Form 7203 | Loss, non-dividend distribution, stock disposition or loan repayment | Form 7203 instructions [V] |

@@ -115,7 +115,7 @@ Governing principle: **the filer, not the payee, carries the penalty.** The fili
 
 **Worked example 1** [Calc]: 6 Forms 1099-NEC and 4 Forms W-2 = 10 returns, so all must be e-filed (Reg. §301.6011-2(c)(1)). A vendor refuses a W-9 and is paid USD 5,000: withholding = 24% × 5,000 = **USD 1,200**, deposited and reported on Form 945; the vendor receives USD 3,800.
 
-**Worked example 2** [Calc]: 120 Forms 1099-NEC, gross receipts USD 3,000,000 (the USD 5,000,000-or-less tier). Filed and furnished after Aug 1, 2027: 120 × 340 (§6721) + 120 × 340 (§6722) = **USD 81,600**. Corrected on Mar 2, 2027 (within 30 days after Feb 1): 120 × 60 × 2 = USD 14,400. Corrected between Mar 3 and Aug 1: 120 × 130 × 2 = USD 31,200.
+**Worked example 2** [Calc]: Gross receipts USD 3,000,000 (the tier at or below USD 5,000,000). The company files 120 Forms 1099-NEC and furnishes the statements after Aug 1, 2027 (all numbers below in the lower tier): 120 × 340 (§6721) + 120 × 340 (§6722) = **USD 81,600**. Corrected on Mar 2, 2027 (within 30 days after Feb 1): 120 × 60 × 2 = USD 14,400. Corrected between Mar 3 and Aug 1: 120 × 130 × 2 = USD 31,200.
 
 ## Deliverable
 

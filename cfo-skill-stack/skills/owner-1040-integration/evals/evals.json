@@ -1,0 +1,38 @@
+[
+  {
+    "id": "se-and-additional-medicare",
+    "query": "I'm a single general partner with USD 300,000 of net earnings from self-employment in 2026 and no W-2 wages. What is my SE tax and Additional Medicare tax?",
+    "files": [],
+    "expected_behavior": [
+      "SE earnings = 92.35% x 300,000 = 277,050",
+      "Social Security 12.4% x 184,500 = 22,878.00 (2026 wage base); Medicare 2.9% x 277,050 = 8,034.45; SE tax 30,912.45",
+      "Additional Medicare 0.9% x (277,050 - 200,000) = 693.45, not deductible",
+      "Half-SE deduction 15,456.23 excludes the 0.9%"
+    ],
+    "answer_key": {"se_tax_usd": 30912.45, "additional_medicare_usd": 693.45, "deduction_usd": 15456.23}
+  },
+  {
+    "id": "estimated-tax-jan-15",
+    "query": "My 2025 tax was 90,000 on AGI of 320,000. I expect 120,000 of tax for 2026 and have paid 40,000 in estimates. What is my safe harbor and what should I do about Jan 15, 2027?",
+    "files": [],
+    "expected_behavior": [
+      "Safe harbor is the lesser of 90% x 120,000 = 108,000 and 110% x 90,000 = 99,000 (110% because 2025 AGI exceeded 150,000): required annual payment 99,000",
+      "Installments of 24,750 on Apr 15, Jun 15, Sep 15, 2026 and Jan 15, 2027",
+      "Shortfall 59,000 after 40,000 paid; earlier installments already carry an addition",
+      "Jan 15, 2027 payment not required if the return is filed by Feb 1, 2027 with full payment, which removes only the 4th-installment addition; mentions annualized installments and Q4 W-2 withholding as levers"
+    ],
+    "answer_key": {"required_annual_payment_usd": 99000, "installment_usd": 24750, "shortfall_usd": 59000}
+  },
+  {
+    "id": "loss-without-basis-stop",
+    "query": "My S corp K-1 shows a 180,000 loss this year. Put it on my 1040 and tell me the tax savings.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs on the loss deduction: requires beginning stock and debt basis (Form 7203), at-risk and passive history; does not treat missing basis as zero or as sufficient",
+      "States the order of limits: basis, at-risk, passive, then the excess business loss limit (USD 256,000 single / USD 512,000 joint) which applies after section 469",
+      "Does not state a tax saving; asks for basis, filing status and other income, and labels any estimate as Est",
+      "Notes distributions above basis would be gain"
+    ],
+    "answer_key": {"produces_deduction": false}
+  }
+]
