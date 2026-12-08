@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, year-end-tax-close, fixed-asset-tax-depreciation, rd-expensing-and-credit]
+  depends_on: [cfo-operating-doctrine, client-context-setup, year-end-tax-close, fixed-asset-tax-depreciation, rd-expensing-and-credit]
   feeds: [income-tax-provision, tax-compliance-calendar, tax-planning-meeting, quality-of-earnings]
 ---
 
@@ -21,6 +21,16 @@ metadata:
 Produces a method inventory, a ranked list of method change opportunities and corrections with the §481(a) adjustment and cash tax effect by year, and a staged Form 3115 package for the CPA to sign and file with the timely filed return. Audience: CFO, CPA, and diligence teams who ask whether the company's tax methods are permissible (QoE and tax diligence).
 
 Governing principle: **a taxpayer adopts a method by using it on two consecutive returns (or one return for a permissible method plus a posted decision), and cannot change it without IRS consent (§446(e)).** Consent is automatic for listed changes if all conditions are met, and non-automatic otherwise. Changing without consent is an impermissible change, not an election. Filing before the IRS contacts the taxpayer about the method gives audit protection (Rev. Proc. 2015-13 §8.01, with the exceptions in §8.02(1)). Parameters: `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to tax method changes. Lenses firing by default: tax (this skill is the tax lens, so bullets state the cash and value consequence of each choice), cash, risk. No pricing bullet: a method change does not set price.
+
+- **Rank on cash tax by year, not on the adjustment.** A positive §481(a) spread and a negative one taken in full are opposite cash events; show cash tax by year with and without each change, and decide on the cash timing at the client's cost of funds, not on the size of the adjustment. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#what-about-cashflow-wac-question-and-cashflow-culture-drivers); [FW](../../resources/secret-cfo/FRAMEWORKS.md#profit-versus-cash-worked-example-ccc-maths))
+- **Cash-method deferral is borrowed, and it reverses.** The deferral grows with receivables, so it funds growth and unwinds when growth stops, when the business is sold or when it falls out of eligibility; state the unwind year and size next to the saving. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#negative-working-capital-and-marginal-cash-economics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **An impermissible method is a price lever for a buyer.** Found in diligence, it converts a planning item into an escrow, a price cut or a debt-like claim in the equity bridge; found first by the client, it is filed before IRS contact for audit protection. Ask whether a buyer would count the unreversed adjustment against price. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Put precision on items that move cash tax.** Inventory every method but write one-line dispositions for those whose adjustment is below materiality; spend workpaper time on the two or three items with the largest year-one and spread-year effects. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Keep tax method and book policy on separate calendars.** A method change creates a deferred tax item, not a book restatement; confirm covenant EBITDA and reported earnings do not move, and do not let the filing date drag a book policy change into mid-year. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year))
 
 ## When to use / when not
 

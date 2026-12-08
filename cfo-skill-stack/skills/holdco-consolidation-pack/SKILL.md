@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:close, close:reconcile, accounting-foundation-setup, holdco-operating-model]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:close, close:reconcile, accounting-foundation-setup, holdco-operating-model]
   feeds: [holdco-capital-allocation, covenant-compliance-tracker, board-pack-builder, audit-readiness, lender-reporting-package, deliverable-tieout-review]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the consolidated financial statements and consolidating schedules for a holdco and its entities, with the intercompany matrix, eliminations, NCI rollforward and a bridge from consolidated results to what each owner reports. Audience: CFO, auditor, lender (covenants are usually measured on the consolidated group), board, and the CPA preparing returns.
 
 Principle: **consolidate what you control, eliminate everything that is not with a third party, and never plug.** An elimination column that does not net to zero is a finding, not a rounding item.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to consolidation. No tax or pricing bullet: this skill produces statements and schedules, not commercial terms; tax enters only through the entity-to-owner bridge it already contains.
+
+- **Balance sheet first.** Reconcile cash, debt and intercompany by entity to external evidence before any P&L consolidation; an elimination column that nets to zero only because a plug sits in a suspense account is a finding, not a tie-out. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#year-end-as-a-bigger-month-end))
+- **Consolidated numbers hide usable cash.** The lender reads the consolidated group; the allocator needs cash by entity net of restricted, trapped and minimum-operating balances. Add a usable-cash line by entity under the consolidated cash total. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Materiality sets the elimination effort.** Spend reconciliation time on intercompany flows that move a covenant ratio or NCI; accept the rounding policy below the stated threshold, but escalate any balance that ages past a quarter, since it signals a control gap rather than noise. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Show acquisition and one-off effects apart from performance.** A part-year entity, a purchase-accounting step-up or a common-control restatement changes comparability; give a like-for-like column so the board reads organic movement separately. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Each entity has a named preparer and an approver.** The entity controller owns the trial balance and the intercompany confirmation; the consolidating accountant owns the pack, and neither signs the other's work. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Pre-wire the lender and auditor on policy.** A change in scope, basis or VIE conclusion moves covenant metrics; tell them before the pack lands, with the same numbers at the same time. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line))
 
 ## When to use / when not
 

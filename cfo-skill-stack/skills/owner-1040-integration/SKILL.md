@@ -11,7 +11,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, business-return-prep-package, year-end-tax-close, s-corp-owner-compensation, qbi-199a-planning, ptet-salt-planning]
+  depends_on: [cfo-operating-doctrine, client-context-setup, business-return-prep-package, year-end-tax-close, s-corp-owner-compensation, qbi-199a-planning, ptet-salt-planning]
   feeds: [year-end-tax-close, distributions-and-payout-policy, tax-compliance-calendar, retirement-plan-tax-design, qsbs-1202-planning, tax-controversy-and-risk]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces, for each owner of a partnership or S corporation, a one-page bridge from the K-1 to the 2026 Form 1040: income and loss by character after the basis, at-risk, passive and excess-business-loss limits, the self-employment tax and net investment income tax, the §199A deduction form, the §6654 estimated-tax position with the Jan 15, 2027 decision, an updated basis record, and the year-end cash timing actions still open on Dec 31, 2026. Audience: the owner, the CFO, the outside CPA and the estate or wealth advisor. Runs after `business-return-prep-package` has produced K-1 data (or a projection of it before the K-1s exist).
 
 Governing principle: **the owner pays tax on the allocated income, not on the cash distributed**, and the 1040 result depends on limits applied in a fixed order. Tax paid late through estimated-tax shortfalls is a planning choice, not a surprise, when the K-1 projection is built in December. Parameters are in `references/parameters-2026.md`; the basis roll-forward template and 1040 bridge are in `references/basis-and-bridge-templates.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to owner-level tax. The skill is the tax lens, so the bullets give the cash consequence of each owner-return limit; no pricing bullet.
+
+- **The owner's tax bill is a cash call on the business.** Income allocated and not distributed still creates tax due, so size the owner's estimated payments from the K-1 forecast and put them in the 13-week and the distribution policy before the date arrives; a distribution smaller than the tax on the allocated income is effectively a loan from the owner. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Limits turn a loss into timing, not cash.** Basis, at-risk, passive and excess-business-loss limits suspend deductions the owner may expect to use now; show the carryforward and the year it is expected to release so the owner does not plan a refund that the limits defer. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Compare election outcomes at the owner's after-tax level.** Pass-through entity tax, the deduction form chosen and the wage level each move the owner's result differently than the entity's; show the owner-level number for each option before the entity chooses. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Distribution above basis is a one-way surprise.** Gain from a distribution beyond basis arrives as a tax event the owner did not plan; update a basis tracker at each year-end and before any large distribution, and pause or restructure it as a loan if basis is short. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **Information flow has an owner and a date.** The K-1 arrives late and the owner's preparer needs estimates early; name who gives the owner a projected K-1 each quarter, so safe-harbor payments rest on the best estimate, not last year by default. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#fiercely-private-owners-one-frank-go))
+- **Revisit when the facts move.** A large asset sale, an entity conversion or a swing in income reopens the estimate and the election choices; set that trigger in the calendar rather than waiting for year-end. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
 
 ## When to use / when not
 

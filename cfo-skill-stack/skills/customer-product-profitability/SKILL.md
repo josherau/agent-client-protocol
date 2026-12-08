@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [pocket-price-waterfall, client-context-setup, fpa-analyst, close:close]
+  depends_on: [cfo-operating-doctrine, pocket-price-waterfall, client-context-setup, fpa-analyst, close:close]
   feeds: [price-increase-playbook, discount-governance-deal-desk, inventory-optimization, holdco-capital-allocation, board-pack-builder]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces customer-level and SKU-level profit after cost-to-serve and capital charge, the whale curve showing where cumulative profit peaks and how much the unprofitable tail destroys, and an action list that uses avoidable cost rather than fully allocated margin. Audience: CEO, CFO, sales and operations leaders; holdco CEO testing a portfolio company's customer concentration and quality; a buyer's QoE team.
 
 The governing principle: **decide on contribution after avoidable cost, not on fully allocated margin, and never allocate overhead by revenue.** Revenue-based allocation hides exactly the cost-to-serve differences this analysis exists to find.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to customer and product profitability. Lenses firing by default: value, cash, people, stakeholders (a buyer's quality-of-earnings team). No tax bullet: this analysis informs commercial terms, not a tax position.
+
+- **Order the actions by reversibility.** Repricing at renewal and re-engineering service are two-way doors; exiting a customer is one-way and loses the acquisition cost already sunk. Run the ladder reprice, re-tier, migrate, then exit, and exit only after the avoidable-cost test. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#value-leakage-case-against-blanket-cuts); [FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **The capital charge turns slow payers negative.** A customer with positive CM1 and 75 days to pay can be negative after the charge; show cash collected per customer beside margin so sales sees terms as a discount. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#single-late-paying-customer-diagnosis))
+- **Value lens: cost-to-serve before price.** A negative customer usually has a fixable driver (small orders, custom specs, free support hours); change order minimums, service tiers and pass-through of freight first, and route price to `price-increase-playbook` and `pocket-price-waterfall` only for what remains. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unit-economics-three-levels-and-seven-step-costing-routine))
+- **Check the stranded overhead after the exit.** Fixed cost does not leave with the customer; re-run the whale curve with the exits applied, since remaining customers then carry more overhead and the next tail appears. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#overhead-sized-to-the-sustainable-base))
+- **Whoever owns the loss-making account argues for revenue allocation.** Set the drivers and rates in finance, have operations sign the driver data, and pay account managers on contribution after cost-to-serve so the allocation is not a negotiation. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Concentration and tail quality are what a buyer reads.** A customer above a tenth of revenue with below-median margin lowers the quality of revenue a buyer or lender pays for; show the top customers' CM-CTS beside their share, with the plan to move them. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
 
 ## When to use / when not
 

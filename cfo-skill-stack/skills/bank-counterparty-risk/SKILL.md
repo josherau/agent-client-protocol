@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, treasury-investment-policy, cash-flow-model-builder]
+  depends_on: [cfo-operating-doctrine, client-context-setup, treasury-investment-policy, cash-flow-model-builder]
   feeds: [treasury-investment-policy, erm-risk-register, board-pack-builder, payment-fraud-controls]
 ---
 
@@ -19,6 +19,16 @@ metadata:
 Produces a Counterparty Map (every bank, broker and fintech, with the legally insured amount and the uninsured exposure per institution), a quarterly bank-health score, limits, and a tested contingency plan. Audience: CEO/CFO, board, lender (cash dominion), auditor (concentration of credit risk disclosure, ASC 825-10-50-20 and ASC 275 for uninsured balances). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 
 Governing principle: **insurance is per depositor, per insured bank, per ownership category. It is not per account, and "up to USD 5M" marketing language is only as good as the legal wrapper and the recordkeeping behind it.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to bank and fintech counterparty risk. Lenses firing by default: cash and capital, risk and controls. No tax or pricing bullet: this skill sets deposit limits, not commercial terms.
+
+- **Measure days to access, not only insured dollars.** Insured and uninsured are the legal answer; usable cash is whether payroll and critical vendors can be paid the week the bank freezes the account, so test the "bank fails Friday" plan against the first payroll and the 13-week cash low point. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-policy-buried-risk-and-the-flip-chart-test))
+- **The lending bank is also a cash counterparty.** A cash-dominion agreement or lender account covenant puts operating cash and credit in the same institution, so a stress at that bank hits both; clear any move of balances with the lender first and map the dominion accounts as part of the counterparty map. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#debt-stacking-lender-types-and-loan-to-own-risk))
+- **Look through the wrapper to the program bank.** One institution can be the program bank behind several fintechs and sweep products, so exposure that looks spread across five names can be one failure; size the shared program banks together. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Would the insurance actually pay?** A balance counts as insured only with the ownership-category and recordkeeping evidence in hand; where a program cannot supply it, treat the amount as uninsured in the map. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Do not reward yield on uninsured balances.** A treasury owner measured on yield will reach for sweep and fintech programs; set the owner's target on insured-or-liquid share and loss avoided, and keep the owner, the limit approver and the reviewer separate people. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-forecast-regimen-insured-cash-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
 
 ## When to use / when not
 

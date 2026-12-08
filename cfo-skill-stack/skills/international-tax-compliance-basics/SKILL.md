@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, tax-compliance-calendar, intercompany-transfer-pricing, entity-governance-calendar, payroll-tax-compliance]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-compliance-calendar, intercompany-transfer-pricing, entity-governance-calendar, payroll-tax-compliance]
   feeds: [tax-compliance-calendar, year-end-tax-close, ma-tax-structuring, tax-controversy-and-risk, quality-of-earnings, exit-readiness-program]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces, per entity group: (1) a form-trigger matrix showing which international information returns apply, who files, and the due date; (2) a foreign-account screen for FBAR and Form 8938; (3) an outbound-payment withholding decision log (payee, payment type, source, treaty claim, documentation, rate, deposit and reporting); and (4) a penalty exposure estimate if anything is late. Audience: the CFO (exposure), the controller (the data), and the outside CPA, who signs the returns. This skill is a compliance screen, not structuring advice.
 
 Governing principle: **international information returns carry flat penalties that do not depend on any tax being owed, and the assessment period stays open until the form is filed.** A zero-tax foreign subsidiary can cost USD 10,000 a year per form; a foreign-owned US entity can cost USD 25,000 per form. Withholding is the opposite: the payer is liable for tax it failed to withhold. Every figure below was read at the code, regulation or form instruction and is cited; anything not read is tagged [unverified at primary source: reason].
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to international filings. The skill is the tax lens, so the bullets give the cash and value consequence of missed forms; no pricing bullet.
+
+- **Penalty exposure is cash that owes no tax.** The flat per-form penalties accrue even when no tax is due, so size the exposure from the form inventory first (entities times years) and rank the cure by penalty size and statute-of-limitations effect, not by tax at stake. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **An open statute is a deal and financing liability.** A year whose forms were never filed stays open, so a buyer or lender prices the exposure or asks for an escrow; put it in the diligence schedule before they find it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Withholding is the payer's cash.** An undocumented foreign payee costs the payer the statutory withholding whether or not it was taken, so the W-8 collection gate before first payment is the cheapest control; treat a foreign contractor onboarding like a vendor-master change. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **Materiality is the form, not the dollars.** A zero-income foreign subsidiary can carry a filing obligation larger than its income; use a trigger matrix per entity and owner rather than judging by size, and escalate any ownership change that creates a new category. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Second-order: a restructuring creates new filings.** Adding a foreign entity, moving IP or accepting a foreign investor changes the trigger matrix; route the structure question to `ma-tax-structuring` or `entity-selection-conversion` before the transfer. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **One named owner per form and per payee class.** Without an owner, the form is found at the next audit or sale; assign the filer, the approver and the due date in the compliance calendar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

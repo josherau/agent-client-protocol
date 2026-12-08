@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:categorize, close:reconcile]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:categorize, close:reconcile]
   feeds: [technical-accounting-memo, revenue-recognition-606, audit-readiness, close-process-design, income-tax-provision, internal-controls-design]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the base layer everything else rests on: GAAP opening balance sheet and cash-to-GAAP bridge, a chart of accounts that supports gross margin, covenants and consolidation, a policy manual, an election register (every private-company alternative with a decision and date), and an ASU tracker. Audience: auditor, lender, buyer, controller.
 
 Principle: **choose the cheapest framework that satisfies every user of the statements, then make the elections once, in writing, applied consistently.** Elections made implicitly by habit are the most common finding in a first-year audit.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to accounting foundations. No tax or pricing bullet: this skill sets the reporting base and election register, not commercial terms or a tax position.
+
+- **Start from who reads the statements.** The decision is which framework (GAAP, tax basis, modified cash) satisfies every named user; get the lender's, buyer's and auditor's requirements in writing before scoping the conversion. A tax-basis report that satisfies the lender can save a quarter of work; a buyer who wants GAAP will price its absence. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#manual-to-managed-minimum-viable-finance-function-mvff))
+- **Read the cash-to-GAAP bridge as timing, then as cash.** Every bridge line (AR, deferred revenue, accruals, inventory) is a timing effect; show which part of GAAP profit above cash profit is working capital that growth is absorbing and that reverses if growth stops, so owners do not read GAAP income as distributable cash. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#profit-versus-cash-worked-example-ccc-maths); [FW](../../resources/secret-cfo/FRAMEWORKS.md#negative-working-capital-and-marginal-cash-economics))
+- **Design the chart for the questions the numbers must answer.** Put the COGS and operating-expense boundary where the lender's covenant definition and a buyer's gross-margin analysis need it, and carry dimensions for entity, location and product so no one later twists the data to fit the chart. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#own-the-accounting-and-fix-the-chart-of-accounts-when-data-needs-twisting))
+- **Spend conversion effort by balance-sheet size.** Full schedules and third-party evidence for accounts above materiality (AR, inventory, deferred revenue, debt); a reasoned estimate below it. Opening balances come before P&L comparatives, and an unexplained opening-equity difference stops the conversion. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target); [FW](../../resources/secret-cfo/FRAMEWORKS.md#year-end-as-a-bigger-month-end))
+- **Treat each election as a door to a future buyer's EBITDA.** Private-company alternatives change reported earnings and are hard to reverse under the preferability test, so record each with the exit buyer's likely view next to it, a named approver and an effective date; no policy changes mid-year. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
 
 ## When to use / when not
 

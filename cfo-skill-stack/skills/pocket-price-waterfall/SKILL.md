@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, revenue-recognition-606, fpa-analyst]
+  depends_on: [cfo-operating-doctrine, client-context-setup, revenue-recognition-606, fpa-analyst]
   feeds: [discount-governance-deal-desk, customer-product-profitability, price-increase-playbook, gross-margin-bridge, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the transaction-level walk from list price to the price the company actually keeps, by customer and SKU, reconciled to the general ledger, with a ranked leakage list and the root cause behind each gap. Audience: CEO/CFO and head of sales deciding where to tighten discounts and rebates; also a buyer's QoE team testing revenue quality.
 
 The governing principle: **invoice price is not realized price.** Marn and Rosiello's price-waterfall framing (HBR, 1992) exists because most firms measure only invoice price while a material share of margin leaks after the invoice.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to pocket price. Lenses firing by default: value, cash, people (who controls each leak), tax (taxability of billed extras).
+
+- **Rank leaks by recoverable contribution, not by size.** A leak is worth fixing when the increment carries margin and the fix does not push volume away; list recoverable leakage by CM$ and by who can change it, and rank by CM$ per hour of effort. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions); [FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **Off-invoice leakage is a governance gap, not a pricing problem.** A discount is visible and approved; free freight, rebates and extended terms leak unseen; the first fix is authority and visibility, before any price move. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Payment terms and rebate timing are cash price.** Terms creep and year-end rebate accruals move cash and a P&L true-up; put early-pay discounts and extended terms into the waterfall at their cash cost, and test whether the rebate pays for growth. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#negative-working-capital-and-marginal-cash-economics))
+- **A leak fixed is a reference price reset.** Moving the lowest-pocket customers toward the band can lose them, or prompt requests from their peers; test the volume-loss case and any MFN exposure before sizing the saving. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Pay and authority shape the leaks.** Reps on bookings at list discount freely, and credit memos with no reason code accumulate; set the owner per leak (sales, service, logistics) and a threshold for escalation. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Tax lens: taxability of billed extras.** Separately billed freight, services or handling can be taxable or not by state and by how the invoice is built; check before restructuring charges. Route to `sales-use-tax-compliance`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
 
 ## When to use / when not
 

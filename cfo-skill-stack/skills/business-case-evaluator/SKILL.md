@@ -11,13 +11,25 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cost-of-capital, fpa-analyst, fixed-asset-tax-depreciation]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cost-of-capital, fpa-analyst, fixed-asset-tax-depreciation]
   feeds: [strategic-plan-3yr, holdco-capital-allocation, board-pack-builder, scenario-stress-test]
 ---
 
 # Business Case Evaluator
 
 Produces a decision-ready business case for a single investment: incremental after-tax cash flows, value metrics against a hurdle that matches the risk class, a sensitivity that shows what breaks the case, and a one-page memo with approval route, kill criteria and a post-audit date. Audience: CEO, board or investment committee, and the lender when the project is debt-funded. The case is judged on cash, not accounting profit, and on the incremental effect versus doing nothing.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the business case. Lenses firing by default: cash and capital, tax, value, people, risk.
+
+- **Do-nothing is a forecast, not a status quo.** Build the baseline with its own drivers (the failing press, the customer who leaves without the upgrade, the lease that expires); a case against a flat baseline overstates the investment's incremental cash, and one against a decaying baseline understates it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#deferred-maintenance-capex-and-refurbish-versus-replace))
+- **Rank by NPV per dollar when the envelope binds.** Two approvable cases compete for the same capped capex; order by NPV per dollar of capital and by cash payback, and say which case the second approval displaces. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#open-envelope-triage-and-2x2-growth-screen))
+- **Working capital is where growth cases leak.** Add the ΔNWC line from the marginal working capital per USD 1 of new sales for this business's shape, and for project-based work from the billing milestones; a case that ignores it overstates year-one cash. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales); [FW](../../resources/secret-cfo/FRAMEWORKS.md#working-capital-requirement-for-project-based-work))
+- **Tax lens: the cash taxes that land at the owner.** Cash taxes use actual tax depreciation, but also ask who pays (a pass-through's owners owe on retained income, a cash call before reinvestment), whether state conformity changes the depreciation timing, and what basis a buyer would see at exit; route to `fixed-asset-tax-depreciation` and `tax-strategy-lens` (in build). ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Value lens: a case that needs a price rise is a pricing case.** If the base NPV clears only with a higher price, test the volume loss, the reference price for the next customer and the competitor response, and route the price assumption to `price-increase-playbook` rather than leaving it as an input. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **The sponsor owns the benefit, and the post-audit is dated.** Name the executive who owns each benefit line, set the 12- and 36-month audit dates before approval, and tie part of their bonus to the audited result so the case is not written to win approval. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-layer-capital-allocation-with-post-investment-review); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-execution-success-definition-governance-and-fix-playbook))
+- **Stage the fixed cost and write the kill trigger.** Fixed cost is easier to add than to remove, so release it in tranches against observable milestones (month-9 volume, first-customer margin) and write the level at which the project stops. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#four-ways-to-grow-with-stage-gate-funding))
 
 ## When to use / when not
 

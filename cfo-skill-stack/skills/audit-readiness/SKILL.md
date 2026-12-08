@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-foundation-setup, internal-controls-design, close-process-design, technical-accounting-memo]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-foundation-setup, internal-controls-design, close-process-design, technical-accounting-memo]
   feeds: [audit-close-out, equity-fundraising-playbook, exit-readiness-program, lender-reporting-package, finance-health-diagnostic]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces three things: the assurance-level decision (cheapest level that satisfies every contract), a readiness score with a remediation plan, and the PBC (prepared-by-client) list and calendar. Audience: CFO, controller, auditor, lender, investors.
 
 Principle: **the PBC list is a view of the risk-and-control matrix, not a separate document.** SAS 145 (AU-C 315, revised) requires auditors to understand the entity, its IT environment and its controls for significant risks, journal entries and areas where substantive testing alone is insufficient. The same matrix built in `internal-controls-design` (RCM IDs) generates the process narratives, the IT inventory, and the evidence list. One matrix, two consumers. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to audit readiness. No tax or pricing bullet: this skill picks an assurance level and builds the evidence trail, it does not set commercial terms.
+
+- **Set the assurance level by the earliest contract trigger and the exit calendar.** The decision is the cheapest level every reader accepts today, and whether a sale or institutional round inside the next two years makes a first audit during a live process the costlier path; decide now, with the date of the first covenant or buyer demand written beside it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
+- **Price the engagement in total hours, not the fee.** A low quote that excludes opening-balance work or pushes PBC rework back to the team costs more in internal hours; compare quotes on scope delivered and expected requests, and buy outcomes rather than hours. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-fee-negotiation); [FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours))
+- **Spend remediation where an opinion could change.** A score of 0 or 1 on opening balances, inventory or going concern outranks ten cosmetic items; triage items by the effect on the opinion and by the account's size against materiality. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#speed-read-of-an-account-set-four-steps); [FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Read the auditor's incentives, including independence.** A firm offering to prepare the books and audit them is selling fee growth, not assurance; keep a second firm warm and decide who inside the company owns the relationship. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#advisor-conflict-clearance-and-warm-bench); [FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule))
+- **Pre-mortem the report date.** Ask what a late report, a qualified opinion or going-concern language would trigger in the credit agreement and investor rights agreement; where the answer is a default or a reporting step-up, schedule the lender conversation at the readiness review, not after fieldwork. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#refinancing-timing-and-readiness))
 
 ## When to use / when not
 

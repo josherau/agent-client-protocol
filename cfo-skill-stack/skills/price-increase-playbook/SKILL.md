@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [pricing-economics, pocket-price-waterfall, client-context-setup, commercial-legal:review]
+  depends_on: [cfo-operating-doctrine, pricing-economics, pocket-price-waterfall, client-context-setup, commercial-legal:review]
   feeds: [discount-governance-deal-desk, gross-margin-bridge, scenario-stress-test, board-pack-builder, sales-use-tax-compliance]
 ---
 
@@ -20,6 +20,18 @@ metadata:
 Produces an executable increase plan: segment cells with target percentages, a contract-constraint register, the mechanism (base price, surcharge, escalator), the notice calendar, the concession ladder with a floor, and a weekly tracker with a stop-loss. Covers general increases and cost pass-through (tariffs, freight, materials, labor). Audience: CEO, CFO, head of sales, and contract owners.
 
 The governing principle: **plan on realized price, not announced price.** An increase that is announced at 6% and realized at 2% is a 2% increase with a 6% churn risk.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to price increases. Lenses firing by default: value, cash, people (deal desk and reps), tax (taxability of surcharges).
+
+- **Price is one lever of three; test the other two first.** Before sizing an increase, ask whether the margin gap is better closed by lowering cost-to-serve or raising delivered value; an increase that only masks a cost line fails again the next cycle. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inflation-pass-through-mechanisms))
+- **Plan on the increment, with a volume breakeven.** Compute the volume loss at which the increase stops adding CM$ and set it as the stop-loss; an increase that loses the customers who carry the cost-to-serve is worse than it looks on average price. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **Mechanism choice is a second-order decision.** A volatile input in base price gets reversed and creates a reference price; the same cost in an index or surcharge with a true-up date does not, and protects gross profit dollars per unit. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#commodity-surcharge-pass-through-governance); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Concessions are cash and price; track both.** Phasing, term extensions and extended payment terms each cost something different; price each concession on the cash position and on the next renewal's reference price, and keep the ladder pre-approved so reps do not invent one. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Pay the reps for realized price.** Commission on booked volume at list rewards giving back the increase; tie commission to realized price and floors, and measure realized increase from invoices, not from the CRM. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Tax lens: a surcharge is a taxable-sale question.** Whether a fuel, tariff or service surcharge is taxable, and how it must appear on the invoice, differs by state; route to `sales-use-tax-compliance` before it goes in the contract. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Contract locks are one-way doors for the cycle.** A price lock or MFN clause constrains the next renewals; log the end date and write the revisit trigger (a cost index crossing a stated level) into the account plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#growth-underwriting-and-speculative-working-capital-tolerance))
 
 ## When to use / when not
 

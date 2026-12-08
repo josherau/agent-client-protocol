@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, kpi-architecture, debt-financing-selector]
+  depends_on: [cfo-operating-doctrine, client-context-setup, kpi-architecture, debt-financing-selector]
   feeds: [holdco-capital-allocation, business-case-evaluator, lmm-valuation-and-normalization, exit-readiness-program]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the discount rate and the tiered hurdle ladder that every other capital decision in the stack is measured against: the WACC build-up workbook, a hurdle table by risk class, and a ROIC/EVA view by entity. Audience: holdco CEO/CFO, investment committee, lender, and the valuation provider or auditor who will challenge the inputs.
 
 Governing principle: **a hurdle that is not built from dated, sourced inputs is a guess.** Every input carries a source and a vintage; every judgmental premium carries a written rationale.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the discount rate and hurdle ladder. Lenses firing by default: cash and capital, tax, people. No pricing bullet: this skill sets the rate, not the price.
+
+- **Whoever is bound by the ladder picks the class.** A project sponsor who assigns their own risk class chooses their own hurdle; the committee, not the requester, assigns the class, and a reclassification between classes appears in the memo next to the hurdle it changes. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-layer-capital-allocation-with-post-investment-review); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Spend precision on the input that reorders projects.** Step 13 names the most sensitive input; refine it only if a plausible change flips a project's rank or an approve/reject, and otherwise accept the dated estimate and move on. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#standard-cost-governance-by-materiality-tiers))
+- **Tax lens: the shield may not be there.** After-tax cost of debt and relevered beta assume the interest is deducted at the rate used; ask whose tax actually applies (a pass-through's owners, a loss position, a deductibility limit) and route to `tax-strategy-lens` (in build) before using the after-tax Kd. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Leverage moves the hurdle and the covenant together.** A higher target D/V lowers WACC on paper but narrows covenant cushion and raises the cost of the next dollar; check the target weights against the covenant breakpoint before accepting the lower rate. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leverage-priority-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#debt-capacity-by-four-credit-ratios))
+- **Judge incremental ROIC on the mature year.** New capacity and new markets sit on a J-curve; testing them against the hurdle in year one condemns every expansion, and the two-year remediation rule should exclude defined ramp years. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **Reissue the ladder on stale inputs, not the calendar.** Show each input's vintage and reopen when the risk-free rate, the lender's quote on the company's own debt or the beta set moves enough to change a hurdle's decision. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
 
 ## When to use / when not
 

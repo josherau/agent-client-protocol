@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, finance-health-diagnostic]
+  depends_on: [cfo-operating-doctrine, client-context-setup, finance-health-diagnostic]
   feeds: [cfo-router, finance-org-design, close-process-design, internal-controls-design, holdco-consolidation-pack]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a 2-page recommendation memo: which systems the company should run at its current stage, whether it has genuinely outgrown its GL, what it will cost over 3 years including the cost of the workarounds it replaces, and how to migrate without losing the audit trail. Audience: owner/CEO (approve spend), controller (implement), auditor and lender (system of record and controls).
 
 Vendor facts, prices and ownership change. Every vendor statement here is `[Est]` or dated; the executing agent re-verifies at selection time. Governing rule: **fix the process before buying the tool.** Do not buy FP&A software before the GL closes by BD10 on a stable chart of accounts; do not buy an ERP to fix a process problem.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to systems selection. Lenses firing by default: cash and capital (TCO), risk and controls, people. No tax or pricing bullet: this skill sets tooling, not commercial terms.
+
+- **Start from the failing decision, not the feature list.** Name the decision the current stack cannot support (consolidate for the lender, pass audit, close by BD10); no named failure means "stay and fix the process". Premise-check "we have outgrown it" against the trigger count before any demo. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#erp-change-decision-and-rollout-rules))
+- **TCO is cash by year, not a three-year total.** Show implementation and migration cash in year 1 against the workaround hours retired, and the month the replaced manual cost actually stops; a tool that pays back in year 3 on paper often pays back never if the workaround persists. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#erp-selection-five-areas-10-year-tco-lock-in))
+- **Lock-in is the second-order cost.** Price the exit: data export, integration rebuild, auto-renew uplift and the cost of changing again in year 5. A cheaper vendor with weak export terms can cost more over the whole life than the leader. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#erp-selection-five-areas-10-year-tco-lock-in); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unbundle-the-erp-into-a-four-layer-stack))
+- **Technology risk divided by culture readiness.** A migration is a one-way door the team must be able to staff: if the controller is also the implementation lead and the month-end preparer, defer the go-live past a quarter-end or audit. Name the senior owner and the backfill. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#erp-change-decision-and-rollout-rules))
+- **Vendor demos are incentive-shaped.** Score on the client's own scenarios and reference calls with customers of similar size, not on the vendor's rep or roadmap; the implementer's fee rises with scope, so a low quote can mean under-scoping. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#fpa-tool-flexibility-test))
+- **Set a revisit trigger on the decision to stay.** If the answer is "not yet", write the metric (close days, entity count, audit finding) that reopens it rather than a calendar date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#erp-change-decision-and-rollout-rules))
 
 ## When to use / when not
 

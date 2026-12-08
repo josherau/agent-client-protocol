@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [quality-of-earnings, lmm-valuation-and-normalization, ma-tax-structuring, debt-financing-selector, client-context-setup]
+  depends_on: [cfo-operating-doctrine, quality-of-earnings, lmm-valuation-and-normalization, ma-tax-structuring, debt-financing-selector, client-context-setup]
   feeds: [closing-funds-flow-and-true-up, purchase-price-allocation, finance-integration-100-day]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the economic term sheet and negotiation matrix for the LOI: what is paid, in which form, on which definitions, with which protections. Audience: the deal team, the seller and banker, the lender, and counsel who will convert it into the purchase agreement. Finance owns the definitions, since **terms left to SPA drafting are terms the buyer tends to lose**.
 
 Counsel drafts binding legal language. This skill drafts economics and definitions and flags where a lawyer must act.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to LOI economics. Lenses firing by default: cash and capital, tax (consideration form), value (price vs structure), risk, stakeholders.
+
+- **Price is the headline; definitions are the money.** Indebtedness, cash and the NWC peg move proceeds by more than a quarter-turn of EBITDA; write them as dollar sensitivities beside the EV so the deal team negotiates the large definitions first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Earnouts pay for what the buyer does not control.** The seller's behaviour after closing is shaped by the metric: an EBITDA earnout rewards cost cuts and deferred investment, a revenue one rewards discounting; choose the metric that the seller can influence and the buyer would still want, and fix overhead allocation and add-on treatment in the definition. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Cash at close and over time.** Rank terms on cash timing: escrow, seller notes, holdbacks and earnouts each lock cash away from the seller or demand it from the buyer; the buyer's lender and the equity check must cover the closing outflow plus the first-year contingent payments. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#acquisition-financing-after-a-covenant-breach-six-steps); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Tax lens: consideration form changes both sides' after-tax result.** Whether a payment is purchase price, rollover, note interest or compensation changes who is taxed and when; ask the question before the LOI fixes the form, and route to `ma-tax-structuring`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Value lens: use structure where price will not close the gap.** A valuation gap from customer concentration is cheaper to bridge with an earnout tied to retention than with a higher fixed price; show the fixed-price alternative and the break-even retention. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Signing is a one-way door; stage conditionality.** Keep exclusivity short, tie funding to binding commitment letters and define the re-trade triggers up front; "subject to QoE" without a stated EBITDA basis hands the buyer a free option. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging); [FW](../../resources/secret-cfo/FRAMEWORKS.md#conduct-guardrails-when-ceo-runs-a-confidential-sale))
 
 ## When to use / when not
 

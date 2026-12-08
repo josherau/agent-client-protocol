@@ -10,13 +10,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [technical-accounting-memo, ma-tax-structuring, fixed-asset-tax-depreciation, income-tax-provision, accounting-foundation-setup]
+  depends_on: [cfo-operating-doctrine, technical-accounting-memo, ma-tax-structuring, fixed-asset-tax-depreciation, income-tax-provision, accounting-foundation-setup]
   feeds: [finance-integration-100-day, audit-readiness, year-end-tax-close, holdco-consolidation-pack, closing-funds-flow-and-true-up]
 ---
 
 # Purchase Price Allocation
 
 Produces two allocations that must reconcile in their differences: the **book** PPA under ASC 805 (fair values, goodwill, opening balance sheet, deferred taxes) and the **tax** allocation under IRC section 1060 (Form 8594, classes I-VII). Audience: auditor, lender (covenant EBITDA after amortization), CPA preparing the return, and the valuation specialist.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to acquisition accounting and tax allocation. Lenses firing by default: tax, value, risk and controls, stakeholders (auditor, lender).
+
+- **Design back from the covenant and the auditor.** The first outside readers are the lender's compliance certificate and the first audit, so read the credit agreement's EBITDA and amortization definition before fixing intangible lives or the ASU 2014-02 and 2014-18 elections. Choosing lives first and discovering the covenant effect later is the wrong order. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule))
+- **Tax lens: the class V-VII split moves after-tax cash in opposite directions.** What the buyer wants in short-lived or amortizable classes, the seller wants taxed as capital gain, so the allocation is a negotiated term that belongs in the purchase agreement, not a post-close schedule. Value the step-up in after-tax present value against what the seller charges for a 338(h)(10) or similar election. Route to `ma-tax-structuring`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Tag PPA noise as timing, not performance.** The inventory step-up unwinding through first-turn COGS, acquired-intangible amortization and contingent-consideration remeasurement all distort post-deal margins without any operating change. Show them as separate lines in the first flux and board pack so integration performance is read on the clean figure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build))
+- **Value lens: goodwill share is the price paid versus what was bought.** A goodwill ratio at the top of the skill's threshold range means the thesis rests on future earnings; carry it into the 12- and 36-month post-acquisition review so the deal sponsor owns the synergy case that justified it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-layer-capital-allocation-with-post-investment-review); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Know who benefits from each judgment.** Management paying for the valuation has reason to favor goodwill and long lives (less amortization) and an earnout structure that avoids compensation expense; the auditor and the lender read the opposite way. Have the specialist report to the audit committee or owner, not the deal sponsor. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#own-the-accounting-and-fix-the-chart-of-accounts-when-data-needs-twisting))
+- **The policy elections are one-way doors.** The private-company alternatives apply to all future acquisitions and existing goodwill, so decide them against the whole pipeline, not this deal; reopen when a PBE filing, IPO or sale to a PBE. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
 
 ## When to use / when not
 

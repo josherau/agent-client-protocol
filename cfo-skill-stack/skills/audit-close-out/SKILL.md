@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, audit-readiness, close-process-design, technical-accounting-memo, income-tax-provision]
+  depends_on: [cfo-operating-doctrine, client-context-setup, audit-readiness, close-process-design, technical-accounting-memo, income-tax-provision]
   feeds: [internal-controls-design, covenant-compliance-tracker, board-pack-builder, lender-reporting-package, deliverable-tieout-review]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Turns the audit from a request stream into a managed project and ends it with a clean record: every proposed adjustment decided and documented, a representation letter management can truthfully sign, and a deficiency-letter response with owners and dates. Audience: CFO, CEO, audit committee or board, auditor, lender.
 
 Principle: **management owns the financial statements, so management decides each adjustment on its own analysis. It never defaults to "whatever the auditor proposes" and never signs a representation it has not validated.** Relying on the auditor to find material adjustments is itself an indicator of a material weakness under AU-C 265. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the audit close-out. No tax or pricing bullet: this skill settles adjustments and representations, not commercial terms.
+
+- **Test each passed item against what a reader decides on.** Aggregate passed misstatements are measured against performance materiality, but also against covenant headroom, bonus thresholds and any valuation metric; an item the auditor calls small can still flip a covenant test or a payout, which is the qualitative trigger to book it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Label every adjustment timing, policy or performance.** A cutoff entry reverses next year; a policy entry changes comparability; a performance entry changes the run-rate. The same proposed adjustment two years running is a control finding, not a one-off. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Someone without a stake decides book or pass.** The person whose bonus or covenant depends on an item should not be the one who rules it immaterial; record who decided, on what analysis, and have the CFO, not the auditor, own the conclusion. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule); [FW](../../resources/secret-cfo/FRAMEWORKS.md#three-lines-for-ethical-grey-zones))
+- **Pre-mortem the representation letter before signing.** The signed letter is a one-way door: for each representation (related parties, side agreements, subsequent events, completeness of liabilities) name who in the business could know it is false and ask them in writing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#balance-sheet-fraud-scan); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Tell the lender and the audit committee before the report.** Adjustments flow into covenant EBITDA, tax provision and the board pack; send the AJE register and any deficiency classification to the chair and the lender's contact before the report date, with an extension request if the date will slip. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
 
 ## When to use / when not
 

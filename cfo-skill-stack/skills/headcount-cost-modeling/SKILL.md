@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, payroll-tax-compliance, annual-budget, fpa-analyst, human-resources:comp-analysis]
+  depends_on: [cfo-operating-doctrine, client-context-setup, payroll-tax-compliance, annual-budget, fpa-analyst, human-resources:comp-analysis]
   feeds: [annual-budget, zero-based-budget-review, strategic-plan-3yr, scenario-stress-test, services-rate-card-realization, finance-org-design, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the loaded-cost table by role, the hire/contract decision memo with payback, and the monthly headcount plan with P&L and cash impact. Audience: CEO/CFO, hiring managers, the board (hiring plan against runway), and lenders (payroll is typically the largest fixed cost in the covenant forecast).
 
 The governing principle: **budget on loaded cost, never on base salary, and build the roll-forward month by month because payroll taxes are front-loaded each January.** An employee's cost to the company is typically 1.2-1.5× base; at the Social Security wage base the multiplier falls for high earners and rises for low-wage roles with high fixed benefits.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to hiring decisions. Lenses firing by default: cash and capital, people, risk (reasonable worst case). No tax or pricing bullet: payroll tax mechanics are in the procedure; this skill models cost, not commercial terms.
+
+- **A hire is fixed cost that is easier to add than remove.** Treat each non-revenue hire as a commitment with a severance and a recruiting tail; stage starts against the metric that justifies them (backlog, pipeline coverage, ticket volume) rather than against the budget calendar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#growth-underwriting-and-speculative-working-capital-tolerance))
+- **Cash timing differs from the P&L.** Payroll taxes are front-loaded each January, bonus and commission pay out after the accrual, and a start date a month late moves cash more than a salary change; show cash by month beside the loaded P&L cost, and the Q4 step-down for high earners. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Payback is a test of the revenue assumption, not the salary.** The hire's value rests on ramp time and attainment; run the payback on a delayed-ramp, lower-attainment case beside the base case, and write the quota or output metric that kills the hire if missed by the review date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Hire, contract or outsource is also a control decision.** A contractor can flex with demand but carries classification exposure when the company controls the work, and an outsourced function moves the approver away from the error; compare on loaded cost per productive hour plus the oversight hours. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#offshore-accounting-talent))
+- **Stress the plan with correlated risks.** A revenue miss, a delayed hire and a benefits renewal arrive together; test the headcount plan against liquidity and the covenant in the combined downside and name the hires that freeze first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Hiring managers own the capacity case.** The sponsor of each non-revenue role writes the capacity case and owns the productivity metric at six months; without that owner the role drifts into permanent overhead. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#strategy-fit-and-the-team-stage-gap))
 
 ## When to use / when not
 

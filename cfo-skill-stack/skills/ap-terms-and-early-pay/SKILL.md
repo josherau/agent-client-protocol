@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, working-capital-diagnostic, cash-flow-model-builder, cost-of-capital, small-business:pay-the-bills]
+  depends_on: [cfo-operating-doctrine, client-context-setup, working-capital-diagnostic, cash-flow-model-builder, cost-of-capital, small-business:pay-the-bills]
   feeds: [working-capital-diagnostic, cash-flow-model-builder, spend-and-vendor-optimization, payment-fraud-controls, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the AP terms matrix (vendor, spend, contractual terms, actual days paid, target terms, action), the early-pay discount ROI table, the payment-calendar policy, and the card-rebate net-benefit analysis. Audience: CFO, controller, AP lead, and the lender (DPO drift beyond terms is a liquidity signal).
 
 The governing principle: **pay on the due date, not before, unless the annualized return on paying early beats the cost of the cash used.** Most AP leakage is paying 10-15 days early with no discount; the second most common is stretching beyond terms and losing discounts, getting credit-held, or damaging a critical supplier.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to payables terms. Lenses firing by default: cash and capital, value (terms as price), tax (timing), risk, people.
+
+- **Test every discount at the cash low point.** The same 2/10 offer clears the hurdle when the revolver is drawn and fails when cash is idle at a lower yield; compare the annualized return to the marginal funding cost in the week the cash is needed, and re-run the test as the 13-week forecast moves. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#discount-rate-higher-of-marginal-cost-and-post-raise-wacc); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **A terms extension is a one-time release.** Moving weighted days paid out by ten releases one block of cash once, and it reverses if suppliers re-tighten or sales shrink; never build a recurring funding assumption on it, and show the reversal in the downside forecast. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#negative-working-capital-and-marginal-cash-economics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom))
+- **Value lens: terms are part of the price.** A supplier financing the business for 60 days will reprice, thin service or deprioritize it, so compare total landed cost, not unit price; for a critical single-source vendor the extension is bought with forecast and volume, not taken. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#procure-to-pay-discipline); [FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom))
+- **Tax lens: payment timing moves deductions for cash-method clients.** Accelerating or deferring payment runs across year-end changes which year a deduction lands; confirm the client's method and route timing choices to `year-end-tax-close` or `tax-planning-meeting` before setting the calendar. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Pair DPO with the supplier-health measures.** An AP lead measured on DPO will stretch indiscriminately; add on-time-to-terms share for critical vendors, credit holds and supply interruptions to the scorecard, and name the owner who signs off any stretch on a vendor with no substitute. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
+- **Supply-chain finance can hide debt from the lender.** Where terms stretch through a bank program, ask how the covenant's debt definition and the lender's own view treat the balance, and tell the lender before DPO moves, not after. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#receivables-finance-fit-guardrails-and-exit); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leases-are-debt-project-first-funding-second))
 
 ## When to use / when not
 

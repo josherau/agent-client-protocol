@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-method-changes, qbi-199a-planning, close:adjust]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-method-changes, qbi-199a-planning, close:adjust]
   feeds: [tax-planning-meeting, year-end-tax-close, ma-tax-structuring]
 ---
 
 # Fixed-Asset Tax Depreciation
 
 Produces, for each 2026 addition, the recovery method (100% bonus, §179, or MACRS only), the placed-in-service evidence, the state add-back, and the tax saving in USD with PV; also the cost segregation go/no-go for owned real estate. Audience: owner, CPA preparing Form 4562, and the fixed-asset accountant. The governing principle: **a depreciation deduction is timing, not savings; buy only what the business needs, and prove the in-service date.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to fixed-asset tax elections. The skill is the tax lens, so the bullets give the cash and value consequence of the choice; no pricing bullet.
+
+- **A deduction is a timing difference; ask what the asset earns.** The tax saving is a discount on a cash outlay, never a return. Test every purchase on its operating payback first, then add the after-tax timing benefit as a tiebreaker. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve))
+- **Compare the elections on PV and on next year's owner position.** Full expensing front-loads the deduction and strips later years; if the owner expects a lower bracket, an NOL or a sale, the method that defers deductions can win after tax. Run the PV at the owner's actual rate profile, not the top rate by default. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Cash comes first when the purchase is financed.** The tax saving arrives at filing or through estimates, months after the payment; with equipment debt the principal repayments are not deductible, so check that year-1 cash after debt service and estimated payments stays above the floor. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-envelope))
+- **Year-end rush is the failure mode.** Q4 buying to hit a deduction concentrates mid-quarter convention, in-service-date and delivery risk; the pre-mortem is "the asset is not placed in service by 12/31", so require delivery and readiness evidence before the purchase order is signed. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve))
+- **Recapture and exit are the reversal.** Accelerated deductions come back as ordinary-income recapture on a sale or on a sale of the business, and cost segregation raises the amount; stage the decision against the hold period and the exit plan, and route sale scenarios to `ma-tax-structuring`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#valuation-with-maintenance-capex-adjusted-cash-flow))
+- **Who owns the in-service evidence.** The fixed-asset accountant owns the register, the CPA the election; name who holds the placed-in-service file and the mileage logs, since the owner is the one defending them in an exam. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-approval-roles-form-limits-and-monitoring-tiers))
 
 ## When to use / when not
 

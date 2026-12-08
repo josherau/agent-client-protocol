@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, internal-controls-design, bank-counterparty-risk, insurance-program-review]
+  depends_on: [cfo-operating-doctrine, client-context-setup, internal-controls-design, bank-counterparty-risk, insurance-program-review]
   feeds: [internal-controls-design, insurance-program-review, erm-risk-register, audit-readiness, board-pack-builder]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces a Payment Control Matrix scored 0–3 per control, a bank configuration checklist, a vendor-bank-change SOP, an incident runbook, and a **control-to-coverage map** showing that each loss path the controls leave open is either insured at an adequate limit or accepted in writing. Audience: CFO/CEO, bank relationship manager, insurance broker, auditor (ICFR, fraud risk under AICPA AU-C 240 [unverified at primary source: aicpa.org not reachable from this environment]), and the cyber/crime carrier, whose verification conditions can void a claim.
 
 Governing principle: **design controls and the crime policy together.** A callback control that is not performed as written can void social-engineering coverage; a sublimit far below the largest payment the controls expose is an unfunded loss.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to payment fraud. Lenses firing by default: risk and controls, people. No tax or pricing bullet: this skill sets controls and coverage, not commercial terms.
+
+- **The approver owns the error just under the limit.** Set each dual-approval band expecting a fraudster or a pressured employee to size requests beneath it; add a payment-run review of new vendors, changed bank details and near-limit payments by someone who is not a releaser. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
+- **Attack the vendor master first.** The loss path is a changed bank detail, not a clever wire; weight effort toward callback to a known number, a payment hold after a change and a log of who verified, and spend less on controls for payments that already have a system block. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **Deterministic first, human second.** Prefer system-enforced settings (ACH debit block, positive pay, bank-side limits) over a procedure someone must remember; a control scored 3 holds when the preparer is on holiday. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **A control performed differently from its written form can void cover.** Test the SOP against what staff do, and test the crime policy's verification condition against both; the gap between the two is where the uninsured loss sits. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Size the loss path together.** A compromised mailbox, a rushed payment run and a single releaser coincide in real cases; stress the matrix on the combined scenario and on the largest release, not on average payments. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **The incident runbook has a cash step.** On a fraud event, stop outbound payments, then restore with an extra sign-off and a rebuilt trusted-vendor list; check that the 13-week and the cash floor survive the hold, since stopping payments is itself a supplier and payroll risk. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
 
 ## When to use / when not
 

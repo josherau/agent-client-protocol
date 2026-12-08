@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, covenant-compliance-tracker, entity-selection-conversion, intercompany-transfer-pricing, debt-financing-selector]
+  depends_on: [cfo-operating-doctrine, client-context-setup, covenant-compliance-tracker, entity-selection-conversion, intercompany-transfer-pricing, debt-financing-selector]
   feeds: [holdco-consolidation-pack, distributions-and-payout-policy, holdco-capital-allocation, lender-reporting-package, finance-integration-100-day]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the one-page holdco charter and the document set that makes the parent layer enforceable: decision-rights matrix, service catalog with SLAs, management services agreements (MSAs), intercompany notes at or above AFR, cash-pool policy, standard monthly reporting pack, and upstreaming limits. Audience: holdco CEO/CFO, opco GMs, lenders (affiliate-payment covenants), tax counsel, and buyers who will normalize fees in diligence.
 
 Governing rule: **every intercompany flow has a written agreement, an arm's-length price, a lender-covenant check, and a monthly reconciliation.** Missing any one of the four is a finding.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the parent layer. Lenses firing by default: cash and capital, tax (intercompany pricing), value (normalizable fees), risk, people.
+
+- **The business owns cashflow; the center owns allocation.** Opcos earn and sweep; capex above the matrix limit, M&A and distributions are decided only in the holdco forum. A matrix that lets opcos spend sweep cash on growth recreates a hidden second budget. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#group-controls-cash-the-business-owns-cashflow); [FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy))
+- **Pooling and upstreaming move usable cash, so test each at the lender.** A sweep that mixes lenders' collateral or a dividend that fails a restricted-payments test turns cash that looks free into a default; check the covenant at the opco before each upstream, and keep an opco in default out of the pool. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Management fees are cash with second-order effects.** A fee that drains an opco's cushion below its covenant or starves its reinvestment lowers the opco's value; buyers also normalize fees in diligence, so a fee that props up holdco cost recovery is added back and gives no value. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Tax lens: who pays on each flow.** Fee deductibility at the opco, income at the holdco, interest rate on notes and the character of an upstream (distribution, loan repayment, fee) each change where tax lands, especially when owners are taxed on pass-through income. Route to `tax-strategy-lens` (in build), `distributions-and-payout-policy`, `intercompany-transfer-pricing`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Central standards, local execution.** Centralize treasury, the close calendar, policies and delegation limits; leave pricing and customer relationships with the opco GM. Re-test the shared-service list after a few close cycles. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#post-acquisition-control-relationship-led-central-standards-local-execution))
+- **Fee and service SLAs need an owner on both sides.** The holdco service lead owns delivery against the SLA, and the opco GM owns the fee line; without both, shared services become an unpriced cost center. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

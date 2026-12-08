@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, spend-and-vendor-optimization, commercial-legal:renewal-tracker, commercial-legal:saas-msa-review]
+  depends_on: [cfo-operating-doctrine, client-context-setup, spend-and-vendor-optimization, commercial-legal:renewal-tracker, commercial-legal:saas-msa-review]
   feeds: [spend-and-vendor-optimization, annual-budget, zero-based-budget-review, finance-stack-selector, internal-controls-design, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the SaaS register (every app, owner, cost, renewal date, notice period, licenses bought vs active), the rightsizing and consolidation recommendations in USD, the renewal calendar with alert dates, and the offboarding control. Audience: CFO, IT/ops head, department heads who own tools, and the auditor (hosting-arrangement costs, access control).
 
 The governing principle: **measure utilization on active users in the last 60-90 days against licenses bought, then act before the notice window closes.** A saving found 30 days after an auto-renew is a saving for next year.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to SaaS spend. Lenses firing by default: cash, value (vendor pricing), people (app owners), risk. No tax bullet: the capitalization and prepaid hooks route to `technical-accounting-memo`.
+
+- **Count only avoided spend as savings.** Removing 40 inactive seats at renewal is a saving; a negotiated uplift that stays below the vendor's ask is cost avoidance. Report the two lines separately against last year's actual invoice, never against list. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#savings-baseline-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#eight-moves-for-tech-and-ai-spend))
+- **True-down rights set when the cash arrives.** Seats can usually be cut only at renewal, so a finding made today pays out up to a full contract year later; show the cash month for each action next to the annual saving, and weigh any annual-prepay discount against holding that cash. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Consolidation has downstream costs.** Cancelling a duplicate tool brings migration labor, export fees, broken integrations and, below a tier, the loss of single sign-on and audit logs; net those against the saving, and expect a cancelled tool to return as shadow IT on a card. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#scale-up-guardrails-and-the-purchase-order-firebreak))
+- **Charge licenses to the owner's budget.** A department that loses the budget it does not use has no reason to release seats; allocate each app's cost to the named owner so utilization shows in their line, and have that owner sign the keep, downgrade or cancel decision at 90 days. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owned-versus-on-loan-budgets-proper-zbb); [FW](../../resources/secret-cfo/FRAMEWORKS.md#local-versus-central-cost-accountability))
+- **Put precision where the dollars and the notice date meet.** Rank apps by annual cost times days to the notice deadline and work the top of that list individually; the long tail is handled by an approval limit and card controls, not by one project per tool. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#procure-to-pay-discipline))
+- **Value lens: a multi-year discount is a one-way door.** A longer term buys a lower unit price but removes the option to cut seats if headcount falls or an AI tool replaces the app; take it only where usage has been stable, with true-down rights, an uplift cap and a termination path written in. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ai-dark-debt-and-contract-flexibility); [FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours))
 
 ## When to use / when not
 

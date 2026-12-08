@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cost-of-capital, financial-analysis:comps-analysis, financial-analysis:lbo-model]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cost-of-capital, financial-analysis:comps-analysis, financial-analysis:lbo-model]
   feeds: [quality-of-earnings, loi-term-sheet-builder, acquisition-strategy-and-sourcing, exit-readiness-program, holdco-capital-allocation]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a valuation memo for a target or for the client's own business: normalized earnings (SDE or Adjusted EBITDA) with each add-back rated, a multiple range tied to size and quality, a three-method triangulation, and a ceiling price from the buyer's required return. Audience: the deal team, investment committee, a seller deciding whether to engage a banker, or an SBA lender reviewing price.
 
 The central rule: **multiple and earnings base must match.** An EBITDA multiple applied to SDE overstates value by the owner-replacement cost, 19% in the worked example below and commonly 20-60%.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to valuation. Lenses firing by default: value (quality of earnings), cash and capital, tax (after-tax proceeds), people (owner dependence), stakeholders.
+
+- **Value rests on maintainable cash, not on the headline multiple.** Run the multiple on earnings after maintenance capex and a replacement-cost owner; a business whose reported EBITDA needs deferred maintenance to hit the number is worth the cash-adjusted figure, and the buyer's lender will test it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#valuation-with-maintenance-capex-adjusted-cash-flow); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Rate each add-back by who would believe it.** An add-back a buyer's QoE team will not accept is not earnings; sell-side figures use the grade a skeptical buyer would assign, and dressing EBITDA before a sale shows up as a re-trade. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Timing vs performance in the base year.** A spike year, a customer win that is a one-off or a cost freeze before a sale is not run-rate; normalize to the recurring pattern and show the base-year bridge so a buyer does not do it for you and price the doubt. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Value levers other than price.** Concentration, owner dependence and customer terms move the multiple more than a rounding of EBITDA; to raise value, list the fixes (contract renewals, a second manager, a diversified customer base) with the time and cash each needs and the value effect. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
+- **Tax lens: value is what the owner keeps.** Convert the enterprise range to after-tax proceeds at the seller's actual entity type and basis; a lower headline price on a structure with better tax character can beat a higher price taxed as ordinary income. Route to `ma-tax-structuring`, `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **State confidence as a range with a trigger.** Give the probability that value lands inside the range and the event (customer loss, margin slip) that reopens it; a point estimate hides the diligence risk the memo exists to size. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
 
 ## When to use / when not
 

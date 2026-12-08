@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [close:close-setup]
+  depends_on: [cfo-operating-doctrine, close:close-setup]
   feeds: [cfo-router, cfo-operating-doctrine, all stack skills]
 ---
 
 # Client Context Setup
 
 Writes one file per client that removes the same 20 questions from every downstream skill, and prevents the most dangerous fractional-CFO error: applying one client's facts (entity type, FYE, covenant, basis) to another.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the client file. Lenses firing by default: risk and controls, cash and capital (as inputs). No tax or pricing bullet: this skill records the tax and pricing facts other skills use; it takes no position on them.
+
+- **A blank lens input switches that lens off.** Owner tax profile, pricing model and owners' objectives decide which lenses can fire; a blank is named in the five-line summary as a gap, never filled by assumption, because every tax, hold-horizon or risk-appetite answer downstream rests on it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#fiercely-private-owners-one-frank-go); [FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda))
+- **Re-verify on the events that change decisions.** The 90-day clock is the floor; a refinancing, covenant waiver, entity election, acquisition or change in owner intent resets the fields cash, tax and capital skills read, so re-verify those before any external deliverable. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#inherited-finance-function-first-look-diagnostics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#first-time-or-inherited-cfo-seat-reset))
+- **The approval matrix names who owns the error under each limit.** Fill it with people, a second approver and a callback rule per limit; a matrix where one person creates vendors and releases payments is a finding in the first week, before any control design. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#delegation-of-authority-doa-and-board-decision-hygiene))
+- **Record covenants and banks as cash facts.** Each covenant carries the section, test date and last known headroom, and each bank carries purpose and insured structure, so downstream cash skills start from usable cash and the breakpoint rather than from the reported balance. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **A conflict between sources is a finding.** A fiscal year-end that differs between ledger and return, or an owner on the cap table absent from the entity list, is recorded both ways and flagged to the user; silent reconciliation hides the control gap. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#source-spot-checks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#own-the-accounting-and-fix-the-chart-of-accounts-when-data-needs-twisting))
 
 ## When to use / when not
 

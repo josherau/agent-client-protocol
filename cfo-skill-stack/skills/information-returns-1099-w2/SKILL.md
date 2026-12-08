@@ -11,7 +11,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, payroll-tax-compliance, tax-compliance-calendar, small-business:tax-prep, close:categorize]
+  depends_on: [cfo-operating-doctrine, client-context-setup, payroll-tax-compliance, tax-compliance-calendar, small-business:tax-prep, close:categorize]
   feeds: [year-end-tax-close, tax-compliance-calendar, tax-controversy-and-risk, payroll-tax-compliance, deliverable-tieout-review]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the 2026 information-return file: a payee population classified to the right form and box, a W-9/TIN status for every payee, a backup-withholding ledger, W-2/W-3 totals tied to payroll, a filing and furnishing calendar, and a quantified penalty exposure. Audience: the controller (who files), the CFO (who approves), the CPA, and a buyer or lender's diligence team (missing W-9s and unfiled 1099s are routine diligence findings). All parameters are in `references/parameters-2026.md`; the form-by-form box guide is in `references/form-decision-guide.md`.
 
 Governing principle: **the filer, not the payee, carries the penalty.** The filing obligation is determined by what was paid in the calendar year, to whom, for what, and by what method, so the file is built from the payment ledger (cash paid in 2026) and a TIN record collected before the first payment. Late TIN collection turns into 24% backup withholding, which the filer owes whether or not it withheld.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to information-return compliance. No tax or pricing bullet: this skill files forms for existing payments and sets no tax position or commercial term.
+
+- **The payment ledger is the control, so fix intake.** Collect W-9s before the first payment through a vendor-onboarding gate in AP, not in January; late collection converts into backup withholding the filer owes whether or not it was withheld. The lean control is a payment block until a TIN is on file. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
+- **Backup withholding is a cash and liability item.** An unwithheld amount is the filer's own cash cost; keep a ledger of amounts that should have been withheld and surface it at year-end, not at the notice. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Spend effort on the population that could draw penalties.** Weight review toward payee classification errors and missing TINs on large or growing vendors; tiny corrections below the tolerance are bin items unless a vendor pattern signals a control gap. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Missing forms are a diligence finding.** Buyers and lenders read unfiled returns and missing W-9s as a signal of weak controls; fix the vendor master before a transaction process starts and keep the exposure estimate in the data room list. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inherited-finance-function-first-look-diagnostics))
+- **A named owner and a date for each filing.** One preparer and one approver per form type, with the filing calendar tied to payroll and AP close; a shared inbox for corrections without an owner is how a deadline passes. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Reclassification is a second-order effect.** Treating a worker as an employee after years of 1099 reporting changes payroll tax and benefits cost; route to `payroll-tax-compliance` before correcting prior-year forms. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
 
 ## When to use / when not
 

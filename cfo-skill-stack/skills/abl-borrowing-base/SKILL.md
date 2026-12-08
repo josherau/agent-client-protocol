@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cash-flow-model-builder, ar-credit-collections, close:reconcile, working-capital-diagnostic]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cash-flow-model-builder, ar-credit-collections, close:reconcile, working-capital-diagnostic]
   feeds: [lender-reporting-package, covenant-compliance-tracker, cash-flow-model-builder, board-pack-builder, deliverable-tieout-review]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the borrowing base certificate (BBC) draft, the collateral roll-forward, excess availability, and a 13-week availability forecast. The BBC is a signed representation to the lender: an overstated base is a misrepresentation and an overadvance is a default. Audience: Responsible Officer (signs), lender's collateral analyst, field examiner, and the CFO.
 
 Governing principle: **the loan agreement's definitions of Eligible Accounts, Eligible Inventory and Reserves control. The generic rules below are the fallback and a sense-check, and using one is a finding.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the borrowing base certificate. Lenses firing by default: cash and capital, risk and controls. No tax or pricing bullet: this skill certifies collateral, it does not set commercial terms.
+
+- **Availability is not usable liquidity.** Report availability net of the springing trigger, any reserve the lender can add at discretion, and the minimum operating cash, then add unrestricted cash on top; the number the owner can actually spend is that residual at the 13-week low point, not the month-end figure on the certificate. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer))
+- **Forecast the trigger, not the base.** Express the springing-covenant breakpoint as the sales decline, dilution rise or inventory build that takes availability to the trigger, and say how many weeks away that is; the lender reacts to the trigger, so the revisit date is the week headroom crosses the Watch band, not the next month-end. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Size the correlated downside together.** A sales slowdown raises dilution, pushes aged AR into ineligibles, and strands inventory at a lower NOLV-based advance in the same weeks; run the downside forecast with all three moving, not one at a time, and show the combined availability low point. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Each new USD 1 of sales is only partly financed.** Growth funds only the eligible share of the new receivable at the advance rate, and inventory ahead of it at a lower rate; the gap is cash the owner must find. Quote that gap per USD 1 of planned sales before approving a growth plan on this line. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales))
+- **The signer's incentive is a bigger base.** Test where an inflated base would come from: invoices raised before delivery, credit memos booked after the period, contra balances not netted. Compare credit memos dated in the first ten days after period end to the certificate, and keep the preparer, the reconciler and the signer as three different people. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#balance-sheet-fraud-scan))
 
 ## When to use / when not
 

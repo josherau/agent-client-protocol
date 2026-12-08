@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, debt-financing-selector, covenant-compliance-tracker, cash-flow-model-builder, technical-accounting-memo]
+  depends_on: [cfo-operating-doctrine, client-context-setup, debt-financing-selector, covenant-compliance-tracker, cash-flow-model-builder, technical-accounting-memo]
   feeds: [lender-reporting-package, covenant-compliance-tracker, scenario-stress-test, board-pack-builder, treasury-investment-policy]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces a hedge decision memo: exposure, shock impact on cash and covenants, recommended instrument and notional schedule, indicative cost and breakage, the ASC 815 accounting path, and the documentation to stage. Audience: CEO/owner, board (hedging requires authorization), lender (swaps are usually with the lender), auditor.
 
 Principle: **a hedge is risk reduction, not a rate forecast.** Justify it by covenant and liquidity impact under a rate shock, not by a view on direction. Any notional above the debt actually outstanding is speculation and a P&L problem.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to rate hedging. Lenses firing by default: cash and capital, risk. No tax or pricing bullet: this skill reduces rate risk on existing debt, not commercial terms.
+
+- **Hedge the covenant and the cash floor, not a rate view.** The question is whether a rate shock breaks a covenant or the liquidity floor in the weakest quarter; if the unhedged downside holds, document that and skip the hedge. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hedging-method-exposure-first-instrument-second))
+- **Breakage is the one-way door.** A swap that cannot be unwound without a cash payment ties the company to the debt it hedges; test breakage against usable cash and against a sale or refinancing in the next two to three years before fixing a term. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refinancing-analysis-springing-maturity-oid-cash-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Match instrument duration to the debt's real life.** A swap sized to the contractual maturity when prepayment is likely creates an over-hedge the day the loan is repaid; use a cap or amortizing notional and re-size after each prepayment. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#debt-stacking-lender-types-and-loan-to-own-risk))
+- **Stress rates with the rest of the downside.** Rates rising usually accompany weaker EBITDA and tighter credit; run the shock together with a revenue miss and a working-capital build, not in isolation. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Counterparty terms can add cross-default.** A swap with the lender may cross-default or cross-collateralize into the revolver; negotiate the carve-out before signing and tell the lender and board the hedge cost and breakage up front. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#acquisition-financing-after-a-covenant-breach-six-steps))
+- **A named person checks notional against balance.** After each prepayment someone confirms the hedge is not above the debt outstanding; over-hedge is speculation that lands in the P&L. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-policy-buried-risk-and-the-flip-chart-test))
 
 ## When to use / when not
 

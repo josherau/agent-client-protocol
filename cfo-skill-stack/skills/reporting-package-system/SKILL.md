@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-08
   jurisdiction: US
-  depends_on: [client-context-setup, kpi-architecture, operating-rhythm, board-pack-builder, investor-update-writer, lender-reporting-package, holdco-consolidation-pack, deliverable-tieout-review, close:close, anthropic-skills:cb5-client-report, advisory:management-report, advisory:dashboard, advisory:flux, advisory:brand]
+  depends_on: [cfo-operating-doctrine, client-context-setup, kpi-architecture, operating-rhythm, board-pack-builder, investor-update-writer, lender-reporting-package, holdco-consolidation-pack, deliverable-tieout-review, close:close, anthropic-skills:cb5-client-report, advisory:management-report, advisory:dashboard, advisory:flux, advisory:brand]
   feeds: [cfo-router, fractional-engagement-os, board-pack-builder, lender-reporting-package, investor-update-writer, cfo-benchmarking]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the reporting operating system for a client or holdco: an audience matrix (what each reader gets, when, with which metrics, signed by whom), one KPI pack definition per audience, a commentary standard, a brand-and-builder route for every deliverable, a tie-out gate, a per-client reporting calendar, and a version log. Audience: the fractional CFO running several clients, the owner/CEO, and every downstream reader (board, lender, investor, holdco). It is an orchestrator. It never computes a figure that a builder skill owns, and it never builds the artifact itself.
 
 Governing rules: **one close, one set of numbers, many audiences.** Every audience's package draws from the same locked close and the same KPI dictionary; a figure that differs between the owner pack, the board deck and the lender package is a defect, not a presentation choice. **Nothing is sent by this stack.** The user reviews and sends.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the reporting system. No tax or pricing bullet: this skill sets what each reader gets and when, not commercial terms.
+
+- **Each pack leads with the decision it supports.** The board pack opens on the decisions needed, the lender pack on headroom against defined terms, the investor update on cash and runway; a pack with no decision at the front is read and filed. Before adding a page, name the reader's action it changes. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#the-8-rs-of-reporting-and-the-three-page-board-pack))
+- **Cash comes before profit on the page order.** For lender, investor and owner packs, put the 13-week position and runway ahead of the P&L; profit explains the past, while the cash page is where the next decision sits. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#monthly-cash-note-and-mbr-lite); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Same word, one number, one bridge.** Covenant EBITDA, board Adjusted EBITDA and the investor figure differ for good reasons; publish them with a bridge between them so no reader sees two EBITDAs as a contradiction, and keep the holdco perimeter the same as the covenant's. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reporting-for-public-investors-versus-internal-metrics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#management-accounts-eleven-principles))
+- **Pair every KPI with its counter-metric.** Days-to-close alone pays for late adjustments, DSO alone for aggressive collections that raise disputes, and gross margin alone for under-booked costs; each pack row names its owner and the metric that catches the cheat. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#kpi-chain-reaction-system); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Spend commentary at the margins.** Write prose only where a variance clears the threshold and could change a decision; classify the rest in one line. Fifteen explained small lines teach readers to skip the one that matters. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#report-at-the-margins-and-carve-up-variances); [FW](../../resources/secret-cfo/FRAMEWORKS.md#drill-for-the-oil-rule-of-three-and-variance-classification))
+- **Retire a pack that triggers no action.** At the quarterly health check, count actions each pack produced over the last three cycles; a pack with none is merged or cut, and the trigger is written in the calendar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#monthly-performance-review-mpr-design); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-purpose-test-default-to-no-re-forecast))
 
 ## When to use / when not
 

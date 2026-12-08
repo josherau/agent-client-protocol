@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, entity-selection-conversion, ma-tax-structuring]
+  depends_on: [cfo-operating-doctrine, client-context-setup, entity-selection-conversion, ma-tax-structuring]
   feeds: [tax-planning-meeting, equity-incentive-design, exit-readiness-program, ma-tax-structuring]
 ---
 
 # QSBS §1202 Planning
 
 Produces an eligibility file per issuer and per holder, the exclusion in USD at each possible sale date, and a list of actions (documentation, gifts, timing) with dates. Audience: founders, investors, CPA, and a buyer's tax diligence team. The governing principle: **eligibility is lost by facts that occur years before the sale; the file must be built from day one.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to QSBS planning. The skill is the tax lens, so the bullets give the exit, cash and structure consequences. Lenses firing by default: tax, value (price of structure), people (founders and donees), risk.
+
+- **Build the file for the buyer's diligence request.** The exclusion is only worth what a buyer's tax team will accept, and a gross-asset certificate or active-business log cannot be reconstructed after the issuance date. Draft the fact file against the likely tax diligence list, with counsel's acceptance as the milestone. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Price the wait, do not just note the date.** Closing just short of a holding-period tier turns a larger exclusion into a delay: weigh the extra exclusion against the chance the deal moves, reprices or dies in the gap, and against what the buyer will pay for certainty. Written as a probability-weighted USD figure, not a rule of thumb. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sell-now-or-fix-first-credibility-gap); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Make QSBS a veto on cap-table events.** A buyback, secondary, recapitalization or reorganization inside the redemption windows can disqualify stock, and nobody running the round is looking for it. Put "QSBS check by tax counsel" into the closing checklist for every financing, redemption and conversion. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capital-raise-game-plan); [FW](../../resources/secret-cfo/FRAMEWORKS.md#equity-class-anatomy-and-archetypes))
+- **Gifts and conversions are one-way doors.** A completed gift to a trust or family member and an LLC-to-corporation conversion cannot be unwound if the sale never happens or the rules shift; require the expected extra exclusion to exceed the control given up and the legal cost, with the donor's family consent on record. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The exclusion is a price term when the buyer wants assets.** An asset deal removes it at the corporate level, so quote the lost exclusion in USD and ask for a stock deal or a gross-up in the first term sheet round rather than discovering it at signing. Route to `ma-tax-structuring`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#sell-side-information-memorandum-narrative))
+- **Plan on the probability-weighted exclusion.** A services-heavy field, a gross-assets measurement near the cap or a missing issuance document each put part of the exclusion at risk; carry the exit model at the weighted figure, `[Est]` until counsel accepts, and never promise the full amount to a founder. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
 
 ## When to use / when not
 

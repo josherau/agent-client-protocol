@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [quality-of-earnings, loi-term-sheet-builder, corporate-legal:closing-checklist, payment-fraud-controls]
+  depends_on: [cfo-operating-doctrine, quality-of-earnings, loi-term-sheet-builder, corporate-legal:closing-checklist, payment-fraud-controls]
   feeds: [purchase-price-allocation, finance-integration-100-day, ma-tax-structuring, debt-financing-selector]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the two documents that move the money: the pre-close funds flow memo that every party signs, and the post-close true-up workbook that settles the working-capital, cash, debt and transaction-expense adjustments to the purchase price. Audience: buyer CFO, seller, lender, escrow agent, counsel, and later the auditor (the final adjustment changes the opening balance sheet).
 
 **This skill stages the memo and workbook. It never releases a wire, signs a closing document, or approves a payment.** Release belongs to the CFO and the escrow agent.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to deal closing and settlement. Lenses firing by default: cash and capital, tax, value (price leakage), risk and controls.
+
+- **The true-up is price, so the accounting principles are a price term.** Every difference between the peg's policies and the closing statement's policies moves price dollar for dollar without any change in performance; the accounting principles exhibit decides who wins the true-up, so fix it before the peg is argued. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#peg-for-project-and-cyclical-businesses))
+- **Value lens: the definitions carry the price.** Indebtedness, debt-like items (accrued bonuses, deferred revenue, unpaid taxes) and seller transaction expenses decide how much of the headline price survives to closing; settle the definition list with the diligence findings and not at the funds-flow stage. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Plan day-one liquidity, not only the wires.** Sources and uses balances at close, but the buyer then funds a 60-to-120-day true-up and any negative working-capital swing from its own usable cash; show liquidity at the first 13-week low point after closing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sources-and-uses-as-the-core-financing-document); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Closing day is the fraud pretext.** Urgency and many wires make a changed instruction by email look routine; the person who stages the memo never releases, and the callback is to a number sourced independently, whoever pushes. A wire is a one-way door. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
+- **Size the escrow on the reasonable worst case.** Test AR re-aging, inventory reserve and unrecorded liabilities on the buyer's view of the estimated statement, and compare the likely adjustment to the escrow; an adjustment above the escrow means chasing sellers. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Tax lens: the adjustment changes the allocation and who deducts.** A post-close true-up adjusts purchase price and basis allocation, and transaction expenses may be deductible at one party only; confirm the treatment with the tax advisers before the memo is signed, and route structure questions to `ma-tax-structuring` (and `tax-strategy-lens`, in build). ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
 
 ## When to use / when not
 

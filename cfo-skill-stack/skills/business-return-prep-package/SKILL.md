@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, year-end-tax-close, tax-compliance-calendar, entity-selection-conversion, close:close, small-business:tax-prep]
+  depends_on: [cfo-operating-doctrine, client-context-setup, year-end-tax-close, tax-compliance-calendar, entity-selection-conversion, close:close, small-business:tax-prep]
   feeds: [owner-1040-integration, tax-compliance-calendar, income-tax-provision, tax-controversy-and-risk, ptet-salt-planning, qbi-199a-planning, deliverable-tieout-review]
 ---
 
@@ -21,6 +21,16 @@ metadata:
 Produces the package that lets the outside CPA prepare and file the 2026 Form 1120, 1120-S or 1065 without a second data request: a dated filing and extension plan, a trial-balance-to-return map that ties to the closed books, K-1 data and flags for every owner, the K-2/K-3 and election-out determinations, the corporate estimated-tax position, a quantified late-filing exposure, and a review checklist. Audience: the CPA (who signs and files), the CFO (who approves positions and extensions) and the owners (who receive K-1s). Runs after `year-end-tax-close` has produced the book-to-tax bridge.
 
 Governing principle: **a return is a tie-out, not a data entry task.** Every return line traces to a closed ledger balance or a documented book-to-tax adjustment; every K-1 ties to the capital and basis records; every extension is decided on a date and paid on the return due date, because the extension moves the filing date, not the payment date. Parameters and statute pinpoints are in `references/parameters-2026.md`; the mapping and K-1 checklists are in `references/mapping-and-k1-checklists.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to return preparation. Lenses firing by default: tax (this skill is the tax lens, so bullets state the cash and control consequence of each filing choice), cash, risk, people.
+
+- **An extension moves the filing, not the cash.** Decide the extension on the date the ledger will be final, but state the entity-level payment (C corporation) or the owners' estimate (pass-through) by the original due date; a late K-1 estimate makes owners underpay their own 1040 installments. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#what-about-cashflow-wac-question-and-cashflow-culture-drivers); [FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **K-1 income is a cash call on the entity.** Owners owe tax on income the entity keeps; before K-1s are issued, compare each owner's tax on K-1 income with the planned distributions, and flag the shortfall to `distributions-and-payout-policy` while there is still time to fund it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **Size late-filing risk as a chain.** A late partnership or S corporation return delays every owner's 1040, state PTET filings and any lender covenant that requires returns; quantify exposure per owner per month and rank entities by it before deciding which gets the staff week. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Every position has a named approver; the default is the extension.** Flags on basis, at-risk and K-2/K-3 each carry the person who approves the position, and a flag unresolved at the extension decision date moves to the extended filing, not to a guess on the original. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#delegation-of-authority-doa-and-board-decision-hygiene))
+- **The return is where elections become one-way.** List each election and deadline the return carries before the CPA starts, and get the owner or entity decision on each before filing, while a late election or an amended return can still be avoided; unresolved entity-type or election questions route to `entity-selection-conversion`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
 
 ## When to use / when not
 

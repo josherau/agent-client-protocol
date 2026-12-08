@@ -10,13 +10,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, s-corp-owner-compensation, ptet-salt-planning, retirement-plan-tax-design, fixed-asset-tax-depreciation]
+  depends_on: [cfo-operating-doctrine, client-context-setup, s-corp-owner-compensation, ptet-salt-planning, retirement-plan-tax-design, fixed-asset-tax-depreciation]
   feeds: [tax-planning-meeting, entity-selection-conversion, year-end-tax-close]
 ---
 
 # QBI §199A Planning
 
 Produces the 2026 QBI deduction by owner and by trade or business, the binding limitation (taxable income cap, wage/UBIA limit, SSTB reduction), and a ranked list of levers with USD effects. Audience: owners and the CPA preparing the return. The governing principle: **every planning lever that lowers QBI (retirement, PTET, bonus, §179, self-employed health insurance) or changes wages must be run through the §199A formula, not valued at the gross marginal rate.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the §199A deduction. The skill is the tax lens, so the bullets give the cash and structure consequences. Lenses firing by default: tax, cash, people (owner and CPA), risk.
+
+- **Run the levers jointly, not one at a time.** Retirement contributions, PTET, bonus depreciation and a W-2 wage raise each reduce or raise QBI, and the binding limit (taxable income, wage/UBIA, SSTB) can switch between them. Evaluate the stack once, in the owner's zone, before any single lever is approved elsewhere in the plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **A wage raise is a cash cost and a fixed cost.** The FICA is paid now to buy a deduction at filing, and the higher salary persists into years when the break-even fails or the rules change; it also reduces distributions the owner is counting on. Prefer the lever that can be switched off next year. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#overhead-sized-to-the-sustainable-base); [FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **Intercompany prices are a tax position.** Moving income to a non-SSTB entity depends on what the entities charge each other for rent, fees and services; set those at documented market terms, because the price is what the position rests on. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Position strength is the owner's risk; the CPA signs it.** Aggregation and rental trade-or-business conclusions are where owners push, so label each as should, more likely than not or substantial authority, and have the statement and hours log written now, not at examination. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#three-lines-for-ethical-grey-zones))
+- **A one-time gain can flip the binding limit.** A sale, a large capital gain or a mid-year loss changes the taxable-income cap and the zone; run the base and a reasonable worst case with the gain in, and re-run whenever projected taxable income moves into the phase-in range or an exit enters the plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
 
 ## When to use / when not
 

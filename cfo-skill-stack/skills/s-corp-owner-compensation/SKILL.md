@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, qbi-199a-planning, retirement-plan-tax-design, payroll-tax-compliance]
+  depends_on: [cfo-operating-doctrine, client-context-setup, qbi-199a-planning, retirement-plan-tax-design, payroll-tax-compliance]
   feeds: [tax-planning-meeting, distributions-and-payout-policy, year-end-tax-close, tax-controversy-and-risk]
 ---
 
 # S-Corp Owner Compensation
 
 Produces a written reasonable-compensation file for each shareholder-employee: role decomposition, market evidence, a selected range, the savings arithmetic, and board minutes. Also produces the shareholder basis roll-forward and distribution plan. Audience: owner, CPA, and the IRS examiner or state auditor who may read it. The governing principle: **no statutory formula exists; the file is the defense.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to owner pay in an S corporation. The skill is the tax lens, so the bullets give the cash, exit and risk consequences. Lenses firing by default: tax, cash, people (the owner is approver and beneficiary), value (exit), risk.
+
+- **Distributions are capped by cash and basis, not by what salary leaves.** The savings case assumes the distribution can be paid; test it against usable cash at the 13-week low point and against stock basis before approving any distribution above the salary plan, and include the owner's tax distribution first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Show the net saving after what a lower salary costs.** Each USD moved from wages to distributions cuts payroll tax but also the plan limit, the QBI wage base and the owner's own benefit record and borrowing income; present the saving net of those, using `retirement-plan-tax-design` and `qbi-199a-planning`, not payroll tax alone. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The owner approves and benefits, so evidence replaces judgment.** Nobody checks the owner's pay, so the check is the file: role decomposition, market range, minutes dated before the year's payroll, and a CPA's sign-off on the position. A figure the owner chose first and justified afterwards fails that. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-lines-for-ethical-grey-zones); [FW](../../resources/secret-cfo/FRAMEWORKS.md#founder-pay-versus-runway-signal-test))
+- **A low salary does not raise the sale price.** A buyer's QoE adds market compensation back as a cost, so tax saved by underpaying the owner is not capitalized in the multiple, and a thin compensation file becomes a diligence finding with an indemnity request. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks))
+- **Size reclassification across every open year.** The exposure is back employment tax and penalties on each year the owner was underpaid, so the reasonable worst case is the sum over open years, not one year; re-run the exam-risk rating whenever profit rises sharply or an owner's W-2 drops. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
 
 ## When to use / when not
 

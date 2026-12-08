@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, fpa-analyst, advisory:flux]
+  depends_on: [cfo-operating-doctrine, client-context-setup, fpa-analyst, advisory:flux]
   feeds: [operating-rhythm, board-pack-builder, advisory:dashboard, strategic-plan-3yr, sales-comp-margin-design, holdco-capital-allocation]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the measurement system a company runs on: one north star, a pyramid of outcome, driver and input metrics, a KPI dictionary with one definition per metric, and the driver trees that connect operating metrics to ROIC and cash. Audience: owner/CEO and department heads (what they own), the board (scorecard of 8-15), lenders (defined, non-drifting metrics), and `operating-rhythm` (what the weekly meeting reviews).
 
 Governing rule: **start from the model, not the menu.** Metrics come from the company's value equation; a metric no one can influence, own or define in one line is removed.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the measurement system. Lenses firing by default: people and incentives, cash and capital (cash KPIs). No tax or pricing bullet: this skill selects and defines metrics, it sets no commercial terms.
+
+- **Metrics serve the decisions the owner makes.** For each KPI, name the decision a red reading triggers and who takes it; a metric whose red reading changes nothing is retired at the next review. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-heading-kpi-selection); [FW](../../resources/secret-cfo/FRAMEWORKS.md#kpi-chain-reaction-system))
+- **Run the perverse-metric test on every metric.** Revenue per head rewards underinvestment, DSO rewards early billing that is later credited, days-to-close rewards late adjustments; pair each outcome metric with a counter-metric and test what someone would do to hit it the wrong way. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Cash KPIs belong to the people who control them.** Operating units own maintainable free cash flow and working capital days; the center owns the allocation of the surplus. A cash KPI with no causal line from the owner's action (credit terms, inventory buys) is a report, not a control. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Separate timing from performance in the thresholds.** Red/amber/green on a lumpy business misfires on phasing; use YTD or rolling-twelve-month for lumpy metrics and annotate seasonal swings so owners are not chasing noise. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **A definition change is a second-order event.** Changing a metric mid-year breaks trend, bonus baselines and covenant comparisons; restate history and tell the board, lender and incentive-plan owners before the change lands. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reporting-for-public-investors-versus-internal-metrics))
+- **Retire on a trigger, not on a calendar.** Drop any metric not acted on for two quarters and reopen the whole scorecard when the business model changes (new channel, acquisition, pricing shift). ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-heading-kpi-selection))
 
 ## When to use / when not
 

@@ -10,13 +10,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:close, fpa-analyst, cash-flow-model-builder, covenant-compliance-tracker, deliverable-tieout-review]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:close, fpa-analyst, cash-flow-model-builder, covenant-compliance-tracker, deliverable-tieout-review]
   feeds: [board-pack-builder, equity-fundraising-playbook, exit-readiness-program]
 ---
 
 # Investor Update Writer
 
 Produces the periodic update that goes from management to equity holders: a 400-600 word email, a fixed metric table, and a one-page financial summary, with every figure tied to the closed books. Audience: angels, VCs, PE sponsors, family-office co-investors, or holdco minority owners. The update is also a record: it is discoverable, and an investor will compare it with the next one. Consistency of definitions and cadence is the product; prose is secondary.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to investor communication. Lenses firing by default: stakeholders and communication, people. No tax or pricing bullet: this skill reports closed numbers, it makes no commercial decision.
+
+- **Write for the decision each investor can make.** The lead investor decides on follow-on or bridge capital, a strategic holder on introductions and a sponsor on covenant consent; the TL;DR must lead with the result that affects that decision and the one ask. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#the-8-rs-of-reporting-and-the-three-page-board-pack); [FW](../../resources/secret-cfo/FRAMEWORKS.md#audience-belief-gap-and-the-right-surface-story))
+- **Same numbers, same time, bad news by phone first.** The lead investor and the chair hear a runway drop or a covenant alert before the email lands; no recipient learns it from the table. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line))
+- **Cash is the headline; runway is the metric investors act on.** Report usable cash and runway on the same definition each month with the 13-week low point, and flag a change of definition by restating the prior three periods. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Label timing, one-off and performance in the miss bullets.** A variance called "timing" twice in a row is a forecast-accuracy problem; say so and show the driver rather than repeating the word. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Fact is labelled apart from judgment.** Closed actuals and the outlook sit in separate sections, and optimism goes in the outlook only; an upside-only update erodes credibility at the next raise. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-co-signer-test))
+- **The CEO owns the message; the CFO owns the numbers.** Name who signs each; the CFO corrects a misleading framing before it is sent, and disagreements are settled privately. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rules-of-engagement-in-a-sponsor-owned-finance-role))
 
 ## When to use / when not
 

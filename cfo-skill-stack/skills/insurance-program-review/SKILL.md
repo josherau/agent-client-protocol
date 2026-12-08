@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, erm-risk-register, payment-fraud-controls, covenant-compliance-tracker]
+  depends_on: [cfo-operating-doctrine, client-context-setup, erm-risk-register, payment-fraud-controls, covenant-compliance-tracker]
   feeds: [erm-risk-register, payment-fraud-controls, board-pack-builder, lender-reporting-package, exit-readiness-program]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces an Insurance Schedule, a gap analysis that sizes each major loss scenario in dollars against the limit that responds, a quote comparison matrix, and a renewal timeline. Audience: CEO/CFO, board, lender (loss payee, additional insured, minimum limits), customers (contract COIs), broker, auditor.
 
 Governing principle: **limit adequacy is a ratio, not a feeling.** Buy up when limit ÷ largest plausible loss is below 50%; question every sublimit, exclusion and warranty before price.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the insurance program. Lenses firing by default: risk and controls, cash and capital. No tax or pricing bullet: this skill sizes cover, not commercial terms.
+
+- **Ask whether the policy would actually pay.** Size each scenario against the responding limit net of sublimit, retention, exclusions and warranties; a cyber policy with a false control attestation, or a crime form without funds-transfer cover, is a premium paid for no cover. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Insurance sits behind controls, not instead of them.** Where a loss can be prevented by a lean control (callback verification, MFA), buy that first and use insurance for the residual; cross-check the crime and cyber applications with the people who run the controls. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
+- **Retention is a cash decision.** A higher deductible lowers premium but converts a bad year into a cash call; size the retention against usable cash and the cash floor in the downside case, and against the covenant if a loss would cut EBITDA. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Size losses together, not one at a time.** A fire, a vendor outage and a ransomware event that share one supplier or one IT dependency are correlated; test the coverage ratio on the combined scenario and on concentration (top customer, single plant). ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **The decider accepts the uninsured gap in writing.** A coverage ratio below the policy line is a decision for the CEO and board, with the exposure and the cost to close it stated; the broker's silence is not acceptance. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-policy-buried-risk-and-the-flip-chart-test))
+- **Revisit on events, not only at renewal.** Trigger a mid-term review on an acquisition, a new facility, a covenant amendment or a customer contract with new insurance clauses. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
 
 ## When to use / when not
 

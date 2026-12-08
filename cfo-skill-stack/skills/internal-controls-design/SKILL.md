@@ -12,7 +12,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close-process-design, accounting-foundation-setup, finance:sox-testing]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close-process-design, accounting-foundation-setup, finance:sox-testing]
   feeds: [audit-readiness, audit-close-out, payment-fraud-controls, erm-risk-register, board-pack-builder, exit-readiness-program, finance-health-diagnostic]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces a control environment that a small finance team can actually run: a scored COSO assessment, a single RCM, an SoD matrix with compensating controls, a delegation-of-authority (DOA) matrix, a fraud-risk register with analytics, and a path to SOX-style discipline if an IPO or public buyer is in view. Audience: CEO, board, auditor, lender, insurer.
 
 Principle: **one matrix, two consumers.** The RCM built here is also the source for the audit PBC list in `audit-readiness` (SAS 145 asks for process narratives, significant-risk controls, journal-entry controls, IT environment and general IT controls). Every control row carries an RCM ID, and the PBC item cites that ID. Controls that exist only in someone's head do not exist for audit purposes. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to control design. Lenses firing by default: risk and controls, people. No tax or pricing bullet: this skill sets controls, not commercial terms.
+
+- **Start from the loss that would change a decision, not the framework.** Rank processes by what an undetected error or theft would cost relative to materiality; spend the control budget on cash disbursement, vendor master, payroll and manual JEs, and accept lighter review elsewhere. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#five-stage-control-evolution))
+- **Each added control states its benefit and its owner.** A control with no measurable benefit and no named performer gets cut in the next review; test whether a deterministic automation (a payment block, a system-enforced approval) replaces a human check before adding one. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **The approver owns the error just under the limit.** Set each DOA limit knowing someone will cluster approvals beneath it; pair the limit with a split-transaction analytic and an independent review of the largest items below it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#delegation-of-authority-doa-and-board-decision-hygiene))
+- **Size fraud scenarios together.** Management override, a collusive vendor and a weak ERP access review are correlated; when the owner or CEO is the approver of last resort, the compensating control must sit with someone who can say no to them (board chair or CFO). ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#balance-sheet-fraud-scan))
+- **Balance sheet first when rebuilding.** Name an owner per balance-sheet account and classify each historical misstatement (innocent, negligent, deliberate) before adding monitoring layers; controls built over unreconciled accounts test nothing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Reopen on events.** A new entity, ERP, acquisition, a first lender covenant or an audit finding resets the control set; write that trigger into the roadmap instead of a calendar review. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#five-stage-control-evolution))
 
 ## When to use / when not
 

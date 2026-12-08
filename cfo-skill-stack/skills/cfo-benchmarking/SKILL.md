@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-08
   jurisdiction: US
-  depends_on: [client-context-setup, advisory:benchmark, advisory:dashboard, working-capital-diagnostic, gross-margin-bridge, lmm-valuation-and-normalization, private-equity:unit-economics, quality-of-earnings, accounting-foundation-setup, kpi-architecture]
+  depends_on: [cfo-operating-doctrine, client-context-setup, advisory:benchmark, advisory:dashboard, working-capital-diagnostic, gross-margin-bridge, lmm-valuation-and-normalization, private-equity:unit-economics, quality-of-earnings, accounting-foundation-setup, kpi-architecture]
   feeds: [reporting-package-system, working-capital-diagnostic, pricing-economics, price-increase-playbook, spend-and-vendor-optimization, headcount-cost-modeling, finance-org-design, board-pack-builder, strategic-plan-3yr]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the benchmarking program for a client: which metrics to benchmark, which source answers each one and at what vintage, the normalization that makes the client comparable, the quartile position, the USD value of each gap, and a ranked action plan that routes to the lever skills. Audience: owner/CEO and board (where to focus), lender or buyer (context), and the fractional CFO (the program). `advisory:benchmark` is the retrieval and rendering engine; this skill decides what is worth asking, enforces the source hierarchy and turns a gap into dollars and an owner.
 
 Governing rule: **a benchmark is a sourced comparison, never an opinion.** Every external figure shows its source, scope and vintage on its face. No source produces a figure means the answer is "no citable comparison", never an estimate. Sources are never blended.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to benchmarking. Lenses firing by default: value, cash, people. No tax bullet: this skill compares and sizes gaps, it does not set a tax position.
+
+- **Choose metrics by the lever the owner can pull this year.** A benchmark program of forty metrics is wallpaper; keep the few where a gap converts to a dollar value and a named owner, and park the rest in the radar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#four-information-buckets-head-fingertips-radar-bin))
+- **Label one-time cash releases apart from annual profit.** A days-working-capital gap releases cash once; a margin gap recurs every year. Show them in separate columns with the shape of the client's working capital next to the benchmark, since the median of a different shape misleads. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales); [FW](../../resources/secret-cfo/FRAMEWORKS.md#five-working-capital-shapes))
+- **Owner pay and cash basis are definition gaps, not performance gaps.** Normalize them first; a labor or margin gap sized on an unnormalized figure is a policy difference, and the plan should say so before anyone acts on it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build); [FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Value lens: a margin gap is a diagnosis, not a price increase.** Decide whether the gap is price, mix, cost-to-serve or a deliberate premium strategy before routing to `price-increase-playbook`; a below-median margin on a differentiated offer may be the right answer, and blanket cuts destroy value. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#value-leakage-case-against-blanket-cuts))
+- **Fix the source hierarchy before reading the results.** Whoever picks the peer set or the tier can make a gap look larger or smaller; set the order of sources and the size band first, show every tier that has a figure, and name who asked for the comparison and what they hope it shows. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#intent-hierarchy-and-the-eight-political-faces); [FW](../../resources/secret-cfo/FRAMEWORKS.md#outside-in-company-analysis-10-k-method))
 
 ## When to use / when not
 

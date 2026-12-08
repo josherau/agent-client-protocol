@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [purchase-price-allocation, closing-funds-flow-and-true-up, internal-controls-design, close-process-design, cash-flow-model-builder, holdco-consolidation-pack, corporate-legal:integration-management]
+  depends_on: [cfo-operating-doctrine, purchase-price-allocation, closing-funds-flow-and-true-up, internal-controls-design, close-process-design, cash-flow-model-builder, holdco-consolidation-pack, corporate-legal:integration-management]
   feeds: [holdco-consolidation-pack, board-pack-builder, kpi-architecture, acquisition-strategy-and-sourcing, covenant-compliance-tracker, payroll-tax-compliance]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the integration charter, a dated 100-day finance plan with owners and outputs, and a synergy scorecard that reconciles to the P&L. Audience: CEO and integration sponsor, board, lender (reporting continuity), auditor (opening balance sheet), and the earnout seller (shadow earnout calculation).
 
 Principle: on Day 1 pay people, pay vendors, collect cash, keep bank access, keep invoicing running. Change nothing customer-facing in the first 30 days except remittance details.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to post-deal integration. Lenses firing by default: cash, value (synergy quality), tax (structure carry-over), people, stakeholders.
+
+- **Continuity before synergy, and say so to the board.** Days 1-30 protect the revenue and cash base (signers, payroll, remittance); a quick-win cost cut that touches the customer-facing core risks the "golden goose" the price paid for. Running the target separately for a while is a decision to record, not a failure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#post-merger-integration-in-three-phases))
+- **Score synergies on cash, net of the cost to get them.** One-time integration cost lands before the saving; show cumulative cash spent against Banked run-rate and the payback month, and carry Identified-only items at zero in the consolidated forecast. A synergy that cannot be tied to a GL line and an owner stays Identified. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Bridge on drivers so base-business drift is not credited as synergy.** If the target's base EBITDA falls (customer loss, price give-ups to win cross-sells) while synergies bank, the bridge must show both columns; the earnout shadow calculation breaks the same way if the seller's definition lets integration savings count. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#surprises-versus-volatility-in-a-rollup))
+- **Centralize the control points, leave the local mechanics.** Treasury, close calendar, policies, signing limits and key controls move to the center early; local statutory filings, payroll and supplier relationships stay local until two or three closes prove the team. Spend more time with the local finance lead than feels necessary. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#post-acquisition-control-relationship-led-central-standards-local-execution))
+- **Retention is the largest hidden synergy line.** Key-person and key-customer attrition erodes the underwriting faster than any cost item; tie retention pay to delivered milestones, not to closing, and track it next to the scorecard. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#retention-bonus-in-distress); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Tax lens: carry the deal structure into Day 1.** Asset vs stock purchase, any step-up and the earnout's tax character set payroll-tax continuity, depreciation schedules and what the seller is taxed on; confirm the structure memo before the opening balance sheet is locked. Route to `ma-tax-structuring`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
 
 ## When to use / when not
 

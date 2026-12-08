@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, entity-selection-conversion, qsbs-1202-planning, fixed-asset-tax-depreciation]
+  depends_on: [cfo-operating-doctrine, client-context-setup, entity-selection-conversion, qsbs-1202-planning, fixed-asset-tax-depreciation]
   feeds: [loi-term-sheet-builder, purchase-price-allocation, exit-readiness-program, deal-financing-structure, tax-planning-meeting]
 ---
 
 # M&A Tax Structuring
 
 Produces a structure memo with a matrix of seller net after-tax proceeds and buyer NPV of step-up under each structure, the gross-up needed to make the seller whole, and the signing-to-closing tax checklist. Audience: seller owner, buyer deal team, deal counsel, and the CPA. The governing principle: **the step-up is worth more to the buyer than it costs the seller; structure and price are negotiated together, before the LOI is signed.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to deal structure. The skill is the tax lens, so the bullets give the cash and value consequence of each structure choice; a value bullet is included because the gross-up is a pricing decision.
+
+- **Rank structures on after-tax cash to both sides, not on EV.** The right comparison is seller net proceeds against the buyer's PV of step-up; pre-tax headline prices flip order once each side's tax is included, so show the matrix on after-tax proceeds first. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The gross-up is price by another name.** Paying the seller's incremental tax to get the step-up is a pricing decision: show the buyer's PV of step-up against it and the breakeven discount rate, and note that the step-up value depends on the buyer having taxable income to use it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Timing of cash differs from timing of tax.** Installment notes, earnouts and escrows defer receipt and may defer tax, but the buyer's lender and the seller's liquidity each have their own constraint; show cash and tax by year so a deferral does not hide a cash squeeze. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#acquisition-financing-after-a-covenant-breach-six-steps))
+- **S-election and QSBS validity are one-way doors.** An invalid election or a lost exclusion cannot be repaired after signing; run the status diligence first and let a doubt choose the safer structure (an F-reorganization) before price talks anchor on the wrong one. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Allocation and compensation re-label the price.** The price allocation and any employment-linked payment change character and timing for both sides; agree them in the term sheet, with the seller's advisor, so that closing-week renegotiation does not reopen the economics. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **A named person owns the tax checklist from signing to closing.** The CPA owns the structure memo and elections, the controller the evidence (basis, in-service dates), the deal lead the deadlines; an unowned election deadline lapses quietly. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#deal-team-model-and-advisor-management))
 
 ## When to use / when not
 

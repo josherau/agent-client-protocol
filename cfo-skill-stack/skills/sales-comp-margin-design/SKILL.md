@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [discount-governance-deal-desk, pricing-economics, client-context-setup, revenue-recognition-606]
+  depends_on: [cfo-operating-doctrine, discount-governance-deal-desk, pricing-economics, client-context-setup, revenue-recognition-606]
   feeds: [headcount-cost-modeling, annual-budget, board-pack-builder, kpi-architecture, payroll-tax-compliance]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces a commission plan that makes the rep's incentive point the same way as the company's margin: pay rate, quota, discount mechanics, cash-collection and clawback rules, cost-of-sales check, written plan document, and the accounting hand-off. Audience: CEO, CFO, head of sales, and the compensation committee or board; also an auditor testing capitalized commissions.
 
 The governing principle: **pay on what you want more of.** Revenue-only commissions with rep discretion over price transfer margin from the company to the customer, with the rep paid for it.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to sales compensation. Lenses firing by default: people and incentives, value (price realization), cash. No tax bullet: commission deductibility and the ASC 340-40 hand-off are routed, not decided here.
+
+- **Test each mechanism for the next-best cheat.** Whatever metric pays, the gaming moves to its edge: a gross-profit plan invites arguing cost tags and steering to favorable standard-cost products, a discount multiplier invites splitting deals and bundling, and a price-floor gate invites side concessions (free services, longer terms). Replay last year's deals under the chosen design and list what the top three reps would change. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model))
+- **Pay timing should follow customer cash.** Commission paid at booking while the customer pays over the term turns the plan into an advance the company funds; pay on collected cash, split multi-year deals into annual portions, and see that a clawback is collectible before relying on it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#subscriber-cash-lifecycle-versus-cac-payback); [FW](../../resources/secret-cfo/FRAMEWORKS.md#dispute-driven-overdue-receivables-diagnosis))
+- **The discount bands are the real price policy.** Set the bands from the contribution margin floor, not last year's average discount, using `pricing-economics` and `value-pricing-and-packaging`; a band that starts above the floor pays reps to give away margin the company cannot afford. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **Model the best sellers, not the average rep.** A margin-based plan cuts the earnings of the highest discounters, who are often the highest producers; estimate the attrition risk and replacement ramp for the top fifth before launch, and name who the plan is meant to lose. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-principles-for-attracting-and-keeping-a-team))
+- **Pilot, then roll out, and set the reopen trigger.** Plans are hard to change mid-year, so run the design on one team for a quarter and fix the trigger that reopens it: discount dispersion between reps, margin per deal or regretted attrition crossing a stated level. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#long-cycle-sales-review-and-pipeline-accountability); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, finance-health-diagnostic]
+  depends_on: [cfo-operating-doctrine, client-context-setup, finance-health-diagnostic]
   feeds: [cfo-router, headcount-cost-modeling, internal-controls-design, close-process-design, strategic-plan-3yr]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the target finance structure for a company, the order in which to hire into it, and the cost-of-finance calculation that tests whether the current spend is sane. Audience: owner/CEO and board (budget and hires), controller/CFO (role scorecards), lender or auditor (who reviews what). Benchmarks for SMB are practitioner ranges [Est] with no authoritative published source; the large-company figures are labeled with their (paywalled, unverified) publishers.
 
 Governing rule: **hire for control first, then capacity, then analytics.** A CFO hired before controller capability exists will do the controller's job.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to finance org design. No tax or pricing bullet: this skill sets structure and hiring order, not commercial terms.
+
+- **Design the structure for the decisions the owner makes.** Start from which decisions (lender call, pricing, hiring, distributions) are waiting on finance and who makes them; a role that serves no decision is overhead however well benchmarked. Place the client on the maturity curve by where decisions are made, not by revenue. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#finance-maturity-framework-fmf))
+- **Cost of finance is a cash line with a service-level pair.** Pair the percent-of-revenue figure with close days and post-close adjustments; a cheap function with late, restated numbers is under-invested, an expensive one with duplicated steps is process debt. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#finance-maturity-framework-fmf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-finance-function-repair-while-running))
+- **Hiring is a one-way-ish door; stage it on triggers.** A full-time CFO or a second controller is fixed cost that is far easier to add than remove. Write the metric trigger and a fractional or contract bridge for each hire, and revisit when the trigger is hit, not on the budget calendar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#manual-to-managed-minimum-viable-finance-function-mvff))
+- **Offshore or outsourced AP moves the control point.** The saving is real only if vendor-master changes and bank-detail callbacks stay with a named in-house approver; otherwise the approver owns an error they cannot see. Price the oversight hours into the comparison. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#offshore-accounting-talent); [FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
+- **Role scorecards must not reward the wrong behaviour.** A controller scored only on close speed will push adjustments past BD5; pair speed with post-close adjustments and reconciliation completeness, and test each KPI for a causal line from the role's action. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Backup matrix tests survival without a hero.** For payroll, bank release and close, the real test is whether the backup has actually run the task in the last quarter; a named but untrained backup is a key-person risk reported as covered. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
 
 ## When to use / when not
 

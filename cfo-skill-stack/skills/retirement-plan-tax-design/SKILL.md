@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, s-corp-owner-compensation, qbi-199a-planning, payroll-tax-compliance]
+  depends_on: [cfo-operating-doctrine, client-context-setup, s-corp-owner-compensation, qbi-199a-planning, payroll-tax-compliance]
   feeds: [tax-planning-meeting, year-end-tax-close, tax-compliance-calendar]
 ---
 
 # Retirement Plan Tax Design
 
 Produces a plan recommendation with the owner's maximum deductible contribution, the total cost to staff and administration, the net current tax reduction in USD, the adoption and funding deadlines, and the compliance calendar. Audience: owner, CPA, third-party administrator (TPA) and enrolled actuary. The governing principle: **the plan is a contract with the staff; model the whole cost, not only the owner's deduction.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to retirement plan design. The skill is the tax lens, so the bullets give the cash, risk and exit consequences. Lenses firing by default: tax, cash, people (staff and advisors), risk.
+
+- **Express the deduction as cost per USD 1 of owner benefit.** Staff contributions, fees and the QBI offset are the price of the owner's deduction; show net USD cost per USD 1 of owner contribution for each design, and compare it with paying down debt at the after-tax rate before recommending any. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leverage-priority-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **A cash balance plan is a fixed obligation: stage-gate it.** Mandatory funding in a down year is a cash call on an entity that may be covenant-constrained; fund the base and the reasonable-worst-case profit year from usable cash, and adopt in steps (solo or safe harbor first) when history is thin. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#downside-case-test-for-large-strategic-bets); [FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer))
+- **Run compensation, QBI and plan limits as one model.** An S-corp owner's W-2 sets the plan limit, the QBI wage base and the FICA cost at once, so changing salary in `s-corp-owner-compensation` moves this plan and the deduction in `qbi-199a-planning`. Settle the three together before any one is approved. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Ask who is paid on the recommendation.** An advisor or administrator paid on plan sales or assets has reason to favor a larger plan; get the staff-cost ratio, the funding illustration and the fee schedule in writing, and see that the actuary is not the seller. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hiring-method-and-reference-check))
+- **An underfunded plan is debt to a buyer.** Plan deficits and termination costs are debt-like in a sale, so terminate or fully fund a cash balance plan before the process starts, and reopen the design when a sale, a lender refinance or a profit fall below the skill's history test enters the plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
 
 ## When to use / when not
 

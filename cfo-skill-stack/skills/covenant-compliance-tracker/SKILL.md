@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cash-flow-model-builder, fpa-analyst, close:close]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cash-flow-model-builder, fpa-analyst, close:close]
   feeds: [lender-reporting-package, board-pack-builder, scenario-stress-test, turnaround-cfo-playbook, deliverable-tieout-review]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the quarterly (or monthly) covenant test, measured against the credit agreement and not against management's EBITDA. It also produces a forward view showing which covenant binds first and when. Audience: CFO, lender, board, and the auditor, because covenant status drives debt classification under ASC 470-10-45 and the going-concern evaluation under ASC 205-40 [unverified at primary source: ASC text is login-only and fasb.org returned HTTP 403].
 
 The governing principle: **the credit agreement's definitions control. Industry-standard formulas are only a fallback, and using one is itself a finding.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to covenant monitoring. Lenses firing by default: cash and capital, risk and controls, tax (distributions), stakeholders. No pricing bullet: this skill monitors terms, it does not set them.
+
+- **Express headroom as the business decline that breaches.** An EBITDA cushion of 12% means little to an operator; state it as the revenue shortfall or margin point that trips the test, ask management how likely that level is, and let the answer set the status, not the colour of the ladder. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Add-backs are where the incentive bites.** The person who signs the certificate benefits from a larger EBITDA, so each add-back carries clause support, a named owner and the cap test; an add-back the agreement does not support is refused, not argued. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build))
+- **Each cure lever has a second-order cost.** Cutting capex defers maintenance to a worse quarter, accelerating collections by discount costs margin, holding hires hurts delivery, and holding distributions creates owner tax cash calls; rank levers by cost per point of cushion restored. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#early-cash-levers-buy-time))
+- **Tax lens: a held distribution may be an owner's tax bill.** Before holding all distributions at Alert, separate the pass-through owners' tax distribution (usually carved out) from discretionary payouts, and check what the owners must fund personally; route to `distributions-and-payout-policy`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Map cross-defaults before the breach, not after.** One covenant breach can accelerate other facilities, change debt classification and open going-concern questions; size those together and brief the board with the downside forecast attached. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cfads-fork-financial-vs-operational-restructuring))
+- **Go to the lender while it is still good news.** Engage 60 to 90 days before the test on an Alert, with the 13-week cash forecast and a four-quarter plan, and negotiate the amendment before a workout team has a say. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#acquisition-financing-after-a-covenant-breach-six-steps))
 
 ## When to use / when not
 

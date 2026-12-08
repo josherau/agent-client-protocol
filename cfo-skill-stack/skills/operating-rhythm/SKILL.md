@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, kpi-architecture, cash-flow-model-builder, fpa-analyst]
+  depends_on: [cfo-operating-doctrine, client-context-setup, kpi-architecture, cash-flow-model-builder, fpa-analyst]
   feeds: [cfo-router, board-pack-builder, fractional-engagement-os, finance-health-diagnostic, holdco-capital-allocation]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the cadence by which a company reviews itself: what is looked at, by whom, how often, in what format, and what happens when a number is off. Audience: owner/CEO and the leadership team (the meetings), department heads (their scorecard slice), and the fractional CFO (the weekly flash and monthly package). For a holdco it adds a monthly portfolio WBR across operating companies.
 
 Governing rule: **choose the lightest system that the company will actually run.** A system that dies in week 6 is worse than a flash report and a weekly call. Finance owns the numbers in every system; the CEO owns the meeting.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to management cadence. Lenses firing by default: people and incentives, cash and capital. No tax or pricing bullet: this skill sets cadence and ownership, not commercial terms.
+
+- **Every meeting exists to make a decision.** Name the decision the weekly, monthly and quarterly sessions each make and who makes it; a meeting that only reads numbers is dropped, and the agenda opens with the red items and their written causes. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#the-8-rs-of-reporting-and-the-three-page-board-pack); [FW](../../resources/secret-cfo/FRAMEWORKS.md#what--why--so-what--now-what-commentary))
+- **Weekly cash comes before weekly P&L.** The flash and the 13-week low point come first; the quarterly capital forum owns the larger decisions, so growth spend is not approved in a weekly ops meeting. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-operating-system-annual-to-daily-plus-crisis-switch); [FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy))
+- **Scorecards invite gaming; test them.** A weekly measurable that rolls into a bonus attracts period-end behaviour (customers asked to pay early on the measurement day); add an anti-gaming check and a counter-metric for each cash or speed measure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Phase targets to the calendar.** Seasonal and lumpy metrics need monthly-phased targets so a red reading means performance, not timing; show YTD and rolling twelve months beside the week. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Capacity is the limit on the rhythm.** Classify finance work as everyday, events, emergencies and evolution; when emergencies crowd out the everyday, cut meetings before cutting the close. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#monthly-cfo-calendar-design-weeks-1-5-magic-week))
+- **Hold the rhythm without a hero.** The system survives if each role has a backup and a documented template; measure the rhythm itself (flash on time, actions closed) and reopen the design when it misses two periods. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

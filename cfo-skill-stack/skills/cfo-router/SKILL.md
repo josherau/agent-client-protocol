@@ -18,6 +18,16 @@ metadata:
 
 Turns a request into an ordered skill chain, applies the operating doctrine, enforces house style, and stops a deliverable from leaving until it is tied out. The router does no domain work itself. It decides **how the problem is framed, which work, in what order, for which entity**.
 
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to routing. Lenses firing by default: risk and controls, stakeholders and communication. No tax or pricing bullet: the router frames and sequences work, it computes nothing itself.
+
+- **Set depth from reversibility and size, not from the wording.** A one-line question about a lender term sheet or an acquisition is Full depth; a long extraction is Light. Misclassifying depth is the router's main error: a Full decision handled as Light skips the pre-mortem, and a Light task handled as Full burns the client's hours. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-purpose-test-default-to-no-re-forecast))
+- **Balance sheet before strategy is the steward gate.** Controllership, then FP&A, then strategy: a strategy output built on a close, cash view, control set or tax position scored 0 is provisional, and the remediation skill joins the chain first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inherited-finance-function-first-look-diagnostics))
+- **Put dependencies and decisions in the first line.** When a chain needs a lender's, auditor's or CPA's consent inside 48 hours, say so before the analysis; when a number is missing, list it rather than let a step fill it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#what--why--so-what--now-what-commentary))
+- **Route a lens only where it changes the answer.** Each extra skill in the chain spends context and client time; a lens fires when it can move the recommendation by more than materiality, and a Full-depth answer lists the lenses scanned and not firing in one line. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#four-information-buckets-head-fingertips-radar-bin))
+- **When two routed skills disagree, show the assumption that differs.** A tax answer and a pricing answer that point opposite ways go to the decider as a labeled fact (the figure) and a labeled judgment (which assumption to trust), with the router's recommendation and confidence. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#what--why--so-what--now-what-commentary); [FW](../../resources/secret-cfo/FRAMEWORKS.md#intent-hierarchy-and-the-eight-political-faces))
+
 ## When to use / when not
 
 Use for multi-domain or ambiguous requests and for event-driven programs (raise, sale, acquisition, audit, refinancing, year-end). For a clearly single-skill request ("compute our FCCR"), call that skill directly.

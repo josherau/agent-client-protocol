@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, working-capital-diagnostic, small-business:inventory-planner, small-business:restock]
+  depends_on: [cfo-operating-doctrine, client-context-setup, working-capital-diagnostic, small-business:inventory-planner, small-business:restock]
   feeds: [working-capital-diagnostic, abl-borrowing-base, quality-of-earnings, customer-product-profitability, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the inventory policy (classes, service levels, order quantities, safety stock, reorder points), the excess-and-obsolete schedule with a reserve proposal, and a purge plan with cash recovery. Audience: CFO, ops head, lender (inventory is a borrowing-base asset with 50-65% typical advance rates, `[Est]`), auditor (ASC 330 valuation), and a buyer who will test inventory quality in the NWC peg. [unverified at primary source: fasb.org not reachable from this environment]
 
 The governing principle: **service level is chosen by SKU class, then inventory is the output.** Cutting inventory by a blanket percentage drives stockouts on A items while excess on C/Z items stays. Cash comes from removing excess and resetting policy on the right SKUs, not from lowering everything.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to inventory policy. Lenses firing by default: cash and capital, value (service level and price), risk, people. No tax bullet: the purge-plan tax treatment is set out in the procedure.
+
+- **Inventory is the cash lever; the policy is a trade-off against service.** Release cash by SKU class, tied to the customer cost of a stockout, not by a blanket cut; show marginal inventory per USD 1 of sales to expose how much growth the stock will consume. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inventory-release-vs-reserves-check))
+- **Release cash does not mean profit: check the reserve.** Selling excess below cost converts cash into an immediate P&L hit through the reserve and NRV test; show the cash gain beside the write-down so the owner and lender see both. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#inventory-release-vs-reserves-check))
+- **A supplier rebate or MOQ is a financing term.** A rebate that forces larger buys is paid for in carrying cost and cash; compare against the carrying rate and the cash floor before accepting, and use the supplier relationship to negotiate MOQ or consignment first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#five-working-capital-shapes))
+- **Margin that rises with DIO is a warning.** Overhead capitalized in a build-up or a pre-buy ahead of a price increase lifts reported margin and absorbs cash; separate the policy and timing effect from the operating margin. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Who is paid on inventory behaves accordingly.** Purchasing paid on unit cost buys in bulk, sales paid on revenue pushes slow items, operations paid on service level overstocks A items; set a shared DIO and service-level target with named owners per class. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Borrowing-base eligibility is a second-order effect.** Aged or obsolete stock drops out of the base, cutting availability just when cash is needed; track aged share against the lender definition and reserve ahead of the test. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
 
 ## When to use / when not
 

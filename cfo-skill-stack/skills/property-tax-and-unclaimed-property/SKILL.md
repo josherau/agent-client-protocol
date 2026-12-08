@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, tax-compliance-calendar, state-income-tax-nexus, sales-use-tax-compliance, entity-governance-calendar, fixed-asset-tax-depreciation, close:reconcile]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-compliance-calendar, state-income-tax-nexus, sales-use-tax-compliance, entity-governance-calendar, fixed-asset-tax-depreciation, close:reconcile]
   feeds: [tax-compliance-calendar, year-end-tax-close, audit-readiness, quality-of-earnings, exit-readiness-program, tax-controversy-and-risk]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces two control sets per client: (1) a business personal property tax file, being an asset-to-taxing-unit map, a rendition calendar, an assessment-review log and an appeal tracker; and (2) an unclaimed property file, being a dormancy-aged inventory by property type and owner state, a holder-report calendar, a prior-year exposure estimate and a voluntary disclosure decision. Audience: the CFO (cash and exposure), the controller (accruals and reconciliations), the outside CPA and, in a deal, the buyer's diligence team (unreported escheat is a standard debt-like item).
 
 Governing principle: **the deadline is set by the taxing state, not the company, and a missed state deadline costs more than the tax.** BPP penalties attach to the rendition, not to the tax. Escheat liability accrues silently for years, then arrives as a multi-year examination with interest. Both regimes are statutory and state-specific: this skill fixes the process and the federal rules, and tags every state figure it could not read at the state's own code [unverified at primary source: state code sites other than the Delaware Code were not reachable]. Delaware parameters were read at the Delaware Code and are in `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to property tax and escheat. Lenses firing by default: cash, risk and controls, people (ownership), tax (as the cash consequence of the filing choice).
+
+- **Decide against the statutory clock.** The two live decisions are "appeal this assessment" and "disclose or wait on escheat"; each has a decider and a date set by the state, so put the appeal window and the holder-report date on the calendar the day the notice or period-end data arrives, not at filing season. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-purpose-test-default-to-no-re-forecast); [FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda))
+- **Rank by probability times consequence, not tax due.** A small-tax county where a late rendition forfeits appeal rights or draws a penalty can outrank a larger county on the risk list; spend appeal effort only where documentary saving exceeds appeal cost. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **Stale checks are a cash claim, not free cash.** Uncashed payroll and vendor checks and credit balances sit inside reconciled cash while a remittance with a multi-year look-back is coming; treat the aged inventory as a contingent outflow in the 13-week and the covenant cash test. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Put the property-tax tail in every capex case.** Assessed value follows gross cost, and bonus depreciation does not reduce it in most states, so the year-one tax saving is not a property-tax saving; add the recurring annual levy per location to the asset's return before approval. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve))
+- **Name an owner per property type.** Escheat sits between payroll, AP, treasury and tax, so nobody owns it; give payroll the uncashed wage checks and AP the vendor credits and voided checks, each with a monthly aging report, and see who voids checks without reissuing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid); [FW](../../resources/secret-cfo/FRAMEWORKS.md#procure-to-pay-discipline))
+- **Reopen the disclosure path on a trigger.** Sized exposure by owner state and year is the base; the reasonable worst case is state extrapolation without records. Any examination notice, third-party audit letter or sale process reopens the choice between disclosure and waiting. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
 
 ## When to use / when not
 

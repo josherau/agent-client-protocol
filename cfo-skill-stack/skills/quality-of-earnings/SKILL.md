@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, private-equity:dd-checklist, revenue-recognition-606, working-capital-diagnostic, sales-use-tax-compliance, payroll-tax-compliance]
+  depends_on: [cfo-operating-doctrine, client-context-setup, private-equity:dd-checklist, revenue-recognition-606, working-capital-diagnostic, sales-use-tax-compliance, payroll-tax-compliance]
   feeds: [loi-term-sheet-builder, ma-tax-structuring, debt-financing-selector, investment-banking:cim-builder, closing-funds-flow-and-true-up, exit-readiness-program]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the finance-diligence workbook and memo that convert a target's reported earnings into a defensible Diligence-Adjusted EBITDA, a recommended NWC peg, and a net debt schedule, each mapped to a deal term. Buy-side mode serves the buyer, its lender and its investment committee. Sell-side mode serves the seller before launch, to pre-empt re-trades and to hand buyers a reliance-ready package.
 
 A QoE is a consulting engagement, not an audit or review. It gives no assurance (AICPA SSCS No. 1, CS 100). This skill never states that numbers are "verified" beyond the procedures actually run.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to quality of earnings. Lenses firing by default: value, cash, tax, people (management incentives), risk.
+
+- **Spend hours by dollar leverage.** One USD of EBITDA adjustment moves price by the multiple, while one USD of peg or debt-like item moves it once but recurs in every closing statement dispute; rank findings by price effect and the chance the other side contests them. A finding that maps to no deal term (price, peg, debt-like, indemnity, condition) goes in an appendix. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Value lens: test the last six months for a sale-shaped trend.** Price rises booked just before LTM end, marketing or maintenance held back, and customers pulled forward make earnings look better than the business is; compare monthly steps in opex and revenue mix before accepting any run-rate adjustment. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build))
+- **Earnings are not cash: bring maintenance capex into the price.** Conversion below the skill's flag level, or deferred maintenance the seller skipped, means the multiple is being paid on cash the buyer will have to spend; value on maintenance-capex-adjusted cash flow and treat catch-up capex as a price item. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#valuation-with-maintenance-capex-adjusted-cash-flow); [FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy))
+- **Whoever prepared the adjustment is paid on it.** In sell-side mode management is rewarded on the adjusted number, and the standard gaming is an owner-compensation add-back with no replacement hire. Make the replacement cost a mandatory negative, keep rejected adjustments visible, and see that the QoE firm is not paid on the outcome. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#fdd-advisor-engagement-eight-steps))
+- **Tax lens: exposures are debt-like and structure decides who carries them.** Misclassification, sales-tax nexus, unpaid pre-close tax and an invalid S election land in net debt or an indemnity, and S-election validity decides whether a stock deal can deliver a step-up. Route to `ma-tax-structuring`, `sales-use-tax-compliance`, `payroll-tax-compliance`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Size concentration with the margin and the peg together.** Losing the top customer cuts EBITDA, receivables and deferred revenue at once; show the low case with that loss before the multiple is applied, and set the peg on normalized balances so the correlated drop does not also overpay the seller. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#peg-for-project-and-cyclical-businesses))
 
 ## When to use / when not
 

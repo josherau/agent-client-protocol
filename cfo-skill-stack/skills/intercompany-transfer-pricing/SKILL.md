@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, holdco-operating-model, state-income-tax-nexus, year-end-tax-close]
+  depends_on: [cfo-operating-doctrine, client-context-setup, holdco-operating-model, state-income-tax-nexus, year-end-tax-close]
   feeds: [holdco-consolidation-pack, income-tax-provision, quality-of-earnings, distributions-and-payout-policy, tax-controversy-and-risk]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces the intercompany agreement set, the annual charge calculation with its allocation key, the arm's-length support file and the state-risk memo for a group of related entities. Audience: CFO and CPA, plus lenders and acquirers who read intercompany charges as EBITDA adjustments (route to `quality-of-earnings`) and the IRS and state auditors who test them.
 
 Governing principle: **a charge between related parties must be supported by a service actually rendered, a documented allocation, and a price within the arm's-length range.** Related-party charges that fail any element are recharacterized: a management fee can become a nondeductible constructive dividend (C-corp) or a disallowed deduction, and interest below the AFR is imputed (§7872). The documentation must exist when the return is filed (Reg. §1.6662-6(d)(2)(iii)(A)).
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to related-party charges. The skill is the tax lens, so the bullets give the cash and value consequence of each charge; no separate tax bullet.
+
+- **A charge moves cash and tax between entities; ask who ends up paying.** For pass-through owners a fee or interest shifts income between returns, and a disallowed charge turns into a constructive distribution with a tax cost on someone; show the after-tax effect at each entity and at the owner, not only the group. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Lenders and buyers re-read your charges.** A lender caps affiliate payments and a buyer adds back fees it will not keep; present EBITDA before and after the charge so the quality of earnings review does not find the gap first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks))
+- **Service actually rendered is the test, not the invoice.** Keep time or driver records for the major recipient entities; a fee to an owner-related entity with no services is a stop-payment item, and an overhead key that drifts with revenue mix will push cost onto the healthiest entity. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#group-controls-cash-the-business-owns-cashflow))
+- **Settlement is cash discipline.** Unsettled intercompany balances become hidden funding; track age, settle at least quarterly or paper them as notes, and keep the lender's restricted-payments test in view when a charge moves cash upstream. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Second-order: a change in allocation key changes the opco's reported margin.** A new key shifts reported profit, bonus pools and possibly an earnout base; test who is paid on the entity margin before changing it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Documentation exists at filing, owned by one person.** Name the preparer and approver of the support file and set the date it must exist by; the file written after an inquiry is the weakest position. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#post-acquisition-control-relationship-led-central-standards-local-execution))
 
 ## When to use / when not
 

@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, working-capital-diagnostic, close:reconcile, small-business:invoice-chase]
+  depends_on: [cfo-operating-doctrine, client-context-setup, working-capital-diagnostic, close:reconcile, small-business:invoice-chase]
   feeds: [working-capital-diagnostic, abl-borrowing-base, cash-flow-model-builder, quality-of-earnings, board-pack-builder, sales-comp-margin-design]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the credit policy, the collections cadence SOP, the AR dashboard (DSO, countback DSO, best-possible DSO, CEI, aging, top delinquent), and the bad-debt reserve memo. Audience: CFO, controller, sales leadership, lender (AR quality drives the borrowing base), and the auditor (allowance under ASC 326). [unverified at primary source: fasb.org not reachable from this environment]
 
 The governing principle: **separate the part of DSO that is terms from the part that is delinquency.** Best-possible DSO is what DSO would be if every customer paid exactly on terms; the gap to actual DSO is Average Days Delinquent, and it is the only part collections work can close. The rest is a terms or invoicing decision.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to credit and collections. Lenses firing by default: cash and capital, value (terms as price), tax (bad-debt timing), people, risk.
+
+- **Value lens: credit terms are a price concession.** Net 60 granted to close a deal costs about the invoice amount times 60/365 times the cost of funds, plus the extra delinquency that long terms attract; put that cost on the deal sheet so sales sees terms as discount, and route the pocket-price view to `pocket-price-waterfall`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Diagnose a late payer before acting on the account.** One slow customer is a diagnosis, not a trend: separate a dispute (fix the process or the invoice), a cash-strapped customer (credit risk, tighten) and a customer who simply pays last (a terms conversation) before any hold or write-off. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#single-late-paying-customer-diagnosis); [FW](../../resources/secret-cfo/FRAMEWORKS.md#dispute-driven-overdue-receivables-diagnosis))
+- **Count the volume a tighter limit costs.** A credit hold on a repeat offender saves bad-debt risk but loses the contribution on the orders stopped; compare contribution lost to the expected loss avoided before applying a hold to a top-10 account. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **Sales owns the receivable until it is cash.** Commission paid on invoice date rewards loose terms and late invoicing disputes; pay or claw back on collected cash, and name the account owner on every top-10 balance in the promise-to-pay tracker. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **An allowance change is policy, not performance.** A reserve build or release moves profit with no cash; the flux note must say whether a change in collections or a change in the loss-rate matrix drove it, and a release that lifts a covenant quarter is shown separately to the lender. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Tax lens: book reserve and tax deduction differ in timing.** The allowance reduces book income when booked, while the tax deduction follows a different test; ask who bears the difference (deferred tax, entity), and whether a write-off or recovery has a state sales-tax consequence. Route to `income-tax-provision` and `sales-use-tax-compliance`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
 
 ## When to use / when not
 

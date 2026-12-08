@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-foundation-setup, close:adjust, close:je]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-foundation-setup, close:adjust, close:je]
   feeds: [technical-accounting-memo, audit-readiness, close-process-design, quality-of-earnings, deliverable-tieout-review]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a contract-level 606 conclusion (five steps, with ASC paragraph cites), a recognition schedule that rolls deferred revenue and contract assets to the GL, and the draft disclosure. Audience: controller, auditor, lender, buyer's QoE team. Revenue recognition is a presumed fraud risk under AU-C 240, so every conclusion must be traceable to contract language.
 
 Principle: **the enforceable contract terms decide the answer, not the invoice, the billing system default, or "how we have always done it."** Revenue recognized on invoice date by habit is the most common error in private companies.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to revenue recognition. No tax or pricing bullet: this skill sets accounting treatment, not commercial terms.
+
+- **Decide the judgment calls once, before the number is used.** Principal vs agent, the variable-consideration constraint and SSP allocation each move reported revenue or its timing before a covenant, ARR figure or valuation multiple reads it; write the conclusion in the contract register, signed by the controller, before the quarter's package is drafted. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year))
+- **Gross vs net changes revenue, not profit.** A principal conclusion on pass-through freight, ad resale or staffing lifts revenue and shrinks margin percent while gross profit dollars stay put; show gross profit dollars beside revenue, and check any covenant or earnout defined on a revenue or margin percentage. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reporting-for-public-investors-versus-internal-metrics); [FW](../../resources/secret-cfo/FRAMEWORKS.md#commodity-surcharge-pass-through-governance))
+- **The waterfall is the bridge from profit to cash.** Annual upfront billing puts cash ahead of revenue (deferred revenue), usage billed in arrears puts revenue ahead of cash (contract asset); report billings and cash collected beside revenue, and flag any customer whose contract asset grows faster than their payments. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#subscriber-cash-lifecycle-versus-cac-payback); [FW](../../resources/secret-cfo/FRAMEWORKS.md#profit-versus-cash-worked-example-ccc-maths))
+- **Tag catch-ups as timing.** A modification or a changed constraint estimate books a cumulative catch-up in one period; show reported revenue, less the catch-up, as underlying revenue, and three consecutive catch-ups in the same line are a run-rate estimating problem. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Quarter-end terms are where revenue is moved.** Reps trade extended terms, termination-for-convenience clauses, side agreements and free periods for a signature; require non-standard terms to clear the deal desk and a controller read before signing, and ask sales operations to attest there are no side agreements on contracts above a set size. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#balance-sheet-fraud-scan))
+- **Test new price models for recognition before launch.** Usage tiers, bundles and free periods change the number of performance obligations and when revenue lands; route the proposal through this skill while the price book is still a draft, with `value-pricing-and-packaging`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
 
 ## When to use / when not
 

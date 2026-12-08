@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, state-income-tax-nexus, small-business:payroll-prep, close:reconcile]
+  depends_on: [cfo-operating-doctrine, client-context-setup, state-income-tax-nexus, small-business:payroll-prep, close:reconcile]
   feeds: [tax-compliance-calendar, year-end-tax-close, headcount-cost-modeling, tax-controversy-and-risk, quality-of-earnings]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces the payroll tax control set: a quarterly 941 to GL to W-2 reconciliation, a state registration and withholding map for every employee location, a worker-classification risk register, and a remediation plan when something is wrong. Audience: CFO, payroll provider, CPA, and the buyer or lender's diligence team (payroll tax is a trust-fund liability and a standard QoE debt-like item).
 
 Governing principle: **payroll taxes are trust-fund taxes.** The employer holds employees' withheld tax in trust; non-payment exposes "responsible persons" to the 100% trust fund recovery penalty (IRC §6672), personally. Compliance is tested by tie-out, not by provider assurance: the provider files, the company owns the reconciliation. All 2026 parameters are in `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to payroll tax. Lenses firing by default: cash and capital (trust-fund priority), risk and controls, people. No tax-planning or pricing bullet: this skill complies with existing rules and sets no commercial terms.
+
+- **Trust-fund taxes come first in the cash waterfall.** When cash is tight, withheld payroll tax is paid ahead of suppliers and growth spend because the penalty lands on named individuals; check the 13-week shows payroll and its deposits as the first fixed line, and escalate any miss the same day. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast); [FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom))
+- **Reconcile to the GL, not to the provider's report.** The provider's 941 and the GL liability can both be wrong in the same direction; the quarterly three-way tie-out, with a named reviewer outside payroll, is the control that catches an unpaid or mis-deposited liability. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **A new location is a second-order registration event.** Hiring in a new state or letting an employee move triggers withholding, unemployment and paid-leave registration before the first pay date; tie HR's offer step to a payroll-registration check. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Classification risk compounds with time.** A contractor who looks like an employee accumulates back tax, interest and penalties each year; reclassify the long-tenure, full-time cases first, model the cash cost of the correction and the benefits effect, and tell the owner the exposure in dollars. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging))
+- **Materiality sits in the trust-fund and multi-state items.** Accept rounding differences below the stated tolerance; spend review time on deposits, unfiled returns and the states with the strictest tests. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Name the responsible person and a backup.** One payroll preparer, one reviewer, one bank releaser, never the same; the backup must have run the deposit cycle once, since the penalty attaches to people, not to the system. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
 
 ## When to use / when not
 

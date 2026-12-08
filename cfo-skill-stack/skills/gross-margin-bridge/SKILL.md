@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:close, pocket-price-waterfall, fx-risk-policy]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:close, pocket-price-waterfall, fx-risk-policy]
   feeds: [board-pack-builder, investor-update-writer, price-increase-playbook, customer-product-profitability, kpi-architecture, deliverable-tieout-review]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the walk from last period's gross margin to this period's, in dollars and in percentage points, with five named drivers that sum exactly to the change, and a disclosure of the convention used. Audience: CFO, board, lender and investor update; also a buyer's QoE team testing whether margin expansion is price, cost, or mix.
 
 The governing principle: **a bridge that does not tie to the dollar is a story, not an analysis; a mix number without its convention is not comparable.** The price, volume and cost effects are close to convention-invariant; mix is not.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to gross margin analysis. Lenses firing by default: value (price, cost and mix), people (who owns each bar). No tax bullet: this skill explains margin, it sets no tax position.
+
+- **Name the decision each bar feeds.** A price bar feeds the repricing or discount decision, a cost bar a sourcing or pass-through decision, a mix bar a sales-focus decision; a bar that feeds no decision gets one line, not a page. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#drill-for-the-oil-rule-of-three-and-variance-classification))
+- **Price, cost and volume are facts; mix is a convention.** Lead the story with the bars that survive the convention test, and say which conclusion changes if the mix bar flips sign. Protect gross profit dollars per unit, not the margin percent a mix shift can fake. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#report-at-the-margins-and-carve-up-variances); [FW](../../resources/secret-cfo/FRAMEWORKS.md#commodity-surcharge-pass-through-governance))
+- **A price bar without a realized-price check is a hypothesis.** A positive price bar that the pocket-price waterfall cannot find (discounts, rebates, freight terms) means the gain sits in mix or in a list change that did not reach customers. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **Timing and policy bars are labelled, not blended.** An inventory cost-roll, a capitalization change or an absorption swing from a volume dip is timing or policy; label it so the repeatable margin is visible, and treat a "one-off" cost bar that recurs three periods running as run-rate. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Second-order: margin gains from price can be volume losses next period.** Pair the bridge with a customer-loss and volume-elasticity check before a buyer or lender reads the expansion as permanent. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#revenue-mix-and-lagging-monetisation-bridge))
+- **Each large bar has one named owner and an action.** Price to the commercial lead, input cost to procurement, absorption to operations; the "so what" sentence names that person and the date the bar is re-tested. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

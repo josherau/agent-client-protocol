@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-method-changes, small-business:tax-season-organizer]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-method-changes, small-business:tax-season-organizer]
   feeds: [tax-planning-meeting, year-end-tax-close, tax-controversy-and-risk]
 ---
 
 # R&E Expensing and the Research Credit
 
 Produces (1) the §174A treatment decision for 2026 and any unamortized 2022-2024 balance, (2) the §41 credit computation under both methods with the better one selected, (3) the payroll-offset decision for qualifying startups, and (4) the documentation package. Audience: CFO, the CPA signing Form 6765, and an IRS examiner. The governing principle: **the credit is won or lost on contemporaneous evidence of experimentation, not on the dollar computation.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to R&E and the research credit. The skill is the tax lens, so the bullets give the cash and exit consequences. Lenses firing by default: tax, cash, people (engineers and vendors), value (exit).
+
+- **Do not annualize the transition catch-up.** Deducting the unamortized 2022-2024 balance in 2025 and 2026 is a one-time cash-tax reduction; flag it as timing in the forecast and cash-tax guidance, and show the step back up when the balance is used. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Decide the deduction against where the cash lands.** A current deduction is worth cash only if there is income to absorb it; a loss company or one heading into an ownership change may be better served by the amortization election or the payroll offset. Run both on usable-cash terms before choosing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The credit is as good as the file.** Time percentages from engineers and a study vendor paid on contingency both lean toward a bigger claim. Set the fee on the sustained benefit, require ticket and project records now, and carry the credit in the plan at the documented portion, `[Est]`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **The election dates are one-way doors.** The small-business retroactive election and the amortization election each close on a date and bind later years; calendar them with the decider's name, because the work is cheap and a lapse is permanent. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
+- **An aggressive claim becomes a diligence finding.** A buyer will haircut an unsupported credit and may ask for an escrow or indemnity; weigh the extra credit against that cost, and treat routine development narrowed out of the claim as a price paid for a clean sale. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks))
 
 ## When to use / when not
 

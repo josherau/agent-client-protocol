@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, state-income-tax-nexus, qbi-199a-planning]
+  depends_on: [cfo-operating-doctrine, client-context-setup, state-income-tax-nexus, qbi-199a-planning]
   feeds: [tax-planning-meeting, tax-compliance-calendar, year-end-tax-close, distributions-and-payout-policy]
 ---
 
 # PTET and SALT Planning
 
 Produces, per entity and owner, a go/no-go PTET decision with the federal saving in USD, the payment amount and date per state, and the owner credit allocation. Audience: owners, the CPA who files the entity and owner returns, and the CFO who must fund the payment from entity cash. The governing principle: **PTET saves federal tax only on state tax that would otherwise be non-deductible under the cap, and it is only real if the payment lands in the right year and the owner can use the credit.**
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to PTET. The skill is the tax lens, so the tax bullets are written as cash and value consequences. Lenses firing by default: cash, tax, people (owner alignment), risk.
+
+- **The entity pays cash before any owner benefit appears.** The PTET installment leaves entity cash on the state's date, while the federal saving shows up later in the owner's estimates or return. Test the payment against usable entity cash at the 13-week low point, and reduce planned tax distributions so the owner is not funding the same tax twice. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **The election binds every owner; the benefit does not.** A nonresident with no usable credit, or a resident in a no-credit state, bears the entity-level cost for no gain. Decide owner by owner, state who bears the cost in the operating agreement or an allocation memo, and expect the cost-bearing owner to object. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Treat the saving as statute-dependent, not run-rate.** The value follows the SALT cap schedule and each state's regime, both of which move (the cap reverts after 2029 and several states changed regimes). Carry the saving by year with an `[Est]` tag, never as a permanent margin improvement. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Book it as tax, then check what a buyer or lender does with it.** PTET is entity tax expense, not a distribution; a lender's EBITDA or distribution definition and a buyer's net-debt and peg schedule may each treat an unpaid PTET balance differently, so agree the treatment before close or sale. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Pre-mortem the statute, not the arithmetic.** The likeliest failure is a state changing its credit or election rule after the owner has paid. Price the fallback (no election, owner estimates) alongside the base, re-read the DOR page on the payment date, and set that reading as the trigger to confirm or cancel. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#vulnerability-analysis-and-the-pre-approved-ripcord); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
 
 ## When to use / when not
 

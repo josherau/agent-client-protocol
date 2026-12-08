@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, covenant-compliance-tracker, abl-borrowing-base, cash-flow-model-builder, close:close, fpa-analyst, deliverable-tieout-review]
+  depends_on: [cfo-operating-doctrine, client-context-setup, covenant-compliance-tracker, abl-borrowing-base, cash-flow-model-builder, close:close, fpa-analyst, deliverable-tieout-review]
   feeds: [board-pack-builder, debt-financing-selector, turnaround-cfo-playbook, interest-rate-hedging]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the lender-facing package on the date the credit agreement requires it, with every number tying across documents, and a one-page cover memo that tells the lender what happened before they find out. Audience: relationship manager and credit officer, SBA servicing officer, mezzanine or private-credit monitor, and the Responsible Officer who certifies. A missed or inconsistent package is itself a reporting default under most agreements, and a surprise first discovered by the lender is the main way a good relationship ends.
 
 This skill is an assembler and a calendar owner. It consumes `covenant-compliance-tracker` outputs (covenant workbook, dashboard, certificate draft), `abl-borrowing-base` outputs (BBC, availability forecast) and the 13-week forecast from `cash-flow-model-builder`. It does not recompute them. If an input is stale, it stops.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to lender reporting. Lenses firing by default: stakeholders and communication, cash and capital (covenant headroom), risk. No tax or pricing bullet: this skill assembles and calendars, it makes no commercial decision.
+
+- **Credit officers want the downside; give it unprompted.** The cover memo shows how bad bad looks (the covenant cushion in the weakest test month, liquidity under the downside case) before the officer asks; a lender who finds the number first stops trusting the rest. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Bad news goes by phone, before the package.** Cushion in Watch or worse, or a late close, means the lender hears from the CFO first, with the plan, not from a certificate; negotiate the amendment before the workout team is in the room. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
+- **Fact apart from judgment.** Certificate EBITDA uses only the agreement's definition; management adjustments are labelled as such and never blended into the covenant line, because an unsupportable add-back damages credibility on every other number. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
+- **Usable liquidity, not reported cash.** Show availability net of borrowing-base ineligibles, restricted and trapped cash, and the 13-week low point, because the lender tests the same figure; a late-quarter collections push that inflates cash on the test date should be disclosed as timing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Same numbers to the lender, board and owner at the same time.** Run one tie-out across the package, the board pack and investor update so no audience holds a different version; the Responsible Officer, not the preparer, signs. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#the-8-rs-of-reporting-and-the-three-page-board-pack))
+- **Start the refinancing well before maturity.** The trigger scan is a decision clock: begin the process while leverage and cushion are still healthy, since a lender's terms get worse as maturity nears. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refinancing-analysis-springing-maturity-oid-cash-floor))
 
 ## When to use / when not
 

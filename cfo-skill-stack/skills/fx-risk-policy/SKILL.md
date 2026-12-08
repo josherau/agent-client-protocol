@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, fpa-analyst, covenant-compliance-tracker, technical-accounting-memo]
+  depends_on: [cfo-operating-doctrine, client-context-setup, fpa-analyst, covenant-compliance-tracker, technical-accounting-memo]
   feeds: [scenario-stress-test, erm-risk-register, board-pack-builder, pricing-economics, holdco-consolidation-pack]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces an FX exposure map by currency and month, a sensitivity of EBITDA and covenant cushion to a 10% currency move, a decision on whether to hedge, a layered hedge program, and a board-approvable policy. Audience: CFO, board, lender (swap and ISDA permissions), auditor (ASC 830 remeasurement, ASC 815 hedge documentation).
 
 Governing principle: **reduce volatility of cash flows and covenant metrics; never speculate.** Natural hedges first, forwards for the residual, options only for uncertain exposures, nothing beyond 12–18 months for a small or mid-size company.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to FX policy. Lenses firing by default: cash and capital, risk, value (contract currency and pass-through). No tax bullet: hedge accounting is handled in the procedure.
+
+- **FX is a business-model question before it is a hedging question.** Ask which currency the customer pays in, the supplier invoices in and the price list is set in; re-denominating a price list or adding an FX clause often removes more exposure than a forward book, at no premium. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#fx-as-a-business-model-issue); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hedging-method-exposure-first-instrument-second))
+- **Size the exposure against the covenant, not against EBITDA alone.** The decision is whether a move can breach a covenant or the cash floor in a month the cushion is thinnest; map the monthly net exposure against the covenant test dates and hedge the months that matter. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **A forward settles in cash even when the exposure moves.** If a supplier switch or cancelled order shrinks the hedged flow, the forward still settles and the mismatch becomes a liquidity call; the bank's settlement line and pre-settlement limit are part of usable cash. Treasury needs the operating team's changes before each settlement date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-forecast-regimen-insured-cash-and-reasonable-worst-case))
+- **Separate translation noise from transaction cash.** Remeasurement gains and losses on intercompany balances are non-cash P&L moves; report them apart from operating performance so a bad quarter is not blamed on, or excused by, currency. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Pass-through terms shift the risk to the customer.** Where a contract can carry an index or a repricing trigger, use it before buying cover, and note the second-order effect: the customer may ask for the same clause in the other direction. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#inflation-pass-through-mechanisms))
+- **One named owner for the hedge ratio and the pre-trade check.** The person who forecasts the exposure should not be the only one who sizes the hedge; a second signer tests for over-hedge, which is speculation. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-policy-buried-risk-and-the-flip-chart-test))
 
 ## When to use / when not
 

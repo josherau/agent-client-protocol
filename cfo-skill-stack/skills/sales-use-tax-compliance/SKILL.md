@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, state-income-tax-nexus, revenue-recognition-606, close:reconcile]
+  depends_on: [cfo-operating-doctrine, client-context-setup, state-income-tax-nexus, revenue-recognition-606, close:reconcile]
   feeds: [tax-compliance-calendar, quality-of-earnings, ma-tax-structuring, tax-controversy-and-risk, income-tax-provision]
 ---
 
@@ -21,6 +21,17 @@ metadata:
 Produces (1) a threshold scan that says which states the company has crossed and when collection should have started, (2) a taxability matrix that says what is taxable where, (3) a quantified exposure with a VDA or register-and-remit plan, and (4) the reconciliation that proves tax collected on the GL equals tax remitted on returns. Audience: CFO, CPA, and buyers (uncollected sales tax is a standard QoE and purchase-agreement indemnity item; route to `quality-of-earnings`).
 
 Governing principle: **sales tax is a trust-fund tax.** Tax collected and not remitted creates personal liability for responsible persons and usually disqualifies a VDA. Tax not collected but owed is a company liability that cannot be recovered from customers after the fact in most cases. State thresholds and taxability change several times a year; every conclusion cites the state DOR rule and the date checked. Reference tables: `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to sales and use tax. The skill is the tax lens, so the bullets give the cash, price and exit consequences. Lenses firing by default: tax, cash, value (tax on price), risk and controls.
+
+- **Rank states by exposure and the date the clock started, not revenue.** Exposure is taxable sales since the crossing date times the combined rate, plus penalty and interest; a state with modest revenue that crossed two years ago can outrank a bigger state crossed last quarter. Spend precision there and register the rest on a simple rule. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Collected tax is float, not cash.** Tax collected and not yet remitted sits in the bank but belongs to the state; exclude it from usable cash, covenant liquidity and the 13-week opening balance, and fund an uncollected-tax remediation from cash the company really has. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cash-float); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Value lens: uncollected tax came out of margin.** If prices were quoted tax-exclusive, the company absorbed the tax and cannot easily bill customers for it later; check contract language for "plus applicable tax" before assuming recovery, and write it into new contracts. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#commodity-surcharge-pass-through-governance); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inflation-pass-through-mechanisms))
+- **Clear every new SKU, bundle or price model before launch.** Bundling a taxable component with services, or moving to usage billing, can change taxability state by state; put the matrix review into the launch checklist with `value-pricing-and-packaging` and `revenue-recognition-606`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The closer should not own the exemption risk, and the control should sit upstream.** The rep wants the sale; a missing certificate is the company's tax. Make a valid certificate on file a condition of issuing a tax-free invoice, enforced in the billing system rather than by review. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Clear the exposure before a sale or refinancing.** A buyer prices an unfiled state at full exposure and interest, not at a negotiated disclosure amount; run the threshold scan before any process starts, and re-run it monthly as the trigger to register in a new state. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
 
 ## When to use / when not
 

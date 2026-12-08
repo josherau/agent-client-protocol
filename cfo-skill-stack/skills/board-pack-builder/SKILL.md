@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, kpi-architecture, fpa-analyst, advisory:flux, covenant-compliance-tracker, deliverable-tieout-review, close:close]
+  depends_on: [cfo-operating-doctrine, client-context-setup, kpi-architecture, fpa-analyst, advisory:flux, covenant-compliance-tracker, deliverable-tieout-review, close:close]
   feeds: [cfo-router, investor-update-writer, operating-rhythm, entity-governance-calendar, audit-readiness]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the board package for a private company (or holdco board) and the governance machinery around it: decisions requested up front, a scorecard that ties to the financial statements, covenant status, forecast bridge, the pre-read memo, draft resolutions, and an action tracker; plus the annual board calendar, audit committee charter and agenda, and a minutes outline. Audience: directors and investors (decide), lenders (copies of covenant tables), the auditor (committee communications). It absorbs board-governance-cadence.
 
 Governing rules: **the meeting is for discussion and decisions, not for reading**; **no number reaches a director that has not been tied out**; **bad news goes to the chair by phone before the package**. Legal drafting of minutes and consents is routed to `corporate-legal:board-minutes` and `corporate-legal:written-consent`; this skill owns calendar, agenda, content and tie-out.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to board reporting. No tax or pricing bullet: this skill reports and tees up decisions, it does not make commercial ones.
+
+- **Match each decision to the body that can take it.** The decisions page names, per resolution, whether it sits with management under the delegation of authority, the board, a committee or the stockholders, so the resolution is drafted for the right approving body and no director votes on something outside their remit. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#delegation-of-authority-doa-and-board-decision-hygiene); [FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda))
+- **Same numbers, same time, for board and lender.** The covenant table that goes to directors is the one the lender receives, on the same day; before it circulates, tell the chair and any director who would be surprised, then lock the figures. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#shareholder-types-and-communication-principles))
+- **Variance commentary says timing or performance, and when it reverses.** A "timing" explanation names the month the effect unwinds; a one-off that appears a third time is shown as run-rate in the next pack. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **Put cash beside every profit line the board sees.** EBITDA and net income sit next to cash conversion, the 13-week low point and the 18-month downside liquidity position, so a profitable quarter that consumed cash does not read as good news. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#mfcf-conversion-ratios); [FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer))
+- **Show the forecast with its breakpoint.** Directors approve a budget or amendment on the base case plus a reasonable worst case and the revenue or margin level at which a covenant or the cash floor breaks, with the trigger that would bring the question back to the board. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Every KPI has a named owner and passes the perverse-metric test.** Before a metric appears on the scorecard, check it is controllable by its owner and that hitting it the wrong way (pulling revenue forward, deferring spend) would show up elsewhere in the pack. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-heading-kpi-selection); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
 
 ## When to use / when not
 

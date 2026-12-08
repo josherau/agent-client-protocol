@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-foundation-setup, close:adjust]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-foundation-setup, close:adjust]
   feeds: [audit-readiness, audit-close-out, technical-accounting-memo, year-end-tax-close, deliverable-tieout-review, covenant-compliance-tracker]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the book tax provision: current and deferred expense, balance-sheet accounts, valuation allowance, uncertain tax positions, rate reconciliation and the footnote, with a return-to-provision true-up. Audience: auditor, lender, CPA preparing the return, board. Scope is the book provision. Return preparation and planning belong to the tax skills.
 
 Principle: **the entity's tax status decides the shape of the provision before any math.** A C-corp has full current and deferred federal and state tax. An S-corp or LLC taxed as a partnership has no federal entity-level expense, but may carry state entity taxes, built-in-gains exposure, and PTET.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the book provision. The skill is the tax lens, so the bullets give the cash and decision consequence of provision choices; no pricing bullet.
+
+- **Book expense is not the cash tax.** Open the memo with current (cash) tax and deferred tax as separate numbers and the cash-tax date; owners and lenders read the total as money leaving, and a large deferred benefit from accelerated deductions means cash paid later, not saved. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Entity status decides which question is asked.** For a pass-through the provision shows state entity taxes and PTET policy, while the owner tax distribution is the real cash call; say who pays federal tax and when, so retained income is not mistaken for tax-free income. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Spend precision on the swing items.** The valuation allowance, uncertain positions and a rate change dominate a small company's provision; keep permanent-difference line items to estimates unless one crosses materiality. Estimates in an interim provision are labelled and trued up when the return is filed. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Separate law and policy from performance.** An enacted-law effect, a PTET election switch or a valuation-allowance release is a discrete item; show the effective rate with and without it so a one-off does not read as a trend. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Valuation allowance is a statement about the plan.** Releasing it asserts future profits; check it against the forecast the board and lender have seen, and tell them first, since a release lifts equity and covenant ratios on paper only. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **The reviewer owns uncertain positions.** Name who signs the more-likely-than-not conclusion and the documentation held; an aggressive position under the approver's comfort level is where the error sits. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response))
 
 ## When to use / when not
 

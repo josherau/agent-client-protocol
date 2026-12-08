@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, fpa-analyst, finance:variance-analysis]
+  depends_on: [cfo-operating-doctrine, client-context-setup, fpa-analyst, finance:variance-analysis]
   feeds: [price-increase-playbook, discount-governance-deal-desk, value-pricing-and-packaging, scenario-stress-test, business-case-evaluator, board-pack-builder]
 ---
 
@@ -19,6 +19,16 @@ metadata:
 Produces the go/no-go and sizing for a price move: the profit value of 1% of price for this client, the break-even volume change for each scenario, the elasticity the move can tolerate, and the CVP/operating-leverage view that shows how fixed cost amplifies both. Audience: CEO/CFO deciding a price change, a board reviewing a pricing proposal, a lender or buyer testing margin durability.
 
 The governing principle: **profit sensitivity is computed from the client's own contribution margin, never quoted from a study.** Marn and Rosiello's 11.1% is a historical average, not a law. [unverified at primary source: hbr.org not reachable; HBR Sept-Oct 1992 exhibit not opened]
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to price-move economics. Lenses firing by default: value, cash, people (volume read and commission).
+
+- **Price is one lever; name the other two.** Before a "go", ask why CM% is thin: a cost line that crept, a cost-to-serve concentrated in a few accounts, or a value line the customer no longer sees. A rise that papers over a cost problem returns as volume loss at the next renewal. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#repricing-after-costing-errors-direct-vs-indirect))
+- **Show when the profit lands, not just how much.** On 12-month contracts a go decision delivers EBIT only as each contract renews and bills, so month-3 results will read as "no effect"; put the renewal calendar next to the %ΔV* grid so a slow start is not mistaken for failure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Volume does not leave at random, and a cut anchors the whole book.** The accounts that churn on a rise skew to low switching cost, which may be the low or the high CM$; check which before reading %ΔV*. A cut for one segment becomes the reference price for every renewal and the next quote, so model the cut against the whole book, not the target segment. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Size elasticity and competitor response together.** The bad case is not low elasticity alone: a rival matching the cut, or holding price after a rise, is correlated with the same market. Run the reasonable worst case with both at the adverse end and see whether the move still clears %ΔV*. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Read the stop-loss from invoiced volume, and pay on contribution.** If reps are paid on bookings or volume, the stop-loss tripwire will be argued down by the people paid to keep it from tripping. Pull weekly volume from billing, not from the pipeline, and route commission design to `sales-comp-margin-design`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model))
 
 ## When to use / when not
 

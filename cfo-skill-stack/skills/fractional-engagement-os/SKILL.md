@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, finance-health-diagnostic]
+  depends_on: [cfo-operating-doctrine, client-context-setup, finance-health-diagnostic]
   feeds: [cfo-router, operating-rhythm, board-pack-builder, entity-governance-calendar, tax-compliance-calendar]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces two things for a fractional CFO/COO: (1) a scoped, priced engagement with a Statement of Work that protects the practitioner from scope creep and independence problems; (2) the portfolio operating system that keeps every client's close, board, lender and tax dates from colliding with each other and with the practitioner's own holdco time. Audience: the prospective client's owner/CEO (SOW), and the practitioner (calendar, capacity).
 
 Market ranges here are practitioner ranges [Est], not published standards. Validate against the user's own rate card and trailing-12-month realized rate before quoting.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to fractional engagements. Lenses firing by default: value (the practice's own pricing), cash, risk, people. No tax bullet: this skill sets scope and capacity, not a client tax position.
+
+- **Scope is priced on stakeholders and distress, not on hours alone.** Each lender, investor or board adds recurring prep and call time that the transaction count never shows; price on the stakeholder count and add the distress uplift before quoting. Premise-check the ask ("get a loan next week") against what the client has decided. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rules-of-engagement-in-a-sponsor-owned-finance-role))
+- **Billing terms are the practice's price.** Retainer in advance, change orders before work and a late-payment stop rule move the practice's own cash more than a small rate change; show effective rate after unbilled hours, and set a trigger to reprice when a client runs over budget two months running. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker))
+- **Capacity is the binding constraint, and it fails in clusters.** Quarter-end, audit season and a distressed client hit together; size the portfolio on the reasonable worst case calendar, not the average month, and count holdco and CEO time as a client. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **The co-signer test sets liability.** Decide per deliverable whether the practitioner is the adviser behind the numbers or the co-signer presenting them to a lender or investor; the SOW exclusions and the independence disclosure follow from that answer. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rules-of-engagement-in-a-sponsor-owned-finance-role); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line))
+- **Tier choice is a one-way-ish door for both sides.** Moving a client down a tier after a 90-day diagnostic is easy; moving up under distress is not. Write the metric that triggers a tier change into the SOW instead of renegotiating under pressure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#first-time-or-inherited-cfo-seat-reset))
+- **Make the work survive without the practitioner.** The 90-day success metrics and the handoff package test whether the client's team owns the close and the 13-week cash after offboarding; a client who cannot run it alone is a dependency, not a success. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-finance-function-repair-while-running))
 
 ## When to use / when not
 
