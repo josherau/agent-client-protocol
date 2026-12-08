@@ -10,13 +10,13 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, deliverable-tieout-review]
+  depends_on: [cfo-operating-doctrine, client-context-setup, deliverable-tieout-review]
   feeds: [all stack skills]
 ---
 
 # CFO Router
 
-Turns a request into an ordered skill chain, enforces house style, and stops a deliverable from leaving until it is tied out. The router does no domain work itself. It decides **which work, in what order, for which entity**.
+Turns a request into an ordered skill chain, applies the operating doctrine, enforces house style, and stops a deliverable from leaving until it is tied out. The router does no domain work itself. It decides **how the problem is framed, which work, in what order, for which entity**.
 
 ## When to use / when not
 
@@ -33,6 +33,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 
 ## Procedure
 
+0. **Apply `cfo-operating-doctrine` (mandatory, every request).** Set the depth: Light (mechanical), Standard (analysis informing a decision) or Full (a decision on capital, price, structure, people or an outside stakeholder; any one-way door; impact ≥ 10× materiality). Frame the decision, the options and the decider before choosing skills; challenge the premise if the data contradicts it. Scan the lens triggers below and add the routed skill for every lens that fires. *Check:* the chain plan's first line states depth, decision and decider; a Standard or Full answer opens with the doctrine frame.
 1. **Identify the client, entity, and period.** Load `CLIENT.md`. If `last_verified` is >90 days old or an event has occurred since, re-verify the fields this chain uses.
 2. **Classify the request** with the routing table below. When a request matches an event program, use the program chain.
 3. **Apply the steward gate.** If the diagnostic shows a score of 0 in close quality, cash visibility, controls, or tax compliance, strategy outputs (board strategy, capital allocation, M&A, pricing redesign) are labeled **provisional**. The chain then starts with the remediation skill for that domain. The user can override; record the override.
@@ -45,6 +46,8 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 
 | Request pattern | Chain (→ = then) |
 |---|---|
+| "Should we…", "pressure-test this", "what am I missing", "CFO view on" | `cfo-operating-doctrine` (Full) → skills for each lens that fires → `deliverable-tieout-review` if the answer goes outside |
+| "After-tax answer / tax angle on a strategic decision" | `tax-strategy-lens` **(in build)**; until live → `tax-planning-meeting` or the specific tax skill |
 | "Board meeting / board pack" | `close:close` status check → `advisory:flux` → `fpa-analyst` (forecast) → `covenant-compliance-tracker` (if debt) → `kpi-architecture` (if no KPI dictionary) → `board-pack-builder` → `deliverable-tieout-review` |
 | "Investor update" | `fpa-analyst` → `investor-update-writer` → `deliverable-tieout-review` |
 | "Lender package / covenant / compliance cert" | `covenant-compliance-tracker` → `abl-borrowing-base` (if ABL) → `lender-reporting-package` → `deliverable-tieout-review` |
@@ -71,6 +74,21 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Reporting calendar / what do we send whom / monthly package for a client" | `client-context-setup` → `kpi-architecture` (if no dictionary) → `reporting-package-system` → builder per audience (`anthropic-skills:cb5-client-report`, `advisory:management-report` / `advisory:dashboard` / `advisory:flux` then `advisory:brand`, `board-pack-builder`, `lender-reporting-package`, `investor-update-writer`) → `deliverable-tieout-review` |
 | "How do we compare / are our margins normal / what is the gap worth" | `client-context-setup` → `cfo-benchmarking` → `advisory:benchmark` → lever skill for the top gaps (`working-capital-diagnostic`, `gross-margin-bridge`, `price-increase-playbook`, `spend-and-vendor-optimization`, `headcount-cost-modeling`) → `deliverable-tieout-review` |
 
+## Lens triggers (from `cfo-operating-doctrine`)
+
+At Standard depth, run a lens only where it could change the answer; at Full depth, scan all six and list the ones not firing in one line.
+
+| Signal in the request or the chain's output | Lens | Add to the chain |
+|---|---|---|
+| Pass-through entity; change to taxable income, distributions, entity, owner pay, deal structure, state footprint; an election or year-end window | Tax | `tax-strategy-lens` **(in build)**; until it ships, the matching tax skill (`tax-planning-meeting`, `ma-tax-structuring`, `entity-selection-conversion`, `ptet-salt-planning`, `qsbs-1202-planning`, `s-corp-owner-compensation`, `state-income-tax-nexus`) |
+| Price, discount, payment term, bundle, new offer, cost pass-through, contract win, cost-to-serve change | Value / pricing | `pricing-economics`, `value-pricing-and-packaging`, `pocket-price-waterfall`, `customer-product-profitability` |
+| Growth, capex, M&A, hiring wave, distribution, new debt, term change; anything with a working-capital or covenant effect | Cash and capital | `cash-flow-model-builder`, `working-capital-diagnostic`, `scenario-stress-test`, `cost-of-capital`, `covenant-compliance-tracker` |
+| New process, system, payment flow, approval limit, hedge, counterparty, accounting-policy choice | Risk and controls | `internal-controls-design`, `payment-fraud-controls`, `erm-risk-register`, `technical-accounting-memo` |
+| Bonus, commission, KPI target, reorganization, cuts, key-person dependence | People and incentives | `sales-comp-margin-design`, `equity-incentive-design`, `kpi-architecture`, `headcount-cost-modeling` |
+| Board, lender, investor, buyer, auditor or employee audience; bad news; a decision someone else must approve | Stakeholder and communication | `board-pack-builder`, `lender-reporting-package`, `investor-update-writer`, `reporting-package-system` |
+
+`tax-strategy-lens` is a reserved name for a skill in build. Until its folder exists, route to the named tax skill and note "tax-strategy-lens not yet available" in the chain plan.
+
 ## Event programs
 
 | Program | Chain |
@@ -84,6 +102,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 
 ## House style (enforced on every answer)
 
+- Standard and Full depth answers open with the doctrine frame: recommendation, number, driver, confidence, revisit trigger; then decision and decider, door type, cash vs profit, timing vs performance, pre-mortem, lenses that fired.
 - Conclusion first: the number and its driver. Support second, then caveats in one line.
 - Every figure carries currency, units and period. Derived figures show their calculation.
 - Provenance tags: `[Data]`, `[Calc]`, `[Est]` (with the assumption stated).
@@ -99,6 +118,8 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 |---|---|
 | Diagnostic domain score = 0 in close, cash, controls or tax | Strategy outputs labeled provisional; remediation skill runs first |
 | `CLIENT.md` `last_verified` > 90 days, or structural event since | Re-verify fields used by the chain before any external deliverable |
+| Any request | `cfo-operating-doctrine` step 0 runs first; depth stated in the chain plan |
+| Lens fires (see Lens triggers) | Its routed skill joins the chain before the recommendation step |
 | Request matches ≥2 routing rows | Use the event program if one fits; else run rows in dependency order: data → analysis → recommendation → deliverable → tie-out |
 | Deliverable audience is external (board, lender, investor, auditor, buyer, IRS/CPA) | `deliverable-tieout-review` mandatory; FAIL blocks send |
 | Deadline ≤ 48h and chain needs a third-party consent (lender, auditor, CPA) | Surface the dependency in the first line of the answer |
@@ -107,9 +128,10 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 
 ## Deliverable
 
-Before running: a chain plan (≤8 lines) — client, entity, period, skills in order, model per step, deliverable and audience, deadline. After running: the final answer in house style, the tie-out verdict line, and next actions:
+Before running: a chain plan (≤8 lines) — depth, decision and decider, client, entity, period, lenses firing, skills in order, model per step, deliverable and audience, deadline. After running: the final answer in house style, the tie-out verdict line, and next actions:
 
 ```
+Standard · decide: approve FY27 plan (board) · lenses: cash, stakeholder · not firing: tax, value, risk, people
 Acme Corp · FY26 Q4 board pack · audience: board · due 2026-12-17
 1 close:close status (Haiku pull)   2 advisory:flux   3 fpa-analyst reforecast
 4 covenant-compliance-tracker       5 board-pack-builder   6 deliverable-tieout-review (fresh context)
@@ -121,6 +143,8 @@ Acme Corp · FY26 Q4 board pack · audience: board · due 2026-12-17
 - Letting a skill re-pull data an earlier step already wrote to disk (wastes credits, creates version drift).
 - Treating tie-out as optional on "internal" decks that end up forwarded to a lender or investor.
 - Routing a year-end question straight to tax prep, skipping the planning window that closes on Dec 31.
+- Choosing skills before framing the decision and the decider (doctrine step 1), so the chain answers a question nobody is deciding.
+- Pasting all six lenses into every answer. Lenses that do not change the answer are omitted; boilerplate means the lens was not applied.
 
 ## Red flags the router itself catches
 
@@ -135,4 +159,4 @@ Invoked per request. The fractional CFO owns the chain and the final sign-off.
 
 ## Sources
 
-`CATALOG.md` (full skill list and merges); `STANDARDS.md` (house style); research `00` §1 chaining notes; `06` §2.1 steward-gating rubric.
+`CATALOG.md` (full skill list and merges); `STANDARDS.md` (house style); `cfo-operating-doctrine` and `DOCTRINE.md` (thinking sequence and lenses); research `00` §1 chaining notes; `06` §2.1 steward-gating rubric.

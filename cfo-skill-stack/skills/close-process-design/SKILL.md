@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-foundation-setup, close:close-setup]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-foundation-setup, close:close-setup]
   feeds: [close:close, close:reconcile, close:review, close:adjust, internal-controls-design, audit-readiness, board-pack-builder, covenant-compliance-tracker]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the design that the close skills execute against: calendar by business day (BD), owner per task, review and flux thresholds sized to materiality, reconciliation risk-ratings that set frequency and reviewer, manual-JE rules, a close KPI tracker and a plan to shorten the cycle. Audience: controller, CFO, auditor (thresholds must not be looser than the auditor's), lender (package dates).
 
 Principle: **design once, execute monthly.** This skill never runs a close, posts an entry or signs a reconciliation. It hands `close:close-setup` the profile, thresholds and calendar, and `close:close` runs them.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to close design. No tax or pricing bullet: this skill sets process, not commercial terms.
+
+- **Design back from the decision the numbers feed.** The binding date is the earliest external use (lender certificate, board pack, owner distribution decision), not a benchmark; a BD5 close nobody reads until BD15 buys nothing. Ask who decides what on these numbers, and when, before setting the target. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#management-accounts-eleven-principles); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quarterly-versus-monthly-close))
+- **Materiality decides where precision goes.** Spend reviewer hours where an error could change a reader's decision; below clearly trivial, accept the estimate and move on. A day saved on Low-rated accounts is worth more than a perfect prepaid schedule. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Balance sheet first, then P&L, then cash flow.** Sequence BD2–BD4 so every High account is reconciled before flux starts; a P&L variance explained on an unreconciled balance sheet is a guess. Reconciling items are signals about source data, not plugs. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#year-end-as-a-bigger-month-end))
+- **Flux must say timing or performance.** Each flux explanation states whether the variance is timing (accrual, cutoff, reversal) or performance, and one-off or recurring; a "one-off" in three consecutive months is reclassified as run-rate in the review notes. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor))
+- **Named owners, and the approver owns the error.** One preparer and one reviewer per task and per High account, by name. Whoever approves manual JEs up to performance materiality ÷ 4 owns the error just under that limit; set the limit with that in mind. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
+- **Remove dwell time before adding people or software.** Most delay sits between steps; move work outside the close window (accruals forward, cutoff a day early) and fix the process before sizing the team. Pair days-to-close with post-BD5 adjustments: a faster close with more than 3 late adjustments is not faster. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#faster-close-smed-and-dwell-time); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-finance-function-repair-while-running))
 
 ## When to use / when not
 

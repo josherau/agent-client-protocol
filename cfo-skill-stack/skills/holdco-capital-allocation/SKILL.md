@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cost-of-capital, kpi-architecture, holdco-consolidation-pack, covenant-compliance-tracker, scenario-stress-test]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cost-of-capital, kpi-architecture, holdco-consolidation-pack, covenant-compliance-tracker, scenario-stress-test]
   feeds: [distributions-and-payout-policy, business-case-evaluator, board-pack-builder, exit-readiness-program, acquisition-strategy-and-sourcing, advisory:dashboard]
 ---
 
@@ -19,6 +19,18 @@ metadata:
 Produces the annual capital plan, the ranked table of competing uses of cash, and the quarterly keep / harvest / fix / sell classification of each operating company, with the math behind any sell recommendation. Audience: holdco CEO and investment committee, board, and lenders who read the restricted-payments and leverage consequences.
 
 Principle (Thorndike, *The Outsiders*): capital allocation is the CEO's central job; compare **all** uses on one risk-adjusted basis and focus on free cash flow per share, not EPS or revenue growth.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to capital allocation. Lenses firing by default: cash and capital, tax, value, people, risk.
+
+- **Usable cash, not reported cash.** Size allocable cash from usable cash at the 13-week low point: strip restricted, trapped, float and minimum-operating cash entity by entity before Step 1. Cash that cannot be upstreamed (covenant baskets, minority holders, solvency tests) is not allocable; opcos hold no more than about 4–8 weeks of expenses and sweep the rest `[Est]`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#eat-from-a-smaller-plate-operating-company-cash-cap))
+- **Earn vs deploy.** Opcos own maintainable free cash flow; growth capex, growth opex, M&A and distributions are decided only in the allocation forum. Police "maintenance" labels: a request that adds capacity is growth and joins the ranking. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy); [FW](../../resources/secret-cfo/FRAMEWORKS.md#open-envelope-triage-and-2x2-growth-screen))
+- **Hurdle at the margin.** When the next dollar comes from a revolver draw, seller note or mezzanine, rank uses against the higher of that marginal cost and post-raise WACC, not the blended rate from `cost-of-capital`; compare on NPV per dollar. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#discount-rate-higher-of-marginal-cost-and-post-raise-wacc))
+- **Tax lens: rank on owner-level, after-tax cash.** Paydown returns are after-tax rates; hold-vs-sell uses proceeds after entity- and owner-level tax on the actual basis; retained earnings at a pass-through still create owner tax distributions that come before any reinvestment. Route structure questions to `tax-strategy-lens` (in build), `ma-tax-structuring`, `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Value lens before Fix or Sell.** Diagnose the ROIC gap first: price below value (route `pricing-economics`), a cost line out of line, or a structurally bad business. Do not starve a Harvest opco to dress EBITDA before a sale; buyers discount it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-bucket-failure-diagnosis); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Pre-mortem and door type on every acquisition and Sell line.** Add a reasonable-worst-case column; the gap to base is execution risk. An acquisition is a one-way door and cannot fix an underperforming core. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#acquisition-financing-after-a-covenant-breach-six-steps))
+- **The requester owns the return.** The GM who asks for growth capital owns the promised return at the 12- and 36-month post-audit; bonus on controllable cash plus a slice of group cash, never revenue alone. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-layer-capital-allocation-with-post-investment-review); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
 
 ## When to use / when not
 

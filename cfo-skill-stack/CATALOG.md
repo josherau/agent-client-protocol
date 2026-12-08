@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-94 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+95 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -10,6 +10,7 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 
 | Skill | Produces | Merged from | Src |
 |---|---|---|---|
+| `cfo-operating-doctrine` | Always-on thinking frame: ten-step problem-solving sequence, six standing lenses (tax, value/pricing, cash and capital, risk and controls, people and incentives, stakeholders), operating habits, anti-patterns. Condensed in `DOCTRINE.md`, injected at session start by `hooks/hooks.json` | Secret CFO framework library (`resources/secret-cfo/FRAMEWORKS.md`) | secret-cfo |
 | `cfo-router` | Front door. Classifies the ask, checks the client context file, sequences skills (new + existing), enforces house style | — | 00, all |
 | `deliverable-tieout-review` | Independent re-derivation of every number in a board/lender/investor/auditor deliverable; cross-document tie-out; mandatory "Not checked" list | review-numbers/report-tieout patterns | 00 |
 | `client-context-setup` | `clients/<client>/CLIENT.md`: entity/tax type, FYE, basis, systems, materiality, approvers, lenders & covenants, owners | close-setup pattern | 00, 06 |
@@ -183,5 +184,7 @@ The stack ships as a Claude Code plugin (`.claude-plugin/plugin.json`, skills in
 
 - Claude Code: run `/plugin marketplace add <path-or-git-url-to-this-repo>`, then `/plugin install cfo-stack`. Or copy `skills/*` into `~/.claude/skills/`.
 - Claude.ai / Cowork: zip a skill folder (for example `skills/covenant-compliance-tracker/`) and upload it under Settings → Capabilities → Skills.
+- The operating doctrine is always on: the plugin's SessionStart hook (`hooks/hooks.json`) prints `DOCTRINE.md` into context on startup, resume, clear and compact. Outside Claude Code, paste `DOCTRINE.md` into project instructions or user preferences.
+- Reserved name: `tax-strategy-lens` (in build; the router sends tax-lens questions to the existing tax skills until it ships).
 - Start every engagement with `client-context-setup` (it writes `clients/<client>/CLIENT.md`), then route through `cfo-router`.
 - Each January: update `scripts/check_canonical_facts.py` to the new tax year, run it, and fix every flagged skill. Then run `python3 scripts/lint_skills.py`.

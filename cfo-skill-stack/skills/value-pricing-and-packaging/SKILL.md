@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [pricing-economics, client-context-setup, revenue-recognition-606]
+  depends_on: [cfo-operating-doctrine, pricing-economics, client-context-setup, revenue-recognition-606]
   feeds: [discount-governance-deal-desk, price-increase-playbook, business-case-evaluator, strategic-plan-3yr, board-pack-builder]
 ---
 
@@ -20,6 +20,18 @@ metadata:
 Produces a pricing and packaging blueprint: the EVC build, the recommended price range with its floor and ceiling, the pricing metric, the tier table with fences and expected mix, the research and test plan, and the financial impact (ARPA, CM by tier). Audience: CEO, CFO, product and sales leaders launching or restructuring an offer; board when the change moves revenue by more than 5%.
 
 The governing principle: **cost-plus is the floor, competitors are the reference, customer value is the ceiling.** Price between the reference and EVC, never below the CM floor.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to pricing and packaging. Lenses firing by default: value, cash, tax (taxability), people (deal desk).
+
+- **Price is one of three levers.** If EVC minus the floor is thin, the durable fix is raising the value line (fences, outcomes, proof) or lowering cost-to-serve, not a lower price; price alone is a short-term weapon. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **Floors on the increment.** Set floors on the variable cost and cost-to-serve a tier actually triggers (onboarding, support hours, hosting), not absorbed gross margin, and keep the floor CM% high enough to carry fixed cost. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **Second-order effects before launch.** Model downgrade flows, the reference price a new tier sets for existing accounts and renewals, channel-partner margin, and how the deal desk will discount the new list; a tier-mix miss is a price miss. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Billing terms are price.** Annual upfront vs monthly, usage billed in arrears and payment terms move cash more than ARPA moves profit; show cash collected per account over the first 12 months by tier next to ARPA. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#subscriber-cash-lifecycle-versus-cac-payback))
+- **Build pass-through into the package.** Where a tier carries a volatile input (AI compute, freight, licensed content), write the repricing mechanism (index, cap, true-up date) into the terms and protect gross profit dollars per unit, not margin percent. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#commodity-surcharge-pass-through-governance); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hybrid-tech-industrial-cfo-skills))
+- **Tax lens: taxability of the package.** Bundling a component some states tax (SaaS, digital goods) with non-taxable services, or moving to usage pricing, can change sales-tax treatment and invoice separation requirements state by state; run `sales-use-tax-compliance` before the price book is published. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Pay reps for the margin, not the logo.** Commission on bookings at list with no margin floor pays reps to discount the new tiers; set floors and clawbacks with `sales-comp-margin-design`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sales-commission-design-from-the-sales-model); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
 
 ## When to use / when not
 

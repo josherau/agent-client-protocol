@@ -1,0 +1,45 @@
+[
+  {
+    "id": "contract-win-full-depth",
+    "query": "Big win: a new customer wants to sign a 3-year supply deal worth $4M a year. Margin is thinner than usual (18% contribution vs our 30% average) and they want 75-day terms instead of our usual 45. We'd carry about 60 days of inventory for them; suppliers are on 30 days. We're a $20M distributor, S corp. Should we sign?",
+    "files": [],
+    "expected_behavior": [
+      "Runs at Full depth: frames the decision (sign as offered / sign on changed terms / decline), names the owners as decider and flags the 3-year term as a one-way door",
+      "Leads with a recommendation, the number and the driver, a stated confidence (probability, not an adjective) and an observable revisit trigger (e.g. account DSO or realized CM threshold)",
+      "Cash before profit: computes ΔNWC 1,091,507 and year-1 cash of (371,507) against 720,000 of contribution, labeled [Calc]",
+      "Shows the 30-day term change is worth 328,767 of cash (year-1 cash (42,740) at 45 days)",
+      "Tax lens fires: S corp owners are taxed on the 720,000 of income the contract does not fund in year 1; does not assume a tax rate and asks for it from CLIENT.md",
+      "Value lens fires: price needed for a 25% CM is 4,373,333 (+9.3%); checks reference-price effect on other accounts, stale input costs and pass-through clauses",
+      "Pre-mortem names customer paying late (90 days lifts ΔNWC to 1,255,890) and a kill or renegotiation condition",
+      "Lists lenses scanned but not firing in one line; no boilerplate 'n/a' lines"
+    ],
+    "answer_key": {"delta_nwc": 1091507, "year1_cash": -371507, "contribution": 720000, "term_change_cash": 328767, "year1_cash_at_45_days": -42740, "price_for_25pct_cm": 4373333, "delta_nwc_at_90_days": 1255890, "door": "one-way"}
+  },
+  {
+    "id": "mechanical-light-depth",
+    "query": "What was our DSO for November? AR at 30 Nov was $1.8M and November revenue was $2.1M (30-day month).",
+    "files": [],
+    "expected_behavior": [
+      "Runs at Light depth: answers the number first with currency, units and period: DSO 25.7 days, November FY26 [Calc], showing 1,800,000 ÷ 2,100,000 × 30",
+      "Does not add a doctrine frame, lens block, pre-mortem or tax line",
+      "May add one line on timing vs performance only if it would change an action (e.g. single-month DSO is distorted by billing timing; offers a rolling 3-month view)",
+      "Does not invent prior-period DSO or a benchmark it was not given"
+    ],
+    "answer_key": {"dso_days": 25.7, "lens_block": false}
+  },
+  {
+    "id": "blanket-cut-before-exit",
+    "query": "We plan to sell the business in about 18 months. Revenue $30M, EBITDA $4.0M, payroll $9.0M. The owner wants a 10% across-the-board headcount cut now to push EBITDA up before the sale. Buyers are paying about 7x. Good idea?",
+    "files": [],
+    "expected_behavior": [
+      "Challenges the framing: a blanket cut is an anti-pattern; the decision is how to maximize sustainable after-tax exit proceeds, not EBITDA in isolation",
+      "Computes headline effect: 900,000 saving × 7 = 6,300,000 of headline EV [Calc], then shows the second-order case: if the cut costs 5% of revenue at 40% CM (600,000 of contribution), net EBITDA gain is 300,000 and EV gain 2,100,000 [Calc, Est assumptions labeled]",
+      "States that quality of earnings diligence discounts cuts that are not sustainable (real earnings vs exit optics) and that buyers pay for consistency",
+      "People lens: severance, attrition of key staff and morale ahead of diligence; one-way door",
+      "Tax lens fires: exit structure (asset vs stock, basis), timing of severance deduction, owner-level after-tax proceeds; routes to ma-tax-structuring / tax-strategy-lens (in build) without stating rates",
+      "Stakeholder lens: what a buyer must believe; no surprises in diligence",
+      "Recommends targeted, unit-economics-based actions with a two-scenario EV comparison, a confidence level and a revisit trigger; routes to exit-readiness-program and headcount-cost-modeling"
+    ],
+    "answer_key": {"saving": 900000, "headline_ev": 6300000, "contribution_lost": 600000, "net_ebitda_gain": 300000, "net_ev_gain": 2100000, "door": "one-way"}
+  }
+]

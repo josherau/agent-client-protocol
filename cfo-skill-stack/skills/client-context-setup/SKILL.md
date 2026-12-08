@@ -3,7 +3,8 @@ name: client-context-setup
 description: >-
   Creates or updates the per-client context file (clients/<client>/CLIENT.md) that every CFO-stack skill reads first:
   legal entity map, tax classification, fiscal year-end, accounting basis, systems, materiality, approval matrix, banks,
-  lenders and covenants, owners and cap table, advisors, key dates. Pulls from connected systems before asking, then
+  lenders and covenants, owners and cap table, advisors, key dates, plus the inputs the doctrine lenses need (owner tax
+  profile, pricing model, owners' objectives). Pulls from connected systems before asking, then
   runs a short interview for the gaps. Use when onboarding a new fractional client or portfolio company, when "set up
   client", "new client", "update client profile", "entity map", or when any stack skill finds no CLIENT.md. Not for the
   close-specific profile (use close:close-setup) or the finance health assessment (use finance-health-diagnostic).
@@ -11,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   depends_on: [close:close-setup]
-  feeds: [cfo-router, all stack skills]
+  feeds: [cfo-router, cfo-operating-doctrine, all stack skills]
 ---
 
 # Client Context Setup
@@ -43,17 +44,23 @@ Pull first, ask second. The interview covers only what systems could not answer.
 | Materiality for reporting (USD), rounding convention | — | Default: lesser of 0.5% revenue or 5% EBITDA (annual) |
 | Advisors: CPA/tax preparer, auditor, attorney, banker, insurance broker | — | Yes |
 | Key dates: tax deadlines, covenant tests, board meetings, renewals, audit fieldwork | Derived | Generated |
+| **Lens input: owner tax profile.** Owners' resident states; who prepares owner returns; owner marginal-rate band as supplied by the CPA (never assumed); PTET elections by state; stock or interests that may be QSBS-eligible; basis tracking in place (Y/N); NOLs or credit carryforwards; pending elections and their deadlines | Prior returns, CPA, `owner-1040-integration` | Yes for pass-throughs; otherwise ask in round 2 |
+| **Lens input: pricing model.** Revenue model (subscription, usage, project, unit, retainer); pricing metric; list vs typical pocket price; standard payment terms; contracts with pass-through or index clauses; top-10 customer share of revenue; last price change date | Billing, CRM, contracts | Yes |
+| **Lens input: owners' objectives.** Hold horizon and exit intent (sell, pass on, hold indefinitely, target date); owners' cash needs (draw or distribution expectation, USD per year); risk appetite (maximum leverage or minimum cash the owners will accept); succession; non-negotiables (control, family employment, location) | Owner interview | Yes; one round, owners answer in their own words |
 
 ## Procedure
 
 1. **Check for an existing file** at `clients/<client-slug>/CLIENT.md`. If one exists, load it, show `last_verified`, and work in update mode. Only changed fields are confirmed.
 2. **Sweep connected systems.** Model routing: pulls and field extraction run in a Haiku subagent; consistency checks (step 4) and red-flag judgments stay with the top model. Record each field with its provenance: `[Data: QBO company info 2026-12-07]`.
-3. **Interview** for the gaps. Ask a maximum of 5 questions per round, grouped, highest-consequence first: entity/tax type → FYE/basis → debt → approvals → advisors.
+3. **Interview** for the gaps. Ask a maximum of 5 questions per round, grouped, highest-consequence first: entity/tax type → FYE/basis → debt → approvals → advisors. A second round covers the lens inputs: owners' objectives first (they change every strategic answer), then owner tax profile, then pricing model.
 4. **Consistency checks** before writing:
    - An S-corp in the entity map with more than one class of stock, or with an entity/non-resident owner, is an **eligibility red flag**. Route to `entity-selection-conversion`.
    - A ledger on cash basis while a lender agreement requires GAAP is a **reporting mismatch**. Route to `accounting-foundation-setup`.
    - A bank balance above USD 250K per depositor, per insured bank, per ownership category, not in ICS/sweep, is an **FDIC exposure**. Route to `bank-counterparty-risk`.
    - Missing covenant section references means there is **no covenant map**. Route to `covenant-compliance-tracker`.
+   - Owners' stated cash needs exceed trailing free cash flow after debt service and tax distributions: **owner draws outrun cash**. Route to `distributions-and-payout-policy`.
+   - Exit intent within 36 months with no clean KPI history or no reviewed financials: **exit-readiness gap**. Route to `exit-readiness-program`.
+   - Pass-through entity with no owner tax profile: the tax lens cannot run. Record as `[Unverified]` and flag to the CPA.
 5. **Write `CLIENT.md`** using the template below. Store no secrets, no full EINs/SSNs, no bank account numbers (last 4 only).
 6. **Generate the key-dates calendar** from FYE, entity types, covenants and board cadence. Hand it off to `fractional-engagement-os` and `tax-compliance-calendar`.
 
@@ -78,6 +85,12 @@ owners/board/investors/guarantors
 | Action | ≤USD | Approver | Second approver | Callback required |
 ## Advisors
 CPA / auditor / attorney / banker / broker
+## Owner tax profile (lens input)
+resident states | owner-return preparer | marginal-rate band (per CPA) | PTET elections | QSBS candidates | basis tracked | carryforwards | pending elections + deadlines
+## Pricing model (lens input)
+revenue model | pricing metric | list vs pocket | standard terms | pass-through/index clauses | top-10 customer share | last price change
+## Owners' objectives (lens input)
+hold horizon / exit intent + date | owner cash needs (USD/yr) | risk appetite (max leverage, min cash) | succession | non-negotiables
 ## Key dates (next 12 months)
 ## Known issues & red flags
 ```
@@ -96,7 +109,7 @@ CPA / auditor / attorney / banker / broker
 - entity count and types;
 - the 3 nearest deadlines;
 - red flags found;
-- fields still unverified.
+- fields still unverified, including any lens input left blank.
 
 ## Red flags
 
