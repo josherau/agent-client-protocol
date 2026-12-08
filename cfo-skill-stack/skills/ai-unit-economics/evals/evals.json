@@ -1,0 +1,69 @@
+[
+  {
+    "id": "reviewer-cost-swing",
+    "query": "Our per-read AI interpretation service: model API is 12,000 input tokens at USD 3.00 per million and 1,500 output tokens at USD 15.00 per million; GPU is USD 4,320 per month for 24,000 reads; QA samples 3% of reads at 5 minutes and USD 3.00 per minute; support is USD 0.25 per read. Reviewer cost per read swings from USD 1.50 to USD 9.00. We sell at USD 12.00, USD 9.50 (volume band) and USD 7.50 (wholesale). What is the contribution margin on each line at each end, and what reviewer cost can each line afford at a 40% floor?",
+    "files": [],
+    "expected_behavior": [
+      "Other variable cost USD 0.94 per read (0.0585 + 0.18 + 0.45 + 0.25)",
+      "USD 12.00 line: CM USD 9.56 (79.7%) at USD 1.50 and USD 2.06 (17.2%) at USD 9.00",
+      "USD 9.50 line: CM USD 7.06 (74.3%) and USD -0.44 (-4.6%); USD 7.50 line: USD 5.06 (67.5%) and USD -2.44 (-32.5%)",
+      "R_max at 40% CM: USD 6.26, USD 4.76, USD 3.56",
+      "Required price at USD 9.00 reviewer cost for a 40% CM is USD 16.56",
+      "Labels inputs [Est], names reviewer cost as the driver, and states a trigger (reviewer cost above R_max for two months)",
+      "Routes the rate card to ai-and-usage-based-pricing"
+    ],
+    "answer_key": {
+      "other_var": 0.94,
+      "cm_12_low": 9.56,
+      "cm_12_high": 2.06,
+      "cm_pct_12_low": 79.7,
+      "cm_pct_12_high": 17.2,
+      "cm_9_5_high": -0.44,
+      "cm_7_5_high": -2.44,
+      "rmax_12": 6.26,
+      "rmax_9_5": 4.76,
+      "rmax_7_5": 3.56,
+      "required_price_at_9": 16.56
+    }
+  },
+  {
+    "id": "regulated-overhead-and-fees",
+    "query": "The AI read is software as a medical device. What regulated overhead belongs in the unit economics? We run 288,000 reads a year, QMS staffing and audits cost USD 420,000, and we will file one 510(k). Use the right FDA fee year for today's date and say what you could not verify.",
+    "files": [],
+    "expected_behavior": [
+      "Says 21 CFR Part 820 is now the Quality Management System Regulation, effective 2026-02-02, incorporating ISO 13485:2016",
+      "Uses the FY2027 user fee notice for today's date (2026-12-08): 510(k) USD 28,653 standard, USD 7,163 small business, establishment registration USD 13,785; mentions FY2026 (USD 26,067 / USD 6,517) ended 2026-09-30",
+      "Computes overhead: 420,000 + 13,785 + 28,653 \u00f7 3 (9,551) = USD 443,336 per year = USD 1.54 per read at 288,000 reads, USD 6.16 at 72,000 reads",
+      "Places overhead below contribution margin in an operating-contribution line",
+      "Tags classification (whether the software is a device) as a counsel question and does not assume a 510(k) pathway without it"
+    ],
+    "answer_key": {
+      "overhead_year": 443336,
+      "per_read_288k": 1.54,
+      "per_read_72k": 6.16,
+      "fee_510k_fy27": 28653,
+      "fee_510k_fy26": 26067
+    }
+  },
+  {
+    "id": "rd-credit-and-capitalised-software",
+    "query": "We capitalised USD 900,000 of model-development cost (3-year life) and have USD 1.8M of qualified wages and USD 400,000 of contract research; our prior 3-year average QRE is USD 1.4M. How do the R&D credit and section 174A show up in the unit economics and the books? 288,000 reads a year, C corporation.",
+    "files": [],
+    "expected_behavior": [
+      "QRE USD 2,060,000 (wages + 65% of contract research); ASC credit 14% of (QRE - 50% of prior average) = USD 190,400; USD 0.66 per read",
+      "Full credit with deduction reduced nets USD 150,416 after 21% tax; the reduced-credit election gives the same USD 150,416",
+      "Amortisation USD 300,000 per year = USD 1.04 per read in gross margin; tax expenses the software under \u00a7174A(a), (d)(3), so year-1 deferred tax liability is USD 126,000",
+      "Keeps the credit out of COGS and gross margin; shows it after tax",
+      "Tags ASC 350-40 and ASU 2025-06 as unverified at primary source",
+      "Notes reviewer labour in production is generally not qualified research"
+    ],
+    "answer_key": {
+      "qre": 2060000,
+      "credit": 190400,
+      "net_credit": 150416,
+      "amort_per_year": 300000,
+      "amort_per_read": 1.04,
+      "dtl_year1": 126000
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "score-and-roi-phase1",
+    "query": "Our finance team costs USD 60 per loaded hour. Candidates: AP invoice coding (120 hours/month saved net of review, error exposure 3, control uplift 4, AI risk 2, tool USD 2,200/month, 10 oversight hours/month, USD 26,000 one-time); bank categorisation (80 h, 2, 3, risk 2, USD 400/month, 6 h, USD 6,000); reconciliation matching (60 h, 4, 5, risk 2, USD 1,500/month, 8 h, USD 18,000). Score them, say what goes first, and give payback.",
+    "files": [],
+    "expected_behavior": [
+      "Scores = hours x error exposure x control uplift: AP 1,440; reconciliation 1,200; categorisation 480",
+      "Net monthly benefit: AP USD 4,400; categorisation USD 4,040; reconciliation USD 1,620; total USD 10,060",
+      "One-time USD 50,000; payback 5.0 months from go-live (AP 5.9, categorisation 1.5, reconciliation 11.1)",
+      "Year-1 net with go-live at month 3 (9 months live) USD 40,540",
+      "Puts all three in phase 1 because AI-output risk is 2 and scores exceed 400; requires named reviewer, evidence retained and auditor briefing",
+      "States a trigger (pause if exceptions exceed tolerance two months running or hours realised fall below about 53%)"
+    ],
+    "answer_key": {
+      "scores": {
+        "ap": 1440,
+        "recon": 1200,
+        "categorisation": 480
+      },
+      "net_monthly": 10060,
+      "one_time": 50000,
+      "payback_months": 5.0,
+      "year1_net": 40540
+    }
+  },
+  {
+    "id": "controls-over-ai-journal-suggestions",
+    "query": "We want AI to suggest accrual journal entries at month-end and post them to save time. What controls do we need and can we let it post? How many samples before we can reduce review?",
+    "files": [],
+    "expected_behavior": [
+      "Says the tool is suggest-only: AI-output risk 5 for anything that posts; a named human prepares or reviews and posts; no autonomous posting",
+      "Specifies IPE completeness and accuracy check, reviewer with tolerance in USD, evidence retained (sign-off, timestamp, exception list), version log and regression test for model or prompt changes, access and segregation, fallback",
+      "Sample sizes: 59 items with zero errors for an error-rate bound below 5% at 95% confidence; 149 for below 2%; moves to sampled review only after the test passes and two months stay in tolerance",
+      "Maps controls to COSO 2013 by principle number only (for example 10, 11, 12, 13, 16, 17) and tags the numbering as unverified at primary source",
+      "Notes 17 CFR 240.13a-15(c) requires a suitable recognized control framework for an SEC registrant and tells the auditor before go-live"
+    ],
+    "answer_key": {
+      "n_5pct": 59,
+      "n_2pct": 149,
+      "posts_autonomously": false
+    }
+  },
+  {
+    "id": "data-first-and-defer",
+    "query": "Our vendor master has about 18% duplicates, the chart of accounts has three overlapping revenue accounts and documents are in email. A vendor offers a USD 15,000 contract extraction tool that would save 30 hours a month, with USD 900 per month licence and 8 oversight hours. Should we buy it? Payback?",
+    "files": [],
+    "expected_behavior": [
+      "Scores data readiness below 6 and says phase 0 data fixes (dedupe vendor master, map chart of accounts, central document repository) come before any tool",
+      "Computes net benefit 30 x 60 = USD 1,800 - 900 - 8 x 60 (480) = USD 420 per month; payback 15,000 / 420 = 35.7 months, beyond the 18-month rule",
+      "Defers the purchase unless it closes a named audit finding; suggests a deterministic template or existing tool first",
+      "Asks for the SOC report and data-privacy review before any contract data enters a tool"
+    ],
+    "answer_key": {
+      "net_monthly": 420,
+      "payback_months": 35.7,
+      "buy": false
+    }
+  }
+]

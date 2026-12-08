@@ -210,3 +210,9 @@ Cannibalisation (Step 7): if the same reads were billed as labour at USD 4.00 pe
 - Nagle, Müller, Gruyaert, *The Strategy and Tactics of Pricing*, 7th ed. (Routledge); Ramanujam and Tacke, *Monetizing Innovation* (Wiley, 2016).
 - CRV, AI pricing models (outcome margin arithmetic), https://www.crv.com/content/ai-pricing-models (SECONDARY). Simon-Kucher software study (escalator use 35%; SECONDARY).
 - ASC 606 cites verify current in `revenue-recognition-606` (fasb.org login-only; verify as of 2026-12-08).
+
+## Related
+
+- `ai-unit-economics`: margin per read by component and price line, reviewer cost swing (low to high), break-even reviewer cost, capitalised software, R&D credit and §174A, and regulated-AI overhead (21 CFR 820 QMSR, 510(k) fees). Run it before this skill sets the floors, and again after the rate card is published to test each price line at the high end of reviewer cost.
+- `healthcare-pricing-and-reimbursement`: reimbursement anchor and the AKS, FMV and Stark gates for any buyer that bills a federal health programme.
+- `customer-product-profitability`: cost-to-serve from the GL.

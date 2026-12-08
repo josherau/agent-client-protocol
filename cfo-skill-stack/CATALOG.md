@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-102 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+105 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -22,6 +22,7 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 | `finance-health-diagnostic` | 12-domain 0–4 scored assessment, 30/60/90 plan; steward domains gate strategy work | cfo-capability-assessment | 06 |
 | `fractional-engagement-os` | Engagement scope/SOW, per-client deliverable calendar across the portfolio, capacity view | fractional-engagement-scoping, fractional-portfolio-calendar | 06, 00 |
 | `finance-stack-selector` | System selection by stage (QBO→Intacct/NetSuite thresholds, AP, cards, payroll, FP&A, cap table) with TCO | — | 06 |
+| `finance-ai-roadmap` | CFO plan to deploy AI/automation in finance: use-case inventory scored by hours saved × error exposure × control uplift with an AI-output risk gate, controls and review evidence for AI outputs (ICFR-style, COSO 2013 principles by number), data readiness, build vs buy, 90-day and 12-month roadmap, ROI with payback months | — | 06, 01 |
 | `finance-org-design` | Finance team structure, hire sequence (bookkeeper→controller→CFO), cost % revenue benchmarks | — | 06 |
 | `kpi-architecture` | Driver tree (ROIC/DuPont), KPI dictionary with formulas, owners, targets; leading vs lagging | — | 06 |
 | `operating-rhythm` | Weekly flash / WBR / monthly ops review / QBR cadence, scorecard, meeting templates | operating-rhythm-setup | 06 |
@@ -110,6 +111,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `customer-product-profitability` | Cost-to-serve, whale curve, SKU/customer rationalization | — | 05 |
 | `ai-and-usage-based-pricing` | AI/platform/usage rate card: per-unit cost stack (inference, human-in-the-loop p50/p90, support, compliance), value metric, rails-vs-reads split, architecture choice (hybrid, rails + service, credits, enterprise licence, outcome), automation-cannibalisation test, price books, fences, WTP research, pilots, red-team | — | pricing-research |
 | `healthcare-pricing-and-reimbursement` | Reimbursement-anchored healthcare pricing (CY2026/CY2027 PFS and OPPS AI codes, payer mix, global/professional/technical billing map, MSO-PC) with AKS safe-harbor, FMV, Stark, Florida fee-splitting, beneficiary-inducement and IRC 4958 tests and counsel sign-off gates | — | pricing-research |
+| `ai-unit-economics` | Gross margin and unit economics for an AI service: inference COGS per unit (model API, GPU, reviewer cost per read, QA sampling), cost-to-serve per customer, contribution margin by price line and break-even reviewer cost, capitalised internal-use software (ASC 350-40, ASU 2025-06), R&D credit and §174A interaction, regulated-AI overhead (21 CFR 820 QMSR, 510(k) and establishment fees) | — | pricing-research |
 | `gross-margin-bridge` | Price/volume/mix/cost/FX margin bridge | gross-margin-bridge-pvm | 05 |
 | `sales-comp-margin-design` | Commission plans tied to margin/cash, cost-of-sales benchmarks | — | 05 |
 
@@ -156,6 +158,7 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 | `quality-of-earnings` | Buy-side or sell-side QoE: proof of cash, adjusted EBITDA bridge, NWC peg, net debt | quality-of-earnings-review, sell-side-qoe-readiness | 03, 00 |
 | `closing-funds-flow-and-true-up` | Funds flow memo, closing checklist, post-close NWC true-up | — | 03 |
 | `purchase-price-allocation` | ASC 805 PPA, opening balance sheet, §1060/Form 8594 | purchase-accounting-and-opening-balance-sheet | 03 |
+| `spin-out-and-carve-out-finance` | Carve-out/spin-out finance file: carve-out statements (SAB Topic 1.B allocation, ASC 505-60), shared-cost allocation and stand-alone cost, TSA pricing, IP transfer FMV decision table (§482, Reg. §1.482-1/-4/-9, §1239), equity to the parent, tax-free spin screen (§355, §355(e)), nonprofit-parent gates (private benefit, §4958, UBIT §§511-513) | — | 02, 03, 06 |
 | `finance-integration-100-day` | Day-1 to Day-100 finance integration, synergy tracking scorecard | finance-integration-100-day, synergy-tracking-and-integration-scorecard | 03, 00 |
 | `exit-readiness-program` | 12–24 month exit readiness, value-driver scorecard, data room, banker selection | — | 03 |
 

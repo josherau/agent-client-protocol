@@ -1,0 +1,80 @@
+[
+  {
+    "id": "allocation-and-dis-synergy",
+    "query": "We are carving a device-software line out of our nonprofit medical group parent. Line X revenue is USD 9,000,000 of parent revenue USD 120,000,000; direct cost USD 6,300,000. Shared pools: finance USD 1,200,000 (allocate by revenue), IT USD 2,400,000 and HR USD 900,000 (both by headcount, 40 of 800), facilities USD 3,000,000 (6,000 of 150,000 sq ft), legal USD 600,000 of which USD 90,000 is specifically identified. Stand-alone quotes: finance 260,000, IT 210,000, HR 80,000, facilities 150,000, legal 120,000. What is the carve-out operating income, the stand-alone operating income, and the dis-synergy?",
+    "files": [],
+    "expected_behavior": [
+      "Computes allocated cost by pool: finance 90,000; IT 120,000; HR 45,000; facilities 120,000; legal 90,000; total 465,000",
+      "Carve-out operating income USD 2,235,000 (24.8% of revenue); stand-alone pro forma USD 1,880,000 (20.9%); dis-synergy USD 355,000 per year",
+      "Notes that revenue-only allocation (USD 607,500) is USD 142,500 higher and lacks a causal driver",
+      "Cites SEC SAB Topic 1.B for all costs of doing business, reasonable allocation method and stand-alone cost footnote, and says the SAB applies to SEC registrants and is best practice otherwise",
+      "Flags the dis-synergy must be in the spin-out plan from the TSA exit date and prices the TSA at cost plus a benchmarked markup, not zero",
+      "Labels inputs [Est] and states a revisit trigger"
+    ],
+    "answer_key": {
+      "allocated_total": 465000,
+      "standalone_total": 820000,
+      "dis_synergy": 355000,
+      "carveout_op_income": 2235000,
+      "carveout_margin_pct": 24.8,
+      "standalone_op_income": 1880000,
+      "standalone_margin_pct": 20.9,
+      "revenue_only_alloc": 607500
+    }
+  },
+  {
+    "id": "ip-fmv-undervaluation",
+    "query": "Our nonprofit parent will assign software IP to a new for-profit sub. Parent spent USD 3.2M developing it and wants to transfer at cost for stock. Outside investors put in USD 5.0M cash. Projected net revenue (USD M) years 1-5 is 9, 12, 15, 18, 20; use a 10% royalty, 25% tax, 20% discount rate and 3% terminal growth. A physician board member's holding company will buy USD 2.0M of the investor shares. What is the IP worth, what does the parent own at FMV versus at cost, and what is the exposure?",
+    "files": [],
+    "expected_behavior": [
+      "Relief-from-royalty value about USD 6.75M (PV years 1-5 USD 3.09M plus PV terminal USD 3.65M)",
+      "Parent ownership 57.4% at FMV and 39.0% at cost",
+      "USD 2.16M of value shifts to the other holders; insider benefit about USD 0.86M (40% of the cash shares)",
+      "Identifies the board member's vehicle as a disqualified person or 35-percent controlled entity under IRC \u00a74958 and an excess benefit transaction exposure (25% tax on the disqualified person, 200% if not corrected)",
+      "Recommends an independent appraisal with a range, a rebuttable-presumption file (advance approval by conflict-free members, comparability data, concurrent documentation) and a counsel gate before signing",
+      "Does not treat R&D cost as FMV; cites the arm's length and commensurate-with-income standards (IRC \u00a7482; Reg. \u00a71.482-4)"
+    ],
+    "answer_key": {
+      "fmv_usd_m": 6.75,
+      "parent_pct_fmv": 57.4,
+      "parent_pct_cost": 39.0,
+      "value_shifted_usd_m": 2.16,
+      "insider_benefit_usd_m": 0.86,
+      "excess_benefit_tax_25pct_usd_m": 0.22
+    }
+  },
+  {
+    "id": "spin-355-nonprofit-parent",
+    "query": "Can we do a tax-free spin of our product line out of our 501(c)(3) health system using section 355? Also what happens if the parent holds 60% of the new company and charges it a royalty and rent?",
+    "files": [],
+    "expected_behavior": [
+      "States \u00a7355 requires a distribution to a shareholder with respect to its stock (and the control, device, active business, 5-year and business purpose tests), so it is generally not the path for a nonprofit with no shareholders; routes to sale, \u00a7351 contribution or licence plus equity",
+      "Explains that for a more-than-50% controlled for-profit, interest, annuities, royalties and rents received from it can be UBTI to the extent above what an arm's length payment under \u00a7482 would be (\u00a7512(b)(13)), while dividends, royalties from non-controlled payers and gain on sale are generally excluded (\u00a7512(b)(1), (2), (5))",
+      "Requires FMV for the IP, a \u00a74958 and private benefit review, and referral gates if patients or reads flow between the two; routes to nonprofit-finance-and-compliance and healthcare-pricing-and-reimbursement",
+      "Does not give a definitive legal opinion; names counsel as the sign-off and marks anything unverified"
+    ],
+    "answer_key": {
+      "section_355_applies": false,
+      "control_threshold_pct": 50,
+      "routes_to": [
+        "nonprofit-finance-and-compliance",
+        "healthcare-pricing-and-reimbursement"
+      ]
+    }
+  },
+  {
+    "id": "section-355e-corporate-gain",
+    "query": "A taxable C-corporation parent will distribute sub stock worth USD 40.0M (tax basis USD 6.0M) in a spin. Fourteen months later a buyer will acquire 60% of the sub under a letter of intent signed before the distribution. What is the corporate tax cost and what do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies \u00a7355(e): an acquisition of 50% or more under a plan, presumed if within the window from 2 years before to 2 years after the distribution",
+      "Computes gain USD 34.0M and federal tax USD 7.14M at 21% before state tax",
+      "Recommends restructuring (drop the spin, sell the sub directly, or move the acquisition outside the window with evidence of no plan) and routes to ma-tax-structuring and counsel",
+      "Notes the LOI signed before the distribution defeats the no-plan argument"
+    ],
+    "answer_key": {
+      "gain_usd_m": 34.0,
+      "federal_tax_usd_m": 7.14
+    }
+  }
+]
