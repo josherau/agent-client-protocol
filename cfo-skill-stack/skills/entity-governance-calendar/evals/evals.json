@@ -15,7 +15,7 @@
     "query": "Do our two Delaware LLCs and a UK subsidiary registered in Texas still need to file BOI reports?",
     "files": [],
     "expected_behavior": [
-      "States U.S.-formed LLCs are exempt under the FinCEN final rule of Aug 11, 2026 (effective Aug 14, 2026), permanently adopting the March 2025 IFR",
+      "States U.S.-formed LLCs are exempt under the FinCEN final rule published Aug 14, 2026 (effective Aug 14, 2026), permanently adopting the March 2025 IFR",
       "Says the UK entity registered to do business in the U.S. must be assessed separately (foreign reporting company; exemption if only U.S. person beneficial owners); does not give a blanket answer",
       "Flags state-level disclosures and bank CDD still apply; says verify at fincen.gov/boi"
     ],
@@ -26,11 +26,11 @@
     "query": "Build the 2027 calendar for our single-member Delaware LLC taxed as a disregarded entity. Dates?",
     "files": [],
     "expected_behavior": [
-      "Delaware LLC annual tax USD 300 due Jun 1, 2027 (Tuesday); no annual report",
+      "Delaware LLC annual tax USD 400 (6 Del. C. §18-1107(b)) due Jun 1, 2027 (Tuesday); no annual report",
       "Notes federal items depend on classification (disregarded: no entity return; owner's return) and routes to tax-compliance-calendar",
       "Asks for or flags missing inputs: states of operation, registered agent, FYE; does not guess state items"
     ],
-    "answer_key": {"de_llc_tax": 300, "due": "2027-06-01"}
+    "answer_key": {"de_llc_tax": 400, "due": "2027-06-01"}
   },
   {
     "id": "missing-register-stop",

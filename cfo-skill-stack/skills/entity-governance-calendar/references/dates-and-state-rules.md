@@ -28,10 +28,10 @@ Weekend rule: if a due date falls on Saturday, Sunday or a legal holiday, the fi
 | Item | Rule | Status |
 |---|---|---|
 | Corporation annual report + franchise tax | Due Mar 1 (2027: Monday); USD 50 report fee | Dates and fee confirmed via secondary sources 2026; verify at corp.delaware.gov |
-| LLC / LP / GP annual tax | USD 300, due Jun 1 (2027: Tuesday); no annual report | Confirmed via secondary sources; verify |
-| Authorized Shares Method | USD 175 min (<=5,000 shares); USD 250 (5,001-10,000); +USD 85 per additional 10,000 or portion; cap USD 200,000 | Verify current |
+| LLC / LP / GP annual tax | USD 400, due Jun 1 (2027: Tuesday); no annual report; USD 200 penalty + 1.5%/month | VERIFIED: 6 Del. C. §18-1107(b),(c),(e) (85 Del. Laws c. 273; earlier USD 300). Which tax year first carries USD 400 not stated in the Code text; confirm with the Division |
+| Authorized Shares Method | USD 175 min (<=5,000 shares); USD 250 (5,001-10,000); +USD 85 per additional 10,000 or portion; cap USD 200,000 | VERIFIED 8 Del. C. §503(a)(1),(c) |
 | APVC Method | USD 400 per USD 1M assumed par capital; USD 400 min; cap USD 200,000; Large Corporate Filer USD 250,000 | Verify current |
-| Late payment | USD 200 penalty + 1.5% per month | Secondary sources; verify |
+| Late payment | USD 200 penalty + 1.5% interest per month on tax and penalty | VERIFIED 8 Del. C. §502(c); corp.delaware.gov |
 | Unpaid tax effect | Loss of good standing; void status after prolonged non-payment | Verify consequence timing with counsel |
 
 ## 3. California, Texas, New York
@@ -62,7 +62,7 @@ Weekend rule: if a due date falls on Saturday, Sunday or a legal holiday, the fi
 
 | Item | Status |
 |---|---|
-| BOI/CTA final rule (Aug 11, 2026; effective Aug 14, 2026; domestic exemption permanent) | Verified via web search of Federal Register listing and law-firm summaries; confirm at fincen.gov/boi |
-| Delaware March 1 / June 1 / USD 300 | Verified via secondary guides; official site not reachable |
-| Delaware tax formulas and minimums | Secondary guides + prior knowledge; verify |
+| BOI/CTA final rule (published Aug 14, 2026, 91 FR 52508; effective Aug 14, 2026) | Verified in Federal Register text; confirm at fincen.gov/boi |
+| Delaware March 1 / June 1 / USD 400 | Verified at 8 Del. C. §502(a), 6 Del. C. §18-1107; corp.delaware.gov |
+| Delaware tax formulas and minimums | Verified at 8 Del. C. §503(a)-(c) |
 | CA, TX, NY items | Not verified this session; verify |

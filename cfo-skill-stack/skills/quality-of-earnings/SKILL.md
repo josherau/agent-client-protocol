@@ -189,7 +189,7 @@ House style applies. Label `proposed`; unsupported items shown, not hidden. List
 - Peg built on different accounting principles from the closing statement, which creates the post-close dispute.
 - Treating customer deposits or deferred revenue inconsistently between peg and debt.
 - Omitting replacement management cost when accepting owner-comp add-backs.
-- Letting a lender or SBA-mandated QoE (SOP 50 10 8.1 requires one for acquisitions at USD 3M or more purchase price, effective 2026-10-01, secondary sources; verify) substitute for the buyer's own scope.
+- Letting a lender or SBA-mandated QoE (SOP 50 10 8.1 requires one for acquisitions at USD 3M or more purchase price, effective 2026-10-01, secondary sources; verify [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy]) substitute for the buyer's own scope.
 
 ## Cadence & ownership
 
@@ -204,7 +204,7 @@ House style applies. Label `proposed`; unsupported items shown, not hidden. List
 ## Sources
 
 - AICPA Statement on Standards for Consulting Services No. 1 (CS 100): consulting, no assurance. ASC 606, 842, 805.
-- SBA SOP 50 10 8 and Procedural Notice 5000-872764 (effective 2025-09-30); SOP 50 10 8.1 (Information Notice 5000-880695, effective 2026-10-01): QoE requirement and DSCR change from secondary sources, https://www.sba.gov/document/information-notice-5000-880695-issuance-sop-50-10-81 . Verify current SOP text before quoting.
+- SBA SOP 50 10 8 and Procedural Notice 5000-872764 (effective 2025-09-30); SOP 50 10 8.1 (Information Notice 5000-880695, effective 2026-10-01): QoE requirement and DSCR change from secondary sources, https://www.sba.gov/document/information-notice-5000-880695-issuance-sop-50-10-81 . Verify current SOP text before quoting [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy].
 - SRS Acquiom M&A Deal Terms Study (2025, 2026 editions): adjustment escrow median ~1% of transaction value.
 - Research corpus: `research/03-mna.md` §2.3-2.5; `research/00-ecosystem.md` §5.4 (CaseMark taxonomy, Anthropic dd-checklist).
 - Thresholds marked [Est] are practitioner ranges; replace with client or engagement-letter values.

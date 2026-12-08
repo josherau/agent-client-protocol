@@ -107,7 +107,7 @@ Typical market levels, used only to sense-check a draft term sheet and never to 
 |---|---|---|
 | Senior leverage max | 2.5–3.5x, stepping down 0.25x/yr | — |
 | Total leverage max | 3.5–4.5x | 4.5–5.5x |
-| FCCR / DSCR min | 1.10–1.25x (SBA 7(a) under SOP 50 10 8.1, loans numbered on/after 2026-10-01: reported 1.25x for change-of-ownership; verify SOP text) | 1.0–1.1x springing (ABL) |
+| FCCR / DSCR min | 1.10–1.25x (SBA 7(a) under SOP 50 10 8.1, loans numbered on/after 2026-10-01: reported 1.25x for change-of-ownership; verify SOP text [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy]) | 1.0–1.1x springing (ABL) |
 | Interest coverage min | 2.0–3.0x | — |
 
 ## Formulas
@@ -189,5 +189,5 @@ House style applies: currency, units and period on every figure; [Data]/[Calc]/[
 - FASB ASC 470-10-45-11 (callable obligations, waivers); ASC 205-40 (going concern) — verify current codification.
 - LSTA model credit agreement provisions (definitions, equity cure conventions).
 - OCC Comptroller's Handbook, "Commercial Loans" and "Loan Portfolio Management".
-- SBA SOP 50 10 8 (effective 2025-06-01; Procedural Notice 5000-872764 eff. 2025-09-30) and SOP 50 10 8.1 (Information Notice 5000-880695; loans numbered on/after 2026-10-01) — DSCR requirements for 7(a). **Verify the current SOP text before quoting any SBA threshold.**
+- SBA SOP 50 10 8 (effective 2025-06-01; Procedural Notice 5000-872764 eff. 2025-09-30) and SOP 50 10 8.1 (Information Notice 5000-880695; loans numbered on/after 2026-10-01) — DSCR requirements for 7(a). **Verify the current SOP text before quoting any SBA threshold** [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy].
 - Research corpus: `research/04-treasury-capital-risk.md` §2.7–2.8; `research/06-strategic-cfo-holdco.md` §2.9.

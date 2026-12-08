@@ -35,11 +35,11 @@ Rule: every quote in a deliverable shows index, spread, all-in rate, and "as of"
 | Guaranty | 85% (≤USD 150K); 75% (>USD 150K); max guaranteed USD 3.75M on USD 5M | Same |
 | Affiliation | 2023 final rule: affiliation and size standards matter for multi-business holdcos (Procedural Notice 5000-846607) | Same |
 
-Status: SOP 50 10 8.1 text was not read in this session (sba.gov hosts not fetchable here). Treat every 8.1 cell as `[Est]` until the SOP is read. The covenant-compliance-tracker sources note says to verify the SOP before quoting an SBA threshold; this file is the update: 1.15x vs 1.25x depends on loan-number date and transaction type.
+Status: SOP 50 10 8.1 text was not read (sba.gov document pages redirect to legacy.sba.gov, blocked by the egress proxy) [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks]. Treat every 8.1 and SOP 8 cell above (equity injection, seller-note cap, DSCR, Appendix 15, QoE threshold, seasoning, 10-year seller-note amortization) as `[Est]` until the SOP is read. Verified at primary source (eCFR, 13 CFR part 120, as of 2026-12-01): 20% owners generally must guarantee (§120.160(a)); max 7(a) loan USD 5,000,000 and aggregate SBA guaranty USD 3,750,000 per borrower and affiliates (§120.151); guaranty 85% for loans of USD 150,000 or less, 75% above (§120.210); max term 10 years unless real estate or long-lived equipment, 25 years cap (§120.212). The covenant-compliance-tracker sources note says to verify the SOP before quoting an SBA threshold; this file is the update: 1.15x vs 1.25x depends on loan-number date and transaction type.
 
 ## 3. SBA fees and maximum rates
 
-Upfront guaranty fee, loans with maturity >12 months, applied to the guaranteed portion (FY2026, Information Notice 5000-872051, effective 2025-10-01 to 2026-09-30) [V via secondary summaries and SBA-referenced calculator]:
+Upfront guaranty fee, loans with maturity >12 months, applied to the guaranteed portion (FY2026, Information Notice 5000-872051, effective 2025-10-01 to 2026-09-30) [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks]. Statutory ceilings, verified at 15 U.S.C. §636(a)(18)(A): 2% (loans of USD 150,000 or less), 3% (USD 150,001-700,000), 3.5% (above USD 700,000) of the deferred participation share, plus 0.25% of any portion of the share above USD 1,000,000 (so 3.75% above USD 1M). The SBA-set annual schedule below is at or below those ceilings:
 
 | Gross loan | Fee |
 |---|---|
@@ -49,11 +49,11 @@ Upfront guaranty fee, loans with maturity >12 months, applied to the guaranteed 
 | Maturity ≤12 months | 0.25% |
 | Manufacturers, loans ≤USD 950K | 0% (FY2026 waiver; news release 25-80) |
 
-- Annual servicing fee: 0.55% of the outstanding guaranteed portion; lender may not pass it to the borrower [V].
-- Loans approved within 90 days to the same borrower or affiliates aggregate for guaranty percentage and fee tier [V].
+- Annual servicing fee: statutory ceiling 0.55% per year of the outstanding deferred participation share, set annually by SBA (15 U.S.C. §636(a)(23)(A)); the current-year rate and the no-pass-through rule are in SBA notices [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks].
+- Loans approved within 90 days to the same borrower or affiliates aggregate for guaranty percentage and fee tier [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks].
 - **As of 2026-12-07 the fiscal year is FY2027 (from 2026-10-01). The FY2027 fee notice was not retrieved. Treat the table above as the last verified schedule, mark `[Est]`, and pull the FY2027 information notice before quoting.**
 
-Maximum variable rate (base rate + spread; base may be Prime or an SBA-permitted alternative base rate, Federal Register 2026-02-10) [V Bankrate/NerdWallet, consistent across sources]:
+Maximum variable rate (base rate + spread; base may be Prime, the Optional Peg Rate or an SBA-permitted alternative base rate) [Verified: 13 CFR 120.214(c)-(d), eCFR 2026-12-01; alternative base rates, final rule "7(a) Alternative Base Rate Options", Federal Register 2026-02-10, doc. 2026-02660]:
 
 | Loan size | Max spread | At Prime 7.00% [Est] |
 |---|---|---|
@@ -64,7 +64,7 @@ Maximum variable rate (base rate + spread; base may be Prime or an SBA-permitted
 
 ## 4. SBA combined limit
 
-Policy Notice 5000-879058 (dated 2026-05-18, effective 2026-07-04): cumulative 7(a) + 504 up to USD 10M (7(a) ≤USD 5M plus 504 debenture ≤USD 5M). Individual program caps unchanged at USD 5M. Applies to loans numbered on/after 2026-07-04 and covers affiliates [V sba.gov search results, news releases 26-52 and 26-69]. The notice PDF was not opened.
+Policy Notice 5000-879058 (dated 2026-05-18, effective 2026-07-04): cumulative 7(a) + 504 up to USD 10M (7(a) ≤USD 5M plus 504 debenture ≤USD 5M). Applies to loans numbered on/after 2026-07-04 and covers affiliates [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks]; the USD 10M combined figure appears in neither 13 CFR 120.151 nor 120.931 (eCFR 2026-12-01). Individual program caps verified: 7(a) USD 5,000,000 (13 CFR 120.151; 15 U.S.C. §636(a)(3)(A)); 504 USD 5,000,000, or USD 5,500,000 for small manufacturers and energy projects (13 CFR 120.931; 15 U.S.C. §696(2)(A)).
 
 ## 5. Leverage and pricing bands by size (practitioner, [Est])
 
@@ -87,10 +87,10 @@ Not verified against a current lender survey. Search on 2026-12-07 returned: loa
 
 | Item | Result | Source | Date |
 |---|---|---|---|
-| SOP 50 10 8.1 effective date | 2026-10-01 for loans numbered on/after | SBA Information Notice 5000-880695 (search listing) | 2026-12-07 |
+| SOP 50 10 8.1 effective date | 2026-10-01 for loans numbered on/after; consistent with the SBA notice title in sba.gov search results; notice text not opened (legacy.sba.gov blocked) | SBA Information Notice 5000-880695 | 2026-12-08 |
 | SOP 8.1 DSCR 1.25x, injection, seller note | Secondary only | Lenders Cooperative, Piliero Mazza, others | 2026-12-07 |
-| USD 10M combined limit | Verified, effective 2026-07-04 | Policy Notice 5000-879058; SBA releases 26-52, 26-69 | 2026-12-07 |
-| FY2026 fees | Verified via summaries; FY2027 not retrieved | Info Notice 5000-872051; NAGGL | 2026-12-07 |
-| Max spreads | Verified | Bankrate, NerdWallet | 2026-12-07 |
+| USD 10M combined limit | Unverified at primary source (notice not opened) | Policy Notice 5000-879058; SBA releases 26-52, 26-69 | 2026-12-08 |
+| FY2026 fees | Statutory ceilings verified (15 U.S.C. §636(a)(18)); SBA-set schedule and FY2027 not retrieved | Info Notice 5000-872051 | 2026-12-08 |
+| Max spreads | Verified at primary source | 13 CFR 120.214(d) (eCFR 2026-12-01) | 2026-12-08 |
 | Prime / SOFR | Fed funds verified; Prime derived; SOFR not retrieved | Fed 2026-10-28 | 2026-12-07 |
 | Venture debt terms | Not verified | n/a | 2026-12-07 |

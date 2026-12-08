@@ -76,7 +76,7 @@ The central rule: **multiple and earnings base must match.** An EBITDA multiple 
 | Methods diverge > 25% | Re-check normalization before negotiating |
 | Seller ask exceeds comps by ≥ 1 turn | Say so; show the buyer's-view ceiling |
 
-Benchmarks and their source, year and verification status are in `references/benchmarks.md`. SBA lenders underwrite on QoE-derived earnings for acquisitions of USD 3M or more under SOP 50 10 8.1 (effective 2026-10-01, secondary sources; verify) so valuation should assume lender-basis EBITDA is the lower number.
+Benchmarks and their source, year and verification status are in `references/benchmarks.md`. SBA lenders underwrite on QoE-derived earnings for acquisitions of USD 3M or more under SOP 50 10 8.1 (effective 2026-10-01, secondary sources; verify [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy]) so valuation should assume lender-basis EBITDA is the lower number.
 
 ## Formulas
 

@@ -67,12 +67,12 @@ Intake if no CLIENT.md (≤5 questions): entity and state(s); debt and covenants
    - Limits: Treasuries/government MMF up to 100%; single bank above FDIC coverage per `bank-counterparty-risk`; ≤5% of portfolio per corporate issuer; ≤10% per CD issuer within coverage; ≤50% of Tier 3 in any non-government sector; portfolio WAM ≤90 days; Tier 2 single position ≤12 months; Tier 3 maximum single maturity 36 months; MMF with ≥USD 1B fund assets.
    - Downgrade rule: exit within 10 business days of a downgrade below minimum unless the CFO documents a hold.
    *Check:* every limit is a number with a unit and a measurement basis (par, market, % of which total).
-5. **Embed Rule 2a-7 facts** (SEC Release IC-34959, adopted July 2023; 17 CFR 270.2a-7; verify current):
-   - Daily liquid assets minimum 25%, weekly liquid assets minimum 50% (raised from 10% and 30%). WAM ≤60 days, WAL ≤120 days.
-   - Institutional prime and institutional tax-exempt funds: floating NAV, and a **mandatory liquidity fee** when daily net redemptions exceed 5% of net assets (unless liquidity costs are de minimis), compliance from Oct 2, 2024. Redemption gates were removed, and the link between weekly liquid assets and fees was removed. Discretionary fee up to 2% remains available to the board.
-   - Government and retail funds keep the stable USD 1.00 NAV; government funds hold ≥99.5% in cash, government securities and fully collateralized government repo, and are not subject to mandatory fees.
+5. **Embed Rule 2a-7 facts** (SEC Release IC-34959 [release number unverified at primary source: Federal Register body page blocked], 88 FR 51404, Aug. 3, 2023, rule effective Oct. 2, 2023; 17 CFR 270.2a-7, eCFR current to 2026-12-01 and last amended 88 FR 51521):
+   - Daily liquid assets minimum 25% (not applicable to tax exempt funds), weekly liquid assets minimum 50% (17 CFR 270.2a-7(d)(4)(ii)-(iii); raised from 10% and 30%, prior levels unverified at primary source). WAM ≤60 days, WAL ≤120 days (270.2a-7(d)(1)(ii)-(iii)).
+   - Institutional prime and institutional tax-exempt funds: floating NAV (270.2a-7(c)(1)(ii)), and a **mandatory liquidity fee** when daily net redemptions exceed 5% of net assets or a smaller board-set amount (270.2a-7(c)(2)(ii); no fee if the estimate is under 0.01%, default 1% if costs cannot be estimated, (c)(2)(iii)(C)-(D)), compliance from Oct 2, 2024 [compliance date unverified at primary source: Federal Register body page blocked]. Redemption gates were removed (no gate provision remains in the eCFR text), and the link between weekly liquid assets and fees was removed. Discretionary fee up to 2% remains available to the board (270.2a-7(c)(2)(i)); it does not apply to government funds.
+   - Government and retail funds keep the stable USD 1.00 NAV (270.2a-7(c)(1)(i)); government funds hold ≥99.5% in cash, government securities and fully collateralized repo (270.2a-7(a)(14)) and are not subject to mandatory fees (270.2a-7(c)(2)(ii) applies only to funds that are not government or retail).
    - Policy default: government or Treasury MMFs only for Tier 1 and 2. Institutional prime funds need board approval and a stated rationale (fee and NAV-float risk).
-   - Status check performed 2026-12: no SEC proposal or order rescinding the 2023 framework was found in searches; 2026 fund prospectuses still describe it. Re-verify before citing.
+   - Status check 2026-12-08: the eCFR text of 17 CFR 270.2a-7 current to 2026-12-01 still contains the 2023 framework (mandatory fees, 25%/50% liquidity minimums, no gates). Re-verify before citing.
    *Check:* IPS language names the fund types allowed and cites the release.
 6. **Build the maturity ladder** (Tier 2/3). Rungs match known outflows (quarterly estimates, annual insurance premium, debt amortization, bonuses). Rule: no rung matures later than the earliest date the funds could be needed in the downside 13-week case. Example in Worked example. Rungs with original maturity > 3 months are short-term investments, not cash equivalents (ASC 230-10-20); check the covenant's "Unrestricted Cash" definition before counting them. *Check:* sum of rungs = tier balance; every rung has a use-of-funds label.
 7. **Authority matrix.** CFO/controller invests within policy; two-person rule (initiator, approver) for any transfer to an investment account; transfers >USD 250K or >10% of the Tier 1 target need CEO co-approval; exceptions, new instrument classes and new counterparties go to CEO and board/owner; annual re-approval by board. *Check:* signature block names roles, not just individuals.
@@ -167,7 +167,7 @@ House style: currency, units, period; [Data]/[Calc]/[Est]; conclusion first. Rat
 
 ## Sources
 
-- SEC Release IC-34959, "Money Market Fund Reforms" (July 2023), sec.gov/rules-regulations/2023/07/s7-14-22; 17 CFR 270.2a-7. Verify current.
+- SEC Release IC-34959, "Money Market Fund Reforms", 88 FR 51404 (Aug. 3, 2023); 17 CFR 270.2a-7 (eCFR 2026-12-01).
 - 31 U.S.C. §3124; state revenue department guidance on US-obligation interest.
 - TreasuryDirect bill yield definitions; Treasury.gov daily bill rates; FRED.
 - AFP Liquidity Surveys 2025 and 2026 (financialprofessionals.org), press-release level only.

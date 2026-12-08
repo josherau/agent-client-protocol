@@ -81,8 +81,8 @@ Typical LMM ranges, practitioner convention `[Est]`; show pricing as spread plus
 | Senior term loan | 2.0-3.0x EBITDA | SOFR+2.5-4.5% | 5-7 yrs (10-25 amort for RE) | Leverage ≤3.0x, FCCR ≥1.15-1.25x | Equipment, buyouts |
 | Unitranche | 3.0-5.0x total | SOFR+5.5-8.0%, OID 1-3%, call 102/101 | 5-6 yrs | Covenants 30-40% cushion | Sponsor-backed LMM |
 | Mezzanine | to 4.5-5.0x total | 12-16% (cash 8-12% + PIK 2-4%) + warrants | 5-7 yrs bullet | Intercreditor | Price gap |
-| SBA 7(a) | ≤USD 5M; guaranty 75% (>USD 150K) / 85% (≤USD 150K) | Prime + max spread by size (see rates reference) | 10 yrs; 25 yrs with real estate | 20%+ owner guarantees; equity injection | Small acquisitions, owner-occupied RE |
-| SBA 504 | 50% bank / 40% CDC / 10% borrower (+5% special-purpose, +5% new business) | CDC debenture fixed; bank portion market | 10/20/25 yrs | Job/public-policy goals | Real estate, heavy equipment |
+| SBA 7(a) | ≤USD 5M (13 CFR 120.151); guaranty 75% (>USD 150K) / 85% (≤USD 150K) (13 CFR 120.210) | Prime + max spread by size (see rates reference) | 10 yrs; 25 yrs with real estate (13 CFR 120.212) | 20%+ owner guarantees (13 CFR 120.160(a)); equity injection | Small acquisitions, owner-occupied RE |
+| SBA 504 | 50% bank / 40% CDC / 10% borrower (+5% special-purpose, +5% new business; 13 CFR 120.910(a)); CDC debenture ≤USD 5M (USD 5.5M manufacturers/energy; 13 CFR 120.931) | CDC debenture fixed; bank portion market | 10/20/25 yrs | Job/public-policy goals | Real estate, heavy equipment |
 | Venture debt | 20-35% of last equity round (sources range to 50%) or 3-6 months burn | Prime+2-6% (floors) or fixed ~9-14%; warrants 5-15% coverage; EOT fee 4-8% | 36-48 mo, 6-12 mo IO | MAC, investor-abandonment, minimum cash | VC-backed, pre-profit |
 | RBF | 1-3 months revenue or 4-8% ARR | Factor 1.08-1.5x; APR 15-80%+ | 6-24 mo | Daily/weekly sweeps; stacking defaults | Short bridge, avoid dilution |
 | Equipment finance | 80-100% of hard cost | Fixed ~ swap/Treasury + 2.5-5% | 3-7 yrs | PMSI on equipment; $1 vs FMV buyout | Machinery, vehicles |
@@ -101,7 +101,7 @@ Typical LMM ranges, practitioner convention `[Est]`; show pricing as spread plus
 | Floating-rate debt >50% of total, or +200bp shock cuts FCCR below covenant | Route to `interest-rate-hedging` |
 | Personal guarantees | Never from non-controlling owners; SBA requires 20%+ owners; seek burn-off |
 | Refinance trigger (any one; identical to covenant tracker) | Maturity <12-18 months; cushion <15% for 2 quarters; leverage ≥0.5x below closing level for 2 quarters |
-| Refinance economics | Proceed if payback <18 months: NPV of savings vs (prepay penalty + swap breakage + new fees + legal). SBA 7(a) prepay fee 5/3/1% in years 1-3 on terms ≥15 years `[Est]` |
+| Refinance economics | Proceed if payback <18 months: NPV of savings vs (prepay penalty + swap breakage + new fees + legal). SBA 7(a) prepay fee 5/3/1% in years 1-3 on terms ≥15 years, when prepayments exceed 25% of the highest balance (13 CFR 120.223; 15 U.S.C. §636(a)(4)(C)) |
 | Lender count | Solicit 3-5 term sheets: relationship bank, regional bank, SBA preferred lender, non-bank |
 | Cure and amendment pricing context | Amendment fee 10-50 bps plus 25-100 bps margin step-up when done pre-breach `[Est]` (from covenant tracker) |
 
@@ -183,9 +183,9 @@ House style applies: currency, units, period on every figure; [Data]/[Calc]/[Est
 
 ## Sources
 
-- SBA SOP 50 10 8 (effective 2025-06-01) and SOP 50 10 8.1 (Information Notice 5000-880695; applies to loans numbered on/after 2026-10-01): sba.gov/document/sop-50-10. DSCR 1.25x and injection details for 8.1 verified only through secondary commentary (Lenders Cooperative, Piliero Mazza, Live Oak); read the SOP text before quoting.
-- SBA Policy Notice 5000-879058 and news releases 26-52, 26-69: USD 10M combined 7(a)+504 limit, effective 2026-07-04. Verified via sba.gov search results 2026-12-07.
-- SBA Information Notice 5000-872051 (FY2026 7(a) fees, effective 2025-10-01 to 2026-09-30). The FY2027 notice was not retrieved. Verify current.
+- SBA SOP 50 10 8 (effective 2025-06-01) and SOP 50 10 8.1 (Information Notice 5000-880695; applies to loans numbered on/after 2026-10-01): sba.gov/document/sop-50-10. DSCR 1.25x and injection details for 8.1 verified only through secondary commentary (Lenders Cooperative, Piliero Mazza, Live Oak); read the SOP text before quoting [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks].
+- SBA Policy Notice 5000-879058 and news releases 26-52, 26-69: USD 10M combined 7(a)+504 limit, effective 2026-07-04 [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, which the egress proxy blocks].
+- SBA Information Notice 5000-872051 (FY2026 7(a) fees, effective 2025-10-01 to 2026-09-30). The FY2027 notice was not retrieved. Verify current. Statutory fee ceilings: 15 U.S.C. §636(a)(18); max rates 13 CFR 120.214(d); eCFR as of 2026-12-01.
 - SBA Procedural Notice 5000-872764 (Sept 2025) and 5000-846607 (2023).
 - FOMC statement 2026-10-28 (federal funds 3.75-4.00%); Prime is conventionally the top of the range + 3.00%. Verify live (WSJ Prime, CME Term SOFR).
 - Research: `research/04-treasury-capital-risk.md` §2.5; `research/03-mna.md` deal financing and seller notes; LSTA, GF Data, Pepperdine PCMP for ranges `[Est]`.
