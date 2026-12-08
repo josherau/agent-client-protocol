@@ -22,7 +22,7 @@ Rule: every quote in a deliverable shows index, spread, all-in rate, and "as of"
 
 ## 2. SBA 7(a) rule table
 
-| Topic | SOP 50 10 8 (eff. 2025-06-01; loans numbered before 2026-10-01) | SOP 50 10 8.1 (loans numbered on/after 2026-10-01) | [unverified at primary source: SOP effective dates; sba.gov unreachable]
+| Topic | SOP 50 10 8 (eff. 2025-06-01; loans numbered before 2026-10-01) | SOP 50 10 8.1 (loans numbered on/after 2026-10-01) | Effective dates VERIFIED at sba.gov SOP 50 10 page: "Version 8" … "Effective: June 1, 2025"; "Version 8.1 with Technical Updates" … "Effective: October 1, 2026" (checked 2026-12-08)
 |---|---|---|
 | Source of authority | SOP 50 10 8; Procedural Notice 5000-872764 (Sept 2025) | Information Notice 5000-880695 (effective 2026-10-01, updated 2026-08-14) [V sba.gov listing] |
 | Equity injection, change of ownership and startup | 10% of total project cost [V secondary: Live Oak, Whiteford, Chambers] | 10% for initial acquisitions, not reducible [secondary; read SOP] |
@@ -87,7 +87,7 @@ Not verified against a current lender survey. Search on 2026-12-07 returned: loa
 
 | Item | Result | Source | Date |
 |---|---|---|---|
-| SOP 50 10 8.1 effective date | 2026-10-01 for loans numbered on/after; consistent with the SBA notice title in sba.gov search results; notice text not opened (legacy.sba.gov blocked) [unverified at primary source: notice text not opened; sba.gov blocked] | SBA Information Notice 5000-880695 | 2026-12-08 |
+| SOP 50 10 8.1 effective date | 2026-10-01 for loans numbered on/after; VERIFIED at sba.gov SOP 50 10 page: "Version 8.1 with Technical Updates" … "Effective: October 1, 2026" | SBA Information Notice 5000-880695 | 2026-12-08 |
 | SOP 8.1 DSCR 1.25x, injection, seller note | Secondary only | Lenders Cooperative, Piliero Mazza, others | 2026-12-07 |
 | USD 10M combined limit | Unverified at primary source (notice not opened) | Policy Notice 5000-879058; SBA releases 26-52, 26-69 | 2026-12-08 |
 | FY2026 fees | Statutory ceilings verified (15 U.S.C. §636(a)(18)); SBA-set schedule and FY2027 not retrieved | Info Notice 5000-872051 | 2026-12-08 |
