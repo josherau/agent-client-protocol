@@ -43,7 +43,7 @@ You do not need to forecast working capital precisely. Forecast its shape correc
 - The 13-week cash model covers short-term cash; the shape approach covers the 18-month view.
 
 ## Maps to skills
-`working-capital-diagnostic` (peg and shapes), `cash-flow`-type forecasting is covered by `scenario-stress-test` (surge case), `abl-borrowing-base` (facility sized to the allowance), `operating-rhythm` (intra-month cash review), `ar-credit-collections` (spray from late payers).
+`working-capital-diagnostic` (peg and shapes), `scenario-stress-test` (surge case, cash-flow forecasting), `abl-borrowing-base` (facility sized to the allowance), `operating-rhythm` (intra-month cash review), `ar-credit-collections` (spray from late payers).
 
 ## Gaps or disagreements
 - The waterline analogy is illustrative. The author admits he is not a geographer and the metaphor should not be stretched.

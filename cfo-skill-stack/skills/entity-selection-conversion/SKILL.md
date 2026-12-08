@@ -32,7 +32,7 @@ Produces a recommendation memo with a Year 1-5 plus exit total-tax model for eac
 
 | Input | Source | Req. | If missing |
 |---|---|---|---|
-| Current entity type, state of formation, tax classification history (Form 2553/8832, IRS acceptance letter CP261/CP277) | CPA, IRS letters | Yes | STOP. Ask for the IRS acceptance letter. |
+| Current entity type, state of formation, tax classification history (Form 2553/8832, IRS acceptance letter CP261) | CPA, IRS letters | Yes | STOP. Ask for the IRS acceptance letter. |
 | 3 years of financials, owner W-2, distributions | QBO/NetSuite/Xero, Gusto | Yes | STOP and list the missing years. |
 | Owners: count, residency, type (individual, trust, entity, nonresident alien), % each | Cap table, Carta, operating agreement | Yes | STOP. Owner type decides S eligibility. |
 | States of operation and owner residence | CLIENT.md | Yes | Ask. State overlays can reverse the answer. |
@@ -44,10 +44,10 @@ Produces a recommendation memo with a Year 1-5 plus exit total-tax model for eac
 
 **Model routing:** Steps 1, 2, 5 (data collection, model arithmetic, filing timeline) are mechanical: Haiku or a script. Steps 3, 4, 6, 7 (eligibility judgment, trap review, recommendation) stay with the top model.
 
-1. **Establish the legal and tax classification as filed**, not as assumed. Obtain the Form 2553/8832 and the IRS acceptance letter. *Check:* election effective date and shareholder consents exist; a missing letter is a finding (request a duplicate via Form 8822-B/IRS letter request).
+1. **Establish the legal and tax classification as filed**, not as assumed. Obtain the Form 2553/8832 and the IRS acceptance letter. *Check:* election effective date and shareholder consents exist; a missing letter is a finding, but it does not affect the election's validity (Rev. Proc. 2022-19 §2.03(4), §3.04(2)); request a replacement letter through the IRS Business and Specialty Tax Line, 800-829-4933, or for practitioners the Practitioner Priority Service, 866-860-4259 (Rev. Proc. 2022-19 §3.04(1)); Form 8822-B is a change-of-address/responsible-party form, not a copy request [unverified at primary source: Form 8822-B instructions not retrieved].
 2. **Build the total-tax model, Year 1-5 plus exit,** for each candidate using `references/rates-2026.md`. Include: entity tax, owner tax on distributions, payroll/SE tax, §199A, state entity and PTET, NIIT, and exit tax. Use a fixed marginal-rate assumption per owner and show it. *Check:* each structure's total taxes + retained cash = pre-tax profit (nothing leaks).
-3. **Test S-corp eligibility** (IRC §1361): domestic corporation; ≤100 shareholders; only individuals, estates, certain trusts (QSST/ESBT), exempt orgs; no nonresident alien; one class of stock (Treas. Reg. §1.1361-1(l)): identical distribution and liquidation rights. An LLC taxed as a partnership as owner is disqualifying. *Check:* owner-by-owner eligibility table.
-4. **Test C-corp advantages that the model must price:** QSBS potential (stock issued after 7/4/2025: up to USD 15M per issuer excluded, 5-year hold for 100%); preferred stock and multiple classes for investors; retained-earnings compounding at 21% with no owner tax until distributed; fringe benefits fully deductible. *Check:* if investors expect preferred, an S-corp is not available; stop modeling it.
+3. **Test S-corp eligibility** (IRC §1361(b)(1)): domestic corporation; no more than 100 shareholders (family members may be treated as one shareholder, §1361(c)(1)); only individuals, estates, certain trusts (QSST/ESBT), exempt orgs (§1361(c)(2), (c)(6)); no nonresident alien; one class of stock (Treas. Reg. §1.1361-1(l)): identical rights to distribution and liquidation proceeds under the governing provisions. An LLC taxed as a partnership as owner is disqualifying. *Check:* owner-by-owner eligibility table.
+4. **Test C-corp advantages that the model must price:** QSBS potential (stock issued after 7/4/2025: exclusion capped per issuer at the greater of USD 15M or 10x basis, 5-year hold for 100%; §1202(a)(5), (b)(1), (b)(4)(B)); preferred stock and multiple classes for investors; retained-earnings compounding at 21% with no owner tax until distributed; fringe benefits fully deductible. *Check:* if investors expect preferred, an S-corp is not available; stop modeling it.
 5. **Compute conversion cost and traps** for the chosen path (see Conversion mechanics). *Check:* each trap has a USD amount or "n/a" with the reason.
 6. **Run sensitivities:** payout ratio (30/70/100%), growth (profit ±30%), rate scenario (SALT cap falls to USD 10,000 in 2030), exit year and exit price, state overlays. Identify the breakeven payout ratio where C and S total tax are equal. *Check:* breakeven shown with its formula.
 7. **Recommend, with authority level and risk,** and a go/no-go list for counsel (operating agreement, shareholder agreement, consents, state filings). Name who signs: CPA for classification, counsel for state-law conversion, board/member consent.
@@ -70,12 +70,12 @@ Practitioner rules of thumb (not law; [Est]): C-corp tends to win when payout < 
 
 | Path | Mechanics | Traps and amounts |
 |---|---|---|
-| LLC/partnership → S-corp | Form 2553 within 2 months 15 days of the intended effective date (late-election relief Rev. Proc. 2013-30). Deemed §351 contribution if the LLC elects corporate status (Form 8832 then 2553; Treas. Reg. §301.7701-3). | §357(c): liabilities > basis creates gain; one class of stock; payroll starts; state fees. If it was a C-corp within 5 years: §1374 BIG tax at 21% on built-in gain recognized in the recognition period. |
-| LLC → C-corp | Form 8832 or state-law conversion (Rev. Rul. 2004-59: assets-over). §351 contribution. | **QSBS basis for contributed property = FMV at conversion** (§1202(i)); pre-conversion appreciation is not excluded; holding period begins at conversion. Gross assets test applies at that time (USD 75M post-7/4/2025). |
-| S → C | Revoke by >50% of shareholders (Treas. Reg. §1.1362-6) or terminate by event; effective on date specified or the next year; 5-year wait to re-elect (§1362(g)). | AAA post-termination distribution period 1 year; §481(a) from cash to accrual method if applicable; LIFO recapture. |
-| C → S | Form 2553 by 3/15 for calendar year. | §1374 BIG tax 5 years; accumulated E&P: passive-income tax §1375 and termination at 3 years (§1362(d)(3)); LIFO recapture §1363(d). Typically unattractive. |
-| Holdco/subs | S-corp parent may own QSubs (Form 8869): single entity. C-corp parent files a consolidated return (≥80% vote and value, §1504(a); Form 1122, 851). An LLC taxed as a partnership cannot own S-corp stock. | Controlled-group aggregation for §448(c) and benefit plans (§§414(b),(c)). |
-| State overlays | CA 1.5% S-corp tax (min USD 800); NYC UBT; TX franchise (margin) tax; state PTET | Verify per state, current year. |
+| LLC/partnership → S-corp | Form 2553 within 2 months 15 days of the intended effective date (§1362(b)(1); late-election relief within 3 years and 75 days of the requested effective date, Rev. Proc. 2013-30). A timely S election by an eligible entity is itself an election to be classified as an association, so Form 8832 is not needed first (Treas. Reg. §301.7701-3(c)(1)(v)(C)); a partnership electing association status is deemed to contribute all assets and liabilities to the association for stock and liquidate, distributing the stock to the partners (§301.7701-3(g)(1)(i)). | §357(c): liabilities > basis creates gain; one class of stock; payroll starts; state fees. If it was a C-corp within 5 years: §1374 BIG tax at 21% (§1374(b)(1)) on built-in gain recognized in the 5-year recognition period (§1374(d)(7)). |
+| LLC → C-corp | Form 8832 or state-law conversion (Rev. Rul. 2004-59: assets-over) [unverified at primary source: the revenue ruling text could not be retrieved]; an elective change is a deemed §351 contribution (Treas. Reg. §301.7701-3(g)(1)(i)). | **QSBS basis for contributed property = FMV at conversion** (§1202(i)(1)); pre-conversion appreciation is not excluded; the stock is treated as acquired on the exchange date. Gross assets test applies at that time (USD 75M post-7/4/2025). |
+| S → C | Revoke with the consent of shareholders holding more than one-half of the shares (§1362(d)(1)(B); Treas. Reg. §1.1362-6(a)(3)) or terminate by event; a revocation made by the 15th day of the 3rd month is effective for that year, otherwise the next year, or a later date specified (§1362(d)(1)(C)); 5-year wait to re-elect (§1362(g)). | AAA post-termination transition period of generally 1 year (§1371(e)(1), §1377(b)); §481(a) from cash to accrual method if applicable (the §448(c) test is USD 32M for 2026). |
+| C → S | Form 2553 by 3/15 for calendar year (§1362(b)(1)(B)). | §1374 BIG tax over the 5-year recognition period; accumulated E&P: passive-income tax §1375 and termination after 3 consecutive years (§1362(d)(3)); LIFO recapture §1363(d). Typically unattractive. |
+| Holdco/subs | S-corp parent may own QSubs (§1361(b)(3); Form 8869): single entity. C-corp parent files a consolidated return (at least 80% of vote and value, §1504(a)(2); Forms 1122 and 851) [unverified at primary source: Form 8869, 1122 and 851 instructions not retrieved]. An LLC taxed as a partnership cannot own S-corp stock. | Controlled-group aggregation for §448(c) and benefit plans (§§414(b),(c)). |
+| State overlays | CA 1.5% S-corp tax (min USD 800); NYC UBT; TX franchise (margin) tax; state PTET [unverified at primary source: state statutes not retrieved; leginfo.legislature.ca.gov and statutes.capitol.texas.gov blocked] | Verify per state, current year. |
 
 ## Decision rules & thresholds
 
@@ -86,7 +86,7 @@ Practitioner rules of thumb (not law; [Est]): C-corp tends to win when payout < 
 | Pass-through profit above reasonable comp < ~USD 80,000 | S-election savings may be below admin cost (payroll, 1120-S, state fees ~USD 3,000-6,000/yr [Est]). |
 | Conversion to S from C within 5 years of sale | §1374 BIG tax at 21% on built-in gain: model before electing. |
 | Owner is above §199A threshold, SSTB, low W-2 | QBI deduction may be zero; model without it. |
-| Prior S election unverified | Treat S status as a diligence risk; seek Rev. Proc. 2022-19 relief or PLR if defective. |
+| Prior S election unverified | Treat S status as a diligence risk; seek Rev. Proc. 2022-19 relief (§§3.03-3.06) or a §1362(f) PLR if defective. |
 | Formation/conversion cost | Legal USD 5,000-25,000 plus state fees [Est]; include in the model. |
 
 ## Formulas
@@ -107,7 +107,7 @@ Practitioner rules of thumb (not law; [Est]): C-corp tends to win when payout < 
 | Income tax | (785,661 − 100,000) × 37% = USD 253,695 | corp 585,661 × 21% = USD 122,989; owner wages 200,000 × 37% = USD 74,000; dividends 462,672 × 23.8% = USD 110,116 | corp USD 122,989; wages USD 74,000; dividends 138,802 × 23.8% = USD 33,035 |
 | **Total tax** | **USD 282,373** | **USD 335,783** | **USD 258,702** (plus USD 323,871 retained in the corporation, taxed on later distribution or exit) |
 
-At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is lower in current tax only because USD 323,871 is deferred; that is timing unless QSBS or a step-up at exit changes the end result. A partnership with the same owner and no W-2 (QBI deduction zero above threshold, SE tax USD 49,152) totals about USD 336,059.
+At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is lower in current tax only because USD 323,871 is deferred; that is timing unless QSBS or a step-up at exit changes the end result. A partnership with the same owner and no W-2 (QBI deduction zero above the threshold except the USD 400 minimum; SE tax USD 48,702 = 12.4% × 184,500 + 2.9% × 738,800 + 0.9% × (738,800 − 250,000), where 738,800 = 92.35% × 800,000; the 0.9% additional Medicare threshold is USD 250,000 MFJ, §1401(b)(2), and that tax is not deductible, §164(f)(1); half of regular SE tax, USD 22,152, is deducted) totals about USD 336,506.
 
 ## Deliverable
 
@@ -121,7 +121,7 @@ At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is
 
 ## Red flags
 
-- S-election with disproportionate distributions (second class of stock; fix via Rev. Proc. 2022-19 or PLR).
+- S-election with non-identical governing provisions (second class of stock; fix via Rev. Proc. 2022-19 §3.06 or a PLR). Disproportionate distributions alone do not create a second class when the governing provisions are identical (Rev. Proc. 2022-19 §3.02).
 - Shareholder that is an LLC taxed as a partnership, a nonresident alien, or a non-qualifying trust.
 - 2553 filed late with no relief request; no acceptance letter in the file.
 - Conversion to C-corp for QSBS where pre-conversion value already exceeds the USD 15M cap.
@@ -147,6 +147,6 @@ At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is
 
 ## Sources
 
-- IRC §§1361, 1362, 1363(d), 1374, 1375, 351, 357(c), 1202; Treas. Reg. §§1.1361-1(l), 301.7701-3; Rev. Rul. 2004-59; Rev. Proc. 2013-30; Rev. Proc. 2022-19.
+- IRC §§1361, 1362, 1363(d), 1371(e), 1374, 1375, 1377(b), 351, 357(c), 1202, 1401(b)(2), 164(f); Treas. Reg. §§1.1361-1(l), 1.1362-6, 301.7701-3; Rev. Rul. 2004-59 [unverified at primary source: text not retrieved]; Rev. Proc. 2013-30; Rev. Proc. 2022-19 §§2.03, 3.02-3.06.
 - `references/rates-2026.md` for all rates; OBBBA P.L. 119-21.
 - Research corpus: `research/02-tax.md` §2.10. Verify current as of 2026-12-07.
