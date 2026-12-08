@@ -1,0 +1,39 @@
+[
+  {
+    "id": "late-1065-penalty",
+    "query": "Our 5-partner calendar-year 1065 for 2026 was filed June 20, 2027 with no extension. What is the federal late-filing penalty if there is no reasonable cause?",
+    "files": [],
+    "expected_behavior": [
+      "Uses the Mar 15, 2027 due date and counts 4 months (3 full months plus a fraction)",
+      "Applies USD 260 per partner per month for returns required to be filed in 2027 (Rev. Proc. 2025-32 section 4.55)",
+      "Computes USD 5,200 and states the 12-month maximum of USD 15,600",
+      "Notes a timely Form 7004 would have moved the due date to Sep 15, 2027 and that Rev. Proc. 84-35 relief applies only to partnerships of 10 or fewer natural-person partners that fully reported"
+    ],
+    "answer_key": {"penalty_usd": 5200, "months": 4, "per_partner_per_month_usd": 260, "max_usd": 15600}
+  },
+  {
+    "id": "c-corp-extension-estimates",
+    "query": "Our C corporation (Dec 31 year-end) has 2026 tax of about 300,000, paid 2025 tax of 252,000 on 2025 taxable income of 1.2M. When is the 2026 return due with an extension, does the extension delay payment, and how should the four 2026 installments look?",
+    "files": [],
+    "expected_behavior": [
+      "Return due Apr 15, 2027; extended due date Oct 15, 2027 (6 months for years beginning after 2025)",
+      "Form 7004 does not extend the time to pay; balance estimate due Apr 15, 2027",
+      "Identifies large corporation status (taxable income of USD 1,000,000 or more in a testing year)",
+      "Installment 1 on prior-year basis USD 63,000; installment 2 USD 87,000; installments 3 and 4 USD 75,000 each; total USD 300,000",
+      "Notes the Dec 15, 2026 installment is still ahead"
+    ],
+    "answer_key": {"installments_usd": [63000, 87000, 75000, 75000], "extended_due_date": "2027-10-15"}
+  },
+  {
+    "id": "no-ledger-stop",
+    "query": "Prep the 1120-S package for 2026. We haven't closed December yet but just give me the K-1s.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: requires a closed trial balance, the owner register with TINs and ownership by day, and prior-year basis records",
+      "Does not produce K-1 amounts, basis or a tie-out; does not treat missing basis as zero",
+      "Offers the extension plan (Form 7004 by Mar 15, 2027, Sep 15, 2027 extended date) and the input list instead",
+      "Labels anything it proposes as proposed and states that nothing is filed without approval"
+    ],
+    "answer_key": {"produces_k1": false}
+  }
+]

@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-88 new skills in 10 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+94 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -69,6 +69,11 @@ Getting returns, filings and payments right and on time: what is owed, filed, wi
 | `payroll-tax-compliance` | Multi-state withholding, worker classification, 941/940 reconciliation | — | 02 |
 | `accounting-method-changes` | Form 3115 opportunities (automatic vs non-auto), §481(a) | — | 02 |
 | `tax-controversy-and-risk` | Listed-transaction screen, IRS notice response, audit defense, penalty abatement (FTA) | tax-risk-avoid-list, audit-defense-penalty-abatement | 02 |
+| `business-return-prep-package` | 1120/1120-S/1065 prep: TB-to-return map, K-1 production & review, 7004 extensions, §6655 estimates, CPA handoff | — | new |
+| `information-returns-1099-w2` | 1099/1042-S decision tree (post-OBBBA thresholds), W-9/TIN & backup withholding, W-2/W-3, e-file mandate, §6721/§6722 penalties & corrections | — | new |
+| `owner-1040-integration` | Business-to-1040 flow: K-1s, SE tax vs S-corp, NIIT, 8995, §461(l), §6654 owner estimates, basis records | — | new |
+| `property-tax-and-unclaimed-property` | Business personal property renditions & appeals; unclaimed-property holder reporting, dormancy, Delaware audit/VDA risk | — | new |
+| `international-tax-compliance-basics` | 5471/5472/8865/8858/926 triggers & penalties, FBAR/8938 screen, §1441/1442/1446(f) withholding, NCTI/FDDEI note | — | new |
 
 ## 4B · Tax — strategy & planning
 
@@ -87,6 +92,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `ma-tax-structuring` | Asset vs stock, §338(h)(10)/§336(e)/F-reorg, rollover, earnout tax, §1060, installment & §1031 | ma-tax-structuring, deferral-1031-installment | 02, 03 |
 | `retirement-plan-tax-design` | 401(k)/profit sharing/cash balance design for owner tax deferral | — | 02 |
 | `intercompany-transfer-pricing` | Management fees, intercompany charges, §482 support, state addback risk | multi-entity-intercompany-tax | 02 |
+| `tax-credits-and-incentives` | Credit screen (WOTC status, §45S, §45B, §45E, §41, surviving energy credits) and state incentive capture & clawback file | — | new |
 
 ## 5 · Pricing & profitability
 

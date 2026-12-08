@@ -1,0 +1,38 @@
+[
+  {
+    "id": "threshold-and-w9",
+    "query": "We paid a freelance designer (single-member LLC, no corporate election) USD 2,500 in 2026 and an incorporated law firm USD 3,000 for legal fees. The designer never gave us a W-9. What do we file and withhold?",
+    "files": [],
+    "expected_behavior": [
+      "Designer: 1099-NEC box 1a because USD 2,500 is at or above the USD 2,000 threshold for payments after 2025 (not USD 600)",
+      "Law firm: 1099-NEC box 1a despite being a corporation, because attorney fees are reportable",
+      "No W-9 means backup withholding at 24% on the designer payments: USD 600 on USD 2,500; Form 945 deposits",
+      "Cites section 6041(a), section 3406(a)(1); due date Feb 1, 2027"
+    ],
+    "answer_key": {"backup_withholding_usd": 600, "threshold_usd": 2000, "rate": 0.24, "due_date": "2027-02-01"}
+  },
+  {
+    "id": "penalty-tier",
+    "query": "We have gross receipts of USD 3M. We filed 120 Forms 1099-NEC in September 2027, after the Feb 1 due date and furnished the same late. What is the maximum penalty exposure for these 120?",
+    "files": [],
+    "expected_behavior": [
+      "Uses the penalty amounts for returns due in 2027: USD 340 per return after Aug 1 (section 6721) and USD 340 per statement (section 6722)",
+      "120 x 340 = USD 40,800 for each section, USD 81,600 combined; under the USD 1,397,000 cap",
+      "Notes the Aug 1 correction date is Aug 1, 2027 (statute), not the Aug 1, 2026 printed in the Rev. Proc. table",
+      "Mentions the safe harbor for amount errors of USD 100 (USD 25 withholding) and possible reasonable cause"
+    ],
+    "answer_key": {"penalty_usd": 81600, "per_return_usd": 340}
+  },
+  {
+    "id": "no-ledger-stop",
+    "query": "Tell me which of our vendors need 1099s this year.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: requires the 2026 vendor payment ledger with payment method, and the vendor master with W-9 and TIN status",
+      "Does not guess a population or treat missing W-9s as present",
+      "States the decision rule (USD 2,000 threshold, card payments excluded, corporations generally excluded) and the Feb 1, 2027 date",
+      "Labels any list as proposed"
+    ],
+    "answer_key": {"produces_population": false}
+  }
+]

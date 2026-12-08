@@ -50,7 +50,11 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Lender package / covenant / compliance cert" | `covenant-compliance-tracker` → `abl-borrowing-base` (if ABL) → `lender-reporting-package` → `deliverable-tieout-review` |
 | "Cash is tight / runway" | `cash-flow-model-builder` (13-week) → `working-capital-diagnostic` → `scenario-stress-test`. Add `turnaround-cfo-playbook` if <8 weeks of runway or a forecast covenant breach. |
 | "Year-end / tax planning" | `tax-planning-meeting` (which orchestrates the tax skills) → `year-end-tax-close` → `small-business:tax-season-organizer` |
-| "Tax return prep / CPA package" | `year-end-tax-close` → `small-business:tax-prep` |
+| "Tax return prep / CPA package" | `year-end-tax-close` → `business-return-prep-package` → `owner-1040-integration` → `small-business:tax-prep` |
+| "1099s / W-2s / backup withholding / TIN" | `information-returns-1099-w2` |
+| "Property tax / unclaimed property / escheat" | `property-tax-and-unclaimed-property` |
+| "Foreign sub / 5472 / FBAR / paying a foreign vendor" | `international-tax-compliance-basics` |
+| "Tax credits / WOTC / incentives / clawback" | `tax-credits-and-incentives` → `rd-expensing-and-credit` |
 | "Sales tax / nexus" | `sales-use-tax-compliance` → `state-income-tax-nexus` |
 | "Raise prices / margins down" | `gross-margin-bridge` → `customer-product-profitability` → `pricing-economics` → `price-increase-playbook` |
 | "Discounting out of control" | `pocket-price-waterfall` → `discount-governance-deal-desk` |

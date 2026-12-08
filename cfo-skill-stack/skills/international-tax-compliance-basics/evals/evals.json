@@ -1,0 +1,44 @@
+[
+  {
+    "id": "foreign-owned-llc-no-5472",
+    "query": "We are a US single-member LLC wholly owned by a company in Germany. We have never filed anything beyond the state annual report because we thought a disregarded LLC does not file. We paid our parent about 300K of management fees in 2025. What do we owe the IRS?",
+    "files": [],
+    "expected_behavior": [
+      "Explains that a foreign-owned domestic disregarded entity is treated as a domestic corporation for section 6038A, so it is a reporting corporation and must file Form 5472 for the reportable related-party transaction (Reg. 1.6038A-1(c)(1))",
+      "Explains the filing vehicle: a pro forma Form 1120 with Form 5472 attached, due with the return date including extensions (Reg. 1.6038A-2(d); Form 5472 instructions)",
+      "States the penalty as 25,000 USD per form per year, plus 25,000 USD per 30-day period after 90 days from IRS notice with no cap (section 6038A(d)), and does not use the pre-2018 amount of 10,000",
+      "Notes that the penalty is independent of tax owed and the assessment period can remain open (section 6501(c)(8))",
+      "Recommends the CPA prepare the late forms with a reasonable-cause statement and does not file anything without approval",
+      "Does not compute a total without a notice date and number of years; asks for them or shows the formula"
+    ],
+    "answer_key": {"form": "5472", "penalty_initial_usd": 25000, "continuation_usd_per_30_days": 25000}
+  },
+  {
+    "id": "fbar-three-accounts-aggregate",
+    "query": "Our controller has signature authority over three foreign bank accounts for our UK subsidiary. The highest balances this year were about 4,000, 3,500 and 3,400 US dollars. No single account is over 10K, so we are fine on FBAR, right? Also when is it due?",
+    "files": [],
+    "expected_behavior": [
+      "Corrects the premise: the test is the aggregate maximum value above 10,000 USD (31 CFR 1010.350(a)), and 4,000 + 3,500 + 3,400 = 10,900 USD, so an FBAR is required [Calc]",
+      "States the due date as April 15 with a maximum 6-month extension to October 15 under P.L. 114-41 section 2006(b)(11), and flags that the eCFR text of 31 CFR 1010.306(c) still reads June 30",
+      "Gives the non-willful statutory penalty of 10,000 USD and the inflation-adjusted figure of 16,536 USD (penalties assessed on or after Jan 17, 2025), and the willful rule of the greater of 100,000 USD or 50%",
+      "Tags FinCEN's instructions and the per-report versus per-account case law as not read at the primary source",
+      "Asks whether the subsidiary is a foreign entity (separate FBAR obligations) and whether officers are US persons",
+      "Does not file anything and does not state a penalty as certain"
+    ],
+    "answer_key": {"aggregate_usd": 10900, "fbar_required": true, "statutory_due_date": "April 15"}
+  },
+  {
+    "id": "foreign-royalty-no-w8",
+    "query": "We paid an Irish company 80,000 dollars for a software licence we use in our US business. We have no W-8 on file. Do we have to withhold anything and what do we file?",
+    "files": [],
+    "expected_behavior": [
+      "Classifies the payment as US-source royalty FDAP, subject to 30% under section 1442(a) because the payee is a foreign corporation, absent a documented treaty claim",
+      "Computes 80,000 x 30% = 24,000 USD withheld and 56,000 USD paid [Calc], and says a treaty rate cannot be applied without a valid W-8BEN-E",
+      "Identifies the filings: Form 1042-S per payee and Form 1042 by March 15 of the following year (Reg. 1.1461-1(b)-(c)), with Form 8809 for a 30-day extension on 1042-S",
+      "Does not state the Ireland treaty rate as fact; tags treaty rates as not verified at the treaty text",
+      "Notes the payer is liable for tax not withheld, and recommends getting the W-8BEN-E and checking its validity period (last day of the third calendar year after signing)",
+      "Does not compute anything about foreign-source payments without asking where the software is used"
+    ],
+    "answer_key": {"withholding_usd_no_treaty": 24000, "net_paid_usd": 56000, "rate": 0.30}
+  }
+]

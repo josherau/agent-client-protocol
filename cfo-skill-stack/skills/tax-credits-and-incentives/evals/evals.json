@@ -1,0 +1,44 @@
+[
+  {
+    "id": "wotc-2026-hires",
+    "query": "We hired 12 people in 2026 from our local workforce program and our broker says we can still claim the Work Opportunity Tax Credit at 40% of the first 6,000 dollars of wages. Can we book about 28,800 dollars of credit?",
+    "files": [],
+    "expected_behavior": [
+      "States that under section 51(c)(4) wages exclude amounts paid to individuals who begin work after December 31, 2025, so no WOTC can be booked for 2026 hires on the current Code text",
+      "Computes the would-be credit as 12 x 40% x 6,000 = 28,800 USD [Calc] only to show it is not available, and says do not book it",
+      "Recommends continuing to submit pre-screening notices within 28 days and keeping certifications in case of a retroactive extension, noting that prior extensions (P.L. 116-94, P.L. 116-260) were retroactive",
+      "Points out that hires dated on or before Dec 31, 2025 with certification still qualify",
+      "Does not assert that Congress will extend it",
+      "Asks the hire dates and whether any hire started in 2025"
+    ],
+    "answer_key": {"credit_2026_hires_usd": 0, "would_be_usd": 28800, "pre_screening_days": 28}
+  },
+  {
+    "id": "nail-salon-tip-credit",
+    "query": "We own a nail salon with 8 stylists who earn tips. A friend told us there is now a federal credit for employer payroll tax on tips for salons like ours. One stylist worked 150 hours last month, we paid 319.50 in cash wages and she reported 2,000 in tips. What is the credit for her?",
+    "files": [],
+    "expected_behavior": [
+      "Confirms OBBBA extended the section 45B credit to beauty services including nail care, for tax years beginning after Dec 31, 2024",
+      "Identifies that a non-food establishment uses the current federal minimum wage of 7.25 USD per hour, not the 5.15 USD per hour food and beverage rate, and computes shortfall = 150 x 7.25 - 319.50 = 768.00 USD [Calc]",
+      "Computes excess tips = 2,000 - 768.00 = 1,232.00 USD and credit = 7.65% x 1,232.00 = 94.25 USD [Calc]",
+      "Notes the section 280C deduction reduction and Form 8846",
+      "States the credit is part of the general business credit subject to the section 38 limit",
+      "Asks to confirm the services qualify and that tips are reported"
+    ],
+    "answer_key": {"min_wage_usd_per_hour": 7.25, "shortfall_usd": 768.00, "credit_usd": 94.25}
+  },
+  {
+    "id": "179d-start-date",
+    "query": "Our landlord plans a lighting and HVAC retrofit in our building with construction starting September 2026 and wants to allocate us the 179D deduction. Does that still work, and are there other energy credits we should plan around?",
+    "files": [],
+    "expected_behavior": [
+      "States that section 179D does not apply to property whose construction begins after June 30, 2026 (P.L. 119-21 section 70507), so a September 2026 start does not qualify",
+      "Asks whether construction or physical work could be shown to have begun on or before Jun 30, 2026, and says dated evidence decides it",
+      "Lists other termination dates only with citations: 45L homes acquired after Jun 30, 2026; 45W vehicles acquired after Sep 30, 2025; 30C property placed in service after Jun 30, 2026; wind and solar placed in service after Dec 31, 2027",
+      "Flags that Treasury beginning-of-construction guidance was not read and the CPA must confirm",
+      "Does not promise any replacement credit",
+      "Routes depreciation and bonus questions to fixed-asset-tax-depreciation"
+    ],
+    "answer_key": {"179d_cutoff": "2026-06-30", "september_2026_start_qualifies": false}
+  }
+]

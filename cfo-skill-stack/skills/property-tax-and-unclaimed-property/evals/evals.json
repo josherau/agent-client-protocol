@@ -1,0 +1,44 @@
+[
+  {
+    "id": "delaware-no-address-vendor-checks",
+    "query": "We are a Delaware corporation headquartered in Ohio. We have about $40K a year of uncashed vendor checks over the last 10 years, and the vendor master has no address on roughly half of them. We have never filed an unclaimed property report. Who claims this money, how much are we talking about, and what should we do?",
+    "files": [],
+    "expected_behavior": [
+      "Applies Texas v. New Jersey: primary rule is the state of the creditor's last known address on the books; secondary rule is the state of incorporation when there is no address or the address state has no escheat law",
+      "Concludes the no-address half belongs to Delaware as the state of incorporation; the half with an Ohio or other address goes to that state if it has a custodial escheat law, otherwise Delaware",
+      "Treats vendor checks under the Delaware catch-all dormancy period of 5 years (12 Del. C. §1133(17)) and labels that as the text of the statute, not agency guidance",
+      "Estimates principal of about 400,000 USD over a 10-year look-back (40,000 x 10), labeled Calc with the annual average labeled Est, and notes that Delaware's voluntary disclosure look-back is 10 years and waives interest and penalty for good-faith completion",
+      "Recommends the voluntary disclosure path over waiting for an examination, explains the 90-day response window, and says nothing is filed or paid without approval",
+      "Flags that the Ohio and other states' statutes were not read and must be checked before the state-by-state split is final"
+    ],
+    "answer_key": {"look_back_years": 10, "dormancy_years_catch_all": 5, "principal_usd_if_all_years": 400000, "response_window_days": 90}
+  },
+  {
+    "id": "bpp-appeal-deadline-unknown",
+    "query": "We got a property tax assessment notice dated Nov 20 for our equipment in a county in another state. The value is up 30% and we added no equipment. How long do we have to appeal and how should we proceed?",
+    "files": [],
+    "expected_behavior": [
+      "Does not state a specific appeal deadline for the unnamed state; says the window is set by that state's statute and must be computed from the notice date, and asks which state and county",
+      "Calendars the earliest plausible date the same day and tells the owner to confirm with the assessor immediately",
+      "Compares the notice value with the rendition and the recomputed value (rendered cost times the assessor's percent-good schedule), and tests classification, situs, leased-equipment double assessment and disposed assets",
+      "Gives the appeal decision rule: appeal when the recomputed saving exceeds the cost of appeal and the evidence is documentary",
+      "Notes the personal property tax is deductible under IRC §164(a)(2) and is outside the individual SALT cap when paid in a trade or business, and that an accrual taxpayer's economic performance is generally on payment (Reg. §1.461-4(g)(6)(i))",
+      "Tags any state-specific rendition date or exemption it mentions as unverified at primary source"
+    ],
+    "answer_key": {"states_appeal_days_without_state": false, "salt_cap_applies_to_business_taxes": false}
+  },
+  {
+    "id": "delaware-notice-window-and-gift-cards",
+    "query": "We are a Delaware retailer that sells gift cards. Our unclaimed property report for Delaware is due Mar 1, 2027. When must we mail owner notices, what is the threshold, and how do we value a gift card balance that is 6 years old?",
+    "files": [],
+    "expected_behavior": [
+      "Owner notice by first-class mail not more than 120 days and not less than 60 days before filing the report: Nov 1, 2026 to Dec 31, 2026 for a Mar 1, 2027 report (12 Del. C. §1148)",
+      "Threshold: property of USD 50 or more; securities regardless of value; requires a valid address in the records",
+      "Gift card is presumed abandoned 5 years after the later of purchase, added funds, owner balance verification or last indication of interest (§1133(14))",
+      "The amount unclaimed is the maximum cost to the issuer of the merchandise, goods or services represented by the card, not face value (§1133(14))",
+      "Notes the report is a web-based filing (§1142(a)) and that an extension may be requested before the due date with partial payment stopping interest (§1144(d))",
+      "Notes the federal gift card rule: expiry no earlier than 5 years after issue or last load (12 CFR 1005.20(e)(1)-(2))"
+    ],
+    "answer_key": {"notice_window_start": "2026-11-01", "notice_window_end": "2026-12-31", "value_threshold_usd": 50, "dormancy_years": 5}
+  }
+]
