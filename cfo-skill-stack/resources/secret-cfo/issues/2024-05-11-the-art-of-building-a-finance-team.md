@@ -3,7 +3,7 @@
 - Date: 2024-05-11
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18f67b02277772f0
-- Tags: finance operating model, five finance activity buckets, finance structure design, business partnering, specialists vs generalists, titles vs work, customer late payment
+- Tags: finance operating model, five activity buckets, business partnering, specialists vs generalists, titles vs work
 - Issue character: framework (five-bucket finance operating model, plus a planning process) with a war story on titles versus work and a reader Q&A (startup customer 60+ days late, US). Sponsor: Mercury, omitted. A newsletter advertising block was omitted.
 
 ## Core argument

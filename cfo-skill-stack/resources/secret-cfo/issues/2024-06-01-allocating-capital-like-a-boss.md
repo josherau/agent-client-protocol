@@ -3,7 +3,7 @@
 - Date: 2024-06-01
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18fd3d5da27ace9a
-- Tags: capital allocation, financial policy, maintainable free cash flow, capex governance, cost of capital, leverage limits, liquidity headroom
+- Tags: capital allocation, financial policy, maintainable free cash flow, capex governance, liquidity headroom
 - Issue character: framework (five-section financial policy template) with a war story on a business unit whose capex passed NPV tests while EBITDA did not move, and a reader Q&A (time management, Kenya). Sponsor: Ledge, omitted. A fractional-CFO side-hustle sign-up block was omitted.
 
 ## Core argument

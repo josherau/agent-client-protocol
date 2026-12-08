@@ -9,7 +9,7 @@
 6. Red flags
 
 ## 1. Triggers and decision
-Triggers: lender, investor or acquirer needs reviewed or audited GAAP; tax accrual requirement (§448 gross-receipts test: USD 31M for 2025; about USD 32M for 2026 per Rev. Proc. 2025-32, [?] verify current); growth beyond cash. Decide first whether GAAP is needed at all (tax-basis or modified-cash audit under AU-C 800 is cheaper). Document users and decision.
+Triggers: lender, investor or acquirer needs reviewed or audited GAAP; tax accrual requirement (§448(c) gross-receipts test: USD 31M for 2025, Rev. Proc. 2024-40 §2.31; USD 32M for 2026, Rev. Proc. 2025-32 §4.30); growth beyond cash. Decide first whether GAAP is needed at all (tax-basis or modified-cash audit under AU-C 800 is cheaper). Document users and decision.
 
 ## 2. Account build sequence (each with schedule and source)
 1. Cash: reconcile, add outstanding items, present book balance.
@@ -30,7 +30,7 @@ Triggers: lender, investor or acquirer needs reviewed or audited GAAP; tax accru
 Rows per year presented: cash-basis NI; +ΔAR; +Δprepaid; +Δinventory; −ΔAP; −Δaccrued; −Δdeferred revenue; +capex expensed; −depreciation; ± other; = GAAP NI; tie to the GAAP P&L. Prior year columns need the prior-year balance sheet (12/31/N−2 for comparatives).
 
 ## 4. Presentation and tax follow-through
-Not an ASC 250 change in principle: cumulative adjustment to opening retained earnings with disclosure; auditors may require net income and equity reconciliation. If tax stays cash: C-corp deferred taxes; pass-through M-1/M-3. If tax must move: Form 3115, §481(a) over 4 years (positive) or 1 year (negative); DCN for cash-to-accrual to be confirmed in the current Rev. Proc. list [?].
+Not an ASC 250 change in principle: cumulative adjustment to opening retained earnings with disclosure; auditors may require net income and equity reconciliation. If tax stays cash: C-corp deferred taxes; pass-through M-1/M-3. If tax must move: Form 3115, §481(a) over 4 years (positive) or 1 year (negative) (Rev. Proc. 2015-13 §7.03(1)); automatic-change DCN 91 for cash to accrual per Rev. Proc. 2025-23 §15.01(2): confirm no later list supersedes it.
 
 ## 5. Timeline and staffing
 6-10 weeks for USD 10-30M revenue with decent records and one year presented; 12-16 weeks with comparatives, inventory and leases [H]. After conversion, build the recurring-accrual register (payroll, PTO, revenue, commission, prepaid amortization, depreciation, interest, bonus, tax).

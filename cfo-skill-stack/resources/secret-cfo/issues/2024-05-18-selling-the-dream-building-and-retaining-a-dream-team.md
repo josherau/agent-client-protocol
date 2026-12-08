@@ -3,7 +3,7 @@
 - Date: 2024-05-18
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18f8bbcf20980f58
-- Tags: finance talent, retention, hiring for values, managing with guardrails, growing talent, performance management, 1:1 relationships in teams, recruiting competition
+- Tags: finance talent, retention, hiring for values, guardrails, growing talent, 1:1 team relationships
 - Issue character: framework (seven principles for attracting and retaining people) with a war story (two PwC-rated candidates reneged after a competitor recruiter's sabotage) and a reader Q&A (US, "good enough" accounting). Sponsor: Mercury, omitted. A fractional-CFO side-hustle sign-up block was omitted.
 
 ## Core argument

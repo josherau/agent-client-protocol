@@ -3,7 +3,7 @@
 - Date: 2024-06-29
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/1906409136f9fadb
-- Tags: CFO thought leadership, social media content, what-so-what-now-what, sources and uses, bond math, interim controller role, T-shaped skills
+- Tags: CFO thought leadership, analysis-to-action framework, sources and uses, interim controller role, T-shaped skills
 - Issue character: special edition (origin story, a list of 13 recommended social posts, and a reader Q&A on taking an interim controller role, NYC). Sponsors: Leapfin (accounting automation) and OnlyExperts (offshore accounting talent partner), both omitted. A compensation-survey promotion block was omitted.
 
 ## Core argument

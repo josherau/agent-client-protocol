@@ -3,7 +3,7 @@
 - Date: 2024-03-30
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18e8f652a7db8256
-- Tags: CFO reading list, reading habits, capital allocation, turnaround, hiring, incentive design, negotiation, AI and the finance function
+- Tags: CFO reading list, reading habits, capital allocation, turnaround, hiring, AI in finance
 - Issue character: reading list with personal commentary on each book, a reading-habits anecdote, and a reader Q&A (AI in finance, from Belgium). Sponsor: Cashboard (finance BI tool), omitted. A PE-backed insurer job ad was omitted.
 
 ## Core argument

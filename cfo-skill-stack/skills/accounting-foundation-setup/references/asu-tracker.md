@@ -7,7 +7,7 @@
 4. Maintenance procedure
 5. Open verification items
 
-## 1. Verification log (2026-12-07, web search of Big-4, mid-tier and FASB-linked pages; ASU texts and fasb.org not opened, hosts blocked in this session)
+## 1. Verification log (2026-12-07 web search of Big-4, mid-tier and FASB-linked pages; re-attempted 2026-12-08 against fasb.org ASU PDFs: HTTP 403 Cloudflare block). Every effective date in this file is [unverified at primary source: fasb.org unreachable]; do not quote any date externally until it is checked against the ASU text.
 | ASU | Fact verified | Sources found |
 |---|---|---|
 | 2023-09 | Non-PBE: annual periods beginning after Dec 15, 2025 (PBE: FY beginning after Dec 15, 2024); prospective, retrospective permitted | RSM, PwC, KPMG, CBH, Deloitte, BDO, CLA summaries |
@@ -18,6 +18,8 @@
 | 2026-03 | Investment companies (ASC 946) fair value with contractual sale restrictions, issued 2026-09-09: all entities annual periods beginning after Dec 15, 2027; not relevant to operating companies | FASB page, EY matrix, Deloitte |
 
 ## 2. Tracker matrix
+All effective dates in this table: [unverified at primary source: fasb.org ASU PDFs unreachable (HTTP 403)]. The [V] / [M] tags below record only how strongly secondary summaries agreed.
+
 | ASU | Topic | Applies to non-PBE? | Effective (non-PBE) | Calendar-year first period | Tag |
 |---|---|---|---|---|---|
 | 2016-02 | Leases | Yes | FY beginning after 12/15/2021 | 2022 | [M] |
@@ -43,7 +45,7 @@
 2025-07 to 2025-12 ASUs were not individually verified in this pass: run the live check (section 4).
 
 ## 3. 2026-issued ASUs affecting private companies
-Verified by search (through September 2026): ASU 2026-01 (PIK dividends; relevant to companies with equity-classified preferred stock; first period 2027), ASU 2026-02 (environmental credits; relevant only to entities holding or obligated for credits; first period 2029 for non-PBEs). ASU 2026-03 is limited to investment companies. Q1 2026 saw no new ASUs; Q2 2026 saw two. A September 2026 exposure draft proposes Codification improvements; hedge-accounting improvements were proposed June 2026. ASU 2026-04 and 2026-05, if issued, were not found: check fasb.org. The FASB Private Company Council met June 1-2, 2026 on the relevance of recent standards to private companies; no new PCC alternative was found in search. No 2026 ASU was found that is targeted only at private companies.
+Found by search of secondary pages (through September 2026) [unverified at primary source: fasb.org unreachable]: ASU 2026-01 (PIK dividends; relevant to companies with equity-classified preferred stock; first period 2027), ASU 2026-02 (environmental credits; relevant only to entities holding or obligated for credits; first period 2029 for non-PBEs). ASU 2026-03 is limited to investment companies. Q1 2026 saw no new ASUs; Q2 2026 saw two. A September 2026 exposure draft proposes Codification improvements; hedge-accounting improvements were proposed June 2026. ASU 2026-04 and 2026-05, if issued, were not found: check fasb.org. The FASB Private Company Council met June 1-2, 2026 on the relevance of recent standards to private companies; no new PCC alternative was found in search. No 2026 ASU was found that is targeted only at private companies.
 
 ## 4. Maintenance procedure
 1. Quarterly, download FASB's "Accounting Standards Updates Issued" and "Effective Dates" pages and the KPMG, PwC (nonpublic table) and EY effective-date matrices.

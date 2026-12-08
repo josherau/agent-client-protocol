@@ -3,7 +3,7 @@
 - Date: 2024-03-02
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18dff69bd7304396
-- Tags: T-shaped CFO, skill stacking, niche positioning, storytelling, radical independence, business acumen, NED career preparation
+- Tags: T-shaped CFO, skill stacking, niche positioning, radical independence, business acumen, NED preparation
 - Issue character: framework (T-shaped skills and five daily habits) with a mentor war story and a reader Q&A (NED preparation from Switzerland). Sponsor: Mesh (spend management), omitted. An in-issue fractional-CFO promotion block was omitted.
 
 ## Core argument

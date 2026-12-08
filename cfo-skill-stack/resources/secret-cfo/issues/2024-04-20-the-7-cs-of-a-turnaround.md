@@ -3,7 +3,7 @@
 - Date: 2024-04-20
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18efb8ae7f3a7191
-- Tags: turnaround phases (CPR, intensive care, rehab), 7Cs framework, cash-first triage, creditor negotiation, core-business triage, culture reset, stakeholder communication
+- Tags: turnaround phases, 7Cs framework, cash-first triage, creditor negotiation, core-business triage, stakeholder communication
 - Issue character: framework (three phases and seven workstreams) with a war story on under-sized cuts (a second 10% cut six months after a 15% cut) and a reader Q&A (career path to a larger FP&A role, US). Sponsor: Mercury, omitted. A promotional line for a CFO Magazine interview was omitted.
 
 ## Core argument

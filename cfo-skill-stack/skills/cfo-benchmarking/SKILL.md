@@ -41,7 +41,7 @@ Governing rule: **a benchmark is a sourced comparison, never an opinion.** Every
 | Closed financials TTM (P&L, balance sheet) on a stated basis | `close:close`, QBO / NetSuite / Xero | Yes | STOP and list missing months. |
 | Basis of books (cash or accrual) and owner compensation paid, plus owner's role | Ledger, payroll (Gusto) | Yes for margin and labor metrics | Mark margin and labor comparisons "not normalized" and do not size them in USD. |
 | One-time items with support | `quality-of-earnings` workpapers, GL | Optional | Compare unadjusted and label "not normalized for one-offs". |
-| User-supplied benchmarks (lender sheet, trade survey, licensed RMA, BizMiner, Abrigo/Sageworks pages) | User | Optional | Tier 1 skipped; say so. |
+| User-supplied benchmarks (lender sheet, trade survey, licensed RMA, BizMiner, Abrigo/Sageworks pages) | User | Optional | Skipped; say so. |
 | Firm client book (anonymized peers by NAICS and band) | Firm data | Optional | Skipped silently below 5 comparable clients. |
 | Lever baselines: DSO/DIO/DPO inputs, price realization, headcount and comp | Subledgers, `working-capital-diagnostic`, `headcount-cost-modeling` | For the metric benchmarked | Do not benchmark that metric. |
 
@@ -52,13 +52,13 @@ Governing rule: **a benchmark is a sourced comparison, never an opinion.** Every
 1. **Define the question.** State the decision the benchmark informs (price increase, working-capital program, hiring, lender discussion, sale readiness). Choose families from the table below; benchmark 5 to 8 metrics, not 40. *Check:* each metric names the decision it supports and the lever skill that acts on it.
 2. **Resolve and confirm classification.** Map the business to a NAICS code (finest level the client's activity supports) and a size band by revenue or receipts. Play both back in one line and wait for confirmation, as `advisory:benchmark` requires. A business that does not classify cleanly (conglomerate, pre-revenue, hybrid models) stops here. *Check:* the confirmed code, its level (2 to 6 digits), the NAICS vintage in the source, and band appear on every output.
 3. **Compute the client's metrics** from the closed books using one stated convention (ending vs average balances, day basis, TTM). Show operands. Where `advisory:dashboard` already computed a margin, take it, so one figure never reads two ways. *Check:* each metric's formula is on the page and re-derives from the TB within USD 1.
-4. **Source by hierarchy, per metric** (below). Stop at the first usable source for a metric but show a second labeled source beside it when one exists. Record exact table name, publisher, tax year or period, access route and the date you accessed it. Fetch live; never recall a figure from memory. *Check:* every external value matches the citation grammar `value (source, scope, vintage)`; a bare figure fails the run.
+4. **Source by hierarchy, per metric** (below). Headline from the first tier that fits the client's industry and size; show every other tier that has a figure beside it, labeled. Record exact table name, publisher, tax year or period, access route and the date you accessed it. Fetch live; never recall a figure from memory. *Check:* every external value matches the citation grammar `value (source, scope, vintage)`; a bare figure fails the run.
 5. **Normalize** the client to the benchmark's definition (below). *Check:* a normalization bridge lists each adjustment, amount, support and the resulting comparable metric; unsupported adjustments are excluded and flagged.
 6. **Position in the distribution.** Use quartiles when the source gives a distribution (firm book at 5 or more clients, licensed sources that publish quartiles, a peer set computed from EDGAR frames with 5 or more filers). A government aggregate gives one ratio, not a distribution; report "above/below the industry aggregate", never a quartile. *Check:* positions use the metric's direction (lower is better for DSO, labor cost %, cost of finance).
 7. **Size the gap in USD** with gap x base (Formulas). Size to the median by default and to the top quartile as a stretch where quartiles exist. Never add a one-time cash release to an annual profit gap. De-duplicate overlapping gaps (gross margin and labor in COGS). *Check:* each gap shows formula, operands, base period, basis and the target used.
-8. **Prioritize** into an action plan: annual USD value (or cash release), confidence from source tier, time to value, owner, and the lever skill. *Check:* top three gaps each have an owner, a first action within 30 days and a lever skill; gaps below the materiality line are listed, not planned.
+8. **Prioritize** into an action plan: annual USD value (or cash release), confidence from source type, time to value, owner, and the lever skill. *Check:* top three gaps each have an owner, a first action within 30 days and a lever skill; gaps below the materiality line are listed, not planned.
 9. **Interpret as a question, not a verdict.** A gap may be a strategy (premium pricing, owner-operator labor model), a measurement difference (cash vs accrual, owner pay) or a real inefficiency. Name the most likely non-performance explanation before recommending action. *Check:* each finding carries one "what would make this gap legitimate" test.
-10. **Render and tie out.** Hand the reference set to `advisory:benchmark` (tiers 1 to 3 only in a reference set), then `advisory:brand` last. Run `deliverable-tieout-review` before a benchmark goes to a board, lender or buyer. *Check:* label coverage is 100%; verdict recorded.
+10. **Render and tie out.** Hand the reference set to `advisory:benchmark` (reference set carries primary, licensed and firm-book figures only; EDGAR peer figures stay in the standalone report as directional), then `advisory:brand` last. Run `deliverable-tieout-review` before a benchmark goes to a board, lender or buyer. *Check:* label coverage is 100%; verdict recorded.
 
 ### Benchmark families
 
@@ -74,14 +74,13 @@ Governing rule: **a benchmark is a sourced comparison, never an opinion.** Every
 
 ### Source hierarchy
 
-Order of trust, applied per metric. The first usable tier wins for that metric; a second tier may appear beside it, labeled, never averaged.
+Primary sources first. Each metric gets a headline source from the first tier that fits its industry and size, and any other tier that has a figure appears beside it in its own labeled column, never averaged.
 
-1. **Tier 1: user-supplied** (lender covenant sheet, trade-association survey, licensed page the user holds). Cited exactly as printed, edition and date as stated.
-2. **Tier 2: the firm's own client book.** Same NAICS and band, anonymized, 5 comparable clients minimum, medians and quartiles only, nothing reverse-readable. Stale after one quarter.
-3. **Tier 3: primary government and regulator data** (register below): IRS SOI, Census QFR and AIES, SEC EDGAR XBRL, BLS, Fed.
-4. **Tier 4: licensed commercial data** the firm holds (RMA eStatement Studies, BizMiner, Abrigo/Sageworks), labeled "licensed" with edition. Licensed data the user pastes is Tier 1; the firm's own subscription is Tier 4. The ordering of Tiers 3 and 4 follows the `advisory:benchmark` contract (user-supplied, firm book, then public government data); never rank a licensed source above a primary source without a documented reason such as size-band granularity.
+1. **Primary government and regulator data** (register in `references/source-register.md`): IRS SOI Pub 16 (tax-basis aggregates), Census AIES and QFR, SEC EDGAR XBRL (public peers, directional), BLS QCEW and OEWS and the Fed Small Business Credit Survey (both `[access route unverified]`). Each is cited by exact table name, publisher, tax year or period, and access date.
+2. **Licensed sources** the firm holds: RMA eStatement Studies, BizMiner, Abrigo/Sageworks. Labeled "licensed" with edition and scope, kept inside the engagement, and used where primary data does not reach the client's NAICS level or size band.
+3. **The firm's own client book:** same NAICS and band, anonymized, at least 5 comparable clients, medians and quartiles only, nothing reverse-readable, stale after one quarter. Often the sharpest peer set for a small business, and the only tier that yields quartiles from a government-free source.
 
-Primary sources first, in this order for ratios: SOI Pub 16 (tax-basis aggregates by industry or by size), AIES (survey-based revenues, expenses, payroll by industry), QFR (large corporations only), EDGAR (public peers, directional).
+A benchmark the user or a lender supplies (covenant sheet, trade survey) is its own labeled column, cited as printed with its edition and date; it is not re-ranked and not blended. `advisory:benchmark` retrieves in its own order (user-supplied, firm book, then public government data); because sources are shown side by side, that order changes the column order, not which sources are shown. Blogs, press articles and unnamed "industry data" are never cited.
 
 ### Normalization
 
@@ -110,7 +109,7 @@ State the distribution's source, count (n), and vintage with each position. With
 | Condition | Rule |
 |---|---|
 | NAICS or size band not confirmed | STOP; no pull |
-| Fewer than 5 comparable firm-book clients | Tier 2 skipped silently; footnote only |
+| Fewer than 5 comparable firm-book clients | Firm-book source skipped silently; footnote only |
 | Source is an aggregate (SOI, QFR) | Report above/below aggregate; no quartile |
 | Distribution with n below 5 | No quartile; show the observations' range only if non-identifying |
 | Two tiers return a figure for the same metric | Show side by side, each labeled; never average |
@@ -136,7 +135,7 @@ State the distribution's source, count (n), and vintage with each position. With
 - **Cost of finance %** = (finance payroll + software + outside accounting and audit) / TTM revenue.
 - **SOI gross margin equivalent** = (business receipts - cost of goods sold) / business receipts, from the same table row group.
 - **Calendarized year** = sum of 12 closed months ending on the source's period end; fallback weights above.
-- **Priority score `[Est house convention]`** = annual USD value x confidence / months to value, with confidence 1.0 (Tier 1 or 2, n of 5 or more), 0.7 (Tier 3 aggregate), 0.5 (EDGAR directional). Set with the owner; the score orders, it does not decide.
+- **Priority score `[Est house convention]`** = annual USD value x confidence / months to value, with confidence 1.0 (distribution from n of 5 or more firm-book clients or a licensed source with quartiles), 0.7 (government aggregate), 0.5 (EDGAR public-peer, directional). Set with the owner; the score orders, it does not decide.
 
 **Worked example** (all benchmark values are hypothetical inputs for the arithmetic, not published statistics; USD, TTM Q3 FY26, normalized, accrual) [Calc]:
 
@@ -183,7 +182,7 @@ Labeled `proposed`. External figures carry source and vintage on their face. Hou
 - Using the top quartile as the target instead of the median.
 - Reading SOI "salaries and wages" without the separate "compensation of officers" line.
 - Using the latest data point without checking its release lag.
-- Carrying a Tier 4 web or EDGAR figure into a reference set that other reports reuse.
+- Carrying an EDGAR public-peer figure into a reference set that other reports reuse.
 - Forgetting that NAICS is being revised (a 2027 update is proposed), so a crosswalk is needed when vintages straddle versions.
 
 ## Cadence & ownership

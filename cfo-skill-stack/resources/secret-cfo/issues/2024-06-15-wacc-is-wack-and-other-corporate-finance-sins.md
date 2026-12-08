@@ -3,7 +3,7 @@
 - Date: 2024-06-15
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/1901beee1c38b31f
-- Tags: WACC and discount rates, marginal cost of capital, IRR limits, intrinsic value, dividends vs buybacks, shareholder mix, strategic economics
+- Tags: WACC, marginal cost of capital, intrinsic value, dividends vs buybacks, shareholder mix
 - Issue character: framework (discount-rate rules and returns policy) with a war story (an 11.3% WACC used on a business paying over 20% on mezzanine debt) and a Meta example, plus a reader Q&A (UK Big 4 consultant on the CFO's strategic role). Sponsor: Ledge, omitted.
 
 ## Core argument

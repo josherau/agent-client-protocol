@@ -3,7 +3,7 @@
 - Date: 2024-06-08
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18ff7e26d90a7772
-- Tags: growth investment, probabilistic thinking, growth capex vs maintenance capex, discretionary growth opex, stage-gate funding, working capital investment, M&A as capital allocation, NPV per dollar
+- Tags: growth investment, probabilistic thinking, discretionary growth opex, stage-gate funding, NPV per dollar
 - Issue character: framework (four ways to grow, with decision rules) with a war story (a second investment committee and the language of certainty) and a reader Q&A (a top executive at a small company planning a competing start-up, UK reader). Sponsor: Ledge, omitted. A fractional-CFO side-hustle sign-up block was omitted.
 
 ## Core argument

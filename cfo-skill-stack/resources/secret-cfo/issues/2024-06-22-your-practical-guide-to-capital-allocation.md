@@ -3,7 +3,7 @@
 - Date: 2024-06-22
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/1903ffb82bd5e660
-- Tags: capital allocation framework, liquidity planning, 95% confidence buffer, debt vs cash, amber and red warning levels, survival tests, investment committee
+- Tags: capital allocation framework, liquidity planning, debt vs cash, amber and red warning levels, survival tests
 - Issue character: framework (eleven-step capital allocation process, plus liquidity and warning-zone rules) with a war story on an under-sized recapitalisation, and a reader Q&A (controller to CFO, Houston). Sponsor: Ledge, omitted. A compensation-survey promotion block was omitted.
 
 ## Core argument

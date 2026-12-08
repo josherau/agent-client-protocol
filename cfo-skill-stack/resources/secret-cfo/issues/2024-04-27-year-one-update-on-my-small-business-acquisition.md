@@ -3,7 +3,7 @@
 - Date: 2024-04-27
 - Newsletter: Secret CFO
 - Gmail display_url: https://mail.google.com/mail/u/0/#inbox/18f1f970dc4f5d5b
-- Tags: small business acquisition, $0-down seller-note deals, post-deal handover, do-no-harm phase, owner-to-manager transition, acquisition criteria, SMB career advice
+- Tags: small business acquisition, seller-note deals, post-deal handover, do-no-harm phase, acquisition criteria, SMB ownership
 - Issue character: case study with numbers (first-year results of a small acquisition), a deal-sourcing anecdote, and a reader Q&A (US, career path into finance). Sponsor: Leapfin (accounting automation), omitted. An advertising block for the newsletter audience was omitted.
 
 ## Core argument

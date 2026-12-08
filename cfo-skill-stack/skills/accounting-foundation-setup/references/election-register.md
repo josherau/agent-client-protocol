@@ -12,7 +12,7 @@
 9. Disclosure and scoping exemptions for non-PBEs
 
 ## 1. How to use
-Populate every row for every reporting entity. Columns: area, election, options, chosen, effective date, applies to (all / by class), ASC cite, rationale, approver, auditor concurrence date, memo ID. A blank decision cell is a finding. Changes to an applied principle need an ASC 250-10-45 preferability assessment. Tags: [M] from working knowledge of the ASC, confirm paragraph before issuing; [V] verified via web 2026-12-07; [H] practitioner default.
+ASC paragraph cites and ASU references in this file: [unverified at primary source: ASC login-only; fasb.org ASU PDFs unreachable (HTTP 403)]. Populate every row for every reporting entity. Columns: area, election, options, chosen, effective date, applies to (all / by class), ASC cite, rationale, approver, auditor concurrence date, memo ID. A blank decision cell is a finding. Changes to an applied principle need an ASC 250-10-45 preferability assessment. Tags: [M] from working knowledge of the ASC, confirm paragraph before issuing; [V] verified via web 2026-12-07; [H] practitioner default.
 
 ## 2. Revenue and contract costs
 | Election | Typical private choice | ASC |
@@ -37,8 +37,8 @@ Populate every row for every reporting entity. Columns: area, election, options,
 ## 4. Credit losses
 | Election | Choice | ASC |
 |---|---|---|
-| ASU 2025-05 expedient: current conditions persist for current AR and contract assets | Elect if aging-based loss rates already used [V] | 326-20-30 |
-| ASU 2025-05 non-PBE election: consider post-balance-sheet collections | Elect with expedient [V] | 326-20-30 |
+| ASU 2025-05 expedient: current conditions persist for current AR and contract assets | Elect if aging-based loss rates already used | 326-20-30 |
+| ASU 2025-05 non-PBE election: consider post-balance-sheet collections | Elect with expedient | 326-20-30 |
 | Write-off policy | 180 days or bankruptcy proof [H] | policy |
 
 ## 5. Goodwill, combinations, consolidation
@@ -63,7 +63,7 @@ Populate every row for every reporting entity. Columns: area, election, options,
 |---|---|---|
 | Interest and penalties on UTPs: classification | Policy; disclose | 740-10-50-19 |
 | PTET payments: entity expense vs owner distribution | Pick one, apply consistently [H] | 740 / practice |
-| Book capitalization threshold vs tax de minimis safe harbor | Book scaled to revenue; tax USD 2,500 or 5,000 [M] | Treas. Reg. 1.263(a)-1(f) |
+| Book capitalization threshold vs tax de minimis safe harbor | Book scaled to revenue; tax USD 2,500 (no AFS) or 5,000 (AFS) | Treas. Reg. §1.263(a)-1(f); Notice 2015-82 |
 | Inventory: FIFO or weighted average; LCNRV | FIFO or WAC | 330-10 |
 | Advertising and R&D expensed as incurred | Expense | 720-35, 730 |
 | Cash equivalents: original maturity ≤ 3 months | Standard | 230 |
