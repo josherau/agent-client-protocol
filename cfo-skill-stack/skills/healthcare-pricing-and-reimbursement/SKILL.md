@@ -185,3 +185,8 @@ OPPS AI anchors `[Data]`: 0764T/0765T CY2026 status S, APC 5734, USD 135.93 (row
 - 42 USC 1320a-7b(b), 1320a-7a(a), 1395nn; 42 CFR 1001.952, 411.351, 411.357; 26 USC 4958; 26 CFR 53.4958-6, 1.501(c)(3)-1; 45 CFR 164.502, 164.504 (OLRC release point 119-154; eCFR as of 2026-12-01).
 - Florida Statutes 2026: 458.327, 458.331, 456.054, 817.505, 400.9935, https://www.flsenate.gov/Laws/Statutes/2026/458.331.
 - Verify current as of 2026-12-08: reimbursement amounts reset each January; the SaMS policy is interim.
+
+## Related
+
+- `health-system-contracting-and-value-based-pricing`: the commercial contract for hospital, health-system and payer buyers (paid pilot and conversion credit, multi-year escalator and reopener, minimum commit and true-up, shared-savings design, reimbursement-stage repricing, value-based safe-harbor fit). It uses gates G1-G9 here and does not repeat them.
+- `willingness-to-pay-research`: price research (value interviews, Van Westendorp, Gabor-Granger, win/loss) before a quote is built.

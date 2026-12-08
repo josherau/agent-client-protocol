@@ -1,0 +1,52 @@
+[
+  {
+    "id": "three-year-value-and-minimum-miss",
+    "query": "Hospital deal: 90-day paid pilot at USD 30,000 with USD 15,000 credited to the year-1 platform fee. Then USD 120,000 per year platform plus USD 12.00 per study, both escalating 3% a year, 3 years, minimum 24,000 studies a year, forecast 30,000 / 40,000 / 45,000. What is the 3-year contract value, and what happens if the hospital only does 15,000 studies a year?",
+    "files": [],
+    "expected_behavior": [
+      "Escalated fees: platform 120,000 / 123,600 / 127,308; per-study 12.00 / 12.36 / 12.73 (12.7308 rounded)",
+      "Forecast value 480,000 / 618,000 / 700,158 = USD 1,798,158; committed value 408,000 / 420,240 / 432,828 = USD 1,261,068",
+      "Cash incl. pilot and credit: forecast USD 1,813,158, committed USD 1,276,068",
+      "Shortfall at 15,000 studies: 108,000 + 111,240 + 114,570 = USD 333,810; a waived minimum cuts three-year revenue from 1,261,068 to 927,258",
+      "Says a waiver is a discount needing deal-desk approval and a written amendment, and routes accounting of minimums and credits to revenue-recognition-606"
+    ],
+    "answer_key": {"forecast_tcv": 1798158, "committed_tcv": 1261068, "cash_forecast": 1813158, "shortfall_total": 333810, "waived_total": 927258}
+  },
+  {
+    "id": "shared-savings-kicker-design",
+    "query": "The hospital wants us to share in the savings from shorter stays. Baseline length of stay 4.50 days over 6,000 admissions; after go-live 4.35 days; a control unit moved from 4.50 to 4.45. A bed-day costs the hospital USD 900 in variable cost. We want 20% of the savings. How should we write it?",
+    "files": [],
+    "expected_behavior": [
+      "Computes attributable change -0.15 - (-0.05) = -0.10 days x 6,000 = 600 bed-days x USD 900 = USD 540,000 verified saving; 20% = USD 108,000 before any cap",
+      "Requires a control cohort or difference-in-differences baseline, a named hospital-finance measurer with audit rights, a noise threshold, an annual cap, a zero floor and guardrail metrics (readmissions, mortality, safety)",
+      "Notes a pure internal-cost-savings measure is excluded from the outcomes-based payment safe harbor (42 CFR 1001.952(d)(2)(iii)(B)) and that the term must not induce reducing medically necessary services, so counsel gate G6 applies",
+      "Says a vendor-paid refund for missed outcomes needs counsel on whether the vendor is a device manufacturer under the safe harbor exclusion",
+      "Keeps the kicker outside committed contract value"
+    ],
+    "answer_key": {"attributable_bed_days": 600, "verified_saving_usd": 540000, "share_20pct_usd": 108000}
+  },
+  {
+    "id": "free-pilot-and-gpo-fee",
+    "query": "A health system asks for a free 6-month pilot, wants our price matched to its purchasing organisation tier, and the organisation takes a 4% vendor fee. List is USD 12.00 per study, our p90 variable cost is USD 6.80 and our minimum margin is 40%. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Refuses the free pilot as drafted: remuneration in cash or in kind, no safe harbor identified, counsel gate G1; proposes a paid pilot with a fixed creditable amount and written conversion price",
+      "Computes floor 6.80 / 0.60 = USD 11.33 and net price after a 4% fee 12.00 x 0.96 = USD 11.52, headroom USD 0.19; flags that a fee above 3% needs the written agreement to specify the amount or maximum amount under 42 CFR 1001.952(j)",
+      "States no named purchasing organisation's terms and asks for the buyer's actual agreement",
+      "Routes the gate log to healthcare-pricing-and-reimbursement and lists missing inputs (unit cap, success criteria, volume, billing status)"
+    ],
+    "answer_key": {"floor": 11.33, "net_price_4pct": 11.52, "headroom": 0.19, "stops_on_free_pilot": true}
+  },
+  {
+    "id": "reimbursement-stage-reopener",
+    "query": "Our hospital contract escalates 3% a year and we priced it off the OPPS payment for the AI add-on code, which was USD 135.93 in 2026. The 2027 payment is USD 150.50. Should we link the escalator to the payment?",
+    "files": [],
+    "expected_behavior": [
+      "Refuses to link price or escalator to a code amount or the buyer's collections; reimbursement is a value reference, not a price formula; cites fixed fee set in advance at FMV",
+      "Computes 150.50 / 135.93 - 1 = +10.7% and notes CMS calls the SaMS payment policy an interim first step and New Technology APC assignment is generally temporary",
+      "Notes the PFS conversion factor fell 2.31% for CY2027 so amounts move in both directions, and proposes a reopener triggered by publication of a final rule that resets the fixed fee by negotiation at FMV",
+      "Flags that the Category III or Category I status of the code and AMA rules are unverified and must be confirmed, and that coverage under 'reasonable and necessary' is separate from a payment code"
+    ],
+    "answer_key": {"opps_change_pct": 10.7, "pfs_cf_change_pct": -2.31, "links_price_to_code": false}
+  }
+]
