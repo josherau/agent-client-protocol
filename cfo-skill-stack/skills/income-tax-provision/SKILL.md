@@ -49,8 +49,8 @@ Principle: **the entity's tax status decides the shape of the provision before a
 
 1. **Entity gate.** C-corp: full provision. S-corp/LLC partnership: no federal entity expense; record state entity taxes (franchise, gross receipts, composite/withholding, PTET); disclose tax status; assess built-in-gains tax (IRC §1374, 5-year recognition period) for recent conversions. Holdco with mixed entities: provision by tax-paying entity. *Check:* classification cited to Form 2553/8832 or returns.
 2. **Pre-tax book income by tax-paying entity and jurisdiction.** *Check:* ties to the GL consolidating schedule within USD 1.
-3. **Permanent differences** (ASC 740-10-25): meals (50%), penalties, certain compensation, tax-exempt income, nondeductible items. *Check:* each item has a support reference.
-4. **Temporary differences** (ASC 740-10-25-20): bonus/§179 depreciation vs book, accrued liabilities and bonuses, deferred revenue (IRC §451(b)/(c) advance-payment deferral), capitalized R&E and §174A elections, §163(j) carryforwards, NOLs (80% taxable income limit for post-2017 NOLs), §481(a) adjustments, inventory §263A, bad-debt reserve, stock comp, leases. *Check:* roll-forward by item: opening + current-year change = closing, opening ties to prior-year provision.
+3. **Permanent differences** (ASC 740-10-25): meals (50%, IRC §274(n)(1)), penalties, certain compensation, tax-exempt income, nondeductible items. *Check:* each item has a support reference.
+4. **Temporary differences** (ASC 740-10-25-20): bonus/§179 depreciation vs book, accrued liabilities and bonuses, deferred revenue (IRC §451(b)/(c) advance-payment deferral), capitalized R&E and §174A elections, §163(j) carryforwards, NOLs (80% taxable income limit for post-2017 NOLs, IRC §172(a)(2)), §481(a) adjustments, inventory §263A, bad-debt reserve, stock comp, leases. *Check:* roll-forward by item: opening + current-year change = closing, opening ties to prior-year provision.
 5. **Current tax.** Taxable income = book income ± permanent ± temporary; federal 21% (C-corp); state by apportionment with the federal benefit of state tax. *Check:* computed current tax within USD 100 of a bottoms-up recomputation.
 6. **Deferred tax.** Temporary difference × enacted rate (federal 21% plus state net of federal benefit: blended = state + (1 − state) × 21%). Remeasure on enacted rate changes in the period of enactment (ASC 740-10-25-47). *Check:* DTA and DTL by jurisdiction, classified non-current (ASU 2015-17).
 7. **Valuation allowance (ASC 740-10-30-17 to 25).** Weigh four income sources: reversing taxable temporary differences, future taxable income, tax-planning strategies, carrybacks. Cumulative pre-tax loss over the most recent three years is strong negative evidence that forecasts alone rarely overcome. *Check:* written weighting of positive and negative evidence; allowance amount by jurisdiction.
@@ -70,7 +70,7 @@ Principle: **the entity's tax status decides the shape of the provision before a
 | Cumulative 3-year pre-tax loss | Strong negative evidence | ASC 740-10-30-21 to 23 |
 | Position < 50% likely sustained | Do not recognize benefit | ASC 740-10-25-6 |
 | Position > 50%: measurement | Largest amount > 50% likely on settlement | ASC 740-10-30-7 |
-| NOL usage | Limited to 80% of taxable income (post-2017 NOLs) | IRC §172 [M] |
+| NOL usage | Limited to 80% of taxable income (post-2017 NOLs) | IRC §172(a)(2)(B) |
 | Law enacted during period | Effect in period of enactment, not effective date | ASC 740-10-25-47 |
 | C-corp with deferred taxes absent | Finding | ASC 740 |
 | S-corp, no state provision while operating in 10 states | Finding (entity-level state taxes, composite, PTET) | ASC 740 |
@@ -144,7 +144,7 @@ Reconciliation: statutory 2,000,000 × 25.74% = 514,800; meals 50,000 × 25.74% 
 
 ## Sources
 
-- FASB ASC 740-10 (recognition, measurement, valuation allowance, UTP, disclosure); ASU 2023-09 (non-PBE effective annual periods beginning after Dec 15, 2025; verified 2026-12-07 via RSM, PwC, KPMG, CBH, Deloitte, BDO, CLA summaries). Verify current.
-- Pub. L. 119-21 (enacted July 4, 2025); IRS Notice 2025-23 on §174A transition [?]. Details in `references/rates-2026.md`; tax agent confirms.
-- IRC §§172, 163(j), 174A, 199A, 451, 1374 [M].
+- FASB ASC 740-10 (recognition, measurement, valuation allowance, UTP, disclosure); ASU 2023-09 (non-PBE effective annual periods beginning after Dec 15, 2025) [unverified at primary source: fasb.org returned HTTP 403; earlier checks were secondary summaries only]. Verify current.
+- Pub. L. 119-21 (enacted July 4, 2025); Rev. Proc. 2025-28 on the §174A elections and method changes. Details in `references/rates-2026.md`; tax agent confirms.
+- IRC §§172(a)(2), 163(j)(8)(A)(v), 174A, 199A(i), 451(b)-(c), 1374(d)(7), 164(b)(7), 168(k): verified 2026-12-08 at the US Code, release point 119-154.
 - Research: `research/01-accounting-audit-controls.md` §2.6.
