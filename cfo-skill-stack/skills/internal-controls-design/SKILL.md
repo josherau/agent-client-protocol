@@ -81,14 +81,14 @@ Principle: **one matrix, two consumers.** The RCM built here is also the source 
 | Access termination > 24 hours | Finding | COSO principle 11 |
 | First-time public filer | 404(a) management report from second annual report; 302/906 from first | SOX [M, verify] |
 
-Fraud benchmarks (ACFE Report to the Nations, Occupational Fraud 2026, cases Jan 2024-Sep 2025; figures via secondary summaries, ACFE PDF not opened in this session): median loss USD 104,000; mean above USD 1.4M; 2,402 cases, 143 countries; median duration 12 months; tips detect 43% of cases (internal audit about 15%, management review about 13%, external audit about 2%); corruption in 45% of cases; financial-statement fraud 6% of cases at a median USD 1M; fewer than 100 employees: median USD 126,000 (vs USD 123,000 at over 10,000 employees); formal reporting mechanism: median USD 100,000 vs USD 150,000 without. The 2024 edition (comparator): median USD 145,000, duration 12 months, tips 43%. The lower 2026 median is not evidence that fraud shrank; case mix shifts between editions. Details and caveats in `references/fraud-acfe.md`.
+Fraud benchmarks (ACFE Report to the Nations, Occupational Fraud 2026, cases Jan 2024-Sep 2025; figures read from the ACFE PDF on 2026-12-08): median loss USD 104,000; mean USD 1.457M; 2,402 cases, 143 countries; median duration 12 months; tips detect 43% of cases (internal audit about 15%, management review about 13%, external audit about 2%); corruption in 45% of cases; financial-statement fraud 6% of cases at a median USD 1M; fewer than 100 employees: median USD 126,000 (vs USD 123,000 at over 10,000 employees); formal reporting mechanism: median USD 100,000 vs USD 150,000 without. The 2024 edition (comparator): median USD 145,000, duration 12 months, tips 43%. The lower 2026 median is not evidence that fraud shrank; case mix shifts between editions. Details and caveats in `references/fraud-acfe.md`.
 
 ## Formulas
 
 - Risk score = likelihood (1-5) × impact (1-5); residual = residual likelihood × impact.
 - DOA tier (USD) = revenue × tier %: tier 1 0.02-0.05%, tier 2 0.1-0.25%, CEO 0.5-1% of revenue, above that board or investor consent [H].
 - Risk reduction = inherent score − residual score; rank candidate controls by reduction per USD of annual cost.
-- Detection lag exposure (screen) = monthly loss rate × months to detect; ACFE median duration is 12 months [V], so a monthly review control shortens exposure to at most 1 month for the reviewed population.
+- Detection lag exposure (screen) = monthly loss rate × months to detect; ACFE median duration is 12 months, so a monthly review control shortens exposure to at most 1 month for the reviewed population.
 - Sample coverage = tested items ÷ population; document if below 100% of items above the DOA threshold.
 - Maturity average = Σ principle scores (0-4) ÷ 17.
 
@@ -144,7 +144,7 @@ All draft policies are `proposed`; the CEO or board adopts them.
 
 - COSO Internal Control - Integrated Framework (2013); COSO/ACFE Fraud Risk Management Guide (2016): coso.org, acfe.com.
 - AICPA AU-C 315 (SAS 145), AU-C 240, AU-C 265, SSAE 18 AT-C 320 (SOC 1), SOC 2 Trust Services Criteria: verify current.
-- ACFE, Occupational Fraud 2026: A Report to the Nations (acfe.com/rttn); secondary summaries (ACFE press release via web search, Whispli, Bradyware, Surgent); verify against the PDF before quoting externally.
-- FBI IC3 2024 Internet Crime Report (BEC and total losses): figures [?], verify at ic3.gov.
+- ACFE, Occupational Fraud 2026: A Report to the Nations (acfe.com/rttn) and Occupational Fraud 2024 (acfe.com): figures verified against the report PDFs on 2026-12-08.
+- FBI IC3 2024 and 2025 Internet Crime Reports (BEC and total losses): verified against ic3.gov report PDFs on 2026-12-08.
 - SOX §§302, 404, 906; SEC Reg S-K Item 308; PCAOB AS 2201.
 - Research: `research/01-accounting-audit-controls.md` §2.19-2.24.
