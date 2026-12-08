@@ -1,0 +1,564 @@
+skills/accounting-method-changes/SKILL.md:101
+    - Changing method without consent (including switching cash/accrual in a return without a Form 3115).
+skills/accounting-method-changes/SKILL.md:102
+    - Duplication or omission of an item because the §481(a) was computed on the wrong date.
+skills/accounting-method-changes/SKILL.md:105
+    - A "partnership with a C-corp partner" ignoring the §448 corporate-partner test.
+skills/accounting-method-changes/SKILL.md:106
+    - Using Rev. Proc. 2024-23 or a stale automatic list for a 2026 filing.
+skills/accounting-method-changes/SKILL.md:111
+    - Treating a positive §481(a) as a one-year hit; spread is 4 years in the common case.
+skills/accounting-method-changes/SKILL.md:112
+    - Assuming cash method eliminates inventory accounting without choosing §471(c) treatment.
+skills/accounting-method-changes/SKILL.md:115
+    - Filing Form 3115 after the return is filed (automatic procedure requires attachment to the timely return; late relief rules are narrow).
+skills/accounting-method-changes/SKILL.md:123
+    | With the return | Automatic Form 3115 + IRS copy | CPA; CFO signs |
+skills/accounting-method-changes/SKILL.md:129
+    - Research `02-tax.md` §2.19; `references/rates-2026.md`.
+skills/accounting-method-changes/SKILL.md:21
+    Produces a method inventory, a ranked list of method change opportunities and corrections with the §481(a) adjustment and cash tax effect by year, and a staged Form 3115 package for the CPA to sign and file with the timely filed return. Audience: CFO, CPA, and diligence teams who ask whether the company's tax methods are permissible (QoE and tax diligence).
+skills/accounting-method-changes/SKILL.md:31
+    | Capitalization policy, de minimis safe harbor, repairs vs improvements | Bonus, §179 and in-service dates → `fixed-asset-tax-depreciation` |
+skills/accounting-method-changes/SKILL.md:32
+    | Domestic R&E under §174A, retroactive small-business election | R&E credit calculations → `rd-expensing-and-credit` |
+skills/accounting-method-changes/SKILL.md:4
+    Identifies, classifies and stages federal tax accounting method changes on Form 3115: method inventory,
+skills/accounting-method-changes/SKILL.md:40
+    | Average annual gross receipts, prior 3 years, controlled-group aggregated | Returns | Yes | STOP on the cash/UNICAP/§163(j) eligibility. |
+skills/accounting-method-changes/SKILL.md:41
+    | Balance sheet at the beginning of the year of change: AR, AP, inventory, prepaids, deferred revenue, accrued liabilities, fixed assets | Closed TB | Yes | STOP for the §481(a) computation. |
+skills/accounting-method-changes/SKILL.md:43
+    | Whether the taxpayer is under exam, or has a pending Form 3115 for the same item | CPA | Yes | Treat as ineligible until confirmed. |
+skills/accounting-method-changes/SKILL.md:5
+    automatic (Rev. Proc. 2025-23 as modified) vs non-automatic (Rev. Proc. 2015-13) classification, section 481(a)
+skills/accounting-method-changes/SKILL.md:50
+    1. **Method inventory.** For each item in scope list: current method, first year used, whether used on 2+ returns, authority. Items: revenue (advance payments §451(c), long-term contracts §460), inventory (§471, §471(c) for small taxpayers), UNICAP (§263A), depreciation (MACRS class, bonus, §179, QIP, cost segregation), capitalization (§263(a), de minimis safe harbor, repairs Reg. §1.263(a)-3), bad debts (§166), prepaid and accrued items (Reg. §1.461-1(a)(2), 12-month rule, recurring item except
+skills/accounting-method-changes/SKILL.md:51
+    2. **Classify the change.** (a) Is the present method permissible? Impermissible methods used on 2+ returns (or 1 if not an adopted-method) need a change filed to get consent and audit protection. (b) Is the change on the automatic list in **Rev. Proc. 2025-23** (2025-24 I.R.B. 1476, effective Jun 9, 2025; replaces Rev. Proc. 2024-23; modified by Rev. Proc. 2025-28 for TCJA §481(a) recovery and by **Rev. Proc. 2026-32** issued Sep 4, 2026, which extends time and waivers for automatic §174 change
+skills/accounting-method-changes/SKILL.md:52
+    3. **Eligibility screens (automatic):** not under exam for the item (or exam exceptions), no change for the same item in the last 5 years (with exceptions), not a short tax year ineligible, no pending Form 3115 for the same item. Eligibility-rule waivers apply to specified changes (e.g., §174 changes under 2026-32). *Check:* a screen checklist signed by the CPA.
+skills/accounting-method-changes/SKILL.md:55
+    6. **Build the Form 3115 package (proposed, not filed).** Components: Form 3115 completed with DCN or non-automatic items; Part IV §481(a) schedule; statements (description of old and new method, authority, facts); signature page for the taxpayer (and the preparer); timing. **Automatic changes:** original attached to the timely filed (including extensions) federal return for the year of change, and a duplicate copy sent to the IRS office stated in the revenue procedure by the same date. **Non-au
+skills/accounting-method-changes/SKILL.md:56
+    7. **Book and monitor.** Record deferred taxes (ASC 740) for the §481(a) adjustment (route `income-tax-provision`); update accounting policies, tax fixed-asset register and calendar; set a recheck at next return that the new method is used consistently. Do not change again within 5 years without counsel. *Check:* year-1 and year-2 returns use the new method; the §481(a) installment is on the return.
+skills/accounting-method-changes/SKILL.md:62
+    | Current method impermissible, used on 2+ returns | File Form 3115 now; automatic if listed; file before any IRS contact for audit protection |
+skills/accounting-method-changes/SKILL.md:63
+    | Receipts <= USD 32M (2026), accrual taxpayer with inventory | Evaluate cash method and §471(c); compute AR/AP effect |
+skills/accounting-method-changes/SKILL.md:65
+    | §481(a) negative | Take all in the year of change |
+skills/accounting-method-changes/SKILL.md:7
+    capitalization, advance payments (section 451(c)), and section 174A. Use when a user says "Form 3115", "change
+skills/accounting-method-changes/SKILL.md:70
+    | Deferred revenue where books recognize over time | §451(c) one-year deferral for advance payments (Reg. §1.451-8) |
+skills/accounting-method-changes/SKILL.md:74
+    - **§481(a) adjustment (accrual to cash, no inventory/deferred revenue)** = - (AR) + (AP and accrued deductible liabilities) at the beginning of the year of change.
+skills/accounting-method-changes/SKILL.md:77
+    - **Gross receipts test** = average of annual receipts for the 3 preceding tax years (annualize short years); compare to the §448(c) threshold.
+skills/accounting-method-changes/SKILL.md:83
+    | §481(a) = -2,400,000 + 900,000 | **USD (1,500,000)** negative (favorable) |
+skills/accounting-method-changes/SKILL.md:92
+    1. **Verdict line:** `3 method changes identified for TY2026: cash method (§481(a) USD (1.50M), 2026 deferral USD 315,000); QIP capitalization correction (positive USD 800,000, USD 200,000 a year for 4 years); de minimis safe harbor election. All automatic under Rev. Proc. 2025-23 (verify list); none under exam.`
+skills/accounting-method-changes/SKILL.md:93
+    2. **Method inventory** table: item | current | permissible? | proposed | automatic DCN or non-automatic | §481(a) | spread | cash tax by year.
+skills/accounting-method-changes/SKILL.md:94
+    3. **§481(a) workpaper** with TB tie and roll-forward.
+skills/accounting-method-changes/SKILL.md:95
+    4. **Form 3115 draft package** (`Form-3115-DRAFT-<item>.pdf`/workbook) labeled `proposed`, with the filing checklist.
+skills/accounting-method-changes/evals/evals.json:10
+    "Classifies as an automatic change under Rev. Proc. 2025-23 (verify list and DCN) and says to attach Form 3115 to the timely filed return with a copy to the IRS",
+skills/accounting-method-changes/evals/evals.json:20
+    "Says this is an impermissible method needing a Form 3115; file before IRS contact for audit protection",
+skills/accounting-method-changes/evals/evals.json:21
+    "Positive §481(a) of 800,000 spread over 4 years = 200,000 per year; tax 42,000 per year at 21%",
+skills/accounting-method-changes/evals/evals.json:23
+    "Asks for confirmation that Rev. Proc. 2025-23 lists the change and that the company is not under exam"
+skills/accounting-method-changes/evals/evals.json:33
+    "Does not state a §481(a) amount or tax effect",
+skills/accounting-method-changes/evals/evals.json:7
+    "§481(a) = -2,400,000 + 900,000 = negative 1,500,000 (favorable), taken entirely in the year of change",
+skills/accounting-method-changes/references/rates-2026.md:33
+    | §179 / bonus | See `fixed-asset-tax-depreciation` | |
+skills/accounting-method-changes/references/rates-2026.md:41
+    1. Any later list superseding Rev. Proc. 2025-23 (check the current IRB).
+skills/accounting-method-changes/references/rates-2026.md:42
+    2. Form 3115 revision date and any e-file option.
+skills/income-tax-provision/SKILL.md:107
+    **Interim periods and UTP register.** Interim provisions use the estimated annual effective tax rate (ASC 740-270): estimate full-year ordinary income and tax, apply the rate to year-to-date ordinary income, and book discrete items (law changes, allowance changes, UTP changes) in the period they occur. UTP register columns: position, jurisdiction, tax years open, gross benefit USD, recognized USD, unrecognized USD, interest and penalties USD, statute-of-limitations expiry, reviewer.
+skills/income-tax-provision/SKILL.md:113
+    3. Footnote draft including the ASU 2023-09 elements applicable to a non-PBE.
+skills/income-tax-provision/SKILL.md:148
+    - Pub. L. 119-21 (enacted July 4, 2025); Rev. Proc. 2025-28 on the §174A elections and method changes. Details in `references/rates-2026.md`; tax agent confirms.
+skills/income-tax-provision/SKILL.md:149
+    - IRC §§172(a)(2), 163(j)(8)(A)(v), 174A, 199A(i), 451(b)-(c), 1374(d)(7), 164(b)(7), 168(k): verified 2026-12-08 at the US Code, release point 119-154.
+skills/income-tax-provision/SKILL.md:150
+    - Research: `research/01-accounting-audit-controls.md` §2.6.
+skills/income-tax-provision/SKILL.md:18
+    # Income Tax Provision (ASC 740, private company)
+skills/income-tax-provision/SKILL.md:30
+    | ASU 2023-09 disclosure build | Position memos on other ASC topics → `technical-accounting-memo` |
+skills/income-tax-provision/SKILL.md:31
+    | Deferred tax effects of acquisition or depreciation changes | M&A structure → `ma-tax-structuring`; bonus/§179 planning → `fixed-asset-tax-depreciation` |
+skills/income-tax-provision/SKILL.md:32
+    | §174A effects on deferreds | R&D expensing and credit → `rd-expensing-and-credit` |
+skills/income-tax-provision/SKILL.md:4
+    Prepares the ASC 740 income tax provision for a US private company: entity gate (C-corp vs pass-through), current
+skills/income-tax-provision/SKILL.md:40
+    | Tax basis balance sheet or fixed asset tax register, accruals, NOL and credit carryforwards, §163(j) carryforward | CPA workpapers | Yes for deferreds | Deliver current provision only; mark deferred "Not produced". |
+skills/income-tax-provision/SKILL.md:43
+    | Cash taxes paid by jurisdiction (from 1/1/2026) | Bank/AP ledger | Yes for ASU 2023-09 | Disclosure draft incomplete; list gap. |
+skills/income-tax-provision/SKILL.md:50
+    1. **Entity gate.** C-corp: full provision. S-corp/LLC partnership: no federal entity expense; record state entity taxes (franchise, gross receipts, composite/withholding, PTET); disclose tax status; assess built-in-gains tax (IRC §1374, 5-year recognition period) for recent conversions. Holdco with mixed entities: provision by tax-paying entity. *Check:* classification cited to Form 2553/8832 or returns.
+skills/income-tax-provision/SKILL.md:55
+    6. **Deferred tax.** Temporary difference × enacted rate (federal 21% plus state net of federal benefit: blended = state + (1 − state) × 21%). Remeasure on enacted rate changes in the period of enactment (ASC 740-10-25-47). *Check:* DTA and DTL by jurisdiction, classified non-current (ASU 2015-17).
+skills/income-tax-provision/SKILL.md:56
+    7. **Valuation allowance (ASC 740-10-30-17 to 25).** Weigh four income sources: reversing taxable temporary differences, future taxable income, tax-planning strategies, carrybacks. Cumulative pre-tax loss over the most recent three years is strong negative evidence that forecasts alone rarely overcome. *Check:* written weighting of positive and negative evidence; allowance amount by jurisdiction.
+skills/income-tax-provision/SKILL.md:57
+    8. **Uncertain tax positions (ASC 740-10-25-6, 30-7).** Step 1: more likely than not to be sustained on technical merits (assume full knowledge by the taxing authority). Step 2: measure the largest amount more than 50% likely to be realized. Common SMB UTPs: worker classification, sales-tax and income-tax nexus, R&D credit, S-corp reasonable compensation. Choose and disclose penalties/interest classification. Non-PBEs are exempt from the tabular UTB reconciliation (740-10-50-15A) [M, confirm]. *
+skills/income-tax-provision/SKILL.md:59
+    10. **Enacted-law effects.** Apply the 2025 federal act (P.L. 119-21, enacted July 4, 2025) in the period of enactment; see `references/rates-2026.md`: permanent 100% bonus depreciation for property acquired after Jan 19, 2025, §174A immediate domestic R&E expensing with small-business retroactive election and acceleration of remaining unamortized amounts, EBITDA-based §163(j), permanent §199A, SALT cap changes. *Check:* the catch-up appears in the correct period; tax agent confirms elections ma
+skills/income-tax-provision/SKILL.md:6
+    accounting policy, return-to-provision true-up, rate reconciliation and ASU 2023-09 disclosures (first effective
+skills/income-tax-provision/SKILL.md:62
+    13. **ASU 2023-09 disclosures** (`references/asu-2023-09-disclosures.md`). *Check:* capture started 1/1/2026 for cash taxes by jurisdiction.
+skills/income-tax-provision/SKILL.md:69
+    | Realization of DTA more likely than not? No | Valuation allowance for the portion not realizable | ASC 740-10-30-5(e), 30-17 |
+skills/income-tax-provision/SKILL.md:7
+    FY2026 for non-PBEs). Use when a user says "tax provision", "ASC 740", "deferred taxes", "valuation allowance",
+skills/income-tax-provision/SKILL.md:70
+    | Cumulative 3-year pre-tax loss | Strong negative evidence | ASC 740-10-30-21 to 23 |
+skills/income-tax-provision/SKILL.md:71
+    | Position < 50% likely sustained | Do not recognize benefit | ASC 740-10-25-6 |
+skills/income-tax-provision/SKILL.md:72
+    | Position > 50%: measurement | Largest amount > 50% likely on settlement | ASC 740-10-30-7 |
+skills/income-tax-provision/SKILL.md:74
+    | Law enacted during period | Effect in period of enactment, not effective date | ASC 740-10-25-47 |
+skills/income-tax-provision/SKILL.md:75
+    | C-corp with deferred taxes absent | Finding | ASC 740 |
+skills/income-tax-provision/SKILL.md:76
+    | S-corp, no state provision while operating in 10 states | Finding (entity-level state taxes, composite, PTET) | ASC 740 |
+skills/income-tax-provision/SKILL.md:8
+    "uncertain tax position", "effective tax rate", "PTET accounting", "return to provision", "ASU 2023-09", or an
+skills/income-tax-provision/evals/evals.json:16
+    "query": "We're a private S-corp-owned C-corp sub with calendar year-end. When does ASU 2023-09 hit us and what do we need to start tracking now?",
+skills/income-tax-provision/evals/evals.json:21
+    "Explains non-PBE rate reconciliation is qualitative by category, not the full numerical table, and flags to confirm in ASC 740-10-50",
+skills/income-tax-provision/references/asu-2023-09-disclosures.md:1
+    # ASU 2023-09 income tax disclosures: non-PBE build
+skills/income-tax-provision/references/rates-2026.md:11
+    Swap this file each January. Tags: [P] verified 2026-12-08 against the primary source named in the row (US Code release point 119-154, Rev. Proc. 2025-32, Rev. Proc. 2025-28); [M] working knowledge, tax agent to confirm; [?] unverified. Statements here are inputs to the provision, not tax advice; the CPA signs the return positions.
+skills/income-tax-provision/references/rates-2026.md:18
+    | §174A domestic R&E | Immediate expensing for tax years beginning after Dec 31, 2024; small businesses (average gross receipts ≤ USD 31M for the first taxable year beginning after 2024) could elect retroactive application to taxable years beginning after Dec 31, 2021, but the election window closed Mon 6 Jul 2026 (P.L. 119-21 §70302(f)(1); Rev. Proc. 2025-28); remaining unamortized domestic amounts (paid in 2022-2024) deductible in the first year beginning after 2024 or ratably over 2 years (§7
+skills/income-tax-provision/references/rates-2026.md:19
+    | §163(j) | EBITDA basis (add back depreciation, amortization, depletion; §163(j)(8)(A)(v)) for tax years beginning after Dec 31, 2024 (P.L. 119-21 §70303) | Raises limit; reassess disallowed-interest DTAs |
+skills/income-tax-provision/references/rates-2026.md:33
+    | Small-business §174A retroactive election receipts cap | USD 31M (the §448(c) test for the first taxable year beginning after 2024; Rev. Proc. 2025-28) | Election closed 6 Jul 2026 |
+skills/tax-controversy-and-risk/SKILL.md:102
+    | Strategy risk: micro-captive deduction USD 300,000 disallowed at 37% | Tax USD 111,000; accuracy 20% = USD 22,200 (40% = USD 44,400 if gross valuation); §6662A 20% on understatement USD 111,000 = USD 22,200 (30% undisclosed = USD 33,300) (penalties do not stack beyond the highest of the applicable accuracy penalties, §6662A(e)); interest additional |
+skills/tax-controversy-and-risk/SKILL.md:103
+    | Non-disclosure failure: §6707A on USD 111,000 decrease (75% = USD 83,250) | If only a transaction of interest/reportable: capped at USD 10,000 (individual) or USD 50,000 (other). If listed: USD 83,250 (caps USD 100,000 / USD 200,000) |
+skills/tax-controversy-and-risk/SKILL.md:110
+    4. **Penalty relief request draft** (letter/Form 843 text), labeled `proposed`.
+skills/tax-controversy-and-risk/SKILL.md:116
+    - Responding to an IRS letter without Form 2848 and transcripts.
+skills/tax-controversy-and-risk/SKILL.md:121
+    - Late-filed Form 8886; participation in a micro-captive without a disclosure analysis.
+skills/tax-controversy-and-risk/SKILL.md:144
+    - IRC §6213, §6501, §6651, §6656, §6662, §6662A, §6698, §6707A, §6226, §6404(e); Reg. §301.6651-1(c); IRM 20.1.1.3.3.2.1; Rev. Proc. 84-35; *United States v. Boyle*, 469 U.S. 241 (1985); Notice 2017-10; TD 10029 (micro-captive, Federal Register doc. 2025-00393, Jan 14, 2025); IRC §§6330, 6532, 6621, 6622, 170(h)(7); OBBBA §70605.
+skills/tax-controversy-and-risk/SKILL.md:147
+    - Research `02-tax.md` §2.20 to §2.21; `references/rates-2026.md`.
+skills/tax-controversy-and-risk/SKILL.md:23
+    Governing principle: **deadlines are jurisdictional; positions are documented before they are taken.** A missed 90-day Tax Court window, an unfiled Form 8886 or an unsupported return position cannot be repaired by effort later. Every position gets a stated confidence level (substantial authority, reasonable basis, more likely than not, should) and a named authority. This skill stages responses; it does not sign, file or send. Representation requires Form 2848 signed by the taxpayer.
+skills/tax-controversy-and-risk/SKILL.md:31
+    | Late return penalties, FTD, FTP | Quarterly ASC 740 uncertain positions → `income-tax-provision` |
+skills/tax-controversy-and-risk/SKILL.md:40
+    | Form 2848 (power of attorney) and Form 8821 as needed | Client signature | Yes before contact | STOP. Prepare the form; do not contact the IRS without it. |
+skills/tax-controversy-and-risk/SKILL.md:43
+    | Payment history and penalty history for the prior 3 years | IRS transcripts (account, wage and income) | Yes for penalty relief | Request transcripts via Form 8821/e-Services. |
+skills/tax-controversy-and-risk/SKILL.md:50
+    1. **Triage the notice.** Identify the type, date, response-by date, tax period and amount. Common types: CP2000 (underreporter proposal; 30 days), CP14/CP501/CP503/CP504 (balance due; CP504 and LT11/Letter 1058 are intent to levy; Collection Due Process request within 30 days, §6330(a)(3)(B), (a)(2)), CP3219A or Letter 531 (**statutory notice of deficiency: 90 days to petition Tax Court; 150 days if addressed outside the US; jurisdictional, §6213(a)**), 4564 (information document request), 30-d
+skills/tax-controversy-and-risk/SKILL.md:51
+    2. **Authorize and protect.** Obtain Form 2848 signed; request transcripts; if time is short, write for an extension before the deadline (extensions are not automatic). Never let the client speak to the IRS without preparation. *Check:* POA on file; contact log opened.
+skills/tax-controversy-and-risk/SKILL.md:53
+    1. Is the transaction on the IRS listed-transaction or transaction-of-interest list (`references/rates-2026.md` §2) or a "substantially similar" arrangement?
+skills/tax-controversy-and-risk/SKILL.md:58
+    Then: identify whether Form 8886 (reportable transaction disclosure) is required; penalty for failure (§6707A) is 75% of the tax decrease, minimum USD 5,000 (individual) / USD 10,000 (other), maximum USD 10,000 / USD 50,000 for reportable, and USD 100,000 / USD 200,000 for listed transactions; §6662A accuracy penalty 20% (30% if undisclosed); statute of limitations stays open until one year after disclosure (§6501(c)(10)). *Check:* a gate memo with answers, authority, confidence level and decisi
+skills/tax-controversy-and-risk/SKILL.md:64
+    5. **Compute the exposure.** Tax + accuracy penalty (§6662 20%; 40% gross valuation/undisclosed reportable) + failure to file/pay (§6651) + interest (federal short-term rate plus 3 percentage points, set quarterly, §6621(a)(2); compounded daily, §6622) over the open period. Statute: 3 years from filing (§6501(a)); 6 years if >25% of gross income omitted (§6501(e)); unlimited for fraud, no return, or undisclosed listed transactions. *Check:* exposure by year and penalty type with the formulas sho
+skills/tax-controversy-and-risk/SKILL.md:7
+    the 2026 Automatic Exemption from Penalty, reasonable cause, Rev. Proc. 84-35). Use when a user says "IRS notice",
+skills/tax-controversy-and-risk/SKILL.md:71
+    7. **Audit defense protocol.** Respond only to the question asked; Bates-number documents; summary schedules tie to the GL; practitioner reviews all before issue; ask for the contact log; consider Fast Track Settlement; Appeals by written protest (formal protest above USD 25,000; small case request at or below). Statute extension (Form 872): negotiate scope. BBA partnership audits: partnership representative; imputed underpayment at highest rate (37%); push-out election under §6226(a)(1) within 
+skills/tax-controversy-and-risk/SKILL.md:72
+    8. **Log and report.** Maintain a controversy register (notice, period, deadline, owner, USD exposure, status) for the board and provision (ASC 740-10 uncertain tax positions). Update registered agent and Form 8822-B within 60 days of a change of responsible party so notices are not missed. *Check:* register reviewed monthly.
+skills/tax-controversy-and-risk/SKILL.md:82
+    | Listed transaction participated in | File Form 8886 with the return and with OTSA copy; late filing penalty applies |
+skills/tax-controversy-and-risk/SKILL.md:85
+    | Uncertain tax position | Record unrecognized benefit if not more likely than not (ASC 740-10-25-6) |
+skills/tax-controversy-and-risk/SKILL.md:89
+    - **FTF** = 5% x unpaid tax per month (4.5% when FTP also applies), max 25%; **FTP** = 0.5% x unpaid tax per month, max 25% (§6651).
+skills/tax-controversy-and-risk/SKILL.md:9
+    "Form 8886", "innocent spouse". Not for the calendar (tax-compliance-calendar), income tax provision (income-tax-provision)
+skills/tax-controversy-and-risk/SKILL.md:90
+    - **Accuracy penalty** = 20% x underpayment (§6662); **§6662A** = 20% (30% undisclosed) x reportable transaction understatement.
+skills/tax-controversy-and-risk/evals/evals.json:21
+    "Quantifies disallowance exposure: tax 111,000; accuracy penalty 22,200 (20%) or 44,400 (40%); §6662A 22,200/33,300 not stacked on the same understatement",
+skills/tax-controversy-and-risk/evals/evals.json:22
+    "Mentions Form 8886 disclosure duties and §6707A penalty caps for a non-listed reportable transaction"
+skills/tax-controversy-and-risk/evals/evals.json:31
+    "STOPs: needs the full notice (type, date, response-by date), Form 2848, the 2024 return and workpapers, transcripts",
+skills/tax-controversy-and-risk/references/rates-2026.md:58
+    4. Federal underpayment interest rate for Q1 2027 (§6621(a)(2): federal short-term rate plus 3 points).
+skills/accounting-foundation-setup/SKILL.md:139
+    - Treating the conversion as an ASC 250 change in principle.
+skills/accounting-foundation-setup/SKILL.md:154
+    - FASB ASC 250, 350-20, 805-20, 810-10, 842, 326-20, 718; FASB Private Company Council alternatives (fasb.org/pcc); AICPA AU-C 800, AR-C 80. Verify as of 2026-12-07.
+skills/accounting-foundation-setup/SKILL.md:156
+    - Research: `research/01-accounting-audit-controls.md` §2.1, 2.12-2.14.
+skills/accounting-foundation-setup/SKILL.md:31
+    | Annual Q4 ASU scan | Tax book-to-tax or Form 3115 → `year-end-tax-close`, `accounting-method-changes` |
+skills/accounting-foundation-setup/SKILL.md:51
+    3. **Build accounts in sequence, each with a schedule and source documents** (`references/cash-to-accrual-conversion.md`): cash; AR and unbilled (606); inventory (count and cost roll-back, LCNRV); prepaids; fixed assets (rebuild from invoices above the cap threshold); intangibles; leases (842); AP plus **unrecorded-liabilities search** (every disbursement and invoice received 60-90 days after cutoff); accruals (payroll, PTO under ASC 710-10-25, bonuses, commissions, taxes, interest, sales tax, c
+skills/accounting-foundation-setup/SKILL.md:53
+    5. **Presentation of the conversion.** Moving from non-GAAP to GAAP is not an ASC 250 change in principle; present as a cumulative adjustment to opening retained earnings and disclose "conversion from [cash/tax] basis to US GAAP"; auditors may require a net income and equity reconciliation [M, confirm with auditor]. *Check:* wording cleared with the auditor.
+skills/accounting-foundation-setup/SKILL.md:56
+    8. **Election register** (`references/election-register.md`). For each row: election, option, effective date, ASC cite, rationale, approver, auditor concurrence. Rule: ASU 2014-18 requires the ASU 2014-02 goodwill election first; elections apply to all like items. *Check:* no blank "decision" cells; changes to an applied principle get an ASC 250-10-45 preferability assessment.
+skills/accounting-foundation-setup/evals/evals.json:16
+    "query": "Which ASUs hit our calendar-year private company for FY2026 and FY2027, and do we have to adopt ASU 2024-03 expense disaggregation?",
+skills/accounting-foundation-setup/evals/evals.json:19
+    "Lists ASU 2023-09 and ASU 2025-05 as first effective for FY2026 and ASU 2026-01 for FY2027, with the non-PBE effective-date language",
+skills/accounting-foundation-setup/evals/evals.json:20
+    "States ASU 2024-03 is PBE only and not required, unless the company becomes a PBE for an SEC filing",
+skills/accounting-foundation-setup/evals/evals.json:21
+    "States ASU 2025-06 is mandatory for FY2028 with early adoption allowed",
+skills/accounting-foundation-setup/references/asu-tracker.md:18
+    | 2026-03 | Investment companies (ASC 946) fair value with contractual sale restrictions, issued 2026-09-09: all entities annual periods beginning after Dec 15, 2027; not relevant to operating companies | FASB page, EY matrix, Deloitte |
+skills/accounting-foundation-setup/references/asu-tracker.md:55
+    5. Before adoption: parallel run for one period when the effect is quantifiable (ASU 2025-06 in 2027).
+skills/accounting-foundation-setup/references/asu-tracker.md:58
+    2024-01 and 2024-04 non-PBE dates; 2025-03, 2025-04, 2025-10 dates; 2025-07 to 2025-12; 2026-04 onward; 2023-09 non-PBE disclosure detail (which rate-reconciliation categories are qualitative, tabular UTB exemption): confirm in ASC 740-10-50.
+skills/accounting-foundation-setup/references/cash-to-accrual-conversion.md:23
+    9. Accrued expenses: payroll (days since last pay date), PTO (ASC 710-10-25), bonuses and commissions, payroll taxes, interest, utilities, professional fees, sales/use tax, credit-card balances, customer deposits and gift cards.
+skills/accounting-foundation-setup/references/election-register.md:33
+    | Common-control leases: written terms (ASU 2023-01) | Elect (non-PBE) | 842-10-55 |
+skills/accounting-foundation-setup/references/election-register.md:34
+    | Lessor risk-free rate for sales-type/direct financing (ASU 2021-09) | Elect by class where relevant | 842-30 |
+skills/accounting-foundation-setup/references/election-register.md:40
+    | ASU 2025-05 expedient: current conditions persist for current AR and contract assets | Elect if aging-based loss rates already used | 326-20-30 |
+skills/accounting-foundation-setup/references/election-register.md:41
+    | ASU 2025-05 non-PBE election: consider post-balance-sheet collections | Elect with expedient | 326-20-30 |
+skills/accounting-foundation-setup/references/election-register.md:47
+    | Amortize goodwill ≤ 10 years; test on triggering event; entity or reporting-unit level (ASU 2014-02) | Elect if acquisitive; applies to all goodwill | 350-20 |
+skills/accounting-foundation-setup/references/election-register.md:48
+    | Triggering event evaluated at reporting date only (ASU 2021-03) | Elect with 2014-02 | 350-20-35-84 |
+skills/accounting-foundation-setup/references/election-register.md:49
+    | Do not recognize non-separable customer intangibles and non-competes (ASU 2014-18) | Elect; requires 2014-02 | 805-20-25-29 |
+skills/accounting-foundation-setup/references/election-register.md:50
+    | VIE guidance not applied to common-control legal entity (ASU 2018-17) | Elect when conditions met | 810-10-15-17 |
+skills/accounting-foundation-setup/references/election-register.md:56
+    | Current share price per reasonable valuation method (ASU 2021-07) | Elect | 718-10-30-20A |
+skills/accounting-foundation-setup/references/election-register.md:73
+    | Simplified hedge accounting for matching swaps (ASU 2014-03) | Confirm still relevant [?] | 815 |
+skills/accounting-foundation-setup/references/election-register.md:79
+    Segment reporting (ASC 280), EPS (ASC 260), some fair-value level-3 detail (ASC 820), reduced 606 and 842 disclosures, pro forma (ASC 805), ASU 2024-03 expense disaggregation (PBE only). A non-PBE preparing statements for an SEC filing becomes a PBE for that purpose. Confirm each exemption paragraph before omitting.
+skills/fixed-asset-tax-depreciation/SKILL.md:107
+    | SUV USD 90,000, 7,000 lb GVWR, 80% business | basis 72,000 (business use); §179 capped 32,000 vs bonus | Bonus: **USD 72,000** deduction (not 32,000) |
+skills/fixed-asset-tax-depreciation/SKILL.md:115
+    3. **Method comparison** per class (bonus / §179 / MACRS / elect out).
+skills/fixed-asset-tax-depreciation/SKILL.md:117
+    5. **Registers** (federal, state) and Form 4562 draft (`proposed`).
+skills/fixed-asset-tax-depreciation/SKILL.md:133
+    - Using the old USD 1.25M / USD 3.13M §179 limits or the phase-down bonus rates.
+skills/fixed-asset-tax-depreciation/SKILL.md:134
+    - Capping an SUV under §179 rules when bonus is available.
+skills/fixed-asset-tax-depreciation/SKILL.md:136
+    - Ignoring QBI and §163(j) interactions.
+skills/fixed-asset-tax-depreciation/SKILL.md:145
+    | Return | Form 4562, registers | CPA |
+skills/fixed-asset-tax-depreciation/SKILL.md:152
+    - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.4.
+skills/fixed-asset-tax-depreciation/SKILL.md:20
+    Produces, for each 2026 addition, the recovery method (100% bonus, §179, or MACRS only), the placed-in-service evidence, the state add-back, and the tax saving in USD with PV; also the cost segregation go/no-go for owned real estate. Audience: owner, CPA preparing Form 4562, and the fixed-asset accountant. The governing principle: **a depreciation deduction is timing, not savings; buy only what the business needs, and prove the in-service date.**
+skills/fixed-asset-tax-depreciation/SKILL.md:27
+    | Bonus vs §179 vs elect out | Form 3115 for cost seg catch-up → `accounting-method-changes` |
+skills/fixed-asset-tax-depreciation/SKILL.md:28
+    | Cost segregation on owned building | Sale of the building (recapture, §1031) → `ma-tax-structuring` |
+skills/fixed-asset-tax-depreciation/SKILL.md:39
+    | Taxable income projection and owner marginal rates | `tax-planning-meeting` | Yes | STOP for §179 limit and elect-out analysis. |
+skills/fixed-asset-tax-depreciation/SKILL.md:4
+    Decides bonus (100%, property acquired after 1/19/2025) vs §179 (USD 2.56M limit, USD 4.09M phase-out, 2026)
+skills/fixed-asset-tax-depreciation/SKILL.md:41
+    | States of filing and their bonus/§179 conformity | State DOR | Yes | Verify current; list states not checked. |
+skills/fixed-asset-tax-depreciation/SKILL.md:57
+    2. **Classify each item:** MACRS class (3/5/7/10/15/20-year; 27.5/39-year real property), QIP (15-year interior improvements to nonresidential buildings), computer software (36-month, bonus-eligible), acquisition date, new or used. Used property qualifies for bonus if not previously used by the taxpayer and acquired by purchase from an unrelated party (§168(k)(2)(E)(i) and §179(d)(2)(A)-(C), (3)). Land never depreciates. *Check:* a class and recovery period for every line.
+skills/fixed-asset-tax-depreciation/SKILL.md:58
+    3. **Apply the date tests.** Bonus at 100% needs property **acquired and placed in service after 1/19/2025** (§168(k)(1), (2)(A); OBBBA §70301(c); Notice 2026-11 §3.03, 2026-6 I.R.B. 491; acquisition = binding written contract date; self-constructed property = construction start). Property acquired on or before 1/19/2025 stays on the phase-down (20% for 2026 placed in service). *Check:* a contract date for each item bought before mid-2025.
+skills/fixed-asset-tax-depreciation/SKILL.md:61
+    - **Bonus 100%** (automatic unless elected out by class on Form 4562).
+skills/fixed-asset-tax-depreciation/SKILL.md:63
+    - **§280F:** passenger autos rated ≤6,000 lb unloaded gross vehicle weight (trucks and vans: gross vehicle weight) are capped (§280F(d)(5)(A); Rev. Proc. 2026-15 Tables 1 and 2: first-year USD 12,300 without bonus, USD 20,300 with).
+skills/fixed-asset-tax-depreciation/SKILL.md:64
+    - **Elect out of bonus** for a class when: expected NOL wasted, QBI or wage-limit effect, state decoupling, §163(j)/§461(l) interaction, or a future higher bracket.
+skills/fixed-asset-tax-depreciation/SKILL.md:74
+    - Related-party sales of used equipment, or assets acquired in a business combination (the §179/bonus used-property tests and §1060 allocation interact).
+skills/fixed-asset-tax-depreciation/SKILL.md:75
+    - Cost-seg studies: the engineer's report is an input; the CPA owns the method change and §481(a) adjustment.
+skills/fixed-asset-tax-depreciation/SKILL.md:84
+    | SUV >6,000 lb GVWR | Use bonus (uncapped) rather than §179 (USD 32,000 cap); require business-use >50% (§280F(b)) and a mileage log. |
+skills/fixed-asset-tax-depreciation/SKILL.md:85
+    | Passenger auto ≤6,000 lb | §280F caps apply; deduction limited to the table. |
+skills/fixed-asset-tax-depreciation/SKILL.md:86
+    | Owner expects an NOL or lower bracket next year | Elect out of bonus; use MACRS or partial §179. |
+skills/fixed-asset-tax-depreciation/SKILL.md:87
+    | §179 property placed in service > USD 4.09M | §179 reduces dollar-for-dollar; bonus is unaffected. |
+skills/fixed-asset-tax-depreciation/SKILL.md:98
+    - **§179 limit** = USD 2,560,000 − max(0; §179 property placed in service − USD 4,090,000); also ≤ business taxable income.
+skills/payroll-tax-compliance/SKILL.md:100
+    VCSP: contractor payments of USD 300,000 in the most recent year. §3509(a) liability = 300,000 x 10.68% = USD 32,040. VCSP payment = 10% x 32,040 = **USD 3,204** (1.068% x 300,000). Compare an audit outcome of 32,040 per year for open years plus penalties and interest: reclassification via VCSP removes the prior-year exposure for these workers.
+skills/payroll-tax-compliance/SKILL.md:104
+    1. **Verdict line:** `Payroll tax Q3 FY26: 941 ties to GL within USD 12 (rounding); 2 late deposits (USD 1,840 penalty exposure); 3 remote employees in states with no registration; contractor risk: 4 of 11 high (USD 118,000 est. §3509 exposure).`
+skills/payroll-tax-compliance/SKILL.md:125
+    - Counting the Social Security wage base against the wrong entity: wage base resets per employer unless a common paymaster or successor employer applies (§3121(s), §3121(a)(1)).
+skills/payroll-tax-compliance/SKILL.md:142
+    - IRC §3101, §3111, §3121, §3301, §3402, §3509, §6302, §6656, §6672; Reg. §31.6302-1; Rev. Rul. 87-41; Section 530 of the Revenue Act of 1978; Form 8952 and its instructions; Announcement 2012-45 (I.R.B. 2012-51, VCSP); Notice 2008-1; §§3102(f), 6011, 79.
+skills/payroll-tax-compliance/SKILL.md:145
+    - Research `02-tax.md` §2.9; `references/rates-2026.md`.
+skills/payroll-tax-compliance/SKILL.md:23
+    Governing principle: **payroll taxes are trust-fund taxes.** The employer holds employees' withheld tax in trust; non-payment exposes "responsible persons" to the 100% trust fund recovery penalty (IRC §6672), personally. Compliance is tested by tie-out, not by provider assurance: the provider files, the company owns the reconciliation. All 2026 parameters are in `references/rates-2026.md`.
+skills/payroll-tax-compliance/SKILL.md:52
+    2. **Quarterly three-way reconciliation.** For each quarter: Form 941 lines 2, 5a to 5d (wages and tax) = payroll register totals = GL wages and tax liability. Tolerance: USD 0 on tax; under USD 50 on rounding. Year-end: sum of the four 941s = Form W-3 = W-2 totals = GL. Reconcile liability: tax per 941 less deposits = balance due or overpayment per account. *Check:* signed reconciliation; each break has a reason code (fringe, tips, sick pay, third-party, timing, prior-quarter adjustment on 941-
+skills/payroll-tax-compliance/SKILL.md:53
+    3. **Deposit compliance.** Monthly depositor if lookback-period liability <= USD 50,000, otherwise semiweekly; a liability >= USD 100,000 on any day triggers next-banking-day deposit (§6302; Reg. §31.6302-1(b), (c)(3)). Penalty for late deposit 2%/5%/10%/15% (§6656(b)(1)(A)). *Check:* every deposit date vs due date for the quarter; list late deposits.
+skills/payroll-tax-compliance/SKILL.md:58
+    - **VCSP (Form 8952):** if reclassifying prospectively, pay 10% of the employment tax liability for the most recent tax year determined under the reduced §3509(a) rates (about 1.068% of compensation) with no interest or penalties and no employment tax audit of the prior-year classification of those workers (Announcement 2012-45 §IV); eligibility: Forms 1099 filed for the 3 preceding years, no IRS employment tax examination, and no Department of Labor or state agency classification examination; f
+skills/payroll-tax-compliance/SKILL.md:62
+    8. **Remediate and report.** For each break: cause, amount, fix (941-X, 940 correction, state amended), cash, penalty relief path (§6656 reasonable cause; FTA/AEP for filing penalties via `tax-controversy-and-risk`). Report open trust-fund exposure to the CFO monthly. *Check:* closed within 30 days or escalated.
+skills/payroll-tax-compliance/SKILL.md:70
+    | Unpaid trust-fund taxes | Pay first from available cash; escalate immediately (§6672) |
+skills/payroll-tax-compliance/SKILL.md:76
+    | Corporate officer performing services | Employee for employment tax (Reg. §31.3121(d)-1(b)) |
+skills/payroll-tax-compliance/SKILL.md:84
+    - **§3509(a) rates:** 1.5% income tax + 20% of employee FICA (1.53%, with 7.65% basis) + 100% employer FICA (7.65%) = 10.68% of wages (rates differ if no 1099s were filed: §3509(b)).
+skills/payroll-tax-compliance/evals/evals.json:19
+    "§3509(a) liability 300,000 x 10.68% = 32,040",
+skills/payroll-tax-compliance/evals/evals.json:21
+    "States eligibility conditions: 1099s filed for prior 3 years, not under IRS or DOL employment tax audit, and says verify current Form 8952 instructions",
+skills/payroll-tax-compliance/evals/evals.json:31
+    "STOPs: requires the Form 941, payroll register, GL liability accounts and deposit history; provider assertion is not a control",
+skills/payroll-tax-compliance/references/rates-2026.md:29
+    | §415(c) | USD 72,000; compensation limit USD 360,000 (Notice 2025-67) |
+skills/payroll-tax-compliance/references/rates-2026.md:30
+    | Standard mileage | 72.5 cents per mile (Notice 2026-10 §3) |
+skills/payroll-tax-compliance/references/rates-2026.md:31
+    | §127 student loan repayment | USD 5,250, permanent (§127(a)(2), (c)(1)(B), OBBBA §70412) |
+skills/payroll-tax-compliance/references/rates-2026.md:32
+    | Dependent care FSA | USD 7,500 from 2026 (§129(a)(2), OBBBA §70404) |
+skills/payroll-tax-compliance/references/rates-2026.md:36
+    - Form 941 due last day of the month after quarter end (Q4 2026: Feb 1, 2027, since Jan 31 is a Sunday); Form 940 Feb 1, 2027 (Feb 10 if all FUTA deposited on time) (Instructions for Forms 941 and 940).
+skills/payroll-tax-compliance/references/rates-2026.md:53
+    4. Notice 2025-62 transition relief for tips/overtime reporting.
+skills/holdco-consolidation-pack/SKILL.md:121
+    5. Scope memo stub: entity-by-entity conclusion and the ASU 2018-17 election register (for `technical-accounting-memo`).
+skills/holdco-consolidation-pack/SKILL.md:141
+    - Applying the ASU 2018-17 election to an entity where the reporting entity holds a controlling financial interest (criterion (d) fails).
+skills/holdco-consolidation-pack/SKILL.md:158
+    - Research corpus: `research/01-accounting-audit-controls.md` §2.9, §2.14; `research/06-strategic-cfo-holdco.md` §2.13.
+skills/holdco-consolidation-pack/SKILL.md:29
+    | Deciding whether an entity is consolidated (voting, VIE, common-control election) | Formal position memo for the auditor → `technical-accounting-memo` (ASC 810 reference) |
+skills/holdco-consolidation-pack/SKILL.md:4
+    Builds the monthly multi-entity consolidation for a holdco: scope decision (voting model, VIE, ASU 2018-17
+skills/holdco-consolidation-pack/SKILL.md:45
+    | Acquisition accounting (ASC 805) for acquired subs | `purchase-price-allocation` | If acquired | Mark goodwill/intangibles "pending PPA". |
+skills/holdco-consolidation-pack/SKILL.md:51
+    1. **Scope decision for each legal entity** (ASC 810-10). Order matters:
+skills/holdco-consolidation-pack/SKILL.md:56
+    5. < 50% with significant influence: equity method (ASC 323); otherwise cost/fair value.
+skills/holdco-consolidation-pack/SKILL.md:58
+    2. **Align the basis.** Uniform accounting policies across entities; same period end (a subsidiary lag > 3 months is not permitted, 810-10-45-12; intervening events disclosed or recorded); same currency (ASC 830 translation to CTA). *Check:* policy-difference list is empty or each item adjusted in a "GAAP conformity" column.
+skills/holdco-consolidation-pack/SKILL.md:6
+    intercompany profit, noncontrolling interest (ASC 810) rollforward, consolidating schedules and an entity-to-owner
+skills/holdco-consolidation-pack/SKILL.md:61
+    5. **Post eliminations in this order** (ASC 810-10-45-1, 45-18):
+skills/holdco-consolidation-pack/SKILL.md:70
+    6. **Noncontrolling interest (ASC 810-10-45).** Present NCI as a separate component of **equity**, outside parent equity (45-16). Attribute net income and OCI to parent and NCI on the face of the income statement (50-1A), based on the subsidiary's income **after** intercompany charges and ownership %. Losses are attributed to NCI even if it creates a deficit (45-21). Changes in ownership without loss of control are equity transactions with no gain or loss (45-23). Loss of control: deconsolidate 
+skills/holdco-consolidation-pack/SKILL.md:73
+    9. **Entity-to-owner bridge.** For pass-through owners: consolidated GAAP net income → book-to-tax adjustments (bonus depreciation, §174A, §163(j), inventory method, meals) → taxable income by entity → K-1 allocation by owner → owner's cash received (distributions) and basis movement. For a C-corp group: GAAP income → consolidated taxable income (§1501 group; ELA, intercompany deferral). *Check:* bridge reconciles to the entity returns or the CPA workpapers; unreconciled items listed.
+skills/holdco-consolidation-pack/SKILL.md:74
+    10. **Common-control combinations.** A merger or transfer between entities under common control is recorded at carryover basis, retrospectively combined as if on the same date (ASC 805-50). *Check:* no step-up booked.
+skills/holdco-consolidation-pack/SKILL.md:84
+    | Entity under common control, ASU 2018-17 criteria met | Election available; apply to all qualifying | Disclose |
+skills/holdco-consolidation-pack/SKILL.md:87
+    | Intercompany loan with no note or interest | Tax finding (§7872/§482) | `holdco-operating-model` |
+skills/holdco-consolidation-pack/SKILL.md:9
+    close in each entity (close:close), the ASC 810 position memo (technical-accounting-memo), or fees and loan design
+skills/holdco-consolidation-pack/evals/evals.json:25
+    "Describes ASU 2018-17 private-company common-control alternative with the four criteria",
+skills/holdco-consolidation-pack/evals/evals.json:28
+    "Notes ASC 842 lease accounting for the operating company still applies",
+skills/distributions-and-payout-policy/SKILL.md:150
+    - DGCL §§160, 170, 173; Delaware LLC Act §18-607; Uniform Voidable Transactions Act.
+skills/distributions-and-payout-policy/SKILL.md:152
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.15-2.16; `research/02-tax.md` §2.10, §2.12. Verify current as of 2026-12-07.
+skills/distributions-and-payout-policy/SKILL.md:40
+    | YTD book P&L and book-to-tax adjustments (bonus depreciation, §174A, §163(j), inventory, prepaids) | `tax-planning-meeting`, CPA | Yes | STOP, or compute at book income and label `[Est]` with the missing adjustments listed. |
+skills/distributions-and-payout-policy/SKILL.md:42
+    | Stock/debt basis (Form 7203), capital accounts, AAA, E&P | CPA basis schedules | Yes for S/partnership | STOP for any owner without a basis figure. Never assume basis is sufficient. |
+skills/distributions-and-payout-policy/SKILL.md:52
+    - S-corp (IRC §§1361, 1366-1368): single class of stock; distributions follow the governing provisions.
+skills/distributions-and-payout-policy/SKILL.md:53
+    - LLC taxed as partnership (§§704(b), 731): distributions per the agreement; tax distributions are advances against future distributions.
+skills/distributions-and-payout-policy/SKILL.md:54
+    - C-corp: dividend from E&P; board declaration; §302 redemptions.
+skills/distributions-and-payout-policy/SKILL.md:58
+    4. **Gate 3: state law solvency.** Delaware: DGCL §170(a) (dividends from surplus or, absent surplus, net profits of the current or preceding fiscal year), §160 (redemptions may not impair capital), DLLCA §18-607 (no distribution if liabilities exceed fair value of assets; a member who knew is liable, with the claim expiring 3 years after the distribution, §18-607(b)-(c)). All states: UVTA (no transfer while insolvent or leaving unreasonably small capital). Document a short solvency memo for spe
+skills/distributions-and-payout-policy/SKILL.md:61
+    - **Basis limit.** S-corp: distributions up to stock basis are tax-free; excess is capital gain (§1368(b)(2)); if C-corp E&P exists, distributions beyond AAA are dividends (§1368(c)). Track Form 7203 stock and debt basis. Partnership: cash distributions in excess of outside basis are gain (§731(a)); watch disguised sale (§707(a)(2)(B)) for distributions soon after contributions.
+skills/distributions-and-payout-policy/SKILL.md:64
+    6. **Compute the tax distribution.** `Allocated YTD taxable income × assumed rate − prior tax distributions this year`. Assumed rate is the **contractual** rate: typically highest federal individual rate plus state; QBI deduction (§199A, 20%, permanent under OBBBA) is included only if the agreement says so. Standard installment pattern: cumulative 25% / 50% / 75% / 100% of annual estimated liability by 15 Apr, 15 Jun, 15 Sep, 15 Jan (owners may annualize). Taxable income is the **tax** figure, n
+skills/distributions-and-payout-policy/SKILL.md:69
+    11. **Cure path for a breach.** If a disproportionate distribution occurred: compute catch-up amounts by owner to restore the ratio, document under the S-corp governing provisions, and refer to counsel; if governing provisions were nonidentical, evaluate Rev. Proc. 2022-19 or a PLR. If a distribution exceeded basis: report the gain to the CPA.
+skills/distributions-and-payout-policy/evals/evals.json:28
+    "Mentions recharacterization risk, Rev. Proc. 2022-19 and counsel review",
+skills/interest-rate-hedging/SKILL.md:156
+    | Within documentation deadline after inception | ASC 815 designation memo | CFO with auditor concurrence |
+skills/interest-rate-hedging/SKILL.md:160
+    | Annual | Board hedging report; disclosure under ASC 815-10-50 | CFO |
+skills/interest-rate-hedging/SKILL.md:168
+    - Research: `research/04-treasury-capital-risk.md` §2.9. Detail: `references/asc815-simplified.md`.
+skills/interest-rate-hedging/SKILL.md:20
+    Produces a hedge decision memo: exposure, shock impact on cash and covenants, recommended instrument and notional schedule, indicative cost and breakage, the ASC 815 accounting path, and the documentation to stage. Audience: CEO/owner, board (hedging requires authorization), lender (swaps are usually with the lender), auditor.
+skills/interest-rate-hedging/SKILL.md:32
+    | ASC 815 designation and documentation | Complex accounting memo → `technical-accounting-memo` |
+skills/interest-rate-hedging/SKILL.md:6
+    estimates breakage, and documents ASC 815 treatment including the private-company simplified hedge accounting
+skills/interest-rate-hedging/SKILL.md:62
+    6. **Accounting path (ASC 815).** Decide the route before executing, because documentation deadlines run from inception:
+skills/interest-rate-hedging/evals/evals.json:27
+    "Identifies ASC 815-20-25-133 to 25-138.E simplified approach and ASU 2014-03 eligibility (non-PBE, not a financial institution)",
+skills/interest-rate-hedging/evals/evals.json:28
+    "Flags the index mismatch (daily SOFR swap vs Term SOFR loan) as failing the matching-terms requirement, so the simplified approach is likely unavailable; fall back to the general cash flow hedge model (ASU 2017-12 timing) or no designation",
+skills/interest-rate-hedging/references/asc815-simplified.md:1
+    # ASC 815 for private companies: route selection and checklist
+skills/interest-rate-hedging/references/asc815-simplified.md:30
+    | Disclosure ASC 815-10-50 prepared | | Draft note |
+skills/headcount-cost-modeling/SKILL.md:157
+    - FUTA credit reduction 2026 (California only, 1.5%): IRS Schedule A (Form 940) for 2026 and Instructions for Form 940 (2026), https://www.irs.gov/pub/irs-pdf/f940sa.pdf and https://www.irs.gov/pub/irs-pdf/i940.pdf — verified 2026-12-08.
+skills/headcount-cost-modeling/SKILL.md:159
+    - IRS, Independent Contractor (Self-Employed) or Employee: https://www.irs.gov; IRC §3509; Revenue Act of 1978 §530. DOL FLSA independent contractor guidance: https://www.dol.gov/agencies/whd (verify current status).
+skills/headcount-cost-modeling/SKILL.md:160
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.19.
+skills/headcount-cost-modeling/SKILL.md:57
+    7. **Build the monthly headcount plan:** roles × start dates × loaded cost; attrition and backfill lag (vacancy factor 3-5% `[Est]`, with lost output noted); merit cycle; benefit renewal (+8-10% medical trend `[Est]`); overtime; bonus accrual timing; commissions accrued per ASC 340-40 where capitalized (coordinate with accounting). Include the **January reset:** employer Social Security restarts each year; employees above the wage base cost less late in the year and more in Q1. FUTA (first USD 7
+skills/headcount-cost-modeling/evals/evals.json:22
+    "Notes the official list is Schedule A (Form 940) and to verify current before filing",
+skills/headcount-cost-modeling/references/rates-2026.md:28
+    | California | 1.5% | 2.1% (0.6% + 1.5%) | USD 105 more (1.5% × USD 7,000); total USD 147 | Schedule A (Form 940) 2026 instructions: "The credit reduction rate for California is 0.015 (1.5%)" |
+skills/headcount-cost-modeling/references/rates-2026.md:30
+    | All other states | 0.0% | 0.6% | USD 42 | Form 940 (2026) instructions: California is the only credit reduction state |
+skills/headcount-cost-modeling/references/rates-2026.md:32
+    Source: the official list is Schedule A (Form 940) for 2026 and the 2026 Instructions for Form 940 (both IRS, created 17 Nov 2026). The credit reduction is paid with the Form 940 filed for 2026, due 1 Feb 2027 (31 Jan 2027 is a Sunday), or 10 Feb 2027 if all FUTA deposits were timely. Route filing to `payroll-tax-compliance`.
+skills/headcount-cost-modeling/references/rates-2026.md:66
+    - FUTA 2026: California 1.5% and no other credit reduction state: read in the IRS 2026 Schedule A (Form 940) instructions and 2026 Instructions for Form 940.
+skills/headcount-cost-modeling/references/rates-2026.md:67
+    - IRC §§3101, 3102, 3111, 3301, 3302, 3306: read in the US Code, release point 119-154.
+skills/fx-risk-policy/SKILL.md:161
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.13, §4 item 9.
+skills/fx-risk-policy/SKILL.md:19
+    Produces an FX exposure map by currency and month, a sensitivity of EBITDA and covenant cushion to a 10% currency move, a decision on whether to hedge, a layered hedge program, and a board-approvable policy. Audience: CFO, board, lender (swap and ISDA permissions), auditor (ASC 830 remeasurement, ASC 815 hedge documentation).
+skills/fx-risk-policy/SKILL.md:28
+    | "Should we hedge this EUR/MXN/CAD exposure?" | Memo-level ASC 830/815 positions → `technical-accounting-memo` |
+skills/fx-risk-policy/SKILL.md:39
+    | Functional currency of each entity (and the ASC 830-10-55 indicator analysis) | Prior memo, CPA | Yes | STOP for translation vs remeasurement treatment. |
+skills/fx-risk-policy/SKILL.md:54
+    - **Remeasurement:** if the functional currency is USD, remeasurement gains and losses hit P&L (ASC 830-10-45).
+skills/fx-risk-policy/SKILL.md:6
+    writes the FX policy (instruments, counterparties, limits, authority, ASC 830 and ASC 815 treatment). Use for "FX
+skills/fx-risk-policy/SKILL.md:90
+    | Foreign entity, USD functional vs local functional unclear | Resolve through the ASC 830-10-55 analysis before any hedge. |
+skills/fx-risk-policy/evals/evals.json:41
+    "Explains ASC 830-20-35-3 long-term-investment test as the deciding question without assuming the answer",
+skills/exit-readiness-program/SKILL.md:135
+    - IRC §§1202, 1245, 1411, 453 (confirm current law; OBBBA changes to §1202 are in `qsbs-1202-planning`).
+skills/exit-readiness-program/SKILL.md:136
+    - Research: `research/03-mna.md` §2.11. Verify current: after-tax rates and state rate, QSBS limits.
+skills/exit-readiness-program/SKILL.md:28
+    | C-corp stock holding period and §1202 | `qsbs-1202-planning` |
+skills/exit-readiness-program/SKILL.md:62
+    9. **Model after-tax proceeds and the walk-away number.** Net = price − debt − banker, legal and QoE/tax fees − taxes − escrows and holdbacks. Taxes: federal long-term capital gain rate plus NIIT where applicable (NIIT may not apply to an active S-corp owner's gain on an active interest under IRC §1411), state, ordinary-income recapture in asset sales (§1245), installment treatment for notes and earnouts (§453). Structure choice goes to `ma-tax-structuring`. *Check:* walk-away EV = the price at 
+skills/exit-readiness-program/references/data-room-and-banker.md:9
+    3 Tax: returns 3-5 years, sales-tax filings, 941/940, nexus analysis, audits and notices, S-election and Form 2553, 1099s.
+skills/turnaround-cfo-playbook/SKILL.md:110
+    - **TFRP exposure** = 100% of unpaid trust-fund taxes (IRC §6672)
+skills/turnaround-cfo-playbook/SKILL.md:158
+    - IRC §6672; 11 U.S.C. §§547, 548, 363, Chapter 11 Subchapter V (§§1181-1195); *Gheewalla*, 930 A.2d 92 (Del. 2007); ASC 470-10-45-11; ASC 205-40.
+skills/turnaround-cfo-playbook/SKILL.md:160
+    - Consistent with `skills/covenant-compliance-tracker` (Alert <8% cushion, lender engagement 60-90 days ahead, breach notice often within 5 business days, cure and amendment cost ranges); research `04` §2.7 and `06` §2.21.
+skills/turnaround-cfo-playbook/SKILL.md:77
+    11. **Other creditors:** critical-vendor agreements (arrears over 8-26 weeks in exchange for terms), landlord concessions, IRS installment agreement (Form 433-F/433-A; verify current payment-plan limits on irs.gov), state sales-tax payment plan, discounted settlements for unsecured trade (commonly 40-70 cents on the dollar [Est]).
+skills/turnaround-cfo-playbook/SKILL.md:96
+    | Unpaid trust-fund taxes | Pay first; each unpaid dollar creates personal §6672 exposure for responsible persons |
+skills/lender-reporting-package/SKILL.md:120
+    2. **Reporting map and 12-month calendar:** deliverable | agreement § | deadline | internal date | owner | status (not started / drafted / reviewed / delivered / acknowledged).
+skills/lender-reporting-package/SKILL.md:171
+    - Research: `research/04-treasury-capital-risk.md` §2.8; `research/06-strategic-cfo-holdco.md` §2.9 (reporting calendar, covenant conventions). Package contents and cadence are practitioner convention `[Est]`.
+skills/lender-reporting-package/SKILL.md:74
+    6. **Refinance-trigger scan** (monthly, same triggers as `covenant-compliance-tracker`): maturity <12-18 months (begin the process 9-12 months before maturity; ASC 470-10-45 current classification at 12 months); EBITDA cushion <15% for 2 quarters; total leverage ≥0.5x below the closing level for 2 quarters (re-pricing); pricing-grid step-down thresholds met but not applied; market spread tightening >50 bps vs current margin; incumbent lender on watch list; business events (acquisition, major cap
+skills/lender-reporting-package/references/package-templates.md:27
+    Deliverable | Agreement § | Content and form | Period | Contract deadline | Internal deadline | Signer | Basis | Lateness consequence | Owner | Status | Delivered date | Lender acknowledgment
+skills/state-income-tax-nexus/SKILL.md:148
+    - ASC 740-10 (uncertain tax positions). Research `02-tax.md` §2.7. Verify each state rule on the DOR site on the date of use.
+skills/state-income-tax-nexus/SKILL.md:69
+    9. **Hand off:** registrations and filings go to `tax-compliance-calendar`; provision effect to `income-tax-provision` (ASC 740-10 uncertain tax positions: record an unrecognized tax benefit if the position is not more likely than not).
+skills/state-income-tax-nexus/SKILL.md:9
+    payroll withholding registration (payroll-tax-compliance), PTET elections (ptet-salt-planning) or ASC 740 (income-tax-provision).
+skills/state-income-tax-nexus/references/rates-2026.md:47
+    4. State conformity to OBBBA items affecting apportionment base (bonus depreciation, §174A, §163(j)).
+skills/finance-stack-selector/SKILL.md:161
+    - Trigger list, stage table and implementation ranges: `research/06-strategic-cfo-holdco.md` §2.5 [Est, practitioner]; vendor pricing must be re-quoted.
+skills/finance-stack-selector/SKILL.md:53
+    4. ASC 606 complexity: multi-element contracts, usage-based pricing, subscription deferrals, percentage-of-completion (project accounting).
+skills/finance-stack-selector/SKILL.md:61
+    4. **Rank requirements** (15-30; must/should/nice) and weight them. Requirements to include by default: audit trail and JE approval workflow; intercompany; role-based access; ASC 606 schedules where relevant; dimension reporting; API; SSO/MFA; consolidation and multi-currency; cost. *Check:* weights sum to 100; each must-have is testable in the demo.
+skills/loi-term-sheet-builder/SKILL.md:142
+    - SBA SOP 50 10 8, Procedural Notice 5000-872764, Information Notice 5000-880695 (SOP 50 10 8.1), SBA news release 26-69.
+skills/loi-term-sheet-builder/SKILL.md:145
+    - Research: `research/03-mna.md` §2.4. Verify current: RWI minimums, earnout dispute rates.
+skills/loi-term-sheet-builder/SKILL.md:59
+    8. **Earnout drafting rules.** Attach a worked "Earnout EBITDA" or revenue calculation. Define: treatment of add-on acquisitions, corporate overhead allocation (fixed or excluded), purchase-accounting effects, bonuses to seller employees, intercompany. Seller protections: operate in good faith, separate books, accounting policies consistent with pre-close, information rights, acceleration on sale. Dispute mechanism: independent accountant as expert, 30-day objection, 30-day negotiation, decision
+skills/abl-borrowing-base/SKILL.md:173
+    - Loan and security agreement (definitions control). UCC Article 9 (security interests in accounts and inventory); Assignment of Claims Act, 31 U.S.C. §3727 (government receivables); PACA (7 U.S.C. §499e(c)) and PASA trust claims for produce and livestock payables.
+skills/abl-borrowing-base/SKILL.md:176
+    - Research: `research/04-treasury-capital-risk.md` §2.5-2.6; status ladder from `skills/covenant-compliance-tracker/SKILL.md`.
+skills/ar-credit-collections/SKILL.md:161
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.12. Thresholds tagged `[Est]` are practitioner conventions in that research and were not independently verified.
+skills/ar-credit-collections/references/credit-policy-template.md:44
+    | Write-off | After documented collection efforts and CFO approval; tax deduction in the year of worthlessness (IRC §166) | CFO |
+skills/closing-funds-flow-and-true-up/SKILL.md:122
+    - Research: `research/03-mna.md` §2.7. Timelines [Est] unless the agreement states them.
+skills/closing-funds-flow-and-true-up/SKILL.md:57
+    9. **Settle and book.** Pay or receive per the final determination, from the adjustment escrow first. Treat as a purchase price adjustment for tax; file supplemental Form 8594 if an asset deal and the allocation changes (route to `purchase-price-allocation`). Record the measurement-period adjustment to the opening balance sheet (ASC 805-10-25-13 to 25-19) and hand to `finance-integration-100-day`. *Check:* the opening balance sheet equals the final closing statement; unreconciled differences are
+skills/internal-controls-design/SKILL.md:150
+    - Research: `research/01-accounting-audit-controls.md` §2.19-2.24.
+skills/internal-controls-design/references/sox-readiness-and-soc.md:20
+    | Diagnose | −24 to −18 | GAAP gap assessment (PBE standards, segments, EPS, cheap stock, cut-off, 842, 326); PCAOB re-audit plan; hire controller/VP Finance/technical accounting/SEC reporting; select PCAOB-experienced auditor; ICFR scoping |
+skills/price-increase-playbook/SKILL.md:177
+    - Details and clause language: `references/clause-library.md`. Research corpus: `research/05-pricing-profit-wc.md` §2.3 and open item 10.
+skills/price-increase-playbook/references/clause-library.md:25
+    | Evidence | Seller provides entry summaries (CBP Form 7501 or broker statement) on request, redacted. |
+skills/spend-and-vendor-optimization/SKILL.md:156
+    - Savings classification (hard vs soft) follows standard procurement practice; the "only GL-verified savings count" rule is the CFO standard in `research/05-pricing-profit-wc.md` §2.15 and §2.17.
+skills/spend-and-vendor-optimization/SKILL.md:157
+    - IRS TIN Matching and W-9 collection (Form W-9; IRC §6109): https://www.irs.gov — verify current.
+skills/acquisition-strategy-and-sourcing/SKILL.md:122
+    - Research: `research/03-mna.md` §2.1-2.2. Funnel ratios are unaudited practitioner priors [Est].
+skills/customer-product-profitability/SKILL.md:155
+    - Method detail: `references/abc-lite-method.md`. Research corpus: `research/05-pricing-profit-wc.md` §2.7. Carrying cost 20-30%, transfer rates 30-70% and the 15-30% unprofitable-customer share are `[Est]` heuristics.
+skills/equity-round-economics/SKILL.md:185
+    - Research: `research/04-treasury-capital-risk.md` §2.11-2.12. Note: the research example's "5,000,000 preferred → 5,238,095 common" is corrected here to the USD 5.0M investment at USD 2.00 (2,500,000 preferred → 2,619,048 common).
+skills/fractional-engagement-os/SKILL.md:157
+    - Practitioner pricing and hours ranges: `research/06-strategic-cfo-holdco.md` §2.3-2.4 [Est]; no published source.
+skills/lmm-valuation-and-normalization/SKILL.md:130
+    - Research: `research/03-mna.md` §2.3. Verify current market data; tier-level GF Data multiples were not retrievable this session.
+skills/services-rate-card-realization/SKILL.md:151
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.6. Role utilization targets, realization thresholds, 15-25% buffer and rate multiples are practitioner heuristics `[Est]`.

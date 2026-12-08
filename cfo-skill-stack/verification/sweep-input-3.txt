@@ -1,0 +1,564 @@
+skills/ma-tax-structuring/SKILL.md:107
+    | Asset-form gain | total gain USD 16,000,000; §1245 recapture USD 1,500,000 (2,000,000 − 500,000) ordinary; capital USD 14,500,000 | |
+skills/ma-tax-structuring/SKILL.md:117
+    1. **Verdict first:** `Recommend pre-closing F-reorg with 20% §721 rollover. Seller net USD 16.55M vs USD 16.80M stock-sale form (before fees; USD 3.2M of gain deferred by the rollover); buyer step-up PV USD 2.42M; gross-up needed USD 318,750.` (format; fill from data)
+skills/ma-tax-structuring/SKILL.md:122
+    6. **Closing checklist:** F-reorg steps (state filings, 8869), Form 8023/8883 dates, Form 8594, 8-K style items, estimated tax. Drafts labeled `proposed`; counsel signs documents.
+skills/ma-tax-structuring/SKILL.md:123
+    7. **Not checked:** state-level treatment, transfer taxes, §280G computations if not provided.
+skills/ma-tax-structuring/SKILL.md:127
+    - Buyer demands §338(h)(10) but the target's S-election cannot be proven.
+skills/ma-tax-structuring/SKILL.md:132
+    - Missing Form 8023 deadline (15th day of 9th month).
+skills/ma-tax-structuring/SKILL.md:138
+    - Ignoring §453(i): recapture is taxed in the year of sale even on installment deals.
+skills/ma-tax-structuring/SKILL.md:140
+    - Believing §338(h)(10) works for any corporation; the target must be an S-corp or affiliated-group member.
+skills/ma-tax-structuring/SKILL.md:150
+    | Within 9 months post-close | Form 8023/8883 (if (h)(10)); Form 8594 with returns | CPA |
+skills/ma-tax-structuring/SKILL.md:155
+    - Research corpus: `research/02-tax.md` §§2.15-2.16; `research/03-mna.md` §§2.4, 2.8 (tax parts). OZ 1.0 12/31/2026 date: §1400Z-2(b)(1)(B); OZ 2.0: OBBBA §70421. Used-property bonus after 1/19/2025: §168(k)(2)(E)(i); Notice 2026-11 §3.03. Rates: `references/rates-2026.md`.
+skills/ma-tax-structuring/SKILL.md:28
+    | Earnout, seller note, rollover tax treatment | ASC 805 contingent consideration and PPA → `purchase-price-allocation` |
+skills/ma-tax-structuring/SKILL.md:30
+    | Real estate sale or reinvestment (§1031) | Fixed asset basis/recapture mechanics → `fixed-asset-tax-depreciation` |
+skills/ma-tax-structuring/SKILL.md:38
+    | Tax basis balance sheet (asset basis, §1245/§1250 recapture amounts, inventory, receivables, intangibles) | CPA | Yes | STOP. Seller net cannot be computed. |
+skills/ma-tax-structuring/SKILL.md:4
+    Compares asset sale, stock sale, §338(h)(10)/§336(e), pre-closing F-reorganization, and rollover structures on
+skills/ma-tax-structuring/SKILL.md:42
+    | Allocation by asset class and appraisals | Valuation firm | For §1060 | Draft allocation [Est]. |
+skills/ma-tax-structuring/SKILL.md:43
+    | Tax diligence findings: nexus, payroll, §174, 409A, ERC, PTET | `quality-of-earnings`, CPA | Yes | List unknowns as price risk. |
+skills/ma-tax-structuring/SKILL.md:49
+    1. **Validate the target's tax status.** Obtain Form 2553 and the acceptance letter (CP261/CP277), shareholder list over time, and one-class-of-stock review. An invalid S-election makes a §338(h)(10) or an asset-form deal fail in substance (the target is a C-corp: double tax). *Check:* a written status conclusion with authority level; defects go to relief (Rev. Proc. 2022-19, PLR) before signing, or the F-reorg route is used.
+skills/ma-tax-structuring/SKILL.md:51
+    - **C-corp target:** asset sale = double tax (21% + shareholder tax on liquidation); stock sale = single tax and QSBS may apply; §338(g) buyer-only election rarely makes sense (target bears tax).
+skills/ma-tax-structuring/SKILL.md:52
+    - **S-corp target:** asset sale flows through; ordinary recapture (§1245), inventory and AR ordinary, goodwill capital; BIG tax (§1374) if converted from C within 5 years.
+skills/ma-tax-structuring/SKILL.md:53
+    - **Partnership/LLC:** buyer of interests is treated as buying assets (Rev. Rul. 99-6); §751 hot assets ordinary; §754 step-up.
+skills/ma-tax-structuring/SKILL.md:56
+    - **§338(h)(10):** S-corp target or member of a consolidated/affiliated group; qualified stock purchase of ≥80% (§1504(a)(2) vote and value) within a 12-month acquisition period by a corporate buyer (§338(d)(3), (h)(1)); joint election on Form 8023 signed by all S-corp shareholders and the buyer, due the 15th day of the 9th month after the acquisition-date month; Form 8883 with the returns.
+skills/ma-tax-structuring/SKILL.md:58
+    - **F-reorganization pre-closing (Rev. Rul. 2008-18):** shareholders form NewCo S-corp, contribute target stock, QSub election (Form 8869), convert target to an LLC under state law (disregarded); buyer buys LLC interests = asset purchase for tax. Advantages: buyer gets step-up even if the S-election was invalid; contracts, permits and EIN stay; supports rollover (§721 into a buyer partnership or §351). Cost USD 25,000-75,000 and 2-4 weeks [Est]. Must precede the sale.
+skills/ma-tax-structuring/SKILL.md:6
+    §1060 allocation, transaction-cost deductions, and the deferral tools (§1031, §453, opportunity zones). Use when a
+skills/ma-tax-structuring/SKILL.md:60
+    4. **Design the rollover.** §721 (contribution to buyer partnership), §351 (to a corporation with ≥80% control by transferors) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 (as clarified by Rev. Proc. 2001-43); protective §83(b) election within 30 days of transfer (§83(b)(2)). *Check:* deferred gain = rollove
+skills/ma-tax-structuring/SKILL.md:64
+    - Earnout tied to continued employment is compensation: ordinary income to the seller, deductible to the buyer, payroll tax; §409A review. Otherwise purchase price.
+skills/ma-tax-structuring/SKILL.md:69
+    8. **Handle transaction costs and compensation.** Success-based fees: 70% safe-harbor election (Rev. Proc. 2011-29) with a statement on the timely return; other facilitative costs capitalized (§263(a)); transaction bonuses deductible, with §280G (private company: >75% shareholder vote exemption) and §409A review; accrued liabilities and tax indemnity; straddle-period allocation; §382 for NOLs of a C-corp target. *Check:* each cost has a deductible/capitalized tag.
+skills/ma-tax-structuring/SKILL.md:70
+    9. **Run tax diligence on the sell side before the QoE.** 3 years' returns, S-election letter, shareholder eligibility, sales-tax nexus (voluntary disclosure before sale), payroll classification, §174 treatment, unclaimed property, 409A valuations, ERC claims, PTET elections, intercompany. Tax issues typically cost a price chip of 1-3x the exposure or an escrow [Est: research 03]. *Check:* an exposure schedule with USD amounts and fix status.
+skills/ma-tax-structuring/SKILL.md:72
+    ## Deferral tools (§1031, installment, OZ)
+skills/ma-tax-structuring/SKILL.md:76
+    | §1031 | Real property only (post-2017) held for investment or business; qualified intermediary required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
+skills/ma-tax-structuring/SKILL.md:77
+    | Installment §453 | Gain as payments received; interest at AFR | See Step 6 |
+skills/ma-tax-structuring/SKILL.md:78
+    | Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (§1400Z-2(b)(1)(B); tax due with the 2026 return); OZ 2.0: zones designated in 10-year rounds; first decennial determination date July 1, 2026; new rules apply to investments after 12/31/2026 (IRC §1400Z-1(c)(2)(C); OBBBA §70421) | Confirm cash for the 2026 liability |
+skills/ma-tax-structuring/SKILL.md:79
+    | QSBS §1045 | Reinvest within 60 days into QSBS | See `qsbs-1202-planning` |
+skills/ma-tax-structuring/SKILL.md:88
+    | LLC/partnership target | Interest sale; buyer step-up via §754/Rev. Rul. 99-6. |
+skills/ma-tax-structuring/SKILL.md:89
+    | Seller rolls >20% and wants deferral | F-reorg + §721 rollover into buyer partnership. |
+skills/ma-tax-structuring/SKILL.md:9
+    Not for ASC 805 purchase accounting (use purchase-price-allocation), the LOI economics (loi-term-sheet-builder),
+skills/ma-tax-structuring/SKILL.md:92
+    | Planned 12/31 closing | Evidence of fixed assets in service, §1060 schedule, estimated tax: run `tax-planning-meeting`. |
+skills/ma-tax-structuring/SKILL.md:98
+    - **Buyer step-up value** = Σ_t (incremental deductions_t × buyer rate) ÷ (1 + r)^t; goodwill/§197 over 15 years; equipment immediate under bonus.
+skills/ma-tax-structuring/evals/evals.json:10
+    "Recommends F-reorg or (h)(10) form and states Form 8023 deadline for (h)(10)"
+skills/ma-tax-structuring/evals/evals.json:30
+    "Stops and asks for Form 2553/IRS acceptance letter, shareholder list history, tax-basis balance sheet with recapture amounts, allocation, and state info",
+skills/purchase-price-allocation/SKILL.md:106
+    - Separate customer-list valuations while electing ASU 2014-18.
+skills/purchase-price-allocation/SKILL.md:108
+    - Buyer and seller 8594 mismatch; missed Form 8023 deadline.
+skills/purchase-price-allocation/SKILL.md:109
+    - Ignoring ASU 2021-08 contract liabilities (deferred revenue haircut).
+skills/purchase-price-allocation/SKILL.md:114
+    - Applying ASU 2014-18 without ASU 2014-02, or electing for one deal only.
+skills/purchase-price-allocation/SKILL.md:115
+    - Treating goodwill amortization as tax relevant: tax follows §197 regardless of book life.
+skills/purchase-price-allocation/SKILL.md:125
+    | Return due date | Form 8594 / 8883 workpapers | CPA; CFO signs off |
+skills/purchase-price-allocation/SKILL.md:134
+    - Research: `research/01-accounting-audit-controls.md` §2.7; `research/03-mna.md` §2.8. OBBBA depreciation items were not re-verified: see references file.
+skills/purchase-price-allocation/SKILL.md:19
+    Produces two allocations that must reconcile in their differences: the **book** PPA under ASC 805 (fair values, goodwill, opening balance sheet, deferred taxes) and the **tax** allocation under IRC section 1060 (Form 8594, classes I-VII). Audience: auditor, lender (covenant EBITDA after amortization), CPA preparing the return, and the valuation specialist.
+skills/purchase-price-allocation/SKILL.md:26
+    | Private company choosing goodwill amortization and ASU 2014-18 | Accounting policy memo wording → `technical-accounting-memo` |
+skills/purchase-price-allocation/SKILL.md:27
+    | Form 8594 / 8883 workpapers | Depreciation methods on stepped-up assets → `fixed-asset-tax-depreciation` |
+skills/purchase-price-allocation/SKILL.md:4
+    Builds the acquisition accounting and tax allocation for a lower-middle-market deal: ASC 805 business-vs-asset screen,
+skills/purchase-price-allocation/SKILL.md:40
+    | Elected accounting alternatives (ASU 2014-02, 2014-18) | `accounting-foundation-setup` election register | Yes | Ask; do not assume. |
+skills/purchase-price-allocation/SKILL.md:49
+    2. **Identify the acquirer and acquisition date** (when control transfers, ASC 805-10-25-6). *Check:* date matches the closing set; if different from the legal closing, document why.
+skills/purchase-price-allocation/SKILL.md:51
+    4. **Recognize and measure identifiable assets and liabilities** (ASC 805-20-25, 805-20-30): AR at fair value; inventory (finished goods at selling price less costs to sell and a reasonable profit on selling effort); PP&E; leases (ASC 842: liability at present value of remaining payments, ROU asset adjusted for off-market terms); contract liabilities per ASC 606 (ASU 2021-08, applies to all entities); deferred taxes (ASC 740: none for tax-basis step-up in asset deals; DTL on book-tax differences
+skills/purchase-price-allocation/SKILL.md:58
+    *Check:* the election register matches the PPA; separate customer-list valuations while claiming ASU 2014-18 is a finding.
+skills/purchase-price-allocation/SKILL.md:59
+    7. **Compute goodwill** = consideration + non-controlling interest + previously held interest − net identifiable assets. A negative amount is a bargain purchase: reassess every input before recognizing the gain (ASC 805-30-25-2 to 25-4). *Check:* goodwill ÷ consideration > 70-80% without intangible analysis invites auditor challenge.
+skills/purchase-price-allocation/SKILL.md:6
+    private-company alternatives (ASU 2014-18, ASU 2014-02 goodwill amortization), measurement period, and the tax allocation
+skills/purchase-price-allocation/SKILL.md:62
+    10. **Opening balance sheet and journals.** Day-1 consolidation entry: eliminate investment vs equity, record fair value step-ups, deferred taxes, intangible amortization schedule (customer relationships 7-15 years, trade name 5-15 years or indefinite, non-compete over term). Optional push-down accounting (ASC 805-50) when lenders require it. Disclosures for non-PBEs: nature, consideration, major classes, goodwill; pro forma is not required. *Check:* the opening balance sheet equals closing bala
+skills/purchase-price-allocation/SKILL.md:7
+    under IRC section 1060 and Form 8594 classes I-VII with the section 338(h)(10) and Form 8883 overlay. Use when a user says
+skills/purchase-price-allocation/SKILL.md:70
+    | Non-PBE with acquisitive growth planned | Elect ASU 2014-02 and 2014-18 up front (saves 30-50% of valuation cost [Est]) |
+skills/purchase-price-allocation/SKILL.md:75
+    | S-corp target, 338(h)(10) | Form 8023 by 15th day of 9th month after acquisition month; verify S status first |
+skills/purchase-price-allocation/SKILL.md:8
+    "purchase price allocation", "PPA", "ASC 805", "Form 8594", "goodwill", "opening balance sheet", "step-up". Not for choosing
+skills/purchase-price-allocation/SKILL.md:82
+    - Annual goodwill amortization (ASU 2014-02) = goodwill ÷ useful life (≤ 10 years)
+skills/purchase-price-allocation/SKILL.md:85
+    - §197 amortization per year = (class VI + class VII) ÷ 15
+skills/purchase-price-allocation/SKILL.md:90
+    Private alternatives (ASU 2014-18 and 2014-02): customer relationships and non-compete fold in; trade name stays: goodwill = 10,400 − 2,650 − 400 = **7,350**, amortized over 10 years = **735** per year; no customer-list or non-compete valuation needed.
+skills/purchase-price-allocation/SKILL.md:91
+    Tax at close: ADSP = 9,000 cash + 800 note + liabilities assumed 1,250 = **11,050** (earnout enters when paid). Class I 200; III 1,100; IV 900; V 1,700; VI 2,500; VII = 11,050 − 6,400 = **4,650**. §197 amortization = (2,500 + 4,650) ÷ 15 = **476.7**/yr; when the 600 earnout is paid it adds to class VII (supplemental Form 8594): (7,150 + 600) ÷ 15 = **516.7**/yr. The book-tax difference of 600 on goodwill reverses through the earnout.
+skills/purchase-price-allocation/SKILL.md:95
+    1. **Headline:** `Goodwill USD 5.25M (50.5% of USD 10.4M consideration) under full PPA; USD 7.35M with ASU 2014-18/2014-02 elections (USD 0.735M/yr amortization). Tax class VII USD 4.65M at close.`
+skills/purchase-price-allocation/SKILL.md:98
+    4. Tax: allocation schedule, Form 8594 draft workpaper (not filed), 8883/8023 timeline if applicable.
+skills/purchase-price-allocation/evals/evals.json:21
+    "query": "Same deal. Allocate for Form 8594 at closing: class I 200, III 1,100, IV 900, V 1,700, VI 2,500 and liabilities assumed 1,250. Earnout is contingent. What is class VII and annual 197 amortization, and what happens when the earnout is paid?",
+skills/purchase-price-allocation/evals/evals.json:27
+    "Earnout 600K adds to class VII when paid with a supplemental Form 8594; amortization becomes 516.7K"
+skills/purchase-price-allocation/evals/evals.json:38
+    "query": "Do the Form 8594 allocation for our acquisition. We paid about $10M.",
+skills/purchase-price-allocation/evals/evals.json:4
+    "query": "Asset deal: cash 9,000K, seller note FV 800K, earnout FV 600K. Cash 200, AR 1,100, inventory 900, equipment FV 1,700, AP 700, accruals 300, contract liabilities 250. Valued intangibles: customers 1,800, non-compete 300, trade name 400. Compute goodwill under full PPA and under ASU 2014-18/2014-02, and annual amortization.",
+skills/purchase-price-allocation/evals/evals.json:9
+    "With ASU 2014-18 and 2014-02 goodwill 7,350K, 735K/yr over 10 years",
+skills/purchase-price-allocation/references/tax-classes-and-forms.md:14
+    | VI | §197 intangibles other than goodwill and going concern: customer lists, non-competes, licenses, trade names, workforce | FMV |
+skills/purchase-price-allocation/references/tax-classes-and-forms.md:23
+    | Form 8594 Asset Acquisition Statement | Buyer and seller, each | Attached to the return for the year of sale; supplemental 8594 for later increases or decreases (earnout, true-up) |
+skills/purchase-price-allocation/references/tax-classes-and-forms.md:25
+    | Form 8883 | Old target and new target | With the returns for the year including the acquisition date |
+skills/purchase-price-allocation/references/tax-classes-and-forms.md:31
+    Seller prefers allocation to Class VII goodwill (capital gain) and away from Class IV inventory and recapture assets in Class V (ordinary income, §1245). Buyer prefers Class V (faster recovery: bonus depreciation, §179) over Class VI/VII (§197, 15-year straight-line). The purchase agreement should fix the allocation schedule and bind both parties; disputes go to an independent accountant. Mismatched Forms 8594 attract IRS notice.
+skills/purchase-price-allocation/references/tax-classes-and-forms.md:37
+    - Form 8594 applies to goodwill-bearing asset purchases including deemed asset purchases; confirm current instructions on irs.gov.
+skills/tax-compliance-calendar/SKILL.md:111
+    1. **Verdict line:** `Calendar built for 7 entities, 14 jurisdictions, tax year 2026. Next 60 days: 9 items, 2 Red (Form 941/W-2 on Feb 1, 2027; Dec 31 PTET payment for NJ). Cash due by Apr 15, 2027: USD 412,000 [Est].`
+skills/tax-compliance-calendar/SKILL.md:153
+    - Research: `research/02-tax.md` §2.1. Verify every date against irs.gov and the state DOR page on the date of use.
+skills/tax-compliance-calendar/SKILL.md:21
+    Produces one dated calendar per client (every entity, every jurisdiction, every owner-level dependency) with a named owner for each deadline, an extension decision date, and a cash view of payments due. Audience: the CFO, the outside CPA who files, and the CEO who signs. The calendar is the control: a missed date creates penalties under IRC §6651, §6656, §6698/§6699, §6721/§6722 and §6655 that no later skill can undo cheaply.
+skills/tax-compliance-calendar/SKILL.md:23
+    Governing rule: **a due date is computed, never remembered.** Start from the statutory rule (IRC §6072, §6081, §6655, §7503 weekend roll), apply it to the entity's fiscal year-end, then check the state rule. All 2026-specific values are in `references/rates-2026.md`.
+skills/tax-compliance-calendar/SKILL.md:41
+    | Prior-year returns and extension history (Form 7004/4868 filed?) | CPA, e-file acknowledgments | Yes | Assume nothing. Mark extension status "Unknown" and schedule the extension decision as a task. |
+skills/tax-compliance-calendar/SKILL.md:54
+    - Calendar-year 1120: 15th day of the 4th month = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027**. June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (Pub. L. 114-41 §2006(a)(3)(B)).
+skills/tax-compliance-calendar/SKILL.md:56
+    - If a date falls on a weekend or legal holiday, roll to the next business day (§7503). 2027 examples: Jan 31 is a Sunday so W-2/1099-NEC fall due **Feb 1, 2027**; Jul 31 (Sat) rolls to Aug 2; Oct 31 (Sun) rolls to Nov 1.
+skills/tax-compliance-calendar/SKILL.md:58
+    3. **Payments, not just filings.** Extensions extend filing, not payment (Form 7004 instructions; §6651(a)(2)).
+skills/tax-compliance-calendar/SKILL.md:59
+    - C-corp estimates (IRC §6655): 15th day of months 4, 6, 9, 12. 2026 installments: Apr 15, Jun 15, Sep 15, Dec 15 (§6655(c)(2); as of Dec 7, 2026 the Dec 15 installment has not passed: status "due in 8 days"). 2027: Apr 15, Jun 15, Sep 15, Dec 15.
+skills/tax-compliance-calendar/SKILL.md:60
+    - **Large corporation** (taxable income >= USD 1,000,000 in any of the 3 preceding years): prior-year safe harbor only for the first installment; the shortfall moves to installment 2 (§6655(d)(2), (g)(2); Reg. §1.6655-4). Others: lesser of 100% of current-year tax or 100% of prior-year tax.
+skills/tax-compliance-calendar/SKILL.md:61
+    - Owners (§6654(d)(1)(B)-(C)): 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI > USD 150,000; USD 75,000 if MFS). Q4 2026 individual estimate due **Jan 15, 2027 (Fri)**.
+skills/tax-compliance-calendar/SKILL.md:65
+    - W-2/W-3 and 1099-NEC: **Feb 1, 2027**. 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file). Reporting threshold for payments made after 2025: **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 indexation (see `references/rates-2026.md`).
+skills/tax-compliance-calendar/SKILL.md:66
+    - e-file required when the aggregate of all information returns is >= 10 (§6011(e)(5)(A)(iii); Reg. §301.6011-2(c)).
+skills/tax-compliance-calendar/SKILL.md:67
+    - Form 941: last day of the month after quarter end (Q4 2026: Feb 1, 2027; Form 941 may be filed Feb 10 if all deposits were timely). Form 940: Feb 1, 2027 (Feb 10 if all FUTA deposited). Form 945: Feb 1, 2027.
+skills/tax-compliance-calendar/SKILL.md:68
+    - Deposits: monthly depositor by the 15th of the next month; semiweekly Wed/Fri; next-day when accumulated liability >= USD 100,000 (§6302; Reg. §31.6302-1).
+skills/tax-compliance-calendar/SKILL.md:70
+    6. **Decide extensions on a date, not at the deadline.** Decision date = due date minus 30 days. Rule: file Form 7004 for **every** pass-through unless the K-1 package was complete by Mar 1 and all owners confirmed they will not extend; always extend a C-corp whose provision is not final by Mar 15. File the 7004 by the due date; an e-filed 7004 takes minutes and costs nothing. *Check:* each extension row carries the confirmation number.
+skills/tax-compliance-calendar/SKILL.md:78
+    | Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081(b); Form 7004 |
+skills/tax-compliance-calendar/SKILL.md:79
+    | C-corp provision not final by Mar 15 | Extend; pay estimated balance by Apr 15 | §6081(b); §6151 |
+skills/tax-compliance-calendar/SKILL.md:80
+    | Corporate taxable income >= USD 1,000,000 in any of last 3 years | "Large corporation": no prior-year safe harbor after installment 1 | §6655(d)(2), (g)(2) |
+skills/tax-compliance-calendar/SKILL.md:81
+    | Seasonal or lumpy income | Use annualized installment method, Form 2220 Schedule A | §6655(e) |
+skills/tax-compliance-calendar/SKILL.md:82
+    | Owner prior-year AGI > USD 150,000 | 110% prior-year safe harbor | §6654(d)(1)(C) |
+skills/tax-compliance-calendar/SKILL.md:83
+    | Aggregate information returns >= 10 | Must e-file all types | Reg. §301.6011-2 |
+skills/tax-compliance-calendar/SKILL.md:84
+    | Payee has no W-9 by first payment | Collect before pay; 24% backup withholding on reportable payments when the TIN is missing | §3406(a)(1) |
+skills/tax-compliance-calendar/SKILL.md:85
+    | Payroll lookback liability <= USD 50,000 | Monthly depositor | Reg. §31.6302-1(b)(2) |
+skills/tax-compliance-calendar/SKILL.md:93
+    - **Failure to file (corporate/individual)** = 5% of unpaid tax per month, max 25%; failure to pay 0.5% per month, max 25%; in a month where both apply FTF drops to 4.5% (§6651(a),(c)).
+skills/tax-compliance-calendar/SKILL.md:94
+    - **Failure to deposit** = 2% (1 to 5 days late), 5% (6 to 15), 10% (16+), 15% (if not deposited by the earlier of 10 days after the first §6303 delinquency notice or a §6861/§6862/§6331(a) demand) (§6656(b)(1)).
+skills/tax-compliance-calendar/evals/evals.json:20
+    "States 1065 is due Mar 15, 2027 (Monday) with Form 7004 extending to Sep 15, 2027",
+skills/tax-compliance-calendar/evals/evals.json:4
+    "query": "C-corp, calendar year. 2024 taxable income was $1.4M. Prior-year (2025) tax was $300,000. We now project 2026 tax of $500,000. What are the four 2026 estimated installments if we want to avoid the §6655 penalty?",
+skills/tax-compliance-calendar/references/rates-2026.md:33
+    | Dec 15, 2026 | Tue | Corporate 4th estimate (§6655(c)(2); not yet passed: due in 8 days from Dec 7) |
+skills/tax-compliance-calendar/references/rates-2026.md:39
+    | Mar 15, 2027 | Mon | 1065, 1120-S, K-1s; 7004 extension; S election for 2027 (Form 2553) |
+skills/tax-compliance-calendar/references/rates-2026.md:57
+    - Underpayment interest rate: set quarterly; **verify the Q1 2027 rate** before computing §6654/§6655 interest.
+skills/entity-governance-calendar/SKILL.md:113
+    - S-corp with an ineligible shareholder (terminated election) or no timely Form 2553.
+skills/entity-governance-calendar/SKILL.md:149
+    - FinCEN, Beneficial Ownership Information Reporting: https://www.fincen.gov/boi ; Federal Register, "Beneficial Ownership Information Reporting Requirement Revision," Aug 14, 2026, doc 2026-16576 (text read at govinfo.gov 2026-12-08: "This rule is effective August 14, 2026"). **Verify current as of 2026-12-07.**
+skills/entity-governance-calendar/SKILL.md:150
+    - Delaware Division of Corporations: https://corp.delaware.gov/paytaxes/ (read 2026-12-08: March 1 due date, USD 175/USD 400 minimums, USD 200,000/250,000 caps, USD 50 fee, USD 200 + 1.5% per month; 8 Del. C. §§502, 503; 6 Del. C. §18-1107: USD 400 LLC tax due June 1). The corp.delaware.gov FAQ page still shows USD 300; the Code and the LLC tax page show USD 400.
+skills/entity-governance-calendar/SKILL.md:152
+    - Research: `research/06-strategic-cfo-holdco.md` §2.20.
+skills/entity-governance-calendar/SKILL.md:50
+    1. **Build the entity register.** One row per entity: EIN, state of formation, type, tax classification (check Form 2553 or 8832 acceptance letters), owners, bank accounts, registered agents, foreign qualifications, status. Reconcile to the org chart, cap tables and filed returns. *Check:* every EIN on a filed return appears in the register; every register entity has a return or an "inactive" note.
+skills/entity-governance-calendar/SKILL.md:52
+    3. **Populate the federal anchor dates** (calendar-year entities; shift for FYE; weekend/holiday dates move to the next business day under IRC §7503): partnership and S-corp returns March 15 (15th day of the 3rd month); C-corp April 15 (4th month); extension Form 7004 gives 6 months (partnership/S-corp to September 15, C-corp to October 15); Form 5500 July 31 for calendar plan years (Form 5558 extends to October 15); payroll items belong to `tax-compliance-calendar`. *Check:* each date is comput
+skills/entity-governance-calendar/SKILL.md:53
+    4. **Populate the state and entity items per state** from `references/dates-and-state-rules.md`: Delaware, California, Texas, New York, and each state in which the client operates. Delaware corporations: annual report and franchise tax due **March 1**; Delaware LLCs, LPs and GPs: **USD 400 annual tax due June 1** (Del. Code tit. 6 §18-1107(b)-(c); raised from USD 300 by 85 Del. Laws c. 273; the tax for a year is paid the following June 1, so confirm whether the payment due is the USD 300 or USD 
+skills/entity-governance-calendar/SKILL.md:54
+    5. **Pick the Delaware franchise tax method every year.** The state's notice defaults to the Authorized Shares Method, which is usually the higher number for companies with many authorized shares and few issued. Compute both and file on the lower: Authorized Shares (USD 175 minimum; up to 5,000 shares USD 175; 5,001-10,000 USD 250; each additional 10,000 shares or portion USD 85) vs Assumed Par Value Capital (USD 400 per USD 1M of assumed par value capital, minimum USD 400). Maximum USD 200,000 
+skills/entity-governance-calendar/SKILL.md:55
+    6. **Governance items.** Annual shareholder/member meeting or written consent (elect directors/managers/officers, ratify prior acts, approve key matters); minute book current; stock ledger reconciled to the cap table (Carta); operating agreement amended after ownership changes; bank signer resolutions current; S-corp eligibility monitored (Form 2553 timely; shareholders eligible; one class of stock); intercompany agreements dated and signed; related-party loan notes current. *Check:* each entity
+skills/entity-governance-calendar/SKILL.md:57
+    8. **Other recurring items.** Registered agent renewal and address changes; foreign qualification review (where the entity has employees, property, or regular business); business, professional and DOT licenses; sales-tax nexus review annually (economic nexus commonly USD 100,000 or 200 transactions, *South Dakota v. Wayfair*, 585 U.S. 162 (2018); thresholds vary by state); insurance renewals (GL, workers' comp audit, D&O, cyber); trademark and domain/SSL renewals; **UCC-1 lapse** at 5 years, con
+skills/entity-governance-calendar/SKILL.md:82
+    | Delaware LLC with no activity | Still owes the annual tax (USD 400 under current 6 Del. C. §18-1107(b)) each June 1 until cancelled; evaluate cancellation if dormant |
+skills/entity-governance-calendar/SKILL.md:94
+    - **Late cost (Delaware)** = USD 200 penalty + 1.5% interest per month on tax and penalty (8 Del. C. §502(c); corp.delaware.gov)
+skills/entity-governance-calendar/evals/evals.json:18
+    "States U.S.-formed LLCs are exempt under the FinCEN final rule published Aug 14, 2026 (effective Aug 14, 2026), permanently adopting the March 2025 IFR",
+skills/entity-governance-calendar/evals/evals.json:29
+    "Delaware LLC annual tax USD 400 (6 Del. C. §18-1107(b)) due Jun 1, 2027 (Tuesday); no annual report",
+skills/entity-governance-calendar/references/dates-and-state-rules.md:10
+    Weekend rule: if a due date falls on Saturday, Sunday or a legal holiday, the filing is timely on the next business day for federal items (IRC §7503); state rules differ, so confirm each.
+skills/entity-governance-calendar/references/dates-and-state-rules.md:18
+    | Form 1065, 1120-S, K-1s | Mar 15 | Mon | Mar 15 | 7004 extends 6 months to Sep 15 |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:19
+    | Form 1120, individual returns, Q1 estimates | Apr 15 | Thu | Apr 15 | 7004 extends to Oct 15 |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:20
+    | Form 941 Q1 | Apr 30 | Fri | Apr 30 | |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:21
+    | Form 5500 (calendar plan year) | Jul 31 | Sat | Aug 2 | 5558 extends to Oct 15 |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:22
+    | Form 941 Q2 / Q3 | Jul 31 / Oct 31 | Sat / Sun | Aug 2 / Nov 1 | |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:31
+    | LLC / LP / GP annual tax | USD 400, due Jun 1 (2027: Tuesday); no annual report; USD 200 penalty + 1.5%/month | VERIFIED: 6 Del. C. §18-1107(b),(c),(e) (85 Del. Laws c. 273; earlier USD 300). Which tax year first carries USD 400 not stated in the Code text; confirm with the Division |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:32
+    | Authorized Shares Method | USD 175 min (<=5,000 shares); USD 250 (5,001-10,000); +USD 85 per additional 10,000 or portion; cap USD 200,000 | VERIFIED 8 Del. C. §503(a)(1),(c) |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:34
+    | Late payment | USD 200 penalty + 1.5% interest per month on tax and penalty | VERIFIED 8 Del. C. §502(c); corp.delaware.gov |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:56
+    | UCC-1 | Lapses at 5 years; continuation filed within 6 months before lapse (UCC §9-515) | 90 days |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:66
+    | Delaware March 1 / June 1 / USD 400 | Verified at 8 Del. C. §502(a), 6 Del. C. §18-1107; corp.delaware.gov |
+skills/entity-governance-calendar/references/dates-and-state-rules.md:67
+    | Delaware tax formulas and minimums | Verified at 8 Del. C. §503(a)-(c) |
+skills/equity-incentive-design/SKILL.md:120
+    6. **Not checked:** e.g. "§1061 applicability not confirmed by counsel", "ASU 2024-01 scope conclusion pending auditor".
+skills/equity-incentive-design/SKILL.md:131
+    - Profits interests granted to non-employee consultants without an ASC 718 analysis.
+skills/equity-incentive-design/SKILL.md:156
+    - OBBBA (P.L. 119-21 §70431): §1202 amendments, verified in 26 U.S.C. §1202 (tiers 50/75/100% at 3/4/5 years, USD 15M / USD 75M, indexed for tax years beginning after 2026; acquisition after the enactment date, 4 Jul 2025).
+skills/equity-incentive-design/SKILL.md:158
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.18; `research/01-accounting-audit-controls.md` §2.5; `research/02-tax.md` §2.11.
+skills/equity-incentive-design/SKILL.md:19
+    Produces the instrument recommendation memo, the dilution and payout waterfall at three exit values, the award term sheet, the approval resolutions, and the tax and accounting checklist. Audience: owners and board, the key managers receiving awards, tax counsel and the CPA (who sign off), and the auditor (ASC 718).
+skills/equity-incentive-design/SKILL.md:28
+    | Pool sizing and payout illustration | Expense recognition memo, auditor-ready → `technical-accounting-memo` (ASC 718 reference) |
+skills/equity-incentive-design/SKILL.md:52
+    - **C-corp:** ISOs/NSOs, restricted stock with §83(b), phantom, SARs; RSUs rare in private companies (double-trigger).
+skills/equity-incentive-design/SKILL.md:55
+    3. **Valuation to set the threshold or strike.** Options and SARs: strike ≥ FMV at grant. Safe harbor presumption: independent appraisal dated within 12 months before grant with no material event since (Reg. §1.409A-1(b)(5)(iv)(B)(2)(i); start-up illiquid stock, (iv)(B)(2)(iii)). Refresh on: priced round, term sheet or LOI, material customer win/loss, > 20-25% change in run-rate or forecast `[Est]`, new debt or large distribution, key departure. Profits interests: a liquidation-value analysis se
+skills/equity-incentive-design/SKILL.md:56
+    4. **Profits interest mechanics** (Rev. Proc. 93-27; Rev. Proc. 2001-43):
+skills/equity-incentive-design/SKILL.md:59
+    - Documents: LLC agreement amendment creating profits-interest units with a distribution threshold; vesting 4-5 years and/or on a sale event; forfeiture; repurchase rights; drag/tag; transfer limits; tax distributions; capital-account book-ups (Reg. §1.704-1(b)(2)(iv)(f)).
+skills/equity-incentive-design/SKILL.md:6
+    waterfall at 1x/2x/3x exit values, and sets the 409A, ASC 718, 83(b) and QSBS hooks. Use when a user says "profits
+skills/equity-incentive-design/SKILL.md:60
+    - Holder is a partner: K-1, self-employment tax where applicable, estimated payments; cannot also be a W-2 employee of the same partnership for that service (Rev. Rul. 69-184). §1061 (3-year rule) targets applicable partnership interests (investment funds); operating-business awards are usually outside, counsel confirm.
+skills/equity-incentive-design/SKILL.md:62
+    5. **Phantom equity and SARs and §409A.**
+skills/equity-incentive-design/SKILL.md:64
+    - **SARs:** exempt from 409A when on service-recipient (common) stock, strike ≥ FMV at grant, no deferral feature beyond exercise (Reg. §1.409A-1(b)(5)(i)(B)). Cash or stock settlement.
+skills/equity-incentive-design/SKILL.md:88
+    | Award to non-employee consultant | ASC 718 still applies (ASU 2018-07) | Include in memo |
+skills/equity-incentive-design/SKILL.md:9
+    (equity-round-economics), the ASC 718 memo (technical-accounting-memo), or cash bonus design (sales-comp-margin-design).
+skills/equity-incentive-design/SKILL.md:97
+    - `ASC 718 annual expense (straight-line) = grant-date fair value × shares ÷ service years`
+skills/equity-incentive-design/evals/evals.json:7
+    "Chooses profits interest with threshold 20M under Rev. Proc. 93-27 / 2001-43",
+skills/equity-incentive-design/references/instrument-matrix.md:11
+    | Instrument | Entity | Tax to holder at grant | Tax to holder later | Company deduction | 409A | QSBS | ASC 718 class |
+skills/equity-incentive-design/references/instrument-matrix.md:13
+    | Profits interest | LLC (partnership) | None if Rev. Proc. 93-27 / 2001-43 met; protective 83(b) | Capital gain/loss and K-1 allocations; SE tax may apply | None at grant (condition of 2001-43) | Generally outside if a bona fide partner interest `[counsel confirm]` | No (until C-corp conversion) | Typically equity, within scope after ASU 2024-01 analysis |
+skills/equity-incentive-design/references/instrument-matrix.md:21
+    - Second class of stock turns on governing provisions (Reg. §1.1361-1(l)(1)-(2)). Deferred-comp phantom or SAR plans are not outstanding stock if: no voting rights, unfunded and unsecured promise to pay, issued to an employee or independent contractor in connection with services (and not excessive), under a plan where the holder is not taxed currently (Reg. §1.1361-1(b)(4)(i)-(iv)).
+skills/equity-incentive-design/references/instrument-matrix.md:22
+    - Call options are a second class only if substantially certain to be exercised and strike is substantially below FMV; strike at least 90% of FMV is a safe harbor (Reg. §1.1361-1(l)(4)(iii)(C)).
+skills/equity-incentive-design/references/instrument-matrix.md:23
+    - Restricted stock is not outstanding stock until the 83(b) election or vesting (Reg. §1.1361-1(b)(3)).
+skills/equity-incentive-design/references/instrument-matrix.md:32
+    - QSBS tiers and caps: verified in 26 U.S.C. §1202 (release point 119-154). §1045: more than 6 months, 60-day replacement.
+skills/equity-incentive-design/references/instrument-matrix.md:34
+    - Reg. §1.1361-1 paragraph cites: verified against eCFR (2026-12-01 version).
+skills/qsbs-1202-planning/SKILL.md:116
+    6. **Not checked:** state conformity if the resident state was not provided; the §1045 interaction with the post-7/4/2025 tiers.
+skills/qsbs-1202-planning/SKILL.md:122
+    - Redemption or buyback within the §1202(c)(3) windows of a new issuance (4 years beginning 2 years before; 2 years beginning 1 year before).
+skills/qsbs-1202-planning/SKILL.md:132
+    - Believing §1045 is a free reset of the clock; it preserves the holding period (§1223(13)) but §1202(a)(6)(B) likely carries the old stock's acquisition date and regime to the replacement stock.
+skills/qsbs-1202-planning/SKILL.md:143
+    | At sale | Computation and Form 8949 support | CPA |
+skills/qsbs-1202-planning/SKILL.md:150
+    - Rates: `references/rates-2026.md`. Research corpus: `research/02-tax.md` §2.11.
+skills/qsbs-1202-planning/SKILL.md:18
+    # QSBS §1202 Planning
+skills/qsbs-1202-planning/SKILL.md:29
+    | Diligence request for a §1202 opinion support file | Exit planning → `exit-readiness-program` |
+skills/qsbs-1202-planning/SKILL.md:38
+    | Aggregate gross assets (cash plus aggregate adjusted bases of other property, with contributed property taken at FMV, §1202(d)(2)) at all times before, and immediately after, each issuance | Balance sheets, 409A, term sheets | Yes | STOP. No test without it. |
+skills/qsbs-1202-planning/SKILL.md:4
+    Tests whether stock qualifies as QSBS under IRC §1202 and quantifies the exclusion under the post-OBBBA tiers
+skills/qsbs-1202-planning/SKILL.md:57
+    2. **Test the original issuance.** Stock acquired at original issue directly from the corporation for money, property (other than stock), or services (§1202(c)(1)(B)). Secondary purchases do not qualify except by gift, inheritance, or distribution from a partnership that held it. *Check:* each lot has an issuance date and consideration; services-issued stock has an 83 date/value.
+skills/qsbs-1202-planning/SKILL.md:58
+    3. **Test the gross-asset limit at each issuance.** Aggregate gross assets must not exceed USD 75M at all times before the issuance (§1202(d)(1)(A)) and immediately after it, counting the cash received in the issuance (§1202(d)(1)(B)), for stock issued after 7/4/2025 (USD 50M for earlier stock; the USD 75M is indexed after 2026, §1202(d)(4)). "Aggregate gross assets" = cash plus the aggregate adjusted bases of other property; contributed property is measured at FMV at contribution (§1202(d)(2)(A
+skills/qsbs-1202-planning/SKILL.md:59
+    4. **Test the active business** (§1202(e)): ≥80% of assets by value used in an active qualified trade or business during substantially all of the holding period. Excluded fields (§1202(e)(3)): health, law, engineering, architecture, accounting, actuarial science, performing arts, consulting, athletics, financial services, brokerage, banking, insurance, financing, leasing, investing, farming, depletable-resource production or extraction (mining, oil and gas), hotels, motels, restaurants, and any 
+skills/qsbs-1202-planning/SKILL.md:6
+    then plans stacking by gift, §1045 rollover, conversion traps, and the documentation file. Use when a user says
+skills/qsbs-1202-planning/SKILL.md:61
+    6. **Compute the exclusion by sale date** (Formulas). Per holder, per issuer: eligible gain cap = greater of USD 15M (indexed for tax years beginning after 2026) or 10x aggregate adjusted basis of QSBS disposed of in the year, less eligible gain from the same issuer taken in prior years (§1202(b)(1), (b)(4)(B), (b)(5)). Percentage by holding period: <3 yrs 0%; ≥3 yrs 50%; ≥4 yrs 75%; ≥5 yrs 100%. Stock acquired after 9/27/2010 and on or before 7/4/2025 keeps the 100% exclusion only when held mor
+skills/qsbs-1202-planning/SKILL.md:63
+    - **Stacking:** each taxpayer has its own cap. Gifts of QSBS to non-grantor trusts or family members keep the donor's holding period (§1202(h)(2)(A); §1223(2)) and give the donee its own USD 15M cap; completed gifts only, with gift-tax return and valuation; grantor trusts do not multiply the cap (the grantor is the taxpayer). Anti-abuse: substance, no retained control, and no prearranged sale (step-transaction). Pass-through holders: partners/members get their share only for interests held when 
+skills/qsbs-1202-planning/SKILL.md:64
+    - **§1045 rollover:** if sold after >6 months but before the exclusion applies, reinvest in replacement QSBS within 60 days; defers gain; basis reduced; holding period tacks for the §1202(a) tiers (§1223(13), which excludes tacking only for §1202(a)(2) and (c)(2)(A)); the >6-month test is applied without tacking (§1045(b)(4)(A)); basis reduced by the deferred gain (§1045(b)(3)). **Interaction with the new tiers is unresolved:** §1202(a)(6)(B) fixes the acquisition date as the first day the stock
+skills/qsbs-1202-planning/SKILL.md:65
+    - **LLC conversion:** stock received for property is treated as acquired on the exchange date, with basis for §1202 purposes not less than the property's FMV (§1202(i)(1)); pre-conversion appreciation is taxed. Convert before value accumulates.
+skills/qsbs-1202-planning/SKILL.md:66
+    - **S-corp converting to C:** stock issued while the corporation was an S corporation is not QSBS (§1202(c)(1), (d)(1)); only stock issued after the conversion can qualify, so issue new stock after the conversion and run the gross-asset test at that issuance.
+skills/qsbs-1202-planning/SKILL.md:73
+    - Any gift program: gift-tax return (Form 709), valuation, trust drafting, and anti-abuse analysis are counsel's, not this skill's.
+skills/qsbs-1202-planning/SKILL.md:76
+    - Gross assets within 15% of USD 75M at an issuance: counsel confirms the measurement (§1202(d)(2): cash plus adjusted basis; FMV for contributed property) and the controlled-group aggregation (§1202(d)(3), more than 50% test).
+skills/qsbs-1202-planning/SKILL.md:77
+    - §1045 rollovers: counsel confirms the replacement stock qualifies and how the new tiers apply to it.
+skills/holdco-operating-model/SKILL.md:111
+    | Same loan at 0% | Foregone interest 2,000,000 × 4.00% = **80,000 / yr**, imputed under §7872 or reallocated under §482 |
+skills/holdco-operating-model/SKILL.md:138
+    - Assuming §7872 is the only rule: related-party loans fall under §482 and state rules too.
+skills/holdco-operating-model/SKILL.md:154
+    - Delaware General Corporation Law §§170, 173; Delaware LLC Act §18-607; Uniform Voidable Transactions Act.
+skills/holdco-operating-model/SKILL.md:155
+    - ASC 810 (eliminations; see `holdco-consolidation-pack`).
+skills/holdco-operating-model/SKILL.md:156
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.13; `research/04-treasury-capital-risk.md` §2.16; `research/02-tax.md` §2.18.
+skills/holdco-operating-model/SKILL.md:28
+    | Setting management fee or cost allocation | Transfer-pricing benchmarking, §482 memo → `intercompany-transfer-pricing` |
+skills/holdco-operating-model/SKILL.md:42
+    | Current month AFR table (short ≤3 yrs, mid >3-9, long >9) | IRS monthly Rev. Rul. (irs.gov) | For loans | STOP. Never use a remembered rate. |
+skills/holdco-operating-model/SKILL.md:52
+    - S-corp: one class of stock, ≤ 100 eligible shareholders, no entity owners; QSub (§1361(b)(3), Form 8869) makes 100%-owned subs disregarded. A partnership cannot own S-corp stock.
+skills/holdco-operating-model/SKILL.md:53
+    - C-corp: consolidated return under §§1501-1504 at 80% vote and value (Forms 1122/851); QSBS potential on original-issue stock.
+skills/holdco-operating-model/SKILL.md:59
+    - **Services cost method** (Reg. 1.482-9(b)): cost with no markup, available only for covered services: specified covered services listed by IRS revenue procedure, or low margin covered services (median comparable markup on total services costs of 7% or less, Reg. §1.482-9(b)(3)); excluded activities (manufacturing, R&D, financial transactions, etc., §1.482-9(b)(4)) and services that contribute significantly to key competitive advantages or fundamental risks (business judgment rule, §1.482-9(b)(
+skills/holdco-operating-model/SKILL.md:66
+    - **Rate:** stated interest ≥ the applicable federal rate for the term, compounding per the AFR table in force on the day the loan is made (term loans use the rate at origination; demand loans use the blended rate). IRC §7872 imputes interest on below-market loans (gift, compensation-related, corporation-shareholder, tax-avoidance and other loans per Reg.). Seller-financed sales use §1274(d). For loans between related entities that are not within §7872, Reg. 1.482-2(a)(2)(iii)(B) provides a safe
+skills/holdco-operating-model/SKILL.md:67
+    - **De minimis:** §7872(c)(3) exception (USD 10,000 for compensation-related and corporation-shareholder loans; §7872(c)(2) is the gift-loan exception) are narrow and fail with a tax-avoidance principal purpose; do not rely on them for portfolio loans.
+skills/holdco-operating-model/SKILL.md:68
+    - **Debt vs equity:** apply the §385 factors (note, fixed maturity, interest, subordination, ability to repay, intent). Intercompany balances that never settle risk recharacterization.
+skills/holdco-operating-model/SKILL.md:72
+    9. **Upstreaming limits.** Before any dividend/distribution up: (a) opco lender restricted-payments test (no Default, pro forma FCCR ≥ threshold, liquidity ≥ USD X) via `covenant-compliance-tracker`; (b) state solvency (DGCL §§170/173, DLLCA §18-607) and UVTA; (c) minority holders; (d) pass-through tax distributions (estimated tax dates 15 Apr, 15 Jun, 15 Sep, 15 Jan). Never upstream from an opco in default or insolvent. *Check:* each upstream has a signed test sheet.
+skills/holdco-operating-model/SKILL.md:84
+    | Intercompany note rate < AFR for term | Reprice or document §7872 consequence | Fix before year-end |
+skills/holdco-operating-model/SKILL.md:95
+    - `Imputed interest (below-market loan) = principal × (AFR − stated rate) × days/365`, §7872 term loan simplified.
+skills/holdco-operating-model/references/intercompany-agreements.md:18
+    - Principal, currency, rate (not below AFR for the term bucket on the origination date; record the Rev. Rul. month), compounding, day count.
+skills/holdco-operating-model/references/intercompany-agreements.md:25
+    - Shared employee / PEO / common paymaster (§3121(s)) agreement.
+skills/qbi-199a-planning/SKILL.md:122
+    - Rental activity treated as QBI without §162 support or the safe harbor.
+skills/qbi-199a-planning/SKILL.md:134
+    - Using book wages rather than the §199A(b)(4) W-2 wages (Box 1 plus elective deferrals) attributable to the business for the limit.
+skills/qbi-199a-planning/SKILL.md:135
+    - Forgetting that the USD 400 minimum requires material participation (§469(h)).
+skills/qbi-199a-planning/SKILL.md:151
+    - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.14.
+skills/qbi-199a-planning/SKILL.md:17
+    # QBI §199A Planning
+skills/qbi-199a-planning/SKILL.md:19
+    Produces the 2026 QBI deduction by owner and by trade or business, the binding limitation (taxable income cap, wage/UBIA limit, SSTB reduction), and a ranked list of levers with USD effects. Audience: owners and the CPA preparing the return. The governing principle: **every planning lever that lowers QBI (retirement, PTET, bonus, §179, self-employed health insurance) or changes wages must be run through the §199A formula, not valued at the gross marginal rate.**
+skills/qbi-199a-planning/SKILL.md:37
+    | W-2 wages paid by each business (§199A(b)(4): the §6051(a)(3) and (8) amounts, i.e. Box 1 wages plus elective deferrals, allocable to QBI and timely filed with SSA), UBIA of qualified property | Payroll (Gusto), fixed-asset register | Yes | STOP. Wages for an S-corp include owner W-2. |
+skills/qbi-199a-planning/SKILL.md:4
+    Computes and optimizes the §199A qualified business income deduction under the permanent post-OBBBA rules:
+skills/qbi-199a-planning/SKILL.md:56
+    3. **Compute the deduction per business** (Formulas), then combine: total = Σ per-business deductions (+ 20% of qualified REIT dividends and PTP income) limited to 20% × (taxable income − net capital gain). Add the USD 400 minimum deduction where total QBI from businesses in which the taxpayer materially participates is ≥ USD 1,000 (§199A(i)(1)-(2); both amounts indexed for years beginning after 2026, §199A(i)(3)). *Check:* the result equals the return software output within USD 1; reconcile dif
+skills/qbi-199a-planning/SKILL.md:62
+    - **PTET, bonus, §179:** reduce QBI.
+skills/qbi-199a-planning/SKILL.md:66
+    7. **Document and flag.** Classification memo, aggregation statement, wage allocation. *Check:* K-1 reporting of W-2 wages and UBIA (Form 1120-S K-1 Box 17 code V; Form 1065 K-1 Box 20 code Z) matches.
+skills/qbi-199a-planning/SKILL.md:71
+    - Rental activities: the §162 trade-or-business conclusion (and the Rev. Proc. 2019-38 statement) is the CPA's.
+skills/qbi-199a-planning/SKILL.md:87
+    | Planned bonus/§179 reducing QBI | Compare the deduction lost × 37% against the deduction gained; usually bonus still wins, but check the wage-limited case. |
+skills/revenue-recognition-606/SKILL.md:152
+    - Research: `research/01-accounting-audit-controls.md` §2.3; `research/00-ecosystem.md` §5.5 (pre-signature review list: acceptance clauses, termination for convenience, milestone fees, material rights, extended terms, side letters; collectibility is not a substitute for a price-concession analysis).
+skills/revenue-recognition-606/SKILL.md:17
+    # Revenue Recognition (ASC 606)
+skills/revenue-recognition-606/SKILL.md:30
+    | Capitalized commission roll-forward (ASC 340-40) | SaaS ARR/NRR metrics → `private-equity:unit-economics` |
+skills/revenue-recognition-606/SKILL.md:4
+    Performs ASC 606 contract analysis for private companies: the five steps, SaaS/license/services/product playbooks,
+skills/revenue-recognition-606/SKILL.md:5
+    principal vs agent, variable consideration and the constraint, contract modifications, ASC 340-40 commissions, and
+skills/revenue-recognition-606/SKILL.md:6
+    the rev-rec waterfall that ties deferred revenue to the GL. Use when a user says "ASC 606", "how do we recognize
+skills/revenue-recognition-606/SKILL.md:61
+    13. **Disclosure draft.** Disaggregation, contract balances (opening/closing contract assets and liabilities, revenue recognized from opening liability), significant judgments, and policy elections. Non-PBEs may omit certain disclosures (e.g., remaining performance obligation detail where an expedient applies; interim 606 disclosures): confirm current text in ASC 606-10-50 before omitting. *Check:* each omission cites the paragraph that allows it.
+skills/revenue-recognition-606/SKILL.md:66
+    - **Professional services.** T&M: right-to-invoice expedient. Fixed fee: over time, cost-to-cost or hours, estimate-at-completion reviewed monthly. Loss contracts: assess ASC 450 / 340-40 impairment (606 has no onerous-contract provision). Retainers: stand-ready, ratable.
+skills/revenue-recognition-606/references/contract-checklist-and-waterfall.md:1
+    # ASC 606 contract checklist and waterfall layout
+skills/revenue-recognition-606/references/contract-checklist-and-waterfall.md:11
+    | # | Question | Answer | Contract § | ASC |
+skills/revenue-recognition-606/references/contract-checklist-and-waterfall.md:30
+    Acceptance clauses; termination for convenience; contingent or milestone fees (constraint); material rights; extended payment terms (financing); side letters; rights of return; most-favored-customer; uncapped credits. Disputes concentrate at step 2 (distinctness) and step 4 (SSP allocation). Source: research/00 §5.5.
+skills/quality-of-earnings/SKILL.md:106
+    | Adjustment ratio = total mgmt adjustments ÷ reported EBITDA | < 10% | 10-25% normal; > 25% line-by-line proof; > 40% re-underwrite | research `03` §2.3 [Est] |
+skills/quality-of-earnings/SKILL.md:108
+    | Proof-of-cash unexplained | ≤ 1% monthly revenue | > 2% | §2.5 [Est] |
+skills/quality-of-earnings/SKILL.md:119
+    | Operating leases under ASC 842 | | | Usually excluded; include finance leases only |
+skills/quality-of-earnings/SKILL.md:209
+    - Research corpus: `research/03-mna.md` §2.3-2.5; `research/00-ecosystem.md` §5.4 (CaseMark taxonomy, Anthropic dd-checklist).
+skills/quality-of-earnings/SKILL.md:54
+    2. **Proof of cash**, monthly, 24 months (12 minimum). For each bank account and month: opening bank cash + deposits − disbursements = closing bank cash; then bridge book receipts to deposits (book revenue ± ΔAR ± Δdeferred revenue ± Δsales-tax payable − non-revenue deposits: loans, owner contributions, inter-account transfers) and book disbursements to bank disbursements (± ΔAP, ± accruals, − owner personal draws). *Check:* unexplained variance ≤ 1% of monthly revenue and no single unexplained 
+skills/quality-of-earnings/SKILL.md:56
+    4. **Revenue quality (ASC 606).**
+skills/quality-of-earnings/SKILL.md:71
+    - Cross-check: NWC % of revenue (distribution/manufacturing 8-20%, services 5-12%, subscription near zero or negative) and DSO/DIO/DPO trends [Est, research `03` §2.4].
+skills/quality-of-earnings/SKILL.md:92
+    | Cut-off and revenue timing | Invoice-level proof; adjust to period of performance (ASC 606) | n/a: diligence adjustment, not optional |
+skills/quality-of-earnings/SKILL.md:94
+    | Capitalized costs that should be expensed | Compare to capitalization policy; ASC 360/350-40 | n/a |
+skills/quality-of-earnings/references/data-request-list.md:32
+    - Federal and state returns 3 years; M-1/M-3 workups; IRS and state notices; S-election (Form 2553) and IRS acceptance letter
+skills/cost-of-capital/SKILL.md:160
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.14; `research/06-strategic-cfo-holdco.md` §2.12, §2.17. Verify current as of 2026-12-07.
+skills/cost-of-capital/SKILL.md:31
+    | Rate for an equity award valuation | 409A / ASC 718 inputs → `equity-incentive-design`, `technical-accounting-memo` |
+skills/cost-of-capital/SKILL.md:51
+    1. **State the purpose and the premise.** Internal hurdle: the build-up below. Third-party-reviewed value (fairness opinion, ASC 820/805 work): the same inputs but the valuation firm owns the final rate; this skill prepares the challenge, not the opinion. *Check:* the purpose line is on the first tab.
+skills/cost-of-capital/SKILL.md:68
+    9. **WACC** = `E/V × Ke + D/V × Kd × (1 − t)`. Sanity band: LMM private-company WACC 11–18% `[Est]` (practitioner range, research 04 §2.14). Outside the band, re-examine size and CSRP before accepting.
+skills/cost-of-capital/SKILL.md:71
+    12. **Cross-check against market.** LMM buyer return expectations are 20–30% levered equity IRR and 12–18% unlevered `[Est]` (research 04 §2.14). A WACC far outside the band needs a one-line reason.
+skills/cost-of-capital/SKILL.md:8
+    financial-analysis:dcf-model / lbo-model), project NPV memos (business-case-evaluator), or 409A/ASC 718
+skills/cost-of-capital/references/inputs-and-benchmarks.md:33
+    - §174A domestic R&E currently deductible for tax years beginning after 31 Dec 2024.
+skills/covenant-compliance-tracker/SKILL.md:104
+    Typical market levels, used only to sense-check a draft term sheet and never to test compliance ([Est]; practitioner ranges, research `04` §2.7):
+skills/covenant-compliance-tracker/SKILL.md:148
+    2. **Covenant dashboard table:** test | agreement § | required | actual | ratio headroom | EBITDA cushion (USD and %) | status | next test date | forecast status.
+skills/covenant-compliance-tracker/SKILL.md:184
+    | Annual audit | ASC 470 / 205-40 classification memo | CFO and auditor |
+skills/covenant-compliance-tracker/SKILL.md:193
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.7–2.8; `research/06-strategic-cfo-holdco.md` §2.9.
+skills/covenant-compliance-tracker/SKILL.md:20
+    Produces the quarterly (or monthly) covenant test, measured against the credit agreement and not against management's EBITDA. It also produces a forward view showing which covenant binds first and when. Audience: CFO, lender, board, and the auditor, because covenant status drives debt classification under ASC 470-10-45 and the going-concern evaluation under ASC 205-40.
+skills/covenant-compliance-tracker/SKILL.md:64
+    2. **Reconcile the starting point.** Tie TTM net income, interest, taxes and D&A to the closed trial balances for each of the 4 quarters (or 12 months). Confirm the reporting basis matches the agreement's accounting-terms clause (frozen GAAP, ASC 842 treatment). *Check:* the TTM figures recompute from the period TBs within USD 1.
+skills/covenant-compliance-tracker/SKILL.md:99
+    | Actual breach | **Breach** | Give notice within the agreement's window (often 5 business days from knowledge). Decide on equity cure vs waiver vs amendment. Run the ASC 470 / 205-40 check. Map cross-defaults. |
+skills/client-context-setup/SKILL.md:119
+    - Per-client context pattern from Headcount, F3-Insights and anthomakr finance-team-template (research `00` §3, §6).
+skills/client-context-setup/SKILL.md:121
+    - IRC §1361 (S-corporation eligibility).
+skills/client-context-setup/SKILL.md:40
+    | Debt: lender, facility, maturity, covenants (§ refs), reporting deadlines | Debt schedule, credit agreement | Yes |
+skills/client-context-setup/SKILL.md:74
+    | Lender | Facility | Maturity | Covenants (§) | Test freq | Report due |
+skills/payment-fraud-controls/SKILL.md:157
+    - UCC Article 4A (§§4A-202, 4A-204 on security procedures and refunds); verify the applicable state version.
+skills/payment-fraud-controls/SKILL.md:160
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.4, §2.18; `research/01-accounting-audit-controls.md` §2.22.
+skills/payment-fraud-controls/SKILL.md:20
+    Produces a Payment Control Matrix scored 0–3 per control, a bank configuration checklist, a vendor-bank-change SOP, an incident runbook, and a **control-to-coverage map** showing that each loss path the controls leave open is either insured at an adequate limit or accepted in writing. Audience: CFO/CEO, bank relationship manager, insurance broker, auditor (ICFR, fraud risk under AICPA AU-C 240), and the cyber/crime carrier, whose verification conditions can void a claim.
+skills/payment-fraud-controls/references/control-matrix-and-runbook.md:102
+    - UCC Article 4A (§4A-204): customer refund rights depend on prompt notice and on whether the bank followed an agreed commercially reasonable security procedure; counsel to advise on state law.
+skills/audit-readiness/SKILL.md:111
+    1. **Verdict first:** `Audit required (credit agreement §7.1 and investor rights agreement §4.2); readiness 44/60, remediate 4 zero-score items by 2027-11-16; first-year fee USD 60,000-168,000 [Est]; report 2028-03-30.`
+skills/audit-readiness/SKILL.md:150
+    - Research: `research/01-accounting-audit-controls.md` §2.16-2.18. The research 30-point scorecard scored 0/1/2 per item, which maxes at 60; thresholds here are rescaled to 48 / 36.
+skills/audit-readiness/references/pbc-list.md:40
+    18. Payroll registers (12 months), payroll-to-GL reconciliation, W-3, 941 reconciliation, benefit plan statements, Form 5500 and plan audit, PTO policy, executive compensation, commissions. [PAY]
+skills/bank-counterparty-risk/SKILL.md:179
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.3, §4. Web verification: `references/verification-log.md`.
+skills/bank-counterparty-risk/SKILL.md:19
+    Produces a Counterparty Map (every bank, broker and fintech, with the legally insured amount and the uninsured exposure per institution), a quarterly bank-health score, limits, and a tested contingency plan. Audience: CEO/CFO, board, lender (cash dominion), auditor (concentration of credit risk disclosure, ASC 825-10-50-20 and ASC 275 for uninsured balances).
+skills/bank-counterparty-risk/SKILL.md:87
+    - FDIC proposed (September 2024, RIN 3064-AG07, 12 CFR Part 375) custodial-account recordkeeping and daily reconciliation requirements. No final rule was found in a Dec 2026 search: treat it as proposed.
+skills/holdco-capital-allocation/SKILL.md:162
+    - IRC §1202 (QSBS), applicable only where the opco is a C-corp. Verify current as of 2026-12-07.
+skills/holdco-capital-allocation/SKILL.md:163
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.12, §2.14; `research/04-treasury-capital-risk.md` §2.14.
+skills/holdco-capital-allocation/SKILL.md:51
+    2. **Apply the waterfall in this order** (research 06 §2.12; Berkshire-style priority):
+skills/reporting-package-system/SKILL.md:127
+    3. **Flag the effect type** separately from performance: `[timing]` (shifts between periods that reverse), `[policy]` (an accounting policy or estimate change, ASC 250 context), `[one-time]`, `[run-rate]`, `[reclass]`.
+skills/reporting-package-system/SKILL.md:133
+    9. **Non-GAAP and defined terms** are labeled and reconciled to GAAP; the same term never carries two values across audiences (convention modeled on SEC Regulation G, 17 CFR Part 244, which binds public registrants only; verify current).
+skills/reporting-package-system/SKILL.md:236
+    - FASB ASC 250 (accounting changes) for policy-effect flags; SEC Regulation G, 17 CFR Part 244 (non-GAAP labeling convention; public registrants only). Verify current as of 2026-12-08.
+skills/business-case-evaluator/SKILL.md:158
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.17. Hurdle ladder and hire-cost ratios are practitioner ranges [Est].
+skills/business-case-evaluator/SKILL.md:65
+    **Lease vs buy / buy vs build.** Compare PV of after-tax cash flows at the after-tax cost of debt; include residual value, maintenance, insurance, ASC 842 balance-sheet effects and covenant effects.
+skills/finance-integration-100-day/SKILL.md:139
+    - Research: `research/03-mna.md` §2.9-2.10; PMI-Stack pmi-plan-generator (GitHub) for workstream structure. Priors marked [Est] are practitioner ranges. HBR 2011 and Bain "most deals fail" statistics were not verified and are not used.
+skills/finance-integration-100-day/SKILL.md:59
+    7. **Close calendar and opening balance sheet.** Align to the acquirer's close (BD5-8); first close under the seller's process with acquirer review; month-end package due BD3; provisional ASC 805 entries from `purchase-price-allocation`. *Check:* Day-30 trial balance ties to the closing balance sheet plus PPA entries.
+skills/investor-update-writer/SKILL.md:149
+    - Format synthesis: Visible.vc, Hunter Walk, Fred Wilson, Y Combinator investor-update templates (research `06` §2.8; format is synthesis [Est]).
+skills/investor-update-writer/SKILL.md:151
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.8.
+skills/saas-spend-audit/SKILL.md:145
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.16. Savings percentages tagged `[Est]` are practitioner estimates, not independently verified.
+skills/saas-spend-audit/references/saas-benchmarks.md:21
+    ## 3. Practitioner ranges (`[Est]`, research file §2.16)
+skills/strategic-plan-3yr/SKILL.md:149
+    - Research corpus: `research/06-strategic-cfo-holdco.md` §2.16.
+skills/strategic-plan-3yr/SKILL.md:79
+    | Initiative needing a business case | >USD 250k total cost | Research `06` §2.16 |
+skills/audit-close-out/SKILL.md:156
+    - Research: `research/01-accounting-audit-controls.md` §2.18; `research/00-ecosystem.md` close structures.
+skills/deliverable-tieout-review/SKILL.md:133
+    - Pattern derived from F3-Insights `review-numbers` / `report-tieout` and Lukehle `closeloop` tie-out skills (research `00` §5.1). Re-implemented; no code copied.
+skills/erm-risk-register/SKILL.md:150
+    - Research corpus: `research/04-treasury-capital-risk.md` §2.17. Scales and weights are practitioner conventions [Est]; adapt per client.
+skills/gross-margin-bridge/SKILL.md:173
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.8; the research listed an unexplained-residual threshold of 5%, retained here as an `[Est]` data-quality gate.
+skills/operating-rhythm/SKILL.md:164
+    - Research: `research/06-strategic-cfo-holdco.md` §2.11.
+skills/value-pricing-and-packaging/SKILL.md:151
+    - Research corpus: `research/05-pricing-profit-wc.md` §2.5. Target mix, anchor ratios and customer-share ranges are practitioner heuristics `[Est]`.
