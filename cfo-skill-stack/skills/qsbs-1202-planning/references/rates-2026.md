@@ -113,7 +113,7 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 | SS wage base | USD 184,500 (2027: USD 192,300) | [V] SSA notice, 90 FR 49047 (Fed. Reg. doc. 2025-19763, Nov 3, 2025); 2027: Fed. Reg. doc. 2026-21796 |
 | FICA | 12.4% OASDI to wage base; 2.9% Medicare; +0.9% additional Medicare over USD 200,000 single / 250,000 MFJ (employee side) | [V] IRC §3101(b)(2), §3102(f)(1); additional Medicare threshold for MFJ is USD 250,000 (§1401(b)(2)) |
 | 1099-NEC / MISC threshold | USD 2,000 for payments after 12/31/2025 | [V] IRC §6041(a), (h); OBBBA §70433 |
-| IRS mileage rate | 72.5 cents (2026) | [V] Notice 2026-10 |
+| IRS mileage rate | 72.5 cents Jan 1–Jun 30, 2026; 76 cents Jul 1–Dec 31, 2026 | [V] Notice 2026-10; mid-year change IR-2026-29 |
 | §448(c) small-business gross receipts | USD 32M for 2026 (USD 31M for 2025) | [V] Rev. Proc. 2025-32 §4.30; Rev. Proc. 2025-28 §3.02 |
 
 ## 10. Other dated items
