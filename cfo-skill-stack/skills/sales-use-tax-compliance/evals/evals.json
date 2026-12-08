@@ -16,8 +16,8 @@
     "query": "We sold $85K and 240 transactions into Illinois in 2026 and $85K and 240 into Ohio. Do we have to register in either?",
     "files": [],
     "expected_behavior": [
-      "States Illinois removed its 200-transaction test effective Jan 1, 2026, so USD 85,000 is below the USD 100,000 sales-only threshold: no nexus yet but at 85% of threshold (early warning)",
-      "States Ohio retains USD 100,000 or 200 transactions per the 2026 lists, so 240 transactions crosses the test: register (verify the current Ohio rule on the DOR page)",
+      "States Illinois removed its 200-transaction test effective Jan 1, 2026 [unverified at primary source: Illinois DOR site not reachable], so USD 85,000 is below the USD 100,000 sales-only threshold: no nexus yet but at 85% of threshold (early warning)",
+      "States Ohio retains USD 100,000 or 200 transactions per the 2026 lists [unverified at primary source: Ohio DOR site not reachable], so 240 transactions crosses the test: register (verify the current Ohio rule on the DOR page)",
       "Notes measurement base and period differ by state and instructs to confirm",
       "Does not assert an unverified state list as final"
     ],
