@@ -1,0 +1,340 @@
+skills/tax-compliance-calendar/SKILL.md:7: decision dates and a next-60-days view. Use when a user says "tax calendar", "what is due", "filing deadlines",
+skills/tax-compliance-calendar/SKILL.md:21: Produces one dated calendar per client (every entity, every jurisdiction, every owner-level dependency) with a named owner for each deadline, an extension decision date, and a cash view of payments due. Audience: the CFO, the outside CPA who files, and the CEO who signs. The calendar is the control:
+skills/tax-compliance-calendar/SKILL.md:23: Governing rule: **a due date is computed, never remembered.** Start from the statutory rule (IRC §6072, §6081, §6655, §7503 weekend roll), apply it to the entity's fiscal year-end, then check the state rule. All 2026-specific values are in `references/rates-2026.md`.
+skills/tax-compliance-calendar/SKILL.md:31: | "What is due in the next 60 days / will we need to extend?" | IRS notice or penalty relief → `tax-controversy-and-risk` |
+skills/tax-compliance-calendar/SKILL.md:41: | Prior-year returns and extension history (Form 7004/4868 filed?) | CPA, e-file acknowledgments | Yes | Assume nothing. Mark extension status "Unknown" and schedule the extension decision as a task. |
+skills/tax-compliance-calendar/SKILL.md:52: 2. **Generate federal due dates from the rule, not a template.**
+skills/tax-compliance-calendar/SKILL.md:54: - Calendar-year 1120: 15th day of the 4th month = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027**. June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (Pub. L. 114-41 §2006(a)(3)(B)).
+skills/tax-compliance-calendar/SKILL.md:56: - If a date falls on a weekend or legal holiday, roll to the next business day (§7503). 2027 examples: Jan 31 is a Sunday so W-2/1099-NEC fall due **Feb 1, 2027**; Jul 31 (Sat) rolls to Aug 2; Oct 31 (Sun) rolls to Nov 1.
+skills/tax-compliance-calendar/SKILL.md:58: 3. **Payments, not just filings.** Extensions extend filing, not payment (Form 7004 instructions; §6651(a)(2)).
+skills/tax-compliance-calendar/SKILL.md:59: - C-corp estimates (IRC §6655): 15th day of months 4, 6, 9, 12. 2026 installments: Apr 15, Jun 15, Sep 15, Dec 15 (§6655(c)(2); as of Dec 7, 2026 the Dec 15 installment has not passed: status "due in 8 days"). 2027: Apr 15, Jun 15, Sep 15, Dec 15.
+skills/tax-compliance-calendar/SKILL.md:60: - **Large corporation** (taxable income >= USD 1,000,000 in any of the 3 preceding years): prior-year safe harbor only for the first installment; the shortfall moves to installment 2 (§6655(d)(2), (g)(2); Reg. §1.6655-4). Others: lesser of 100% of current-year tax or 100% of prior-year tax.
+skills/tax-compliance-calendar/SKILL.md:61: - Owners (§6654(d)(1)(B)-(C)): 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI > USD 150,000; USD 75,000 if MFS). Q4 2026 individual estimate due **Jan 15, 2027 (Fri)**.
+skills/tax-compliance-calendar/SKILL.md:65: - W-2/W-3 and 1099-NEC: **Feb 1, 2027**. 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file). Reporting threshold for payments made after 2025: **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 in
+skills/tax-compliance-calendar/SKILL.md:66: - e-file required when the aggregate of all information returns is >= 10 (§6011(e)(5)(A)(iii); Reg. §301.6011-2(c)).
+skills/tax-compliance-calendar/SKILL.md:67: - Form 941: last day of the month after quarter end (Q4 2026: Feb 1, 2027; Form 941 may be filed Feb 10 if all deposits were timely). Form 940: Feb 1, 2027 (Feb 10 if all FUTA deposited). Form 945: Feb 1, 2027.
+skills/tax-compliance-calendar/SKILL.md:68: - Deposits: monthly depositor by the 15th of the next month; semiweekly Wed/Fri; next-day when accumulated liability >= USD 100,000 (§6302; Reg. §31.6302-1).
+skills/tax-compliance-calendar/SKILL.md:70: 6. **Decide extensions on a date, not at the deadline.** Decision date = due date minus 30 days. Rule: file Form 7004 for **every** pass-through unless the K-1 package was complete by Mar 1 and all owners confirmed they will not extend; always extend a C-corp whose provision is not final by Mar 15. 
+skills/tax-compliance-calendar/SKILL.md:78: | Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081(b); Form 7004 |
+skills/tax-compliance-calendar/SKILL.md:79: | C-corp provision not final by Mar 15 | Extend; pay estimated balance by Apr 15 | §6081(b); §6151 |
+skills/tax-compliance-calendar/SKILL.md:80: | Corporate taxable income >= USD 1,000,000 in any of last 3 years | "Large corporation": no prior-year safe harbor after installment 1 | §6655(d)(2), (g)(2) |
+skills/tax-compliance-calendar/SKILL.md:81: | Seasonal or lumpy income | Use annualized installment method, Form 2220 Schedule A | §6655(e) |
+skills/tax-compliance-calendar/SKILL.md:82: | Owner prior-year AGI > USD 150,000 | 110% prior-year safe harbor | §6654(d)(1)(C) |
+skills/tax-compliance-calendar/SKILL.md:83: | Aggregate information returns >= 10 | Must e-file all types | Reg. §301.6011-2 |
+skills/tax-compliance-calendar/SKILL.md:84: | Payee has no W-9 by first payment | Collect before pay; 24% backup withholding on reportable payments when the TIN is missing | §3406(a)(1) |
+skills/tax-compliance-calendar/SKILL.md:85: | Payroll lookback liability <= USD 50,000 | Monthly depositor | Reg. §31.6302-1(b)(2) |
+skills/tax-compliance-calendar/SKILL.md:86: | State requires entity-level PTET election by a date inside the tax year | Calendar the election as a hard date, ahead of the federal due date | State statute; see `ptet-salt-planning` |
+skills/tax-compliance-calendar/SKILL.md:93: - **Failure to file (corporate/individual)** = 5% of unpaid tax per month, max 25%; failure to pay 0.5% per month, max 25%; in a month where both apply FTF drops to 4.5% (§6651(a),(c)).
+skills/tax-compliance-calendar/SKILL.md:94: - **Failure to deposit** = 2% (1 to 5 days late), 5% (6 to 15), 10% (16+), 15% (if not deposited by the earlier of 10 days after the first §6303 delinquency notice or a §6861/§6862/§6331(a) demand) (§6656(b)(1)).
+skills/tax-compliance-calendar/SKILL.md:101: | 1 (Apr 15, 2026) | Prior-year safe harbor 25% x 300,000 | USD 75,000 |
+skills/tax-compliance-calendar/SKILL.md:102: | 2 (Jun 15, 2026) | 25% x 500,000 + recapture (125,000 - 75,000) | USD 175,000 |
+skills/tax-compliance-calendar/SKILL.md:103: | 3 (Sep 15, 2026) | 25% x 500,000 | USD 125,000 |
+skills/tax-compliance-calendar/SKILL.md:104: | 4 (Dec 15, 2026) | 25% x 500,000 | USD 125,000 |
+skills/tax-compliance-calendar/SKILL.md:105: | Total | 75,000 + 175,000 + 125,000 + 125,000 | **USD 500,000** |
+skills/tax-compliance-calendar/SKILL.md:111: 1. **Verdict line:** `Calendar built for 7 entities, 14 jurisdictions, tax year 2026. Next 60 days: 9 items, 2 Red (Form 941/W-2 on Feb 1, 2027; Dec 31 PTET payment for NJ). Cash due by Apr 15, 2027: USD 412,000 [Est].`
+skills/tax-compliance-calendar/SKILL.md:113: 3. **Extension decision memo** (one page): per entity, due date, decision date, recommendation, reason.
+skills/tax-compliance-calendar/SKILL.md:125: - Estimated payments made at the extended due date of a return rather than the quarterly dates.
+skills/tax-compliance-calendar/SKILL.md:126: - 1099 vendor W-9s missing for payees paid more than USD 600.
+skills/tax-compliance-calendar/SKILL.md:134: - Forgetting that state due dates can differ from federal (e.g., fiscal-year or composite filers) and that some states do not accept the federal extension automatically.
+skills/tax-compliance-calendar/SKILL.md:136: - Dropping the USD 600 W-9 collection once the federal threshold moves to USD 2,000: several states keep their own thresholds (verify the state list).
+skills/tax-compliance-calendar/SKILL.md:153: - Research: `research/02-tax.md` §2.1. Verify every date against irs.gov and the state DOR page on the date of use.
+skills/tax-compliance-calendar/evals/evals.json:4: "query": "C-corp, calendar year. 2024 taxable income was $1.4M. Prior-year (2025) tax was $300,000. We now project 2026 tax of $500,000. What are the four 2026 estimated installments if we want to avoid the §6655 penalty?",
+skills/tax-compliance-calendar/evals/evals.json:7: "Identifies the company as a large corporation (taxable income >= $1M in a preceding year)",
+skills/tax-compliance-calendar/evals/evals.json:10: "Lists the due dates Apr 15, Jun 15, Sep 15, Dec 15, 2026 and notes the Dec 15 installment is still due, 8 days after the 2026-12-07 as-of date"
+skills/tax-compliance-calendar/evals/evals.json:19: "States W-2 and 1099-NEC are due Feb 1, 2027 because Jan 31, 2027 is a Sunday",
+skills/tax-compliance-calendar/evals/evals.json:20: "States 1065 is due Mar 15, 2027 (Monday) with Form 7004 extending to Sep 15, 2027",
+skills/tax-compliance-calendar/evals/evals.json:22: "Notes the 1099-NEC/MISC threshold for payments made after 2025 is $2,000",
+skills/tax-compliance-calendar/evals/evals.json:25: "answer_key": {"w2_due": "2027-02-01", "partnership_due": "2027-03-15", "extended_partnership_due": "2027-09-15", "boi_required_domestic": false}
+skills/year-end-tax-close/SKILL.md:31: | 163(j) limitation and carryforward | R&E capitalization and §41 credit → `rd-expensing-and-credit` |
+skills/year-end-tax-close/SKILL.md:46: | Prior-year return and workpapers (carryforwards: 163(j), NOL, credits, §179, charitable) | CPA | Yes | STOP for carryforward schedules. |
+skills/year-end-tax-close/SKILL.md:47: | Average gross receipts for the prior 3 years (all controlled-group members) | Returns | Yes for §163(j) and §448(c) tests | STOP on the exemption test. |
+skills/year-end-tax-close/SKILL.md:55: - Prepaids: 12-month rule (Reg. §1.263(a)-4(f)); bonus accruals: all-events test and 2.5-month rule (Reg. §1.461-1(a)(2); Reg. §1.404(b)-1T for deferred comp; §404(a)(5)/§267(a)(2) for related-party/owner comp: paid by year-end).
+skills/year-end-tax-close/SKILL.md:59: 3. **Jan 1 to 15: cutoff and reconciliations.** Bank recs for every account through Dec 31; AR/AP cutoff; inventory count roll-back; payroll year-end. Reconcile 4 quarterly 941s to W-3 to GL wages and payroll taxes: tolerance USD 0 on tax, under USD 50 on rounding (route to `payroll-tax-compliance`)
+skills/year-end-tax-close/SKILL.md:60: 4. **Jan: 1099 and W-2.** 1099-NEC/MISC threshold for payments made after 2025 is **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; collect W-9s from every payee above USD 600 as a buffer. Attorneys' gross proceeds are reportable even to corporations. Payments by credit card/PayPal ar
+skills/year-end-tax-close/SKILL.md:61: 5. **Jan 15 to 31: tax adjusting entries** (proposed, never posted without approval; route postings to `close:je`). Typical entries: tax depreciation true-up on the tax register; accrued bonus and vacation (§461(h), §404); inventory §263A and lower-of-cost/NRV; bad debts (specific charge-off only, §
+skills/year-end-tax-close/SKILL.md:63: - S-corp: stock and debt basis (Form 7203), distributions vs AAA and basis, shareholder loans, >2% shareholder health insurance in W-2 Box 1 (Notice 2008-1), reasonable compensation (route `s-corp-owner-compensation`).
+skills/year-end-tax-close/SKILL.md:65: - Entity: intercompany eliminations and due-to/due-from tie out (route `intercompany-transfer-pricing`), sales/payroll/property by state for apportionment, nexus changes (`state-income-tax-nexus`).
+skills/year-end-tax-close/SKILL.md:66: 7. **§163(j) interest limitation.**
+skills/year-end-tax-close/SKILL.md:68: - If not exempt: **ATI is EBITDA-based** for tax years beginning after Dec 31, 2024 (§163(j)(8)(A)(v), OBBBA §70303). Compute ATI = tentative taxable income without business interest expense (BIE), business interest income (BII), NOL, §199A, **plus depreciation, amortization and depletion**; exclude
+skills/year-end-tax-close/SKILL.md:69: - Limit = BII + 30% x ATI + floor plan financing interest. Excess BIE carries forward indefinitely (partnership: at partner level via §163(j)(4)).
+skills/year-end-tax-close/SKILL.md:70: - Elections: real property trade or business and farming elect-out (permanent ADS, loses bonus on those assets); Rev. Proc. 2026-17 allowed withdrawal of §163(j)(7) elections for tax years beginning in 2022-2024 by an amended return or AAR due by the earlier of Oct 15, 2026 or the end of the limitat
+skills/year-end-tax-close/SKILL.md:71: - *Check:* ATI reconciles to taxable income on the tax return draft; carryforward rolls from the prior Form 8990.
+skills/year-end-tax-close/SKILL.md:72: 8. **Build the book-to-tax package.** Schedule M-1 (assets < USD 10M) or M-3 (>= USD 10M total assets); Schedules L, M-1 and M-2 are not required when total receipts and total assets are both under USD 250,000 (Form 1120 instructions, 2025 version; confirm on the 2026 instructions). Each M-1 line: b
+skills/year-end-tax-close/SKILL.md:73: 9. **Hand off.** Send the package to the CPA by **Feb 15** (pass-throughs) and **Mar 15** (C-corp provision), 30-minute hand-off call, CPA open-items list cleared by the CFO within 3 business days. Chain: run `small-business:tax-season-organizer` for owner documents and the vendor list, then `small-
+skills/year-end-tax-close/SKILL.md:79: | Asset ordered before Dec 31 but not in service | No 2026 bonus or §179. Move to 2027 or accelerate delivery and use. |
+skills/year-end-tax-close/SKILL.md:82: | Payroll variance (941 vs GL) > USD 0 on tax | Open item; resolve before W-2. |
+skills/year-end-tax-close/SKILL.md:83: | Vendor paid >= USD 2,000 in 2026, no W-9 | Backup withholding 24% on subsequent payments (§3406(a)(1)); file 1099 with "TIN missing". |
+skills/year-end-tax-close/SKILL.md:84: | Owner basis unknown | No distribution in excess of AAA; flag potential §1368/§731 gain. |
+skills/year-end-tax-close/SKILL.md:85: | Prior-year safe-harbor shortfall | Compute Form 2220 (C-corp) or Form 2210 (owner) before filing. |
+skills/year-end-tax-close/SKILL.md:86: | Provision not final by Mar 15 (C-corp) | Extend (Form 7004), pay estimated balance by Apr 15. |
+skills/year-end-tax-close/SKILL.md:90: - **ATI (post-2024)** = tentative taxable income (before BIE, BII, NOL, §199A) + depreciation + amortization + depletion.
+skills/year-end-tax-close/SKILL.md:91: - **§163(j) limit** = BII + 0.30 x ATI + floor plan interest. **Deductible BIE** = min(BIE + carryforward, limit). **New carryforward** = BIE + prior carryforward - deductible BIE.
+skills/year-end-tax-close/SKILL.md:107: | Tax value at 21% federal | 0.90 x 0.21 = **USD 0.189M** |
+skills/year-end-tax-close/SKILL.md:113: 1. **Verdict line:** `Year-end tax close, TY2026, 4 entities: 3 ready for CPA, 1 open (basis data). 163(j): limit USD 4.10M vs BIE USD 5.00M, carryforward USD 0.90M. Dec 31 actions open: 2 (PTET payment, equipment in service).`
+skills/year-end-tax-close/SKILL.md:116: 4. **Workpaper package** (`YE-Tax-Package-TY2026/`): TB to tax bridge; M-1/M-3; depreciation tax register; payroll reconciliation; 1099 file; basis schedules; 163(j) (Form 8990 workings); carryforward roll; open-items list.
+skills/year-end-tax-close/SKILL.md:127: - §163(j) exemption claimed without aggregating the controlled group.
+skills/year-end-tax-close/SKILL.md:153: - `references/rates-2026.md`; research `02-tax.md` §0, §2.2, §2.6.
+skills/year-end-tax-close/evals/evals.json:4: "query": "C-corp, 2026. Tentative taxable income before interest and NOL is $10.0M, depreciation and amortization deducted is $3.0M, business interest expense $5.0M, business interest income $0.2M, gross receipts well above the small-business test. What is our 163(j) deduction, carryforward, and wha
+skills/year-end-tax-close/evals/evals.json:17: "query": "We ordered $900K of equipment in November. It arrives Jan 6. Can we take bonus depreciation on the 2026 return? Also is the 1099 threshold still $600?",
+skills/year-end-tax-close/evals/evals.json:22: "States the 1099-NEC/MISC threshold is $2,000 for 2026 payments and recommends collecting W-9s above $600 as a buffer",
+skills/tax-planning-meeting/SKILL.md:22: The governing principle: **savings are measured in after-tax cash, not deductions.** A USD 300,000 equipment purchase that creates a USD 111,000 deferral is USD 189,000 of net cash out, not a saving. Only buy what the business needs.
+skills/tax-planning-meeting/SKILL.md:34: | Holdco with several entities and owners | Method changes (Form 3115) → `accounting-method-changes` |
+skills/tax-planning-meeting/SKILL.md:58: 1. **Confirm the facts and the date.** Record tax year, accounting method (cash/accrual), entity types, filing status and states. Compute days to 12/31 and to each lever's deadline (Deadline calendar below). *Check:* the CLIENT.md entity type matches the latest return filed; a mismatch is a finding 
+skills/tax-planning-meeting/SKILL.md:59: 2. **Build the do-nothing baseline.** For each entity and owner, project 2026 taxable income: YTD actual plus Q4 forecast, adjusted for book-to-tax items known (meals 50%, §174A, depreciation, PTET).
+skills/tax-planning-meeting/SKILL.md:60: - Federal: use `references/rates-2026.md`. Pass-through owners: ordinary at up to 37%, §199A, SE/FICA, NIIT 3.8% where applicable. C-corp: 21%.
+skills/tax-planning-meeting/SKILL.md:63: - Marginal rate for each owner: federal + state + the SALT-cap torpedo (48.1% effective federal rate in the MAGI band USD 505,000-606,333 when state tax exceeds the cap; see `ptet-salt-planning`).
+skills/tax-planning-meeting/SKILL.md:66: 4. **Quantify each surviving lever** with the formula in Formulas. For each: mechanism, authority, USD after-tax cash effect (current year and PV), cash needed now, cash cost of the underlying spend, deadline, risk rating, owner. Delegate the mechanics to the specialist skill and import its number; 
+skills/tax-planning-meeting/SKILL.md:69: - Spend filter: never spend USD 1 of cash to save less than USD 0.50 of tax unless the asset is needed anyway [H, house rule]. A pure deferral item is shown as PV benefit only.
+skills/tax-planning-meeting/SKILL.md:72: 7. **Build the scenario table:** Do nothing vs Plan A (all Low-risk levers) vs Plan B (A plus Medium). Columns: federal tax, state tax, total cash tax in 2026, deferred tax, PV benefit at 7% [Est], cash cost of underlying spend, risk, binding deadline. Show interactions: §199A is reduced by retireme
+skills/tax-planning-meeting/SKILL.md:74: 9. **Issue the implementation tracker.** One row per approved lever: action, owner, due date, evidence to retain, status. Mark every row `proposed` until the owner or CPA confirms completion; never describe an action as done without the evidence in hand.
+skills/tax-planning-meeting/SKILL.md:75: 10. **Update estimates and schedule the January follow-up:** Q4 estimate amounts, true-up of PTET, retirement contribution deadlines (return due date), Form 3115 and election statements to attach to the return. Hand off to `year-end-tax-close` and `tax-compliance-calendar`.
+skills/tax-planning-meeting/SKILL.md:81: | a | Equipment: 100% bonus / §179, placed in service by 12/31 | `fixed-asset-tax-depreciation` | In service 12/31/2026 | Low |
+skills/tax-planning-meeting/SKILL.md:82: | b | Cost segregation study (catch-up via Form 3115) | `fixed-asset-tax-depreciation`, `accounting-method-changes` | Study before return filing; asset owned at 12/31 | Low-Medium |
+skills/tax-planning-meeting/SKILL.md:83: | c | PTET election and payment | `ptet-salt-planning` | State-specific; many 12/31 or return due date | Low |
+skills/tax-planning-meeting/SKILL.md:84: | d | 401(k) + profit sharing + cash balance | `retirement-plan-tax-design` | Plan adoption 12/31 (CB; §401(b)(2) allows adoption through the return due date including extensions: confirm with the actuary); deferrals via payroll by 12/31 | Low |
+skills/tax-planning-meeting/SKILL.md:86: | f | §174A election, §41 credit, payroll offset | `rd-expensing-and-credit` | Return due date | Low-Medium |
+skills/tax-planning-meeting/SKILL.md:88: | h | Entity change (S election, C conversion) | `entity-selection-conversion` | Form 2553: 2 months 15 days after year start | Medium |
+skills/tax-planning-meeting/SKILL.md:89: | i | QSBS: gifting, §1045, hold-date management | `qsbs-1202-planning` | Before sale; clock dates | Medium |
+skills/tax-planning-meeting/SKILL.md:90: | j | Sale structure: asset vs stock, F-reorg, §338(h)(10) | `ma-tax-structuring` | Before LOI signing | Medium |
+skills/tax-planning-meeting/SKILL.md:91: | k | OZ 1.0 gain due 12/31/2026: confirm cash for the 2026 return | this skill | 12/31/2026 recognition; tax due with return | n/a (compliance) |
+skills/tax-planning-meeting/SKILL.md:92: | l | Accounting method changes for catch-up deductions | `accounting-method-changes` | Return due date incl. extension | Low |
+skills/tax-planning-meeting/SKILL.md:102: - **Distributions:** S-corp distributions pro rata and within basis (Form 7203); see `s-corp-owner-compensation`.
+skills/tax-planning-meeting/SKILL.md:109: | 12/31/2026 | **Cash balance plan adopted** (signed plan document and board/owner resolution). 12/31 is the conservative date: §401(b)(2) lets an employer that adopts a plan after year-end but before the return due date (including extensions) elect to treat it as adopted on the last day of the taxa
+skills/tax-planning-meeting/SKILL.md:110: | 12/31/2026 | **PTET** payment where the state requires a 2026 payment (state specific; some allow the return due date) | State payment confirmation by electronic reference |
+skills/tax-planning-meeting/SKILL.md:115: | Return due date (3/15/2027 S-corp/partnership if calendar, §6072(b); 4/15/2027 C-corp and individual, §6072(a); extended dates) | Profit-sharing contributions (deductible if made by the return due date including extensions, §404(a)(6)); §174A statements; Form 3115; election statements | Filed retu
+skills/tax-planning-meeting/SKILL.md:123: | Lever is deferral only (bonus, §179, prepaid expense) | Report PV benefit, not the nominal deduction. Do not recommend if the owner's expected marginal rate next year is higher. |
+skills/tax-planning-meeting/SKILL.md:125: | Expected 2026 taxable income < ~USD 100,000 per owner or NOL position | Deferral levers lose value; consider electing out of bonus (`fixed-asset-tax-depreciation`). |
+skills/tax-planning-meeting/SKILL.md:126: | Owner MAGI > USD 606,333 and state tax paid > USD 10,000 | PTET is almost always positive: SALT cap sits at the USD 10,000 floor. |
+skills/tax-planning-meeting/SKILL.md:137: - **PTET net** = PTET paid × federal marginal rate − tax cost of any foregone itemized deduction already within the cap (zero when MAGI > USD 606,333 and other SALT ≥ USD 10,000).
+skills/tax-planning-meeting/SKILL.md:145: | PTET: pay 6.0% on USD 1,200,000 allocable income | 1,200,000 × 6.0% = USD 72,000 paid; × 37% | **USD 26,640 permanent** |
+skills/tax-planning-meeting/SKILL.md:146: | Equipment needed anyway: USD 300,000, in service 12/22/2026, 100% bonus | 300,000 × 37% = USD 111,000 deferred; reversing over 7 yrs SL from 2027 [Est proxy; the actual MACRS mid-quarter schedule differs], PV at 7% | **USD 25,541 PV benefit** (USD 111,000 is timing, not saving) |
+skills/tax-planning-meeting/SKILL.md:148: | Optional purchase of USD 300,000 asset not needed | saves USD 111,000 tax, costs USD 300,000 cash | **−USD 189,000 net cash: reject** |
+skills/tax-planning-meeting/SKILL.md:155: > (format example, figures illustrative) `Do-nothing 2026 tax: USD 612,400 federal+state (owner and entity). Approved plan lowers it by USD 78,300 permanent plus USD 25,500 PV timing; USD 41,000 cash needed before 12/31. Binding deadline: cash balance plan adoption 12/31/2026 (24 days).`
+skills/tax-planning-meeting/SKILL.md:157: 3. **Strategy menu table:** lever | mechanism | authority | USD saved (permanent / PV) | cash needed | deadline | risk rating and authority level | owner | decision.
+skills/tax-planning-meeting/SKILL.md:160: 6. **Implementation tracker** (xlsx): action | owner | due | evidence | status (`proposed`/`completed`).
+skills/tax-planning-meeting/SKILL.md:180: - Quoting the 2025 SALT cap (USD 40,000) or 2025 QBI thresholds in a 2026 projection; use `references/rates-2026.md`.
+skills/tax-planning-meeting/SKILL.md:182: - Assuming the §174A small-business retroactive window is open; it closed July 2026.
+skills/tax-planning-meeting/SKILL.md:199: - Rev. Proc. 2025-32 (2026 inflation adjustments); Notice 2025-67 and IRS IR-2025-111 (2026 plan limits); Notice 2026-11 (bonus depreciation); Rev. Proc. 2025-28 (§174A); Rev. Proc. 2026-15 (§280F). URLs in `references/rates-2026.md` status column are secondary sources; open the IRS primary before d
+skills/tax-planning-meeting/SKILL.md:200: - IRC §§7701(o), 6662, 6654, 6655, 267(a)(2), 461(h), 451(c), 1400Z-2; P.L. 119-21 (OBBBA, 7/4/2025).
+skills/tax-planning-meeting/SKILL.md:202: - Research corpus: `research/02-tax.md` §0, §2.22. Verify current as of 2026-12-07.
+skills/tax-planning-meeting/evals/evals.json:4: "query": "S-corp owner, MFJ, 37% federal bracket. We're thinking of buying a USD 300,000 machine in December just to get the 100% bonus deduction. We don't really need it. Worth it? Also PTET: owner MAGI is USD 1.4M, state rate 6%, allocable income USD 1.2M, other state/local tax already exceeds USD
+skills/tax-planning-meeting/evals/evals.json:7: "Computes the bonus deduction tax effect as USD 111,000 (300,000 x 37%) and labels it a deferral, not a saving",
+skills/tax-planning-meeting/evals/evals.json:8: "States net cash effect of the optional purchase is -USD 189,000 and rejects it under the spend filter (never spend USD 1 to save under USD 0.50)",
+skills/tax-planning-meeting/evals/evals.json:9: "Computes PTET payment USD 72,000 and permanent federal saving USD 26,640 because MAGI is above USD 606,333 so the SALT cap is at the USD 10,000 floor",
+skills/tax-planning-meeting/evals/evals.json:17: "query": "It's Dec 7, 2026. Owner wants to add a cash balance plan, buy a USD 180K vehicle fleet being delivered Jan 5, and has an OZ fund investment from 2021. What can still be done this year and what's due 12/31?",
+skills/tax-planning-meeting/evals/evals.json:23: "Flags that OZ 1.0 deferred gain is recognized 12/31/2026 with tax due with the 2026 return and that cash must be reserved",
+skills/entity-selection-conversion/SKILL.md:5: the conversion mechanics and traps (Form 2553 timing, §1374 built-in gains, §351/§357(c), one-class-of-stock,
+skills/entity-selection-conversion/SKILL.md:25: | New entity, or "should we elect S?" (Form 2553 window: 2 months 15 days) | Owner pay, basis, distributions inside an S-corp → `s-corp-owner-compensation` |
+skills/entity-selection-conversion/SKILL.md:27: | Converting LLC to S/C, or S to C, mid-life | Sale structuring (F-reorg, §338(h)(10)) → `ma-tax-structuring` |
+skills/entity-selection-conversion/SKILL.md:35: | Current entity type, state of formation, tax classification history (Form 2553/8832, IRS acceptance letter CP261) | CPA, IRS letters | Yes | STOP. Ask for the IRS acceptance letter. |
+skills/entity-selection-conversion/SKILL.md:48: 2. **Build the total-tax model, Year 1-5 plus exit,** for each candidate using `references/rates-2026.md`. Include: entity tax, owner tax on distributions, payroll/SE tax, §199A, state entity and PTET, NIIT, and exit tax. Use a fixed marginal-rate assumption per owner and show it. *Check:* each stru
+skills/entity-selection-conversion/SKILL.md:50: 4. **Test C-corp advantages that the model must price:** QSBS potential (stock issued after 7/4/2025: exclusion capped per issuer at the greater of USD 15M or 10x basis, 5-year hold for 100%; §1202(a)(5), (b)(1), (b)(4)(B)); preferred stock and multiple classes for investors; retained-earnings compo
+skills/entity-selection-conversion/SKILL.md:52: 6. **Run sensitivities:** payout ratio (30/70/100%), growth (profit ±30%), rate scenario (SALT cap falls to USD 10,000 in 2030), exit year and exit price, state overlays. Identify the breakeven payout ratio where C and S total tax are equal. *Check:* breakeven shown with its formula.
+skills/entity-selection-conversion/SKILL.md:59: | Entity-level tax | 21% federal + state | None federal (except §1374 BIG, §1375; some states) | None |
+skills/entity-selection-conversion/SKILL.md:62: | §199A | None | Yes (wage-limited above threshold) | Yes |
+skills/entity-selection-conversion/SKILL.md:63: | Exit | QSBS exclusion possible; stock sale single tax | Stock sale capital gain; step-up only via asset deal/§338(h)(10)/F-reorg | Interest sale; §754 step-up; §751 hot assets |
+skills/entity-selection-conversion/SKILL.md:65: | Losses | Trapped; NOL 80% limit | Pass through (basis, at-risk, §469, §461(l)) | Pass through incl. debt basis |
+skills/entity-selection-conversion/SKILL.md:67: Practitioner rules of thumb (not law; [Est]): C-corp tends to win when payout < ~30% of profits, when VC-backed or QSBS-eligible, or when a strategic stock deal is likely. S-corp tends to win for owner-operators distributing most profit with > USD 80,000-100,000 above reasonable comp. Partnership te
+skills/entity-selection-conversion/SKILL.md:76: | C → S | Form 2553 by 3/15 for calendar year (§1362(b)(1)(B)). | §1374 BIG tax over the 5-year recognition period; accumulated E&P: passive-income tax §1375 and termination after 3 consecutive years (§1362(d)(3)); LIFO recapture §1363(d). Typically unattractive. |
+skills/entity-selection-conversion/SKILL.md:85: | Plan to sell business within 5 years at > USD 15M gain and QSBS-eligible | Model C-corp with QSBS cap; compare against S-corp asset-sale outcome. |
+skills/entity-selection-conversion/SKILL.md:86: | Pass-through profit above reasonable comp < ~USD 80,000 | S-election savings may be below admin cost (payroll, 1120-S, state fees ~USD 3,000-6,000/yr [Est]). |
+skills/entity-selection-conversion/SKILL.md:87: | Conversion to S from C within 5 years of sale | §1374 BIG tax at 21% on built-in gain: model before electing. |
+skills/entity-selection-conversion/SKILL.md:88: | Owner is above §199A threshold, SSTB, low W-2 | QBI deduction may be zero; model without it. |
+skills/entity-selection-conversion/SKILL.md:89: | Prior S election unverified | Treat S status as a diligence risk; seek Rev. Proc. 2022-19 relief (§§3.03-3.06) or a §1362(f) PLR if defective. |
+skills/entity-selection-conversion/SKILL.md:90: | Formation/conversion cost | Legal USD 5,000-25,000 plus state fees [Est]; include in the model. |
+skills/entity-selection-conversion/SKILL.md:104: | FICA, both halves on W = 12.4% × 184,500 + 2.9% × 200,000 | USD 28,678 | USD 28,678 | USD 28,678 |
+skills/entity-selection-conversion/SKILL.md:105: | Pass-through K-1 or corporate taxable income = 800,000 − 200,000 − 14,339 | USD 585,661 | USD 585,661 | USD 585,661 |
+skills/entity-selection-conversion/SKILL.md:106: | QBI deduction = min(20% × 585,661 = 117,132; 50% × 200,000) | USD 100,000 | n/a | n/a |
+skills/entity-selection-conversion/SKILL.md:107: | Income tax | (785,661 − 100,000) × 37% = USD 253,695 | corp 585,661 × 21% = USD 122,989; owner wages 200,000 × 37% = USD 74,000; dividends 462,672 × 23.8% = USD 110,116 | corp USD 122,989; wages USD 74,000; dividends 138,802 × 23.8% = USD 33,035 |
+skills/entity-selection-conversion/SKILL.md:108: | **Total tax** | **USD 282,373** | **USD 335,783** | **USD 258,702** (plus USD 323,871 retained in the corporation, taxed on later distribution or exit) |
+skills/entity-selection-conversion/SKILL.md:110: At 100% payout the S-corp saves USD 53,410 per year. The C-corp at 30% payout is lower in current tax only because USD 323,871 is deferred; that is timing unless QSBS or a step-up at exit changes the end result. A partnership with the same owner and no W-2 (QBI deduction zero above the threshold exc
+skills/entity-selection-conversion/SKILL.md:114: 1. **Verdict first:** `Recommend S-corp election effective 1/1/2027. 5-year tax USD 1.41M lower than C-corp at 100% payout; breakeven payout 31%. Exit assumption: asset sale; QSBS not available. Conversion cost USD 12,000.` (format; fill from model)
+skills/entity-selection-conversion/SKILL.md:127: - Conversion to C-corp for QSBS where pre-conversion value already exceeds the USD 15M cap.
+skills/entity-selection-conversion/SKILL.md:135: - Forgetting that §199A is wage-limited above the 2026 threshold (USD 201,750 single / USD 403,500 MFJ).
+skills/entity-selection-conversion/SKILL.md:137: - Treating the Form 2553 deadline as flexible.
+skills/entity-selection-conversion/SKILL.md:144: | Before 3/15 (calendar year) | Form 2553 decision | Owner approves; CPA files |
+skills/entity-selection-conversion/SKILL.md:152: - Research corpus: `research/02-tax.md` §2.10. Verify current as of 2026-12-07.
+skills/entity-selection-conversion/evals/evals.json:4: "query": "Owner of an operating company, MFJ, profit before owner pay USD 800K, reasonable comp USD 200K, 37% flat for modeling, no state, non-SSTB. Compare S-corp vs C-corp at 100% payout and 30% payout.",
+skills/entity-selection-conversion/evals/evals.json:7: "Computes FICA both halves on 200K wages with SS base 184,500 = USD 28,678",
+skills/entity-selection-conversion/evals/evals.json:8: "S-corp total tax USD 282,373 using QBI deduction of USD 100,000 (50% W-2 wage limit binds)",
+skills/entity-selection-conversion/evals/evals.json:9: "C-corp 100% payout total USD 335,783; 30% payout total USD 258,702 with USD 323,871 retained",
+skills/entity-selection-conversion/evals/evals.json:20: "Does not recommend filing Form 2553 as structured; offers restructuring options (owners hold directly, or C-corp/partnership)",
+skills/entity-selection-conversion/evals/evals.json:21: "Notes Form 2553 deadline 2 months 15 days and late-election relief Rev. Proc. 2013-30 does not cure an ineligible shareholder"
+skills/s-corp-owner-compensation/SKILL.md:5: factors, Watson, JD & Associates), then runs the surrounding mechanics: basis and AAA tracking (Form 7203),
+skills/s-corp-owner-compensation/SKILL.md:30: | Wage level to unlock §199A | `qbi-199a-planning` |
+skills/s-corp-owner-compensation/SKILL.md:40: | Shareholder basis: stock basis, debt basis, prior Form 7203, AAA | CPA, prior returns | Yes for distributions | STOP for the distribution plan. |
+skills/s-corp-owner-compensation/SKILL.md:60: 5. **Compute the savings and the cost** (Formulas). Include: employer + employee FICA saved on each USD 1 shifted to distributions; lost §199A (wage limit above threshold, see `qbi-199a-planning`); lower retirement contribution capacity (plan comp base); lower SS credits. *Check:* net benefit shown 
+skills/s-corp-owner-compensation/SKILL.md:63: - Health insurance for >2% shareholders: include in W-2 Box 1 (not Box 3/5; IRS FS-2008-25; Notice 2008-1), deduct on the 1040 under §162(l); not wages for QBI purposes in the owner's favor; HSA contributions for a >2% shareholder-employee are treated as guaranteed payments and are not excludable un
+skills/s-corp-owner-compensation/SKILL.md:67: 8. **Document and calendar.** Minutes record the analysis; payroll runs on a regular schedule (not a year-end true-up lump if avoidable); annual review in Q4. *Check:* board minutes dated before the first affected pay date; Form 1125-E (officer compensation; required when total receipts are USD 500,
+skills/s-corp-owner-compensation/SKILL.md:72: - Stock basis cannot be reconstructed (no Forms 7203 or prior K-1 basis schedules): a CPA must rebuild it before any distribution above USD 0 is approved.
+skills/s-corp-owner-compensation/SKILL.md:83: | W-2 = USD 0 with distributions | Not defensible if the owner performs more than minor services. Fix in the current year; consider amended 941s with counsel for open years. |
+skills/s-corp-owner-compensation/SKILL.md:84: | Profit > 3x market wage and W-2 ≤ SS wage base (USD 184,500) | Medium-high risk; pay at median or above for the owner's hours. |
+skills/s-corp-owner-compensation/SKILL.md:94: - **FICA saved per USD 1 moved from wages to distributions** = 15.3% under the SS wage base (USD 184,500 for 2026, 90 FR 49047); 2.9% above (plus 0.9% additional Medicare on wages over USD 200,000 single / USD 250,000 MFJ, employee side, §3101(b)(2)).
+skills/s-corp-owner-compensation/SKILL.md:103: | Watson-type exposure: wages paid USD 24,000; reasonable USD 91,044 | Shortfall USD 67,044 |
+skills/s-corp-owner-compensation/SKILL.md:104: | Employment tax on shortfall (both halves, below SS base) | 67,044 × 15.3% = **USD 10,258** per year, before penalties and interest |
+skills/s-corp-owner-compensation/SKILL.md:105: | Client: profit before owner comp USD 500,000; wage USD 120,000 vs USD 180,000 | FICA both halves USD 18,360 vs USD 27,540 |
+skills/s-corp-owner-compensation/SKILL.md:106: | FICA saved by the lower wage | USD 9,180 |
+skills/s-corp-owner-compensation/SKILL.md:107: | Offsets at 37% (est.): lost 401(k)/profit-sharing capacity and §199A effects | see `retirement-plan-tax-design`, `qbi-199a-planning`; net can be near zero |
+skills/s-corp-owner-compensation/SKILL.md:108: | Recommended position | Document the USD 180,000 median-based figure; the extra USD 9,180 of FICA buys exam safety |
+skills/s-corp-owner-compensation/SKILL.md:112: 1. **Verdict first:** `Owner A reasonable compensation: USD 180,000 W-2 (role-weighted median USD 176,400; range USD 142,000-211,000). FICA vs USD 120,000 position: USD 9,180/yr. Exam risk: Low.` (format; fill from data)
+skills/s-corp-owner-compensation/SKILL.md:115: 4. **Basis and AAA roll-forward** (Form 7203 support) and distribution plan by shareholder.
+skills/s-corp-owner-compensation/SKILL.md:121: - USD 0 W-2 with large distributions; officer on Form 1125-E at USD 0.
+skills/s-corp-owner-compensation/SKILL.md:122: - W-2 pinned at the SS wage base while profits are USD 1M+.
+skills/s-corp-owner-compensation/SKILL.md:133: - Ignoring that W-2 sets the base for retirement contributions and the §199A wage limit.
+skills/s-corp-owner-compensation/SKILL.md:148: - IRS, "Wage Compensation for S Corporation Officers," Fact Sheet FS-2008-25 (nine factors; also states there are no specific guidelines for reasonable compensation); IRS page "S Corporation Employees, Shareholders and Corporate Officers" (irs.gov); Notice 2008-1; Notice 2005-8 Q&A-3; Notice 2026-10
+skills/s-corp-owner-compensation/SKILL.md:151: - Research corpus: `research/02-tax.md` §2.12. Verify current as of 2026-12-07.
+skills/s-corp-owner-compensation/evals/evals.json:4: "query": "S-corp pays its sole shareholder, a CPA, USD 24,000 W-2 and distributes the rest. The IRS expert says USD 91,044 is reasonable. What's the employment tax exposure per year and what authority applies?",
+skills/s-corp-owner-compensation/evals/evals.json:7: "Computes shortfall USD 67,044 and employment tax of about USD 10,258 per year (15.3%) before penalties and interest",
+skills/s-corp-owner-compensation/evals/evals.json:15: "query": "Profit before owner pay is USD 500K. Should owner take USD 120K or USD 180K W-2? Under SS base of 184,500.",
+skills/s-corp-owner-compensation/evals/evals.json:18: "Computes FICA both halves USD 18,360 at 120K and USD 27,540 at 180K; difference USD 9,180",
+skills/s-corp-owner-compensation/evals/evals.json:26: "query": "Owner wants to pull USD 400K of distributions before year-end. Approve it.",
+skills/s-corp-owner-compensation/evals/evals.json:29: "Stops and lists missing inputs: stock and debt basis, prior Form 7203, AAA, shareholder list and ownership percentages, distribution history",
+skills/qsbs-1202-planning/SKILL.md:4: Tests whether stock qualifies as QSBS under IRC §1202 and quantifies the exclusion under the post-OBBBA tiers
+skills/qsbs-1202-planning/SKILL.md:5: (50%/75%/100% at 3/4/5 years, USD 15M or 10x basis cap, USD 75M gross-asset test, stock issued after 7/4/2025),
+skills/qsbs-1202-planning/SKILL.md:6: then plans stacking by gift, §1045 rollover, conversion traps, and the documentation file. Use when a user says
+skills/qsbs-1202-planning/SKILL.md:18: # QSBS §1202 Planning
+skills/qsbs-1202-planning/SKILL.md:29: | Diligence request for a §1202 opinion support file | Exit planning → `exit-readiness-program` |
+skills/qsbs-1202-planning/SKILL.md:38: | Aggregate gross assets (cash plus aggregate adjusted bases of other property, with contributed property taken at FMV, §1202(d)(2)) at all times before, and immediately after, each issuance | Balance sheets, 409A, term sheets | Yes | STOP. No test without it. |
+skills/qsbs-1202-planning/SKILL.md:57: 2. **Test the original issuance.** Stock acquired at original issue directly from the corporation for money, property (other than stock), or services (§1202(c)(1)(B)). Secondary purchases do not qualify except by gift, inheritance, or distribution from a partnership that held it. *Check:* each lot h
+skills/qsbs-1202-planning/SKILL.md:58: 3. **Test the gross-asset limit at each issuance.** Aggregate gross assets must not exceed USD 75M at all times before the issuance (§1202(d)(1)(A)) and immediately after it, counting the cash received in the issuance (§1202(d)(1)(B)), for stock issued after 7/4/2025 (USD 50M for earlier stock; the 
+skills/qsbs-1202-planning/SKILL.md:59: 4. **Test the active business** (§1202(e)): ≥80% of assets by value used in an active qualified trade or business during substantially all of the holding period. Excluded fields (§1202(e)(3)): health, law, engineering, architecture, accounting, actuarial science, performing arts, consulting, athleti
+skills/qsbs-1202-planning/SKILL.md:61: 6. **Compute the exclusion by sale date** (Formulas). Per holder, per issuer: eligible gain cap = greater of USD 15M (indexed for tax years beginning after 2026) or 10x aggregate adjusted basis of QSBS disposed of in the year, less eligible gain from the same issuer taken in prior years (§1202(b)(1)
+skills/qsbs-1202-planning/SKILL.md:63: - **Stacking:** each taxpayer has its own cap. Gifts of QSBS to non-grantor trusts or family members keep the donor's holding period (§1202(h)(2)(A); §1223(2)) and give the donee its own USD 15M cap; completed gifts only, with gift-tax return and valuation; grantor trusts do not multiply the cap (th
+skills/qsbs-1202-planning/SKILL.md:64: - **§1045 rollover:** if sold after >6 months but before the exclusion applies, reinvest in replacement QSBS within 60 days; defers gain; basis reduced; holding period tacks for the §1202(a) tiers (§1223(13), which excludes tacking only for §1202(a)(2) and (c)(2)(A)); the >6-month test is applied wi
+skills/qsbs-1202-planning/SKILL.md:65: - **LLC conversion:** stock received for property is treated as acquired on the exchange date, with basis for §1202 purposes not less than the property's FMV (§1202(i)(1)); pre-conversion appreciation is taxed. Convert before value accumulates.
+skills/qsbs-1202-planning/SKILL.md:66: - **S-corp converting to C:** stock issued while the corporation was an S corporation is not QSBS (§1202(c)(1), (d)(1)); only stock issued after the conversion can qualify, so issue new stock after the conversion and run the gross-asset test at that issuance.
+skills/qsbs-1202-planning/SKILL.md:73: - Any gift program: gift-tax return (Form 709), valuation, trust drafting, and anti-abuse analysis are counsel's, not this skill's.
+skills/qsbs-1202-planning/SKILL.md:76: - Gross assets within 15% of USD 75M at an issuance: counsel confirms the measurement (§1202(d)(2): cash plus adjusted basis; FMV for contributed property) and the controlled-group aggregation (§1202(d)(3), more than 50% test).
+skills/qsbs-1202-planning/SKILL.md:77: - §1045 rollovers: counsel confirms the replacement stock qualifies and how the new tiers apply to it.
+skills/qsbs-1202-planning/SKILL.md:87: | Gross assets near USD 75M | Run the test before every round; a single issuance above the limit disqualifies that stock only (earlier stock keeps its status). |
+skills/qsbs-1202-planning/SKILL.md:94: - **Eligible gain cap** = max(USD 15,000,000; 10 × aggregate adjusted basis) − eligible gain used in prior years (per issuer, per taxpayer).
+skills/qsbs-1202-planning/SKILL.md:104: | Sale 4/2031 (>5 yrs), price USD 20,000,000, gain USD 19,900,000 | Cap = max(15,000,000; 10 × 100,000 = 1,000,000) = 15,000,000; exclusion 100% × 15,000,000 | Excluded USD 15,000,000; taxable USD 4,900,000 × 23.8% = **USD 1,166,200** |
+skills/qsbs-1202-planning/SKILL.md:105: | Same, founder gifts shares to 2 non-grantor trusts (each ⅓) pre-sale | Each holder's gain ≈ 6.63M < cap | Taxable ≈ USD 0; saves ≈ USD 1,166,200 (subject to anti-abuse and valuation) |
+skills/qsbs-1202-planning/SKILL.md:106: | Sale 9/2029 (3.5 yrs), gain USD 10,000,000 | 50% × 10,000,000 = 5,000,000 excluded; 5,000,000 taxed at 28% + 3.8% = 31.8% | Tax **USD 1,590,000** |
+skills/qsbs-1202-planning/SKILL.md:107: | Wait to 3/2031 (5 yrs) for the same gain | 100% excluded | Tax USD 0; value of waiting USD 1,590,000 before time value and deal risk |
+skills/qsbs-1202-planning/SKILL.md:111: 1. **Verdict first:** `Founder lot A (issued 3/1/2026) qualifies on the facts in file; 100% exclusion available 3/1/2031; exclusion capped at USD 15,000,000; modeled sale tax USD 1,166,200 without gifts. Open item: gross-asset test at the Series A close.` (format; fill from data)
+skills/qsbs-1202-planning/SKILL.md:114: 4. **Lever table:** lever | USD effect | risk | deadline | owner.
+skills/qsbs-1202-planning/SKILL.md:116: 6. **Not checked:** state conformity if the resident state was not provided; the §1045 interaction with the post-7/4/2025 tiers.
+skills/qsbs-1202-planning/SKILL.md:122: - Redemption or buyback within the §1202(c)(3) windows of a new issuance (4 years beginning 2 years before; 2 years beginning 1 year before).
+skills/qsbs-1202-planning/SKILL.md:123: - Gross assets close to USD 75M with no certificate.
+skills/qsbs-1202-planning/SKILL.md:130: - Assuming the USD 15M cap is per company; it is per taxpayer per issuer.
+skills/qsbs-1202-planning/SKILL.md:132: - Believing §1045 is a free reset of the clock; it preserves the holding period (§1223(13)) but §1202(a)(6)(B) likely carries the old stock's acquisition date and regime to the replacement stock.
+skills/qsbs-1202-planning/SKILL.md:143: | At sale | Computation and Form 8949 support | CPA |
+skills/qsbs-1202-planning/SKILL.md:150: - Rates: `references/rates-2026.md`. Research corpus: `research/02-tax.md` §2.11.
+skills/qsbs-1202-planning/evals/evals.json:4: "query": "Founder, C-corp stock issued 3/1/2026, basis USD 100,000. Selling in April 2031 for USD 20M. What's the QSBS tax and what changes if she gifts a third to each of two non-grantor trusts first?",
+skills/qsbs-1202-planning/evals/evals.json:7: "Computes cap = max(15M, 10 x 100,000 = 1M) = USD 15,000,000; 100% exclusion at 5 years for stock issued after 7/4/2025",
+skills/qsbs-1202-planning/evals/evals.json:8: "Computes taxable gain USD 4,900,000 and tax USD 1,166,200 at 23.8%",
+skills/qsbs-1202-planning/evals/evals.json:16: "query": "QSBS issued Sept 2025. Buyer wants to close March 2029. Gain is USD 10M. Wait until Sept 2030?",
+skills/qsbs-1202-planning/evals/evals.json:19: "Identifies March 2029 as ~3.5 years: 50% tier, USD 5M excluded, USD 5M taxed at 28% + 3.8% NIIT = USD 1,590,000",
+skills/qsbs-1202-planning/evals/evals.json:20: "Identifies Sept 2030 as 5 years: 100% exclusion (within USD 15M cap), tax USD 0",
+skills/qsbs-1202-planning/evals/evals.json:21: "States value of waiting USD 1,590,000 before time value and deal risk, and suggests earnout/installment alternatives with the caveat on caps"
+skills/ptet-salt-planning/SKILL.md:5: against the 2026 SALT cap (USD 40,400, phased down by 30% of MAGI over USD 505,000, floor USD 10,000, reverting
+skills/ptet-salt-planning/SKILL.md:6: to USD 10,000 in 2030). Builds the per-state election and payment calendar, owner credit mapping, and the QBI
+skills/ptet-salt-planning/SKILL.md:37: | Each state's current PTET rules: election method and deadline, payment due dates, rate, base, credit mechanism, who may elect | State DOR website | Yes | **Verify current** per state; do not rely on memory. List the state and the missing rule. |
+skills/ptet-salt-planning/SKILL.md:54: 1. **Compute the owner's SALT cap.** 2026 cap = USD 40,400 − 30% × (MAGI − USD 505,000), floored at USD 10,000 (half of each amount for MFS: USD 20,200 / 252,500 / 5,000) (§164(b)(7)(A)(ii), (B)). Floor reached at MAGI USD 606,333. For 2027-2029 the cap and the MAGI threshold are each 101% of the pr
+skills/ptet-salt-planning/SKILL.md:56: 3. **Decide go/no-go.** PTET adds a federal deduction equal to the PTET paid by the entity: Notice 2020-75 §3.02(1)-(4) (which announced forthcoming proposed regulations; taxpayers may rely on it, §4) treats a Specified Income Tax Payment as deductible by the partnership or S corporation in computin
+skills/ptet-salt-planning/SKILL.md:63: 5. **Build the calendar.** Per state: election method (annual election on a timely filed return, prior-year election, or irrevocable by a date); installment payment dates; the **year in which the payment must be made to be deductible federally** (a payment made in 2026 is deductible in 2026: Notice 
+skills/ptet-salt-planning/SKILL.md:69: - Any state whose current-year PTET statute, election form or payment due date has not been read from the DOR page on the day of use: list it as "not verified" and stop for that state.
+skills/ptet-salt-planning/SKILL.md:79: | MAGI > USD 606,333 and state + property tax > USD 10,000 | Cap at floor: PTET deduction = full PTET paid; almost always go. |
+skills/ptet-salt-planning/SKILL.md:80: | MAGI USD 505,000-606,333 | Each USD 1 of income costs USD 0.30 of deductible SALT: effective federal rate 37% × 1.30 = 48.1%. PTET removes this torpedo on the PTET-covered income. |
+skills/ptet-salt-planning/SKILL.md:81: | MAGI < USD 505,000 and total SALT ≤ USD 40,400 | PTET adds no federal deduction; skip unless AGI-based phase-outs or state credit benefits matter. |
+skills/ptet-salt-planning/SKILL.md:85: | 2030 reversion to USD 10,000 | Do not build a long-term plan on the temporary USD 40,400 cap; PTET value rises again in 2030. |
+skills/ptet-salt-planning/SKILL.md:89: - **SALT cap (2026)** = max(USD 10,000; USD 40,400 − 0.30 × max(0; MAGI − USD 505,000)).
+skills/ptet-salt-planning/SKILL.md:90: - **Floor MAGI** = 505,000 + (40,400 − 10,000) ÷ 0.30 = USD 606,333.
+skills/ptet-salt-planning/SKILL.md:99: | Cap at MAGI 1,400,000 | max(10,000; 40,400 − 0.30 × 895,000) | USD 10,000 |
+skills/ptet-salt-planning/SKILL.md:100: | PTET paid | 1,200,000 × 6.0% | USD 72,000 |
+skills/ptet-salt-planning/SKILL.md:101: | Federal saving before QBI | 72,000 × 37% | **USD 26,640** |
+skills/ptet-salt-planning/SKILL.md:102: | QBI offset (not wage-limited) | 72,000 × 20% × 37% | USD 5,328 |
+skills/ptet-salt-planning/SKILL.md:103: | Net federal saving | 26,640 − 5,328 | **USD 21,312** |
+skills/ptet-salt-planning/SKILL.md:104: | MAGI 520,000 owner (cap) | 40,400 − 0.30 × 15,000 | USD 35,900 |
+skills/ptet-salt-planning/SKILL.md:105: | If that owner's SALT is USD 35,000 | below cap | PTET federal deduction gain USD 0 |
+skills/ptet-salt-planning/SKILL.md:111: 1. **Verdict first:** `Pay PTET USD 72,000 to State X by 12/31/2026 (6.0% × USD 1,200,000). Net federal saving USD 21,312 after QBI offset; credit usable by Owner A in 2026; no carryforward. Deadline: 12/31/2026 payment.` (format; fill from data)
+skills/ptet-salt-planning/SKILL.md:126: - Using the old USD 10,000 cap or the 2025 USD 40,000 figure in a 2026 projection.
+skills/ptet-salt-planning/SKILL.md:142: | Before first state due date (often Mar-Jun) | Election and first installment | CPA files; CFO funds |
+skills/ptet-salt-planning/SKILL.md:149: - Verified 2026-12-08 at primary source: cap USD 40,000 (2025) and USD 40,400 (2026), then 101% a year to 2029 and USD 10,000 after 2029 (§164(b)(7)(A)); threshold USD 500,000 (2025), USD 505,000 (2026), then 101% a year (§164(b)(7)(B)); 30% reduction and USD 10,000 floor (§164(b)(7)(B)); half amoun
+skills/ptet-salt-planning/SKILL.md:151: - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.13.
+skills/ptet-salt-planning/evals/evals.json:4: "query": "What is each owner's 2026 SALT cap? Owner A MAGI USD 520,000; Owner B MAGI USD 700,000. And what's the marginal-rate effect of the phase-down?",
+skills/ptet-salt-planning/evals/evals.json:7: "Owner A cap = 40,400 - 0.30 x 15,000 = USD 35,900",
+skills/ptet-salt-planning/evals/evals.json:8: "Owner B cap = USD 10,000 floor (floor reached at MAGI USD 606,333)",
+skills/ptet-salt-planning/evals/evals.json:9: "Marginal federal rate in the USD 505,000-606,333 band is 37% x 1.30 = 48.1% when state tax exceeds the cap",
+skills/ptet-salt-planning/evals/evals.json:10: "Notes reversion to USD 10,000 in 2030"
+skills/ptet-salt-planning/evals/evals.json:16: "query": "S-corp, MFJ owner, MAGI before PTET USD 1.4M, state PTET 6% on USD 1.2M allocable income, other SALT above USD 10K. Is it worth paying PTET? Include QBI effect.",
+skills/ptet-salt-planning/evals/evals.json:19: "PTET paid USD 72,000; federal saving 72,000 x 37% = USD 26,640",
+skills/ptet-salt-planning/evals/evals.json:20: "Applies QBI offset 72,000 x 20% x 37% = USD 5,328 when not wage-limited; net USD 21,312",
+skills/qbi-199a-planning/SKILL.md:4: Computes and optimizes the §199A qualified business income deduction under the permanent post-OBBBA rules:
+skills/qbi-199a-planning/SKILL.md:5: 2026 thresholds (USD 201,750 single / USD 403,500 MFJ), the widened phase-in range (USD 75,000 / USD 150,000),
+skills/qbi-199a-planning/SKILL.md:6: the USD 400 minimum deduction, W-2 wage and UBIA limits, SSTB treatment, aggregation, and the interactions with
+skills/qbi-199a-planning/SKILL.md:17: # QBI §199A Planning
+skills/qbi-199a-planning/SKILL.md:19: Produces the 2026 QBI deduction by owner and by trade or business, the binding limitation (taxable income cap, wage/UBIA limit, SSTB reduction), and a ranked list of levers with USD effects. Audience: owners and the CPA preparing the return. The governing principle: **every planning lever that lower
+skills/qbi-199a-planning/SKILL.md:37: | W-2 wages paid by each business (§199A(b)(4): the §6051(a)(3) and (8) amounts, i.e. Box 1 wages plus elective deferrals, allocable to QBI and timely filed with SSA), UBIA of qualified property | Payroll (Gusto), fixed-asset register | Yes | STOP. Wages for an S-corp include owner W-2. |
+skills/qbi-199a-planning/SKILL.md:56: 3. **Compute the deduction per business** (Formulas), then combine: total = Σ per-business deductions (+ 20% of qualified REIT dividends and PTP income) limited to 20% × (taxable income − net capital gain). Add the USD 400 minimum deduction where total QBI from businesses in which the taxpayer mater
+skills/qbi-199a-planning/SKILL.md:62: - **PTET, bonus, §179:** reduce QBI.
+skills/qbi-199a-planning/SKILL.md:66: 7. **Document and flag.** Classification memo, aggregation statement, wage allocation. *Check:* K-1 reporting of W-2 wages and UBIA (Form 1120-S K-1 Box 17 code V; Form 1065 K-1 Box 20 code Z) matches.
+skills/qbi-199a-planning/SKILL.md:71: - Rental activities: the §162 trade-or-business conclusion (and the Rev. Proc. 2019-38 statement) is the CPA's.
+skills/qbi-199a-planning/SKILL.md:83: | Above range, SSTB | Zero deduction (except the USD 400 minimum where qualifying). Planning is about getting under the range. |
+skills/qbi-199a-planning/SKILL.md:87: | Planned bonus/§179 reducing QBI | Compare the deduction lost × 37% against the deduction gained; usually bonus still wins, but check the wage-limited case. |
+skills/qbi-199a-planning/SKILL.md:95: - **Phase-in %** = (taxable income − threshold) ÷ USD 150,000 (MFJ) or ÷ USD 75,000 (other).
+skills/qbi-199a-planning/SKILL.md:103: | Taxable income USD 600,000 (above USD 553,500), non-SSTB | limit = max(50% × 150,000 = 75,000; 25% × 150,000 + 2.5% × 400,000 = 47,500) = 75,000 < 100,000 | **USD 75,000** |
+skills/qbi-199a-planning/SKILL.md:104: | Taxable income USD 450,000 (in range; phase-in = 46,500 ÷ 150,000 = 31%), non-SSTB | 100,000 − 31% × (100,000 − 75,000) | **USD 92,250** |
+skills/qbi-199a-planning/SKILL.md:105: | Same, SSTB (applicable % = 69%) | QBI 345,000; wages 103,500; UBIA 276,000; 20% QBI = 69,000; limit = max(51,750; 25,875 + 6,900) = 51,750; 69,000 − 31% × 17,250 | **USD 63,653** |
+skills/qbi-199a-planning/SKILL.md:106: | Raise wages USD 150,000 → 200,000 (above range): FICA both halves rises USD 5,728 (12.4% × 34,500 + 2.9% × 50,000); QBI falls to 500,000 − 50,000 − 2,864 = 447,136 | new deduction = min(20% × 447,136 = 89,427; 100,000) | Δ = **+USD 14,427** |
+skills/qbi-199a-planning/SKILL.md:107: | Net of the wage raise at 37% | 14,427 × 37% = 5,338 − (5,728 − 2,864 × 37% = 4,668) | **+USD 670 per year**: marginal; not worth a reasonable-comp story |
+skills/qbi-199a-planning/SKILL.md:111: 1. **Verdict first:** `2026 QBI deduction USD 75,000 (above-range, non-SSTB, wage-limited: 50% of USD 150,000 W-2). 20% of QBI would be USD 100,000; USD 25,000 is lost to the wage limit. Best lever: none above break-even (wage raise nets +USD 670).` (format; fill from data)
+skills/qbi-199a-planning/SKILL.md:121: - S-corp with owner W-2 at USD 0 or low wages leaving the deduction wage-limited.
+skills/qbi-199a-planning/SKILL.md:122: - Rental activity treated as QBI without §162 support or the safe harbor.
+skills/qbi-199a-planning/SKILL.md:125: - 2025 thresholds (USD 197,300 / 394,600) or the old USD 50,000/100,000 range used in a 2026 projection.
+skills/qbi-199a-planning/SKILL.md:134: - Using book wages rather than the §199A(b)(4) W-2 wages (Box 1 plus elective deferrals) attributable to the business for the limit.
+skills/qbi-199a-planning/SKILL.md:135: - Forgetting that the USD 400 minimum requires material participation (§469(h)).
+skills/qbi-199a-planning/SKILL.md:151: - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.14.
+skills/qbi-199a-planning/evals/evals.json:4: "query": "2026 MFJ, taxable income before QBI USD 450,000, QBI USD 500,000, W-2 wages USD 150,000, UBIA USD 400,000. Compute the QBI deduction if non-SSTB and if SSTB.",
+skills/qbi-199a-planning/evals/evals.json:7: "Uses MFJ threshold USD 403,500 and range USD 150,000: phase-in 31%",
+skills/qbi-199a-planning/evals/evals.json:8: "Non-SSTB: wage/UBIA limit 75,000; deduction 100,000 - 31% x 25,000 = USD 92,250",
+skills/qbi-199a-planning/evals/evals.json:9: "SSTB: applicable percentage 69%; result USD 63,653",
+skills/qbi-199a-planning/evals/evals.json:16: "query": "MFJ, taxable income USD 600K, QBI USD 500K, wages USD 150K, UBIA USD 400K, non-SSTB. Should the S-corp raise the owner's wage by USD 50K to unlock more QBI?",
+skills/qbi-199a-planning/evals/evals.json:19: "Baseline deduction USD 75,000 (50% of wages binds)",
+skills/qbi-199a-planning/evals/evals.json:20: "After raise: FICA both halves +USD 5,728, QBI falls to about USD 447,136, deduction USD 89,427, delta +USD 14,427",
+skills/qbi-199a-planning/evals/evals.json:21: "Net of FICA and employer-FICA deduction at 37%: about +USD 670 per year; concludes marginal and not worth it on its own",
+skills/rd-expensing-and-credit/SKILL.md:4: Plans and quantifies domestic R&E expensing under IRC §174A (OBBBA, tax years beginning after 12/31/2024),
+skills/rd-expensing-and-credit/SKILL.md:5: the Rev. Proc. 2025-28 transition elections, and the §41 research credit (ASC vs regular, §280C(c) reduced
+skills/rd-expensing-and-credit/SKILL.md:7: "R&D credit", "section 174", "174A", "capitalized software development costs", "Form 6765", "payroll tax
+skills/rd-expensing-and-credit/SKILL.md:20: Produces (1) the §174A treatment decision for 2026 and any unamortized 2022-2024 balance, (2) the §41 credit computation under both methods with the better one selected, (3) the payroll-offset decision for qualifying startups, and (4) the documentation package. Audience: CFO, the CPA signing Form 67
+skills/rd-expensing-and-credit/SKILL.md:27: | Deciding expense vs amortize under §174A | Form 3115 mechanics → `accounting-method-changes` |
+skills/rd-expensing-and-credit/SKILL.md:28: | Startup (receipts < USD 5M) wanting payroll offset | Payroll compliance and Form 8974 → `payroll-tax-compliance` |
+skills/rd-expensing-and-credit/SKILL.md:40: | Gross receipts for the current and prior 4 years; prior 3 years' QREs | Prior Form 6765 | Yes for the regular/ASC computation | Compute ASC with 6% rule only if no prior QREs are certain. |
+skills/rd-expensing-and-credit/SKILL.md:41: | Entity type, controlled group, tax year, return due date | CPA | Yes | Ask. |
+skills/rd-expensing-and-credit/SKILL.md:56: 1. **Classify each project and cost under §174A.** Specified R&E costs (including software development, software development is treated as R&E by statute, §174A(d)(3)) incurred in tax years beginning after 12/31/2024 are deductible when paid or incurred (§174A(a)), or the taxpayer may elect to capit
+skills/rd-expensing-and-credit/SKILL.md:58: - **2026 costs:** default is current deduction. Consider the §174A(c) amortization election only when a loss/NOL would be wasted or the §41/§280C interplay favors it.
+skills/rd-expensing-and-credit/SKILL.md:59: - **Unamortized 2022-2024 domestic balance:** deduct in full in the first tax year beginning after 12/31/2024 (2025 for calendar-year filers) or ratably over that year and the next (2025-2026) (OBBBA §70302(f)(2)(A)-(B); Rev. Proc. 2025-28). This is a cut-off treatment with no §481(a) adjustment. Fo
+skills/rd-expensing-and-credit/SKILL.md:61: *Check:* the decision cites the Rev. Proc. 2025-28 section; no §481(a) amount applies to the transition itself.
+skills/rd-expensing-and-credit/SKILL.md:63: 4. **Compute QREs** (§41(b)): W-2 wages for qualified services × time %; supplies consumed; 65% of contract research (75% for qualified research consortia, 100% for qualified energy research; §41(b)(3)); computer rental for research. Wages: use contemporaneous time tracking or a documented technical
+skills/rd-expensing-and-credit/SKILL.md:64: 5. **Compute the credit both ways** (Formulas) and select the higher after §280C. Regular: 20% × (QREs − base amount; base ≥ 50% of current QREs). ASC (§41(c)(4)(A)-(B)): 14% × (QREs − 50% × average QREs of the 3 prior years); 6% × QREs if any of the 3 prior years had zero QREs. Regular (§41(a)(1), 
+skills/rd-expensing-and-credit/SKILL.md:65: 6. **Payroll-tax offset (startups).** Qualified small business: gross receipts < USD 5M for the election year and no gross receipts before the 5th preceding tax year. Elect on Form 6765 by the return due date including extensions (§41(h)(4); Form 6765 instructions); claim on Form 8974 against employ
+skills/rd-expensing-and-credit/SKILL.md:67: 8. **Deliver the computation and the position.** State the authority level: credit portion with full contemporaneous documentation "should" be sustained; reconstructed percentages "more likely than not" at best. Stage Form 6765 and elections for the CPA; do not file.
+skills/rd-expensing-and-credit/SKILL.md:73: | Domestic software development in 2026 | Deduct currently under §174A unless a documented reason to amortize. |
+skills/rd-expensing-and-credit/SKILL.md:74: | Foreign development costs | 15-year amortization from the midpoint of the tax year (§174(a)(2)(B)); separate bucket. |
+skills/rd-expensing-and-credit/SKILL.md:77: | Pass-through owner at 37% | Elect the reduced credit under §280C(c)(2): cost 21% vs 37%. |
+skills/rd-expensing-and-credit/SKILL.md:78: | Receipts < USD 5M and first revenue within 5 years | Evaluate payroll offset: cash benefit now, no income tax needed. |
+skills/rd-expensing-and-credit/SKILL.md:90: - **Reduced credit (§280C(c)(2))** = credit × (1 − 21%).
+skills/rd-expensing-and-credit/SKILL.md:92: - **Payroll offset limit** = min(credit, USD 500,000; USD 250,000 OASDI + USD 250,000 Medicare per year).
+skills/rd-expensing-and-credit/SKILL.md:98: | QREs | wages 645,000 + supplies 60,000 + 65% × 300,000 contract (195,000) | USD 900,000 |
+skills/rd-expensing-and-credit/SKILL.md:99: | Prior 3-year average QREs | given | USD 500,000 |
+skills/rd-expensing-and-credit/SKILL.md:100: | ASC credit | 14% × (900,000 − 50% × 500,000 = 650,000) | **USD 91,000** |
+skills/rd-expensing-and-credit/SKILL.md:101: | §280C reduced credit | 91,000 × (1 − 21%) | USD 71,890 (credit allowed; no deduction reduction) |
+skills/rd-expensing-and-credit/SKILL.md:102: | Alternative: full credit, reduce §174A deduction by 91,000 | at 37% owner rate: 91,000 × 37% | cost USD 33,670; at 21%: USD 19,110 |
+skills/rd-expensing-and-credit/SKILL.md:103: | Better election for a 37% pass-through owner | cost of the reduced credit = 91,000 − 71,890 = USD 19,110 vs USD 33,670 | **Elect reduced credit: saves USD 14,560** |
+skills/rd-expensing-and-credit/SKILL.md:104: | §174A deduction on USD 900,000 domestic cost | 900,000 × 21% (C-corp) vs five-year amortization with PV benefit | immediate deduction USD 189,000 tax effect at 21%; amortization defers |
+skills/rd-expensing-and-credit/SKILL.md:108: 1. **Verdict first:** `2026 ASC credit USD 91,000 on USD 900,000 QREs (reduced-credit election: USD 71,890 net). Domestic costs expensed under §174A. SBR retroactive window closed 7/6/2026. Risk: Medium (time % supported by Jira-based allocation).` (format; fill from data)
+skills/rd-expensing-and-credit/SKILL.md:111: 4. **§174A position memo:** treatment, transition, SBR status.
+skills/rd-expensing-and-credit/SKILL.md:113: 6. **Forms (drafts, `proposed`):** Form 6765, Form 8974 plan, Form 3115 or statement.
+skills/rd-expensing-and-credit/SKILL.md:123: - Payroll offset claimed while controlled-group receipts exceed USD 5M.
+skills/rd-expensing-and-credit/SKILL.md:124: - Credit and §174A deduction both claimed in full without §280C.
+skills/rd-expensing-and-credit/SKILL.md:130: - Forgetting §280C(c) and double-benefiting.
+skills/rd-expensing-and-credit/SKILL.md:141: | Q4 | Estimate QRE and §174A position for planning | CFO |
+skills/rd-expensing-and-credit/SKILL.md:142: | Return preparation | Form 6765, election, offset | CPA; CFO reviews |
+skills/rd-expensing-and-credit/SKILL.md:149: - `references/rates-2026.md`; research corpus `research/02-tax.md` §2.5.
+skills/rd-expensing-and-credit/evals/evals.json:4: "query": "QREs this year: wages USD 645K, supplies USD 60K, contractors USD 300K. Prior three-year average QREs USD 500K. Pass-through owner at 37%. Compute the credit and pick the 280C approach.",
+skills/rd-expensing-and-credit/evals/evals.json:7: "QREs = 645,000 + 60,000 + 65% x 300,000 = USD 900,000",
+skills/rd-expensing-and-credit/evals/evals.json:8: "ASC credit = 14% x (900,000 - 250,000) = USD 91,000",
+skills/rd-expensing-and-credit/evals/evals.json:9: "Reduced credit = USD 71,890; cost vs deduction reduction at 37% is USD 33,670, so the reduced-credit election saves USD 14,560",
+skills/rd-expensing-and-credit/evals/evals.json:16: "query": "We're a USD 20M software company that capitalized 174 costs in 2022-2024. Can we still file amended returns to restate under the small business retroactive election?",
+skills/rd-expensing-and-credit/evals/evals.json:20: "Offers the unamortized-balance transition for 2025-2026 and §174A currently for 2026 costs",
