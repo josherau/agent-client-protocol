@@ -51,7 +51,7 @@ Tiers are recomputed quarterly. Cash needed within 12 months under the downside 
 | Instrument | Tier | Minimum quality | Max maturity |
 |---|---|---|---|
 | US Treasury bills, notes | 1, 2, 3 | Sovereign | T1 n/a; T2 12 mo; T3 36 mo |
-| Government / Treasury money market funds (Rule 2a-7) | 1, 2, 3 | AAAm / Aaa-mf if rated; fund assets >= USD [1B] | Daily |
+| Government / Treasury money market funds (Rule 2a-7) | 1, 2, 3 | AAAm / Aaa-mf if rated [unverified at primary source: AAAm / Aaa-mf are rating-agency labels; agency criteria not retrieved]; fund assets >= USD [1B] | Daily |
 | Agency discount notes and agencies | 2, 3 | Agency | T2 12 mo; T3 36 mo |
 | FDIC-insured CDs within coverage; reciprocal deposits (ICS / CDARS) | 1, 2, 3 | Insured | T2 12 mo; T3 36 mo |
 | Commercial paper | 3 only | A-1 / P-1 (A-1+ / P-1 preferred) | 270 days |
@@ -74,7 +74,7 @@ Equities; cryptocurrency and stablecoins held as treasury assets; structured not
 | Yield premium over same-maturity T-bill, Tiers 1–2 | <= [50] bp unless CFO documents reason | |
 
 ## 8. Money market fund standards
-Funds must be registered under Rule 2a-7, govern stable NAV, hold at least 99.5% in cash, government securities and fully collateralized repo (government funds), and publish daily holdings. The Company will review each fund's annual state-exempt income percentage when claiming state-tax benefit. Mandatory liquidity fees (institutional prime) are the reason such funds are excluded.
+Funds must be registered under Rule 2a-7, govern stable NAV, hold at least 99.5% in cash, government securities and fully collateralized repo (government funds), and post a monthly schedule of investments and daily liquidity data on their websites (17 CFR 270.2a-7(h)(10)). The Company will review each fund's annual state-exempt income percentage when claiming state-tax benefit. Mandatory liquidity fees (institutional prime) are the reason such funds are excluded.
 
 ## 9. Maturity and ladder rules
 Rungs are matched to scheduled outflows (estimated taxes, insurance premium, debt amortization, bonuses). No rung may mature later than the earliest date its funds could be required under the downside 13-week case. Maturing rungs are rolled to the longest permitted point unless earmarked.

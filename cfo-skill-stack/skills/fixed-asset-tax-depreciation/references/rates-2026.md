@@ -129,12 +129,12 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 
 ## 11. Corrections to research/02-tax.md
 
-1. §280F auto caps are in Rev. Proc. 2026-15, not Rev. Proc. 2025-32.
+1. §280F auto caps are in Rev. Proc. 2026-15 §4.01(2), not Rev. Proc. 2025-32.
 2. The SBR election deadline was July 6, 2026 (Rev. Proc. 2025-28 §3.03(3)(a)), not July 4; either way it is closed.
 3. SALT 2026 USD 40,400 / USD 505,000 and §199A USD 201,750 / 403,500 are now [V] at primary source.
 4. SALT 2028-2029 thresholds are USD 41,212.04 / 515,150.50 and USD 41,624.16 / 520,302.01 (101% compounding, no rounding rule), not USD 515,151 / 520,303.
 5. OZ 2.0 designation is a decennial determination, not a rolling designation from 1/1/2027.
-6. §280F year 1 cap with bonus is USD 20,300; without bonus USD 12,300 (Rev. Proc. 2026-15).
+6. §280F year 1 cap with bonus is USD 20,300; without bonus USD 12,300 (Rev. Proc. 2026-15 §4.01(2), Tables 1-2).
 
 ## 12. Update procedure
 

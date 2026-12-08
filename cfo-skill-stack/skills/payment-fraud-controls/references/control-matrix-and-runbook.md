@@ -99,7 +99,7 @@ Rules: buy up when coverage ratio is under 50%. If the policy states a verificat
 **After**
 - Root-cause review: which control failed (callback skipped, SOP gap, limit too high). Fix, retest.
 - ACH: ODFI return or reversal only for limited reasons under Nacha rules (wrong amount, duplicate, wrong account); fraud-based recall is not guaranteed. Corporate unauthorized debits: return within 2 banking days (R29).
-- UCC Article 4A (§4A-204): customer refund rights depend on prompt notice and on whether the bank followed an agreed commercially reasonable security procedure; counsel to advise on state law.
+- UCC Article 4A (§4A-204(a); §4A-202(b)): customer refund rights depend on prompt notice and on whether the bank followed an agreed commercially reasonable security procedure; counsel to advise on state law.
 - Record in the fraud log; update KRI and `erm-risk-register`.
 
 ## 6. Tabletop scenarios

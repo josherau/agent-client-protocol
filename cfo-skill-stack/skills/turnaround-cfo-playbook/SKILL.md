@@ -165,7 +165,7 @@ Produces the operating package for a company in or near distress: control of cas
 
 ## Sources
 
-- IRC §6672; 11 U.S.C. §§547, 548, 363, Chapter 11 Subchapter V (§§1181-1195); *Gheewalla*, 930 A.2d 92 (Del. 2007); ASC 470-10-45-11; ASC 205-40.
+- IRC §6672; 11 U.S.C. §§547, 548, 363, Chapter 11 Subchapter V (§§1181-1195); *Gheewalla*, 930 A.2d 92 (Del. 2007); ASC 470-10-45-11; ASC 205-40. [unverified at primary source: ASC codification is login-only, fasb.org returned HTTP 403, and the Delaware reporter text was not reachable]
 - Subchapter V limit: Pub. L. 119-142, Nov 10, 2026, 140 Stat. 1112-1113; 11 U.S.C. §1182(1)(A) (USD 7,500,000), applies to cases commenced on or after Nov 10, 2026 (verified in the U.S. Code release current through P.L. 119-154).
 - Consistent with `skills/covenant-compliance-tracker` (Alert <8% cushion, lender engagement 60-90 days ahead, breach notice often within 5 business days, cure and amendment cost ranges); research `04` §2.7 and `06` §2.21.
 - Recovery rates, CRO fees and settlement ranges are practitioner ranges [Est].

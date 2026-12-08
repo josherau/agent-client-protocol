@@ -51,7 +51,7 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
 1. **Build the entity master.** One row per entity: EIN, type, federal tax year, state tax year (can differ), FYE, filing responsibility (who files: CPA, in-house), signer, owners with tax year. *Check:* every entity has a federal form assigned (1120, 1120-S, 1065, 1040 Schedule C/E/F for a disregarded entity) and a CPA or preparer named.
 2. **Generate federal due dates from the rule, not a template.**
    - Calendar-year 1065 and 1120-S: 15th day of the 3rd month (IRC §6072(b)) = **Mar 15, 2027 (Mon)**; §6081(b) six-month extension for years beginning after 2025. Extended 6 months via Form 7004: **Sep 15, 2027**.
-   - Calendar-year 1120: 15th day of the 4th month = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027**. June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (Pub. L. 114-41 §2006(a)(3)(B)).
+   - Calendar-year 1120: 15th day of the 4th month (§6072(a)) = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027** (§6081(b); Reg. §1.6081-3(a)). June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (Pub. L. 114-41 §2006(a)(3)(B)).
    - Fiscal-year pass-throughs: 15th day of the 3rd month after FYE. Fiscal-year C-corps: 15th day of the 4th month.
    - If a date falls on a weekend or legal holiday, roll to the next business day (§7503). 2027 examples: Jan 31 is a Sunday so W-2/1099-NEC fall due **Feb 1, 2027**; Jul 31 (Sat) rolls to Aug 2; Oct 31 (Sun) rolls to Nov 1.
    *Check:* print the weekday beside every date; no date lands on a weekend.
@@ -62,9 +62,9 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
    - PTET payments: state-specific deadlines, many fall in 2026 (Dec 31) to deduct in 2026 (route to `ptet-salt-planning`). *Check:* each PTET state has a deadline row and an election-made status.
    *Check:* a payments table reconciles to the 13-week forecast (route amounts to `cash-flow-model-builder`).
 4. **Information returns and payroll.**
-   - W-2/W-3 and 1099-NEC: **Feb 1, 2027**. 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file). Reporting threshold for payments made after 2025: **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 indexation (see `references/rates-2026.md`).
+   - W-2/W-3 and 1099-NEC: **Feb 1, 2027** (§6071(c); Jan 31 is a Sunday, §7503). 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file, §6071(b)). Reporting threshold for payments made after 2025: **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 indexation (see `references/rates-2026.md`).
    - e-file required when the aggregate of all information returns is >= 10 (§6011(e)(5)(A)(iii); Reg. §301.6011-2(c)).
-   - Form 941: last day of the month after quarter end (Q4 2026: Feb 1, 2027; Form 941 may be filed Feb 10 if all deposits were timely). Form 940: Feb 1, 2027 (Feb 10 if all FUTA deposited). Form 945: Feb 1, 2027.
+   - Form 941: last day of the month after quarter end (Q4 2026: Feb 1, 2027; Form 941 may be filed Feb 10 if all deposits were timely, Reg. §31.6071(a)-1(a)(1)). Form 940: Feb 1, 2027 (Feb 10 if all FUTA deposited, Reg. §31.6071(a)-1(c)). Form 945: Feb 1, 2027.
    - Deposits: monthly depositor by the 15th of the next month; semiweekly Wed/Fri; next-day when accumulated liability >= USD 100,000 (§6302; Reg. §31.6302-1).
 5. **State overlay.** For each state: income/franchise return and extension rule, annual report, franchise tax, PTET election and payment, nonresident composite/withholding, sales tax frequency (monthly returns typically the 20th), payroll withholding and SUI frequency, unclaimed property (Nov 1 or Mar 1 typical, verify). Delaware franchise tax and annual report: Mar 1 for corporations (8 Del. C. §502(a), §504(a)). Texas franchise: May 15 (rolls to May 17, 2027 because May 15 is a Saturday) [unverified at primary source: Texas statute site blocked]. *Check:* every state row cites the state DOR page and the date it was checked.
 6. **Decide extensions on a date, not at the deadline.** Decision date = due date minus 30 days. Rule: file Form 7004 for **every** pass-through unless the K-1 package was complete by Mar 1 and all owners confirmed they will not extend; always extend a C-corp whose provision is not final by Mar 15. File the 7004 by the due date; an e-filed 7004 takes minutes and costs nothing. *Check:* each extension row carries the confirmation number.
@@ -75,7 +75,7 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
 
 | Condition | Rule | Authority |
 |---|---|---|
-| Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081(b); Form 7004 |
+| Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081(a); Reg. §1.6081-2(a) (1065), §1.6081-3(a) (1120-S); Form 7004 |
 | C-corp provision not final by Mar 15 | Extend; pay estimated balance by Apr 15 | §6081(b); §6151 |
 | Corporate taxable income >= USD 1,000,000 in any of last 3 years | "Large corporation": no prior-year safe harbor after installment 1 | §6655(d)(2), (g)(2) |
 | Seasonal or lumpy income | Use annualized installment method, Form 2220 Schedule A | §6655(e) |
@@ -108,7 +108,7 @@ Late-filing example: a 6-partner partnership files Form 1065 late (filed May 17 
 
 ## Deliverable
 
-1. **Verdict line:** `Calendar built for 7 entities, 14 jurisdictions, tax year 2026. Next 60 days: 9 items, 2 Red (Form 941/W-2 on Feb 1, 2027; Dec 31 PTET payment for NJ). Cash due by Apr 15, 2027: USD 412,000 [Est].`
+1. **Verdict line:** `Calendar built for 7 entities, 14 jurisdictions, tax year 2026. Next 60 days: 9 items, 2 Red (Form 941/W-2 on Feb 1, 2027; Dec 31 PTET payment for NJ). Cash due by Apr 15, 2027: USD 412,000 [Est].` [unverified at primary source: NJ Division of Taxation site returned HTTP 403 from the agent proxy; NJ PTET payment date not confirmed]
 2. **Calendar workbook** (`Tax-Calendar-TY2026.xlsx`) with tabs: Master, Calendar, Next-60, Payments (cash by month), Elections, Change log. Plus `Tax-Calendar.ics`.
 3. **Extension decision memo** (one page): per entity, due date, decision date, recommendation, reason.
 4. **Open items:** entities or states with data missing; BOI/state transparency status; rates marked "verify".

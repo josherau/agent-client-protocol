@@ -48,20 +48,20 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 
 1. **Validate the target's tax status.** Obtain Form 2553 and the acceptance letter (CP261/CP277), shareholder list over time, and one-class-of-stock review. An invalid S-election makes a §338(h)(10) or an asset-form deal fail in substance (the target is a C-corp: double tax). *Check:* a written status conclusion with authority level; defects go to relief (Rev. Proc. 2022-19, PLR) before signing, or the F-reorg route is used.
 2. **Map the structure options by target type.**
-   - **C-corp target:** asset sale = double tax (21% + shareholder tax on liquidation); stock sale = single tax and QSBS may apply; §338(g) buyer-only election rarely makes sense (target bears tax).
+   - **C-corp target:** asset sale = double tax (21% under IRC §11(b) + shareholder tax on liquidation); stock sale = single tax and QSBS may apply; §338(g) buyer-only election rarely makes sense (target bears tax).
    - **S-corp target:** asset sale flows through; ordinary recapture (§1245), inventory and AR ordinary, goodwill capital; BIG tax (§1374) if converted from C within 5 years.
-   - **Partnership/LLC:** buyer of interests is treated as buying assets (Rev. Rul. 99-6); §751 hot assets ordinary; §754 step-up.
+   - **Partnership/LLC:** buyer of all the interests is treated as buying assets (Rev. Rul. 99-6, Situations 1-2); §751 hot assets ordinary; §754 step-up.
    *Check:* the options list matches the entity type; no option is shown that the entity cannot use.
 3. **Evaluate the stock-form-with-asset-treatment elections.**
    - **§338(h)(10):** S-corp target or member of a consolidated/affiliated group; qualified stock purchase of ≥80% (§1504(a)(2) vote and value) within a 12-month acquisition period by a corporate buyer (§338(d)(3), (h)(1)); joint election on Form 8023 signed by all S-corp shareholders and the buyer, due the 15th day of the 9th month after the acquisition-date month; Form 8883 with the returns. 
    - **§336(e):** seller-initiated; qualified stock disposition of ≥80% (§1504(a)(2)) within a 12-month disposition period (Treas. Reg. §1.336-1(b)(6), (7)); no corporate purchaser needed.
-   - **F-reorganization pre-closing (Rev. Rul. 2008-18):** shareholders form NewCo S-corp, contribute target stock, QSub election (Form 8869), convert target to an LLC under state law (disregarded); buyer buys LLC interests = asset purchase for tax. Advantages: buyer gets step-up even if the S-election was invalid; contracts, permits and EIN stay; supports rollover (§721 into a buyer partnership or §351). Cost USD 25,000-75,000 and 2-4 weeks [Est]. Must precede the sale.
+   - **F-reorganization pre-closing (Rev. Rul. 2008-18):** shareholders form NewCo S-corp, contribute target stock, QSub election (Form 8869), convert target to an LLC under state law (disregarded); buyer buys LLC interests = asset purchase for tax. Advantages: buyer gets step-up even if the S-election was invalid; contracts and permits stay and the target keeps its EIN (NewCo must obtain a new one: Rev. Rul. 2008-18, holding); supports rollover (§721 into a buyer partnership or §351). Cost USD 25,000-75,000 and 2-4 weeks [Est]. Must precede the sale.
    *Check:* required elections and deadlines listed with dates; state transfer taxes and bulk-sale clearance certificates noted.
-4. **Design the rollover.** §721 (contribution to buyer partnership), §351 (to a corporation with ≥80% control by transferors) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 (as clarified by Rev. Proc. 2001-43); protective §83(b) election within 30 days of transfer (§83(b)(2)). *Check:* deferred gain = rollover % × gain ratio; seller basis carryover recorded.
+4. **Design the rollover.** §721 (contribution to buyer partnership), §351(a) (to a corporation with ≥80% control by transferors, §368(c)) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 (as clarified by Rev. Proc. 2001-43); protective §83(b) election within 30 days of transfer (§83(b)(2)). *Check:* deferred gain = rollover % × gain ratio; seller basis carryover recorded.
 5. **Compute the matrix** (Formulas): seller net after tax (federal + state + NIIT) and buyer PV of step-up for each structure, plus the gross-up that equalizes the seller. *Check:* each cell shows the ordinary/capital split and the rate.
 6. **Treat earnouts, notes, and escrows.**
    - Installment method (IRC §453) applies to deferred payments, including contingent earnouts (Treas. Reg. §15a.453-1(c)); not for inventory, publicly traded stock, or recapture income (§453(i): recapture recognized in year of sale); interest charge on installment obligations over USD 5,000,000 outstanding at year-end (§453A(b)(2)(B), (c)); imputed interest §§483/1274; related-party resale rule §453(e).
-   - Earnout tied to continued employment is compensation: ordinary income to the seller, deductible to the buyer, payroll tax; §409A review. Otherwise purchase price.
+   - Earnout tied to continued employment is compensation: ordinary income to the seller, deductible to the buyer, payroll tax (IRC §61(a)(1), §162(a)(1), §3121(a)); §409A review. Otherwise purchase price.
    - Escrow/holdback: seller taxed when released unless the seller has no substantial restriction.
    - Election out of installment on the return if an up-front rate or NOL use is preferable.
    *Check:* each deferred payment has a character, timing and interest component.
@@ -73,8 +73,8 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 
 | Tool | Rule | Deadline / trap |
 |---|---|---|
-| §1031 | Real property only (post-2017) held for investment or business; qualified intermediary required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
-| Installment §453 | Gain as payments received; interest at AFR | See Step 6 |
+| §1031 | Real property only (post-2017) held for investment or business; a qualified intermediary or another Reg. §1.1031(k)-1(g) safe harbor in practice required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
+| Installment §453 | Gain as payments received (IRC §453(a), (c)); stated interest at least the AFR (§1274(d); §483) | See Step 6 |
 | Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (§1400Z-2(b)(1)(B); tax due with the 2026 return); OZ 2.0: zones designated in 10-year rounds; first decennial determination date July 1, 2026; new rules apply to investments after 12/31/2026 (IRC §1400Z-1(c)(2)(C); OBBBA §70421) | Confirm cash for the 2026 liability |
 | QSBS §1045 | Reinvest within 60 days into QSBS | See `qsbs-1202-planning` |
 
@@ -137,7 +137,7 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 - Treating seller preference (stock) and buyer preference (assets) as opposites without pricing the gross-up.
 - Ignoring §453(i): recapture is taxed in the year of sale even on installment deals.
 - Forgetting state taxes on the asset allocation, and bulk-sale clearances.
-- Believing §338(h)(10) works for any corporation; the target must be an S-corp or affiliated-group member.
+- Believing §338(h)(10) works for any corporation; the target must be an S-corp or affiliated-group member (Reg. §1.338(h)(10)-1(c)(1)).
 - Using the LOI's EBITDA multiple without the after-tax proceeds table.
 
 ## Cadence & ownership

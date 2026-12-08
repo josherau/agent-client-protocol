@@ -22,7 +22,7 @@ Produces a recommendation memo with a Year 1-5 plus exit total-tax model for eac
 
 | Use | Route instead |
 |---|---|
-| New entity, or "should we elect S?" (Form 2553 window: 2 months 15 days) | Owner pay, basis, distributions inside an S-corp → `s-corp-owner-compensation` |
+| New entity, or "should we elect S?" (Form 2553 window: 2 months 15 days, §1362(b)(1)(B)) | Owner pay, basis, distributions inside an S-corp → `s-corp-owner-compensation` |
 | Venture raise or QSBS ambitions: C-corp vs LLC | QSBS eligibility tests and stacking → `qsbs-1202-planning` |
 | Converting LLC to S/C, or S to C, mid-life | Sale structuring (F-reorg, §338(h)(10)) → `ma-tax-structuring` |
 | Holdco/subsidiary tax-classification map | Consolidation and eliminations → `holdco-consolidation-pack`; intercompany → `intercompany-transfer-pricing` |

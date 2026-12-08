@@ -30,5 +30,5 @@
 ## 4. Tax parameters touching project cash flows
 - Bonus depreciation 100% for qualified property acquired after 19 Jan 2025 (OBBBA, P.L. 119-21).
 - §179: 2026 limit USD 2.56M, phase-out starts USD 4.09M (IRC §179(b)(1)-(2); Rev. Proc. 2025-32 §4.24, verified).
-- §174A domestic R&E currently deductible for tax years beginning after 31 Dec 2024.
+- §174A domestic R&E currently deductible for tax years beginning after 31 Dec 2024 (IRC §174A(a); OBBBA §70302).
 - Check state decoupling from federal bonus before crediting the tax shield.

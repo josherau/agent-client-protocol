@@ -130,7 +130,7 @@ Every sentence of commentary in every deliverable follows this order: **number, 
 6. **Threshold:** comment where the variance is at least 10% and above the client's dollar threshold in `CLIENT.md`; if none, use the lesser of USD 50,000 or 0.5% of revenue (the `board-pack-builder` default `[Est]`). Where `advisory:flux` runs, its confirmed threshold governs.
 7. **Percent rules:** suppress a percentage when the base is zero, negative or near zero, the move crosses zero, or the magnitude exceeds 300%; print the absolute change and the reason. Margin and ratio moves are in percentage points.
 8. **Provenance tags** `[Data]`, `[Calc]`, `[Est]` in tie-out and workpapers; externally branded text may carry them as footnotes per client preference.
-9. **Non-GAAP and defined terms** are labeled and reconciled to GAAP; the same term never carries two values across audiences (convention modeled on SEC Regulation G, 17 CFR Part 244, which binds public registrants only; verify current).
+9. **Non-GAAP and defined terms** are labeled and reconciled to GAAP; the same term never carries two values across audiences (convention modeled on SEC Regulation G, 17 CFR Part 244 (§244.100(a)), which binds public registrants only (§244.101(c)); verify current).
 
 ## Decision rules & thresholds
 
@@ -233,5 +233,5 @@ Reporting-quality red flags a lender, director, investor or auditor will catch:
 
 - STANDARDS.md (house style, guardrails) and the skills named above: `kpi-architecture`, `operating-rhythm`, `board-pack-builder`, `investor-update-writer`, `lender-reporting-package`, `holdco-consolidation-pack`, `deliverable-tieout-review`.
 - Advisory plugin skills `advisory:advisory`, `management-report`, `dashboard`, `flux`, `brand` (format distinctions, one artifact per turn, brand last, copy rules); `anthropic-skills:cb5-client-report` (engine, normalization checks, Kick/Mercury Books exports).
-- FASB ASC 250 (accounting changes) for policy-effect flags; SEC Regulation G, 17 CFR Part 244 (non-GAAP labeling convention; public registrants only). Verify current as of 2026-12-08.
+- FASB ASC 250 (accounting changes) for policy-effect flags; SEC Regulation G, 17 CFR Part 244, §244.100(a), §244.101(c) (non-GAAP labeling convention; public registrants only). Verify current as of 2026-12-08.
 - Due days, BD conventions and the KPI pack sizes are practitioner conventions `[Est]` inherited from the skills above; contracts override.

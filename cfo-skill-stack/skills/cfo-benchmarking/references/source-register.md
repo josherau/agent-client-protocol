@@ -44,8 +44,8 @@ Tables most used:
 | 3.1 | Selected Balance Sheet, Income Statement, and Tax Items | Size of business receipts | Size effects, all industries; bands include USD 1M under 5M |
 | 3.3 | As 3.1, excluding 1120S, REIT, RIC | Size of business receipts | C-corporation-only size effects |
 | 5.1 to 5.4 | Balance Sheet, Income Statement, Tax, and Selected Other Items | Minor industry | Core ratio source: cash, trade notes and accounts receivable, inventories, accounts payable, cost of goods sold, compensation of officers, salaries and wages, interest paid, total assets, net worth |
-| 6.1 | Form 1120S balance sheet and income statement items | Major industry | S-corporation clients |
-| 12 | Form 1125-A, Cost of Goods Sold | Sector | COGS composition |
+| 6.1 | Form 1120S balance sheet and income statement items | Major industry | S-corporation clients [unverified at primary source: IRS SOI table numbering not retrieved] |
+| 12 | Form 1125-A, Cost of Goods Sold | Sector | COGS composition [unverified at primary source: IRS SOI table numbering not retrieved] |
 
 ### 2.2 IRS SOI, Corporation Source Book (Publication 1053)
 

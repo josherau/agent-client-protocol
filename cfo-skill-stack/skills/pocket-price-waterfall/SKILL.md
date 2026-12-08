@@ -6,7 +6,7 @@ description: >-
   dispersion, and sizes recoverable leakage with root causes and owners. Use when a user says "pocket price",
   "price waterfall", "where is our margin leaking", "net price by customer", "rebate leakage", "invoice price vs
   net price", or "why is realized price below list". Not for approval matrices (discount-governance-deal-desk),
-  rebate accounting under ASC 606 (revenue-recognition-606), or full customer cost-to-serve (customer-product-profitability).
+  rebate accounting under ASC 606 (revenue-recognition-606) [unverified at primary source: ASC codification login-only; fasb.org unreachable], or full customer cost-to-serve (customer-product-profitability).
 metadata:
   as_of: 2026-12-07
   jurisdiction: US

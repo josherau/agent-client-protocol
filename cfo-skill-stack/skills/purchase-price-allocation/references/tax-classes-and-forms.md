@@ -28,10 +28,10 @@ Rev. Proc. 2011-29 (§4.01): safe-harbor election to treat 70 percent of a succe
 
 ## 3 Buyer vs seller tension
 
-Seller prefers allocation to Class VII goodwill (capital gain) and away from Class IV inventory and recapture assets in Class V (ordinary income, §1245). Buyer prefers Class V (faster recovery: bonus depreciation, §179) over Class VI/VII (§197, 15-year straight-line). The purchase agreement should fix the allocation schedule and bind both parties; disputes go to an independent accountant. Mismatched Forms 8594 attract IRS notice.
+Seller prefers allocation to Class VII goodwill (capital gain) and away from Class IV inventory and recapture assets in Class V (ordinary income, §1245). Buyer prefers Class V (faster recovery: bonus depreciation, §179) over Class VI/VII (§197, 15-year straight-line). The purchase agreement should fix the allocation schedule and bind both parties; disputes go to an independent accountant. Mismatched Forms 8594 attract IRS notice. [unverified at primary source: no IRS publication located that states mismatched Forms 8594 trigger a notice]
 
 ## 4 Items to verify before use (not verified this session)
 
 - Bonus depreciation: 100% for property acquired after 2025-01-19 (IRC §168(k); P.L. 119-21 §70301; a binding written contract before that date means not acquired after it). Verified in the USC cache (release point 119-154); confirm placement with `fixed-asset-tax-depreciation` and `ma-tax-structuring`.
 - §179 limit USD 2.5M with USD 4M phase-out start for taxable years beginning in 2025 (Rev. Proc. 2025-32 §3, modifying Rev. Proc. 2024-40); for taxable years beginning in 2026 the limit is USD 2,560,000 with phase-out beginning above USD 4,090,000 (Rev. Proc. 2025-32 §4.24). Cross-check `ma-tax-structuring/references/rates-2026.md`.
-- Form 8594 applies to goodwill-bearing asset purchases including deemed asset purchases; confirm current instructions on irs.gov.
+- Form 8594 applies to actual asset acquisitions where goodwill or going concern value could attach and the purchaser's basis is determined only by the amount paid (Form 8594 instructions, Purpose of Form); deemed asset purchases under §338, including (h)(10), are reported on Form 8883 instead (Form 8883 instructions, Purpose of Form).

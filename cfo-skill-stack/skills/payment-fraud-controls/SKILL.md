@@ -157,7 +157,7 @@ House style applies.
 - FBI IC3 Internet Crime Reports 2024 and 2025 (ic3.gov/AnnualReport/Reports); 2025 figures read directly from the FBI PDF on 2026-12-08.
 - AFP 2026 Payments Fraud and Control Survey (financialprofessionals.org); Truist key highlights PDF.
 - Nacha Operating Rules (nacha.org): return code R29 timing; 2026 fraud-monitoring rules. Verify current.
-- UCC Article 4A (§§4A-202, 4A-204 on security procedures and refunds); verify the applicable state version.
+- UCC Article 4A (§4A-202(b), §4A-204(a) on security procedures and refunds); verify the applicable state version.
 - AICPA AU-C 240; COSO Internal Control Integrated Framework 2013, principle 12.
 - FBI IC3 Recovery Asset Team / Financial Fraud Kill Chain public service announcements.
 - Research corpus: `research/04-treasury-capital-risk.md` §2.4, §2.18; `research/01-accounting-audit-controls.md` §2.22.

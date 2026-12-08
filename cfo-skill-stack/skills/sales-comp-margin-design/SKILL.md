@@ -3,7 +3,7 @@ name: sales-comp-margin-design
 description: >-
   Designs sales commission plans that pay on gross profit or contribution margin and collected cash instead of
   revenue: OTE split, rate and quota math, discount multipliers, price-realization gates, accelerators, clawbacks,
-  quota capacity, governance and the ASC 340-40 commission-capitalization hook. Use when a user says "commission
+  quota capacity, governance and the ASC 340-40 commission-capitalization hook [unverified at primary source: ASC codification login-only; fasb.org unreachable]. Use when a user says "commission
   plan", "sales comp", "pay on margin", "reps discount too much", "quota setting", "OTE", "clawback", "SPIFF",
   "accelerators", or "cost of sales". Not for the approval matrix itself (discount-governance-deal-desk), equity or
   profits-interest awards (equity-incentive-design), payroll withholding mechanics (payroll-tax-compliance), or the
@@ -151,5 +151,5 @@ ASC 340-40 illustration: commission USD 12,000 on a USD 120,000 first-year contr
 ## Sources
 
 - FASB ASC 340-40-25-1, 25-4, 35-1 (costs of obtaining a contract; one-year practical expedient) [unverified at primary source: ASC login-only; fasb.org unreachable].
-- California Labor Code §2751 (written, signed commission contracts; signed copy and receipt): https://leginfo.legislature.ca.gov (primary source; not reachable on 2026-12-08, so unverified). Other states: verify.
+- California Labor Code §2751 (written, signed commission contracts; signed copy and receipt): https://leginfo.legislature.ca.gov (primary source; not reachable on 2026-12-08, so unverified) [unverified at primary source: leginfo.legislature.ca.gov unreachable from this environment]. Other states: verify.
 - Research corpus: `research/05-pricing-profit-wc.md` §2.20. OTE splits, quota:OTE 4-6x, 8-12% cost of sales, accelerator ranges and clawback windows are practitioner heuristics `[Est]`; the SaaS 8-12% of first-year ACV figure is likewise unverified.

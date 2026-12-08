@@ -53,7 +53,7 @@ Weekend rule: if a due date falls on Saturday, Sunday or a legal holiday, the fi
 | Minute book, stock ledger vs cap table | Reconcile share-for-share | Quarterly |
 | Registered agent | Annual renewal; address-change notices | 60 days |
 | Foreign qualification | Where employees, property or regular business exist | Event-driven |
-| UCC-1 | Lapses at 5 years; continuation filed within 6 months before lapse (UCC §9-515) | 90 days |
+| UCC-1 | Lapses at 5 years; continuation filed within 6 months before lapse (UCC §9-515(a), (d)) | 90 days |
 | Insurance | GL, workers' comp audit, D&O, cyber renewals | 90 days |
 | Trademarks/domains | Maintenance and renewal windows | 90 days |
 | Sales-tax nexus review | Economic nexus commonly USD 100,000 or 200 transactions (Wayfair); varies by state | Annual |

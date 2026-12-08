@@ -51,7 +51,7 @@ Intake if no CLIENT.md (≤5 questions): which currencies and roughly how much p
 1. **Classify each exposure** and determine functional currency using ASC 830-10-55-5 to 55-7 indicators (cash flows, sales prices and markets, expenses, financing, intercompany): [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **Transaction exposure:** foreign-currency receivables, payables, loans. Remeasured at each balance sheet date through P&L (ASC 830-20-35-1 and 35-2). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **Translation exposure:** subsidiary with non-USD functional currency; assets and liabilities at period-end rate, income at average rate; difference in cumulative translation adjustment in OCI (ASC 830-30-45-12). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
-   - **Remeasurement:** if the functional currency is USD, remeasurement gains and losses hit P&L (ASC 830-10-45).
+   - **Remeasurement:** if the functional currency is USD, remeasurement gains and losses hit P&L (ASC 830-10-45 [unverified at primary source: ASC login-only; fasb.org 403]).
    - **Intercompany loans of a long-term-investment nature** (settlement not planned or anticipated): FX to OCI (ASC 830-20-35-3(b)). Others hit P&L. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **Economic exposure:** competitive effect (supplier priced in CNY, competitor in EUR).
    *Check:* each balance and forecast line tagged with type, currency, functional-currency basis, and the ASC paragraph.

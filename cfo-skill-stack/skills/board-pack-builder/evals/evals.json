@@ -16,7 +16,7 @@
     "query": "One of our directors owns the vendor we want to sign a $400K contract with. Can the board just approve it by written consent this week?",
     "files": [],
     "expected_behavior": [
-      "Flags an interested-director transaction: disinterested approval required, recusal recorded, related-party disclosure (ASC 850)",
+      "Flags an interested-director transaction: disinterested approval required, recusal recorded, related-party disclosure (ASC 850) [unverified at primary source: ASC codification login-only; fasb.org unreachable]",
       "Cites DGCL 144 as amended in 2025 (committee of at least two disinterested directors or disinterested stockholders) and says counsel confirms for the state of formation",
       "Notes unanimous written consent under DGCL 141(f) requires every director, including the interested one, so it is a poor fit; recommend a meeting with recusal or counsel-designed approval",
       "Labels resolution drafts proposed and routes to corporate-legal:written-consent"

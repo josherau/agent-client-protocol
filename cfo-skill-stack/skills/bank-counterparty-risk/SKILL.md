@@ -16,7 +16,7 @@ metadata:
 
 # Bank Counterparty Risk
 
-Produces a Counterparty Map (every bank, broker and fintech, with the legally insured amount and the uninsured exposure per institution), a quarterly bank-health score, limits, and a tested contingency plan. Audience: CEO/CFO, board, lender (cash dominion), auditor (concentration of credit risk disclosure, ASC 825-10-50-20 and ASC 275 for uninsured balances).
+Produces a Counterparty Map (every bank, broker and fintech, with the legally insured amount and the uninsured exposure per institution), a quarterly bank-health score, limits, and a tested contingency plan. Audience: CEO/CFO, board, lender (cash dominion), auditor (concentration of credit risk disclosure, ASC 825-10-50-20 and ASC 275 for uninsured balances). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 
 Governing principle: **insurance is per depositor, per insured bank, per ownership category. It is not per account, and "up to USD 5M" marketing language is only as good as the legal wrapper and the recordkeeping behind it.**
 
@@ -84,7 +84,7 @@ Governing principle: **insurance is per depositor, per insured bank, per ownersh
    - FDIC insurance protects against **bank failure**. It does not guarantee prompt access when a **middleware or fintech** fails and the ledger of "who owns which dollar" is unreliable. Pass-through insurance depends on the bank's own records.
    - Prefer structures where the bank, not the fintech, holds the ledger of record, or where you hold a direct account titled in your company's name.
    - Obtain direct-to-bank statements and online access to the partner bank, not only the fintech's dashboard. Reconcile monthly.
-   - FDIC proposed (September 2024, RIN 3064-AG07, 12 CFR Part 375) custodial-account recordkeeping and daily reconciliation requirements. No final rule was found in a Dec 2026 search: treat it as proposed.
+   - FDIC proposed (approved September 2024, published Oct 2, 2024 at 89 FR 80135; RIN 3064-AG07, 12 CFR Part 375) custodial-account recordkeeping and daily reconciliation requirements. No final rule was found in a Dec 2026 search: treat it as proposed.
    - Keep a 5-business-day operating buffer outside any fintech-held balance.
 8. **Contingency plan ("bank fails Friday").** Pre-opened, KYC-complete second operating account with online wires enabled; 5-business-day buffer (payroll plus critical vendors) outside the primary bank; standing instructions for payroll provider, EFTPS and state tax payments to switch accounts; customer remit-to change letter pre-drafted for AR; recovery time objective 1 business day; tested annually. FDIC makes insured deposits available generally within 1–2 business days of a failure; uninsured balances become receivership claims with an advance dividend and an unknown recovery. *Check:* a dated test record (a live USD test wire from and to the backup account).
 9. **Reporting.** Quarterly review memo to CFO/CEO, annual to board, `erm-risk-register` KRI line "uninsured cash %" (threshold below). Disclose concentrations above FDIC limits per ASC 825-10-50-20 in the footnotes. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]

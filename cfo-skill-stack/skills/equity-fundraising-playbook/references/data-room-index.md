@@ -26,7 +26,7 @@ Use permissioned access, watermarking and view tracking. Keep a changelog; never
 
 ## 2. Readiness scorecard rows
 
-Financial close and accrual basis | Revenue recognition (ASC 606) consistency | Model integrity | KPI definitions tie to GL | Cap table reconciled | 409A current | PIIAs and IP assignments | Board consents complete | Tax filings current | Data room complete | Litigation disclosed | Entity type compatible with the instrument | References prepared. Status R/A/G; owner; due date; evidence link.
+Financial close and accrual basis | Revenue recognition (ASC 606) consistency [unverified at primary source: ASC codification login-only; fasb.org unreachable] | Model integrity | KPI definitions tie to GL | Cap table reconciled | 409A current | PIIAs and IP assignments | Board consents complete | Tax filings current | Data room complete | Litigation disclosed | Entity type compatible with the instrument | References prepared. Status R/A/G; owner; due date; evidence link.
 
 ## 3. Q&A log
 

@@ -2,7 +2,7 @@
 name: inventory-optimization
 description: >-
   Sets inventory policy and sizes the cash release: turns and DIO, GMROI, ABC/XYZ classification, EOQ, safety stock
-  and reorder points (fixed and variable lead time), excess and obsolete aging, the ASC 330 lower-of-cost-or-NRV
+  and reorder points (fixed and variable lead time), excess and obsolete aging, the ASC 330 lower-of-cost-or-NRV [unverified at primary source: ASC codification login-only; fasb.org unreachable]
   reserve test, and a purge plan. Use when a user says "too much inventory", "inventory turns", "DIO", "safety stock",
   "reorder point", "EOQ", "dead stock", "obsolete inventory reserve", "excess and obsolete", or "cut inventory without stockouts".
   Not for the day-to-day reorder list (route to small-business:inventory-planner and small-business:restock),

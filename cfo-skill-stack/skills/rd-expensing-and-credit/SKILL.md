@@ -53,7 +53,7 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 
 **Model routing:** Steps 4 and 5 (QRE roll-up and credit arithmetic) are mechanical: Haiku or script; the Gusto `calculate_rd_tax_credit` helper may be used for a first pass and is checked against Step 5. Steps 1-3, 6-8 (eligibility, elections, evidence, risk) need the top model.
 
-1. **Classify each project and cost under §174A.** Specified R&E costs (including software development, software development is treated as R&E by statute, §174A(d)(3)) incurred in tax years beginning after 12/31/2024 are deductible when paid or incurred (§174A(a)), or the taxpayer may elect to capitalize and amortize over ≥60 months from first benefit, by the return due date including extensions (§174A(c)(1)-(2)), or the §59(e) 10-year election. Foreign research (performed outside the US) stays 15-year amortization under §174(a)(2)(B), beginning at the midpoint of the tax year. Exclude land, depreciable property (depreciable under §168), and overhead not directly tied. *Check:* every cost bucket is labeled domestic/foreign and expensed/amortized.
+1. **Classify each project and cost under §174A.** Specified R&E costs (including software development, software development is treated as R&E by statute, §174A(d)(3)) incurred in tax years beginning after 12/31/2024 are deductible when paid or incurred (§174A(a)), or the taxpayer may elect to capitalize and amortize over ≥60 months from first benefit, by the return due date including extensions (§174A(c)(1)-(2)), or the §59(e) 10-year election. Foreign research (performed outside the US) stays 15-year amortization under §174(a)(2)(B), beginning at the midpoint of the tax year. Exclude land, depreciable property (§174A(d)(1): property subject to the §167 depreciation or §611 depletion allowance), and overhead not directly tied. *Check:* every cost bucket is labeled domestic/foreign and expensed/amortized.
 2. **Decide the 2026 treatment and the transition position.**
    - **2026 costs:** default is current deduction. Consider the §174A(c) amortization election only when a loss/NOL would be wasted or the §41/§280C interplay favors it.
    - **Unamortized 2022-2024 domestic balance:** deduct in full in the first tax year beginning after 12/31/2024 (2025 for calendar-year filers) or ratably over that year and the next (2025-2026) (OBBBA §70302(f)(2)(A)-(B); Rev. Proc. 2025-28). This is a cut-off treatment with no §481(a) adjustment. For the 2026 year, any remaining ratable half is deductible in 2026.
@@ -70,7 +70,7 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 
 | Condition | Rule |
 |---|---|
-| Domestic software development in 2026 | Deduct currently under §174A unless a documented reason to amortize. |
+| Domestic software development in 2026 | Deduct currently under §174A(a), (d)(3) unless a documented reason to amortize. |
 | Foreign development costs | 15-year amortization from the midpoint of the tax year (§174(a)(2)(B)); separate bucket. |
 | SBR election not made by July 6, 2026 | Not available for 2022-2024 restatement; use 2025-2026 transition only. |
 | Credit year with no prior-3-year QREs | ASC at 6% of QREs. |
