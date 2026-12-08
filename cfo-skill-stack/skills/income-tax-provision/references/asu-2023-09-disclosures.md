@@ -8,13 +8,13 @@
 5. Open items
 
 ## 1. Effective date and transition
-Non-PBEs: annual periods beginning after Dec 15, 2025 (calendar-year first period FY2026). PBEs: fiscal years beginning after Dec 15, 2024. Prospective; retrospective permitted; early adoption permitted. Verified 2026-12-07 via RSM, PwC, KPMG, Deloitte, BDO, CLA, CBH summaries (ASU text not opened).
+Non-PBEs: annual periods beginning after Dec 15, 2025 (calendar-year first period FY2026). PBEs: fiscal years beginning after Dec 15, 2024. Prospective; retrospective permitted; early adoption permitted. [unverified at primary source: fasb.org ASU 2023-09 PDF not reachable (HTTP 403, Cloudflare); earlier checks were Big-4 and mid-tier summaries only.]
 
 ## 2. What a non-PBE must disclose
-- All entities: income taxes paid (net of refunds) disaggregated by federal, state and local, and foreign; further by individual jurisdiction where 5% or more of total taxes paid [V for the jurisdiction split; the 5% threshold per summaries, confirm].
+- All entities: income taxes paid (net of refunds) disaggregated by federal, state and local, and foreign; further by individual jurisdiction where 5% or more of total taxes paid [unverified at primary source: ASU 2023-09 text not reachable].
 - All entities: pre-tax income split domestic and foreign; income tax expense split federal, state and local, foreign [M].
-- Non-PBEs: rate reconciliation limited to a qualitative description of the specific categories of reconciling items (e.g., state and local taxes, foreign, tax credits, nontaxable or nondeductible items, changes in valuation allowance); the full numerical, categorized reconciliation with the 5% threshold applies to PBEs [V per CBH and RSM summaries; confirm in ASC 740-10-50].
-- Non-PBEs remain exempt from the tabular UTB reconciliation [M, confirm].
+- Non-PBEs: rate reconciliation limited to a qualitative description of the specific categories of reconciling items (e.g., state and local taxes, foreign, tax credits, nontaxable or nondeductible items, changes in valuation allowance); the full numerical, categorized reconciliation with the 5% threshold applies to PBEs [unverified at primary source: ASU 2023-09 text not reachable].
+- Non-PBEs remain exempt from the tabular UTB reconciliation [unverified at primary source: ASC 740-10-50-15A text not reachable].
 
 ## 3. Data capture plan (start 1/1/2026)
 | Data | Source | Frequency |
