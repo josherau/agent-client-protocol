@@ -72,8 +72,8 @@ Principle: **the entity's tax status decides the shape of the provision before a
 | Position > 50%: measurement | Largest amount > 50% likely on settlement | ASC 740-10-30-7 [unverified at primary source: ASC text is login-only; amending ASU PDF unreachable (fasb.org HTTP 403)] |
 | NOL usage | Limited to 80% of taxable income (post-2017 NOLs) | IRC §172(a)(2)(B) |
 | Law enacted during period | Effect in period of enactment, not effective date | ASC 740-10-25-47 [unverified at primary source: ASC text is login-only; amending ASU PDF unreachable (fasb.org HTTP 403)] |
-| C-corp with deferred taxes absent | Finding | ASC 740 |
-| S-corp, no state provision while operating in 10 states | Finding (entity-level state taxes, composite, PTET) | ASC 740 |
+| C-corp with deferred taxes absent | Finding | ASC 740 [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] |
+| S-corp, no state provision while operating in 10 states | Finding (entity-level state taxes, composite, PTET) | ASC 740 [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] |
 | ETR differs from blended statutory by > 3 points with no reconciliation | Finding | auditor expectation [H] |
 | Sales tax economic nexus (typical USD 100,000 or 200 transactions) | UTP/accrual evaluation | Wayfair and state law; verify current per state |
 

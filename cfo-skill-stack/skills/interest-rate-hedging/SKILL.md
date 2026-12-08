@@ -153,11 +153,11 @@ House style applies: currency, units, period on every figure; [Data]/[Calc]/[Est
 | When | What | Owner / sign-off |
 |---|---|---|
 | Before new floating facility signs | Shock test and instrument decision | CFO; board authorizes |
-| Within documentation deadline after inception | ASC 815 designation memo | CFO with auditor concurrence |
+| Within documentation deadline after inception | ASC 815 designation memo [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] | CFO with auditor concurrence |
 | Monthly | MTM, notional vs balance, covenant re-run | Controller prepares; CFO reviews |
 | Quarterly | Hedge effectiveness memo (if not simplified); counterparty credit | CFO |
 | On amendment, prepayment or refinance | Re-size or terminate; breakage payback | CFO |
-| Annual | Board hedging report; disclosure under ASC 815-10-50 | CFO |
+| Annual | Board hedging report; disclosure under ASC 815-10-50 [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] | CFO |
 
 ## Sources
 

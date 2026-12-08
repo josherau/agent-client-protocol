@@ -36,7 +36,7 @@ Governing principle: **reduce volatility of cash flows and covenant metrics; nev
 |---|---|---|---|
 | AR, AP, intercompany balances by currency and due date | ERP aging, `close:*` output | Yes | STOP and list. |
 | 12-month forecast of foreign-currency inflows and outflows, by month, with confidence | `fpa-analyst` | Yes | STOP; or deliver balance-sheet exposure only, labeled "forecast exposure not assessed". |
-| Functional currency of each entity (and the ASC 830-10-55 indicator analysis) | Prior memo, CPA | Yes | STOP for translation vs remeasurement treatment. |
+| Functional currency of each entity (and the ASC 830-10-55 indicator analysis [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]) | Prior memo, CPA | Yes | STOP for translation vs remeasurement treatment. |
 | Contracts: invoicing currency, FX clauses, supplier pricing currency | Contracts | Yes for economic exposure | Mark "contract currency not verified". |
 | Credit agreement: permitted hedging, swap cross-default, lender hedging requirements | Data room | If debt | Note not checked. |
 | Bank FX line, ISDA/CSA, quote history | Banks | If hedging | Plan to open; no trade without. |
@@ -87,7 +87,7 @@ Intake if no CLIENT.md (≤5 questions): which currencies and roughly how much p
 | Forward points >3% annualized against the position | Prefer option, clause, or reduced ratio; report the cost. |
 | Hedged notional > forecast exposure | Stop: over-hedge is speculation. Trim or document. |
 | Intercompany loan with settlement planned | P&L noise: restructure or designate long-term only if truly not settled. |
-| Foreign entity, USD functional vs local functional unclear | Resolve through the ASC 830-10-55 analysis before any hedge. |
+| Foreign entity, USD functional vs local functional unclear | Resolve through the ASC 830-10-55 analysis [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] before any hedge. |
 
 ### Secret CFO playbook additions
 - **Re-forecast before settlement.** Treasury must hear early about supplier switches, cancelled orders and timing changes; re-forecast exposure before each forward settles, because a forward binds even if the order vanishes. Source case: forwards left a manufacturer USD 655k worse off than spot; re-forecasting and re-locking cut it to USD 55k. Check for over-hedging and exposures that have reversed direction, and include hedge collateral calls in the liquidity forecast. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#hedging-method-exposure-first-instrument-second)

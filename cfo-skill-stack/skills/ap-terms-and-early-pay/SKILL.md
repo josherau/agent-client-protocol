@@ -149,7 +149,7 @@ Files: `AP-Terms-Matrix.xlsx` (formulas live). House style applies (currency/uni
 ## Sources
 
 - FASB ASU 2022-04, Supplier Finance Programs (ASC 405-50): https://www.fasb.org — verify current effective dates. [unverified at primary source: fasb.org not reachable from this environment]
-- Prompt Payment Act, 31 U.S.C. §3901-3907; FAR 52.232-27 (construction contracts): https://www.acquisition.gov
+- Prompt Payment Act, 31 U.S.C. §§3901-3905, 3907 (§3906 repealed); FAR 52.232-27 (construction contracts): https://www.acquisition.gov
 - Virtual-card rebate and acceptance ranges (vendor-sourced, Corpay, 2025): https://www.corpay.com/resources/blog/virtual-card-rebates — see `references/early-pay-math.md` for the verification note.
 - IRS Form 1099-K / reporting of card payments: https://www.irs.gov (verify current instructions).
 - Research corpus: `research/05-pricing-profit-wc.md` §2.13. Annualized discount math independently recomputed on 2026-12-07.

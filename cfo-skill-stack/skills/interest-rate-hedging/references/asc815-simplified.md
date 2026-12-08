@@ -27,7 +27,7 @@
 | Swap fair value at inception approximately zero (non-zero only where permitted) | | Dealer valuation at trade date |
 | Debt and swap settled in same period; prepayment features mirrored | | Documents |
 | Hedge documentation completed by the deadline | | Dated memo |
-| Disclosure ASC 815-10-50 prepared | | Draft note |
+| Disclosure ASC 815-10-50 prepared [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] | | Draft note |
 
 ## 3. Journal entry templates (proposed, not posted)
 
