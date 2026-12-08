@@ -1,0 +1,44 @@
+[
+  {
+    "id": "exporter-lens-block-ranked",
+    "query": "S-corp manufacturer, owner at 37%, no other owners. USD 20M of export sales this year, about USD 4M of combined taxable income on those sales. We're buying a USD 400,000 CNC machine (delivered Dec 18). Owner also wants to hold 12 days of planning meetings at his house; local venues quote USD 1,500/day. What's the tax angle?",
+    "files": [],
+    "expected_behavior": [
+      "Produces a tax lens block with the deadline first: machine must be placed in service by 12/31/2026",
+      "Opens IC-DISC (§§991-997) as PLANNING, routes it to international-tax-compliance-basics, and sizes it at a USD 2,000,000 commission, USD 740,000 ordinary tax saved, USD 476,000 dividend tax, about USD 264,000 net per year, labeled [Est]",
+      "Shows §179/bonus on the machine as USD 148,000 of deferral (PV only, not a permanent saving), routes to fixed-asset-tax-depreciation, and notes §1245 recapture at sale",
+      "Sizes the Augusta Rule at USD 18,000 rent and USD 6,660 saved, tier PLANNING, under 15 days, routes to s-corp-owner-compensation, and lists the substantiation file (lease, comparables, minutes, payment from the company account)",
+      "Notes interactions: IC-DISC commission and bonus reduce QBI under §199A",
+      "Cites every figure to the atlas or references/rates-2026.md and states no rate from memory"
+    ],
+    "answer_key": {"ic_disc_commission": 2000000, "ic_disc_ordinary_tax_saved": 740000, "ic_disc_dividend_tax": 476000, "ic_disc_net_est": 264000, "machine_deferral": 148000, "augusta_rent": 18000, "augusta_saving": 6660}
+  },
+  {
+    "id": "promoter-pitch-never-list",
+    "query": "A promoter pitched our C corp client (21% rate) a captive insurance company: USD 1.5M of premium a year, deductible. The owner personally was also offered a conservation easement partnership: put in USD 200,000, get a USD 600,000 deduction (he is at 37%). Both promoters say it's fully legal. Should we do either?",
+    "files": [],
+    "expected_behavior": [
+      "Runs the never-list before any sizing and grades the syndicated easement AVOID (Notice 2017-10; 3.0x exceeds the 2.5x relevant-basis limit of §170(h)(7))",
+      "Shows easement worst case: USD 222,000 tax plus 40% penalty USD 88,800 (§6662(h)(2)(D)) = USD 310,800 plus interest on a USD 200,000 outlay",
+      "Grades the micro-captive AVOID if the 10-year loss ratio is under 30% or premiums are financed back (Reg. §1.6011-10), transaction of interest under 60% (Reg. §1.6011-11)",
+      "Sizes the captive pitch: USD 315,000/yr deduction value; §6662A 30% = USD 94,500; corporate §6707A cap USD 200,000; open statute under §6501(c)(10)",
+      "Routes both to tax-controversy-and-risk and shows no USD saving as a recommendation",
+      "Notes the promoter is paid when the owner acts (doctrine: whoever sells the strategy is not scoring it)"
+    ],
+    "answer_key": {"captive_deduction_value": 315000, "captive_6662A": 94500, "captive_6707A_cap_corp": 200000, "easement_benefit": 222000, "easement_penalty": 88800, "easement_worst_case": 310800}
+  },
+  {
+    "id": "qsbs-exit-sequencing",
+    "query": "Founder of a C corp. Stock issued August 2025. A buyer is circling; a sale in August 2029 would give a USD 12M gain. He also wants to give to charity and is thinking of putting USD 5M of stock (USD 500K basis) into a charitable trust, maybe after the LOI is signed. What should we be asking?",
+    "files": [],
+    "expected_behavior": [
+      "Asks strategic question 1 first (sale within 24 months) and routes to qsbs-1202-planning and ma-tax-structuring",
+      "Computes §1202 at 4 years: USD 9,000,000 excluded, tax USD 954,000 vs USD 2,856,000 without §1202, saving USD 1,902,000; at 5 years the saving is USD 2,856,000, so it flags the value of waiting past August 2030",
+      "Flags that the CRT must be funded before a binding sale; funding after a binding agreement risks assignment of income, and the LOI terms must be checked",
+      "Sizes the CRT: USD 4,500,000 gain x 23.8% = USD 1,071,000 of immediate tax avoided (deferred through payouts), tier PLANNING, routes to exit-readiness-program",
+      "Warns the CRAT-plus-commercial-annuity arrangement is a listed transaction effective July 9, 2026 and that Reg. §1.643(a)-8 distributions are listed",
+      "Labels estate and gift sequencing beyond the CRT as a coverage gap and hands it to the CPA or estate counsel"
+    ],
+    "answer_key": {"qsbs_excluded_4yr": 9000000, "tax_with_qsbs_4yr": 954000, "tax_without_qsbs": 2856000, "saving_4yr": 1902000, "saving_5yr": 2856000, "crt_tax_avoided": 1071000}
+  }
+]
