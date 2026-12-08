@@ -169,5 +169,5 @@ House style: currency, units, period on every figure; `[Data]/[Calc]/[Est]`.
 ## Sources
 
 - Standard price-volume-mix decomposition; convention dependence of mix is a known property (the cross term ΔP × ΔQ must be allocated by choice). Formulas derived from first principles and verified in Python 2026-12-07, including the exact-tie identity and the aggregation test.
-- FASB ASC 330-10-30 (inventory cost, overhead absorption); ASC 830 (foreign currency); ASC 815 (hedge gains and losses in the line item affected); verify current codification.
+- FASB ASC 330-10-30 (inventory cost, overhead absorption); ASC 830 (foreign currency); ASC 815 (hedge gains and losses in the line item affected); verify current codification. [unverified at primary source: fasb.org not reachable from this environment]
 - Research corpus: `research/05-pricing-profit-wc.md` §2.8; the research listed an unexplained-residual threshold of 5%, retained here as an `[Est]` data-quality gate.

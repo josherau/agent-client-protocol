@@ -18,7 +18,7 @@ metadata:
 
 Produces the go/no-go and sizing for a price move: the profit value of 1% of price for this client, the break-even volume change for each scenario, the elasticity the move can tolerate, and the CVP/operating-leverage view that shows how fixed cost amplifies both. Audience: CEO/CFO deciding a price change, a board reviewing a pricing proposal, a lender or buyer testing margin durability.
 
-The governing principle: **profit sensitivity is computed from the client's own contribution margin, never quoted from a study.** Marn and Rosiello's 11.1% is a historical average, not a law.
+The governing principle: **profit sensitivity is computed from the client's own contribution margin, never quoted from a study.** Marn and Rosiello's 11.1% is a historical average, not a law. [unverified at primary source: hbr.org not reachable; HBR Sept-Oct 1992 exhibit not opened]
 
 ## When to use / when not
 
@@ -47,7 +47,7 @@ The governing principle: **profit sensitivity is computed from the client's own 
 
 1. **Define variable cost honestly.** Include materials, direct labor only if scheduling can flex it within the horizon, commissions, payment processing, freight, usage-based hosting, warranty. Exclude allocated overhead. *Check:* variable cost per unit × units + fixed cost = total cost; ties to the P&L within 0.5%.
 2. **Compute CM% by product or segment**, CM% = (P − VC) ÷ P. Never use a blended CM% when mix varies. *Check:* Σ(CM$ by segment) = total CM$ on the P&L.
-3. **State the profit-leverage headline.** %ΔEBIT from a 1% price rise with no volume loss = (1% × Revenue) ÷ EBIT. Compute it for the client. Compare to Marn and Rosiello (HBR Sept-Oct 1992; average of 2,463 Compustat companies: price 11.1%, variable cost 7.8%, volume 3.3%, fixed cost 2.3%) only as context, labeled historical average. *Check:* headline recomputes from the P&L; the four-lever ranking (price, variable cost, volume, fixed cost) uses client numbers.
+3. **State the profit-leverage headline.** %ΔEBIT from a 1% price rise with no volume loss = (1% × Revenue) ÷ EBIT. Compute it for the client. Compare to Marn and Rosiello (HBR Sept-Oct 1992; average of 2,463 Compustat companies: price 11.1%, variable cost 7.8%, volume 3.3%, fixed cost 2.3%) [unverified at primary source: hbr.org not reachable; HBR 1992 Exhibit 1 not opened] only as context, labeled historical average. *Check:* headline recomputes from the P&L; the four-lever ranking (price, variable cost, volume, fixed cost) uses client numbers.
 4. **Build the break-even grid.** For each ΔP in {-10%, -5%, +3%, +5%, +8%}, %ΔV* = −ΔP ÷ (CM% + ΔP). Show the dollar impact for plausible volume outcomes. *Check:* at %ΔV* the recomputed profit equals base profit to the dollar.
 5. **Apply the elasticity rule.** A price rise adds profit locally if |ε| < 1 ÷ CM%. For finite moves with constant elasticity, test (1+ΔP)^ε against the break-even volume ratio; the finite threshold is slightly tighter than 1 ÷ CM%. *Check:* state both the local threshold and the finite-move threshold.
 6. **Estimate or bound elasticity.** Choose the method per `references/elasticity-methods.md` (regression, controlled test, Van Westendorp, Gabor-Granger, conjoint, win/loss logit). With no data, score qualitative drivers: switching cost, spend as share of customer budget, mission-criticality, price gap to nearest substitute. Mark `[Est]` with the method and confidence. *Check:* every elasticity figure carries method, sample size and period.
@@ -144,7 +144,7 @@ House style: currency/units/period on every figure; `[Data]/[Calc]/[Est]`; concl
 
 ## Sources
 
-- Marn, M. and Rosiello, R., "Managing Price, Gaining Profit," Harvard Business Review, Sept-Oct 1992 (Exhibit 1: 2,463 Compustat companies; 11.1% / 7.8% / 3.3% / 2.3%). Figures confirmed against an excerpt of the exhibit on 2026-12-07; historical average only.
-- McKinsey, "The power of pricing" (later samples, e.g. 8.7% for Global 1200; secondary, different sample) https://www.mckinsey.com/featured-insights/business-functions/the-power-of-pricing
+- Marn, M. and Rosiello, R., "Managing Price, Gaining Profit," Harvard Business Review, Sept-Oct 1992 (Exhibit 1: 2,463 Compustat companies; 11.1% / 7.8% / 3.3% / 2.3%). Figures confirmed against an excerpt of the exhibit on 2026-12-07; historical average only. [unverified at primary source: hbr.org not reachable; the excerpt is a secondary copy, not the HBR article]
+- McKinsey, "The power of pricing" (later samples, e.g. 8.7% for Global 1200; secondary, different sample) [unverified at primary source: mckinsey.com not reachable from this environment] https://www.mckinsey.com/featured-insights/business-functions/the-power-of-pricing
 - Simon-Kucher, Ramanujam and Tacke, *Monetizing Innovation* (2016); Simon, *Confessions of the Pricing Man* (2015) for method definitions.
 - Research corpus: `research/05-pricing-profit-wc.md` §2.1, §2.9. Formulas re-derived and re-verified in Python 2026-12-07.

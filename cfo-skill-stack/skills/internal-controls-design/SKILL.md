@@ -20,19 +20,19 @@ metadata:
 
 Produces a control environment that a small finance team can actually run: a scored COSO assessment, a single RCM, an SoD matrix with compensating controls, a delegation-of-authority (DOA) matrix, a fraud-risk register with analytics, and a path to SOX-style discipline if an IPO or public buyer is in view. Audience: CEO, board, auditor, lender, insurer.
 
-Principle: **one matrix, two consumers.** The RCM built here is also the source for the audit PBC list in `audit-readiness` (SAS 145 asks for process narratives, significant-risk controls, journal-entry controls, IT environment and general IT controls). Every control row carries an RCM ID, and the PBC item cites that ID. Controls that exist only in someone's head do not exist for audit purposes.
+Principle: **one matrix, two consumers.** The RCM built here is also the source for the audit PBC list in `audit-readiness` (SAS 145 asks for process narratives, significant-risk controls, journal-entry controls, IT environment and general IT controls). Every control row carries an RCM ID, and the PBC item cites that ID. Controls that exist only in someone's head do not exist for audit purposes. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 
 ## When to use / when not
 
 | Use | Route instead |
 |---|---|
 | Controls scorecard, gap list, roadmap | Testing controls at a public company → `finance:sox-testing` |
-| Building the RCM; SAS 145 prep | PBC list and timeline → `audit-readiness` |
+| Building the RCM; SAS 145 prep | PBC list and timeline → `audit-readiness` [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | SoD conflicts, DOA matrix | Treasury and wire controls tooling → `payment-fraud-controls`, `bank-counterparty-risk` |
 | Fraud risk assessment, analytics | Risk register across the enterprise → `erm-risk-register` |
 | Vendor SOC report review | Insurance limits → `insurance-program-review` |
 | IPO or PE-exit-to-public path | Exit program → `exit-readiness-program` |
-| Fixing an AU-C 265 deficiency | Audit response → `audit-close-out` |
+| Fixing an AU-C 265 deficiency | Audit response → `audit-close-out` [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 
 ## Inputs
 
@@ -42,7 +42,7 @@ Principle: **one matrix, two consumers.** The RCM built here is also the source 
 | Org chart with who does what in finance (names, roles) | CEO, controller | Yes | STOP the SoD matrix. |
 | Process narratives or interviews: O2C, P2P, payroll, treasury, inventory, fixed assets, close, tax, IT | Process owners | Yes | Build narratives by interview; mark "unvalidated". |
 | User and admin access lists for ERP, bank, payroll, billing, card, expense | Systems | Yes for ITGC rows | List each missing system. |
-| Recent audit letter (AU-C 265), prior fraud incidents | Auditor, CEO | Optional | Note as not considered. |
+| Recent audit letter (AU-C 265), prior fraud incidents | Auditor, CEO | Optional | Note as not considered. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | Materiality | `close-process-design` | Yes | Use [Est] and label. |
 | Crime/fidelity policy limits | Broker | Optional | Note limit unknown. |
 
@@ -53,13 +53,13 @@ Principle: **one matrix, two consumers.** The RCM built here is also the source 
 1. **Scope.** Entities, significant accounts (above performance materiality or high risk), key processes (O2C, P2P, payroll, treasury, inventory, fixed assets, close, tax, IT). *Check:* scope table lists each process, owner, system of record, accounts touched.
 2. **Document processes.** One-page narrative and flowchart each. *Check:* each narrative names the system, the people, and the points of approval.
 3. **Entity-level assessment: COSO 2013 17 principles** (`references/coso-scorecard.md`). Score each 0 absent, 1 ad hoc, 2 documented, 3 operating, 4 monitored. Effective requires all five components and the relevant principles present and functioning and operating together; any principle scoring ≤ 1 is a gap. *Check:* each score cites evidence (signed code of conduct, board minutes, access reports).
-4. **Build the RCM** (`references/rcm-template.md`): per risk (what could go wrong) → assertion (existence, completeness, accuracy, valuation, rights and obligations, presentation, cutoff) → control (who, what, when, evidence) → type (preventive or detective; manual or automated) → frequency → key or non-key → owner → system → evidence artifact (PBC item) → SAS 145 flag (SR significant risk, JE journal-entry control, SI substantive-insufficient, ITGC) → SoD note → test sample. *Check:* every key risk maps to at least one control, every key control to an evidence artifact and an owner.
+4. **Build the RCM** (`references/rcm-template.md`): per risk (what could go wrong) → assertion (existence, completeness, accuracy, valuation, rights and obligations, presentation, cutoff) → control (who, what, when, evidence) → type (preventive or detective; manual or automated) → frequency → key or non-key → owner → system → evidence artifact (PBC item) → SAS 145 flag (SR significant risk, JE journal-entry control, SI substantive-insufficient, ITGC) → SoD note → test sample. *Check:* every key risk maps to at least one control, every key control to an evidence artifact and an owner. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 5. **Prioritize risks:** likelihood 1-5 × impact 1-5; score ≥ 15 requires a control; residual after controls ≥ 12 for fraud risks requires an added control. *Check:* the register shows inherent and residual scores.
 6. **Segregation of duties** (`references/sod-and-doa.md`). Four duty families: authorization, custody, recording, reconciliation/review. Run the high-risk conflict list against the access export and org chart. Where separation is impossible, assign a compensating control from the ranked small-team list and name the independent reviewer. *Check:* every conflict has either separation or a compensating control with owner and evidence.
 7. **DOA matrix.** Rows are decision types (spend, contracts, discounts, credit terms, credit memos and write-offs, hiring and comp, expense reports including executives, capex, payments, new bank accounts and signers, debt and guarantees, equity grants, related-party transactions, settlements, tax elections, policy exceptions, JEs); columns authority levels with USD limits, dual approval, and "must not approve own." Scale tiers by revenue (worked example). Rules: no self-approval; CEO-limit excess to the board; related-party and executive comp need independent consent; split purchases aggregated over 30 days; limits mirrored in the AP workflow and bank signer lists. *Check:* a quarterly sample of 25 transactions tested against the matrix.
-8. **Fraud-risk assessment** (`references/fraud-acfe.md`): scheme inventory by process, likelihood and impact, existing controls, residual; management override always assessed (AU-C 240): JE review, estimate bias review, significant unusual transactions. Quarterly analytics: duplicate payments, Benford on invoices and expenses, vendor/employee address and bank matches, payments just under approval limits, JEs at weekends/post-close/round/executive, revenue spikes in the last 5 days of the quarter, voids and delayed deposits. *Check:* analytics scripts exist, run dates and exceptions logged.
+8. **Fraud-risk assessment** (`references/fraud-acfe.md`): scheme inventory by process, likelihood and impact, existing controls, residual; management override always assessed (AU-C 240): JE review, estimate bias review, significant unusual transactions. Quarterly analytics: duplicate payments, Benford on invoices and expenses, vendor/employee address and bank matches, payments just under approval limits, JEs at weekends/post-close/round/executive, revenue spikes in the last 5 days of the quarter, voids and delayed deposits. *Check:* analytics scripts exist, run dates and exceptions logged. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 9. **Payment and vendor-master controls.** Bank-detail change: verify by callback to the number already on file, two people document, signed change form, 24-72 hour payment hold on new details, first payment above USD 10,000 to changed details approved by the CFO [H]; dual approval above threshold (USD 10,000 for USD 10-30M revenue, USD 25,000 for USD 30-100M [H]); release by someone who cannot edit vendors; positive pay; MFA; email authentication (SPF/DKIM/DMARC); payroll direct-deposit changes confirmed through HR with callback. *Check:* 100% of bank-detail changes with callback evidence; field-level vendor-master change log reviewed monthly by someone outside AP.
-10. **IT general controls (SAS 145).** Access provisioning and termination within 24 hours; MFA; quarterly user-access review; privileged-access review; change management for ERP configuration; backups tested; SOC reports for key vendors. *Check:* access report and review sign-off dated within the quarter.
+10. **IT general controls (SAS 145).** Access provisioning and termination within 24 hours; MFA; quarterly user-access review; privileged-access review; change management for ERP configuration; backups tested; SOC reports for key vendors. *Check:* access report and review sign-off dated within the quarter. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 11. **SOC report reliance** (`references/sox-readiness-and-soc.md`): for each financial-reporting vendor obtain the latest Type 2, bridge letter, check period vs fiscal year (gap above 3 months needs a bridge letter), opinion, scope, exceptions, subservice carve-outs, and map complementary user entity controls (CUECs) to your own controls. Conclude rely, partially rely, or do not rely. *Check:* vendor SOC register with next review date.
 12. **Test key controls.** Sample sizes [H, standard SOX methodology]: annual 1; quarterly 2; monthly 2-5; weekly 5-15; daily 20-40; multiple per day 25-60; automated controls: one instance plus effective ITGCs. For SMB use the low end of each range. *Check:* test log with sample, exceptions, conclusion.
 13. **Classify deficiencies:** control deficiency; significant deficiency; material weakness (reasonable possibility of a material misstatement not prevented or detected timely). Evaluate likelihood and magnitude, compensating controls, aggregation. *Check:* deficiency log with severity, owner, date, board reporting.
@@ -76,8 +76,8 @@ Principle: **one matrix, two consumers.** The RCM built here is also the source 
 | Same person creates vendors and releases payments | Fatal SoD conflict; compensating control mandatory | ACFE billing schemes |
 | Bank-detail change without callback to known number | Reject | [H] practice |
 | Vendor SOC report period gap > 3 months | Bridge letter or alternative evidence | AICPA SOC guidance |
-| CUEC not implemented by us | Control gap on our side | SOC 1/2 practice |
-| Auditor-found material misstatement not caught by controls | Indicator of material weakness | AU-C 265 |
+| CUEC not implemented by us | Control gap on our side | SOC 1/2 practice [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
+| Auditor-found material misstatement not caught by controls | Indicator of material weakness | AU-C 265 [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | Access termination > 24 hours | Finding | COSO principle 11 |
 | First-time public filer | 404(a) management report from second annual report; 302/906 from first | SOX [M, verify] |
 
@@ -102,7 +102,7 @@ Fraud benchmarks (ACFE Report to the Nations, Occupational Fraud 2026, cases Jan
 
 1. **Verdict first:** `Controls maturity 1.7/4 (COSO, 17 principles); 6 gaps; 2 fatal SoD conflicts (AP clerk adds vendors and releases payments; bookkeeper posts and reconciles bank); residual vendor-bank-change risk 10 after callback control; 90-day plan cost USD 12,000 [Est].`
 2. COSO scorecard (17 rows with evidence).
-3. RCM (xlsx) with RCM ID, PBC ID and SAS 145 flag columns; process narratives; IT inventory.
+3. RCM (xlsx) with RCM ID, PBC ID and SAS 145 flag columns; process narratives; IT inventory. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 4. SoD matrix with compensating controls; DOA matrix (xlsx and 1-page PDF for the board); bank resolution checklist.
 5. Fraud risk register; analytics scripts and exception log; whistleblower policy outline; response plan.
 6. Vendor SOC register; deficiency log; roadmap 30/60/90/180.
@@ -143,8 +143,8 @@ All draft policies are `proposed`; the CEO or board adopts them.
 ## Sources
 
 - COSO Internal Control - Integrated Framework (2013); COSO/ACFE Fraud Risk Management Guide (2016): coso.org, acfe.com.
-- AICPA AU-C 315 (SAS 145), AU-C 240, AU-C 265, SSAE 18 AT-C 320 (SOC 1), SOC 2 Trust Services Criteria: verify current.
+- AICPA AU-C 315 (SAS 145), AU-C 240, AU-C 265, SSAE 18 AT-C 320 (SOC 1), SOC 2 Trust Services Criteria: verify current. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 - ACFE, Occupational Fraud 2026: A Report to the Nations (acfe.com/rttn) and Occupational Fraud 2024 (acfe.com): figures verified against the report PDFs on 2026-12-08.
 - FBI IC3 2024 and 2025 Internet Crime Reports (BEC and total losses): verified against ic3.gov report PDFs on 2026-12-08.
-- SOX §§302, 404, 906; SEC Reg S-K Item 308; PCAOB AS 2201.
+- SOX §§302, 404, 906; SEC Reg S-K Item 308; PCAOB AS 2201. [unverified at primary source: pcaobus.org not reachable from this environment]
 - Research: `research/01-accounting-audit-controls.md` §2.19-2.24.

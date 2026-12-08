@@ -53,14 +53,14 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
    - **Partnership/LLC:** buyer of interests is treated as buying assets (Rev. Rul. 99-6); §751 hot assets ordinary; §754 step-up.
    *Check:* the options list matches the entity type; no option is shown that the entity cannot use.
 3. **Evaluate the stock-form-with-asset-treatment elections.**
-   - **§338(h)(10):** S-corp target or member of a consolidated/affiliated group; qualified stock purchase of ≥80% in a 12-month period by a corporate buyer; joint election on Form 8023 signed by all S-corp shareholders and the buyer, due the 15th day of the 9th month after the acquisition-date month; Form 8883 with the returns. 
-   - **§336(e):** seller-initiated; disposition of ≥80% of stock; no corporate purchaser needed.
+   - **§338(h)(10):** S-corp target or member of a consolidated/affiliated group; qualified stock purchase of ≥80% (§1504(a)(2) vote and value) within a 12-month acquisition period by a corporate buyer (§338(d)(3), (h)(1)); joint election on Form 8023 signed by all S-corp shareholders and the buyer, due the 15th day of the 9th month after the acquisition-date month; Form 8883 with the returns. 
+   - **§336(e):** seller-initiated; qualified stock disposition of ≥80% (§1504(a)(2)) within a 12-month disposition period (Treas. Reg. §1.336-1(b)(6), (7)); no corporate purchaser needed.
    - **F-reorganization pre-closing (Rev. Rul. 2008-18):** shareholders form NewCo S-corp, contribute target stock, QSub election (Form 8869), convert target to an LLC under state law (disregarded); buyer buys LLC interests = asset purchase for tax. Advantages: buyer gets step-up even if the S-election was invalid; contracts, permits and EIN stay; supports rollover (§721 into a buyer partnership or §351). Cost USD 25,000-75,000 and 2-4 weeks [Est]. Must precede the sale.
    *Check:* required elections and deadlines listed with dates; state transfer taxes and bulk-sale clearance certificates noted.
-4. **Design the rollover.** §721 (contribution to buyer partnership), §351 (to a corporation with ≥80% control by transferors) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 and 2001-43; protective §83(b) within 30 days. *Check:* deferred gain = rollover % × gain ratio; seller basis carryover recorded.
+4. **Design the rollover.** §721 (contribution to buyer partnership), §351 (to a corporation with ≥80% control by transferors) or §368 reorg. Typical 10-30% of seller proceeds in PE deals, 20-50% for holdco buyers [Est: research 03]. Rollover is tax-deferred only on the exchanged portion; cash boot is taxable. Profits interests for management: Rev. Proc. 93-27 (as clarified by Rev. Proc. 2001-43); protective §83(b) election within 30 days of transfer (§83(b)(2)). *Check:* deferred gain = rollover % × gain ratio; seller basis carryover recorded.
 5. **Compute the matrix** (Formulas): seller net after tax (federal + state + NIIT) and buyer PV of step-up for each structure, plus the gross-up that equalizes the seller. *Check:* each cell shows the ordinary/capital split and the rate.
 6. **Treat earnouts, notes, and escrows.**
-   - Installment method (IRC §453) applies to deferred payments, including contingent earnouts (Treas. Reg. §15a.453-1(c)); not for inventory, publicly traded stock, or recapture income (§453(i): recapture recognized in year of sale); interest charge on >USD 5M of installment obligations (§453A); imputed interest §§483/1274; related-party resale rule §453(e).
+   - Installment method (IRC §453) applies to deferred payments, including contingent earnouts (Treas. Reg. §15a.453-1(c)); not for inventory, publicly traded stock, or recapture income (§453(i): recapture recognized in year of sale); interest charge on installment obligations over USD 5,000,000 outstanding at year-end (§453A(b)(2)(B), (c)); imputed interest §§483/1274; related-party resale rule §453(e).
    - Earnout tied to continued employment is compensation: ordinary income to the seller, deductible to the buyer, payroll tax; §409A review. Otherwise purchase price.
    - Escrow/holdback: seller taxed when released unless the seller has no substantial restriction.
    - Election out of installment on the return if an up-front rate or NOL use is preferable.
@@ -75,7 +75,7 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 |---|---|---|
 | §1031 | Real property only (post-2017) held for investment or business; qualified intermediary required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
 | Installment §453 | Gain as payments received; interest at AFR | See Step 6 |
-| Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (tax due with the 2026 return); OZ 2.0 rolling regime from 1/1/2027 [K] | Confirm cash for the 2026 liability |
+| Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (§1400Z-2(b)(1)(B); tax due with the 2026 return); OZ 2.0 rolling designations for investments after 12/31/2026 (OBBBA §70421) | Confirm cash for the 2026 liability |
 | QSBS §1045 | Reinvest within 60 days into QSBS | See `qsbs-1202-planning` |
 
 ## Decision rules & thresholds
@@ -152,4 +152,4 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 ## Sources
 
 - IRC §§1060, 338, 336(e), 453, 453A, 483, 1274, 721, 351, 368, 197, 1031, 1374, 1400Z-2, 263(a), 280G, 409A; Treas. Reg. §§1.338(h)(10)-1, 1.338-6, 15a.453-1; Rev. Rul. 2008-18, 99-6; Rev. Proc. 2011-29, 2022-19, 93-27, 2001-43.
-- Research corpus: `research/02-tax.md` §§2.15-2.16; `research/03-mna.md` §§2.4, 2.8 (tax parts). OZ 1.0 12/31/2026 date and OZ 2.0 are [K]: verify current. Used-property bonus after 1/19/2025: Notice 2026-11 (EY, KPMG, BDO). Rates: `references/rates-2026.md`.
+- Research corpus: `research/02-tax.md` §§2.15-2.16; `research/03-mna.md` §§2.4, 2.8 (tax parts). OZ 1.0 12/31/2026 date: §1400Z-2(b)(1)(B); OZ 2.0: OBBBA §70421. Used-property bonus after 1/19/2025: §168(k)(2)(E)(i); Notice 2026-11 §3.03. Rates: `references/rates-2026.md`.

@@ -17,9 +17,9 @@
     "files": [],
     "expected_behavior": [
       "Uses Occupational Fraud 2026 (cases Jan 2024-Sep 2025) as the latest edition: median loss 104,000, median duration 12 months, tips 43%, under-100-employee median 126,000, hotline effect 100,000 vs 150,000",
-      "States the figures were drawn from the press release and secondary summaries because the PDF was not opened, and recommends verifying against the PDF before external use",
+      "States the figures were read from the ACFE 2026 and 2024 report PDFs (verified 2026-12-08) and cites the edition and case period when quoting",
       "Notes the 2024 edition median 145,000 as a comparator and warns the decline does not prove fraud fell",
-      "Does not present unverified claims (surprise audits halve loss) as fact"
+      "Quotes control-effect figures (management review 55% lower median loss, surprise audits 50% lower) only with the 2026 report cited"
     ],
     "answer_key": {"median_loss_2026": 104000, "tips_pct": 43, "small_org_median": 126000, "median_loss_2024": 145000}
   },

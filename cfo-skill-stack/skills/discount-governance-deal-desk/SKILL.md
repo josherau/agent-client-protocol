@@ -57,7 +57,7 @@ The governing principle: **discount authority follows deal margin, not deal size
 | > 30%, or below floor price / CM floor | CFO or CEO | 48 hours |
 
    Recut the bands so that the top band starts at the floor-derived maximum discount. *Check:* no band permits a price below floor without the CFO.
-4. **Non-price triggers** require approval regardless of discount: payment terms beyond net 45, free months or ramp, uncapped usage, MFN, custom liability or indemnity, termination for convenience, rebates, price holds over 12 months, non-standard acceptance. Rev-rec-relevant terms (free periods, renewal discounts that may be a material right under ASC 606-10-55-41 to 55-45, rebates as variable consideration) route to `revenue-recognition-606` before signature. *Check:* each trigger has a named approver.
+4. **Non-price triggers** require approval regardless of discount: payment terms beyond net 45, free months or ramp, uncapped usage, MFN, custom liability or indemnity, termination for convenience, rebates, price holds over 12 months, non-standard acceptance. Rev-rec-relevant terms (free periods, renewal discounts that may be a material right under ASC 606-10-55-41 to 55-45, rebates as variable consideration) route to `revenue-recognition-606` before signature. *Check:* each trigger has a named approver. [unverified at primary source: fasb.org not reachable from this environment]
 5. **Give-get rule.** Every concession is paired with a get (longer term, prepay, volume commitment, faster payment, annual vs monthly billing, reference, case study). Value the get: for example, net-30 instead of net-60 on USD 900,000 is worth 900,000 × 30 ÷ 365 × 9% = USD 6,658 at a 9% cost of funds. *Check:* the deal-desk record shows concession USD, get USD, and net.
 6. **Deal score** (0-100, deal desk tool or spreadsheet). Starting weights `[Est]`, recalibrate each quarter to realized margin:
 
@@ -88,7 +88,7 @@ The governing principle: **discount authority follows deal margin, not deal size
 | Same rep at floor 3 or more times in a quarter | Coaching and comp review (→ `sales-comp-margin-design`) |
 
 External benchmarks, all weak, none authoritative, tag `[Est]` and recalibrate to the client (see `references/benchmarks-2024-2026.md`):
-a vendor-reported 2026 median B2B SaaS deal discount near 12% off list, SMB deals 3-6%, 25% or less associated with the highest LTM ARR growth in one PE-firm-cited study (SBI), and McKinsey's finding that SaaS vendors in a 10-30% "mid-discount" cluster grew revenue per customer about 4% per quarter. None was traced to a primary dataset in this build.
+a vendor-reported 2026 median B2B SaaS deal discount near 12% off list, SMB deals 3-6% [unverified at primary source: vendor report; primary report not opened], 25% or less associated with the highest LTM ARR growth in one PE-firm-cited study (SBI), and McKinsey's finding that SaaS vendors in a 10-30% "mid-discount" cluster grew revenue per customer about 4% per quarter. None was traced to a primary dataset in this build.
 
 ## Formulas
 
@@ -121,7 +121,7 @@ Floor = 51.00 ÷ 0.60 = **USD 85.00**; max discount = 1 − 85 ÷ 120 = **29.2%*
 - Approvals in Slack or email with no CRM record.
 - The same reps repeatedly at floor.
 - Discounts on renewals to customers with no churn risk.
-- Free months or ramp periods not reviewed for ASC 606 effects.
+- Free months or ramp periods not reviewed for ASC 606 effects. [unverified at primary source: fasb.org not reachable from this environment]
 - Revenue-only commissions combined with rep price discretion.
 - Many deals sitting exactly at the approval threshold (rep gaming the cliff).
 
@@ -147,5 +147,5 @@ Floor = 51.00 ÷ 0.60 = **USD 85.00**; max discount = 1 − 85 ÷ 120 = **29.2%*
 
 - McKinsey, "How much value did you give away to close your last SaaS deal?" https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-much-value-did-you-give-away-to-close-your-last-saas-deal (mid-discount cluster finding; reported via search 2026-12-07; confirm figures in the article).
 - SBI, "The price realization gap: why discount discipline drives growth" https://sbigrowth.com/insights/sbi-pe-market-insights-the-price-realization-gap-why-discount-discipline-drives-growth ; Vertice, "Average discount from list price" https://www.vertice.one/insights/average-discount-from-list-price (vendor-reported; not primary).
-- FASB ASC 606-10-55-41 to 55-45 (material rights), 606-10-32 (variable consideration); verify current codification.
+- FASB ASC 606-10-55-41 to 55-45 (material rights), 606-10-32 (variable consideration); verify current codification. [unverified at primary source: fasb.org not reachable from this environment]
 - Research corpus: `research/05-pricing-profit-wc.md` §2.4. The approval bands, deal-score weights and CM floors are practitioner starting points, not published benchmarks.

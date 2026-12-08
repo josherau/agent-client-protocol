@@ -87,7 +87,7 @@ Metric scorecard template (score 1-5; weights are starting points `[Est]`):
 
 Scores above are illustrative for a workflow product; replace with client evidence. A usage metric usually needs a monthly minimum and a cap to preserve forecastability.
 
-Industry stats on usage-based and hybrid adoption move yearly and the vendor surveys disagree (one buyer survey: hybrid 23%, seat-based 21%, L.E.K.; another: 31% hybrid among AI monetizers, High Alpha 2025). Fetch the current edition of a primary report (for example Kyle Poyar's Growth Unhinged 2025 benchmarks, 800 companies, published 12 Nov 2025; full report gated) and cite vendor, year and sample. The Monetizing Innovation claim that about 72% of new products fail is a vendor statistic `[Est]`: do not repeat it as a fact.
+Industry stats on usage-based and hybrid adoption move yearly and the vendor surveys disagree (one buyer survey: hybrid 23%, seat-based 21%, L.E.K. [unverified at primary source: vendor survey; primary report not opened]; another: 31% hybrid among AI monetizers, High Alpha 2025 [unverified at primary source: vendor survey; primary report not opened]). Fetch the current edition of a primary report (for example Kyle Poyar's Growth Unhinged 2025 benchmarks, 800 companies, published 12 Nov 2025; full report gated) and cite vendor, year and sample. The Monetizing Innovation claim that about 72% of new products fail is a vendor statistic `[Est]`: do not repeat it as a fact.
 
 ## Formulas
 
@@ -113,7 +113,7 @@ Free tier: cost USD 6 per free user per year; paid CM USD 150 per year; lifetime
 5. **Research and test plan:** method, n, cost, decision, timeline, success threshold, rollback rule.
 6. **Impact model:** ARPA, CM by tier, downgrade and cannibalization flows, mix sensitivity (live formulas).
 7. **Files:** `Packaging-Blueprint.xlsx` and 2-page memo; `proposed`.
-8. **Not checked:** list (competitor reaction, channel-partner margin, ASC 606 treatment of usage tiers).
+8. **Not checked:** list (competitor reaction, channel-partner margin, ASC 606 treatment of usage tiers). [unverified at primary source: fasb.org not reachable from this environment]
 
 ## Red flags
 

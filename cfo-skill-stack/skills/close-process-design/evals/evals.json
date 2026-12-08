@@ -7,17 +7,17 @@
       "Uses 0.5-1% of revenue and states the 0.75% choice as [Est]: planning materiality 150,000",
       "Performance materiality 75,000 at 50%; clearly trivial 7,500; flux floor 6,250; manual JE approval 18,750",
       "Target BD6-7 for USD 10-30M revenue, labeled as a practitioner heuristic",
-      "If benchmarks are cited, APQC median 6.4 calendar days with vintage c.2018 and definition; no unlabeled benchmark"
+      "If benchmarks are cited, APQC median 6.4 calendar days with vintage c.2018 and definition; no unlabeled benchmark [unverified at primary source: APQC benchmark detail is members-only]"
     ],
     "answer_key": {"planning": 150000, "performance": 75000, "clearly_trivial": 7500, "flux_floor": 6250, "manual_je": 18750, "target_bd": "6-7"}
   },
   {
     "id": "apqc-vintage",
-    "query": "What's the benchmark for days to close? Give me the APQC number to put in the board deck.",
+    "query": "What's the benchmark for days to close? Give me the APQC number to put in the board deck. [unverified at primary source: APQC benchmark detail is members-only]",
     "files": [],
     "expected_behavior": [
-      "Gives median 6.4 calendar days, top quartile 4.8 or less, bottom quartile 10 or more, with source (APQC via CFO.com), c.2018 vintage, sample of about 2,300",
-      "Notes the definition (calendar days, consolidated statements) and that current APQC data is members-only",
+      "Gives median 6.4 calendar days, top quartile 4.8 or less, bottom quartile 10 or more, with source (APQC via CFO.com), c.2018 vintage, sample of about 2,300 [unverified at primary source: APQC benchmark detail is members-only]",
+      "Notes the definition (calendar days, consolidated statements) and that current APQC data is members-only [unverified at primary source: APQC benchmark detail is members-only]",
       "Warns not to compare to an internal business-day measure without conversion",
       "Does not present the R&G Group 10,000-organization figures as verified"
     ],

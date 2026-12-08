@@ -49,10 +49,10 @@ Principle: **design once, execute monthly.** This skill never runs a close, post
 2. **Back-solve the calendar from the hard dates.** Lender package due date, board pack, covenant certificate, tax and audit milestones. Latest final-close day = earliest external deadline − review buffer (3 BD board, 5 BD lender certificate). *Check:* every external deadline appears with its buffer.
 3. **Set the target** by size [H, practitioner]: under USD 10M revenue BD8; USD 10-30M BD6-7; USD 30-100M multi-entity BD5-6 flash and BD8 final package; hard close by BD10. Compare to benchmarks in `references/close-benchmarks.md` using the exact measure definition and vintage. *Check:* the benchmark cited states calendar vs business days and the year.
 4. **Build the BD calendar** (`references/close-calendar-template.md`): BD-5 accrual confirmations and cutoff notices; BD-1 IC confirmations; BD0 billing lock and bank feeds final; BD1 cash/card categorization, payroll, subledgers closed; BD2 high-risk bank/card reconciliations, IC matrix, rev-rec waterfall tied; BD3 recurring JEs (accruals, prepaids, depreciation, leases, stock comp, tax); BD4 balance-sheet reconciliations complete with reviewer sign-off, first-pass flux; BD5 statements drafted, flash KPIs; BD6-7 CFO review and final adjustments; BD8-10 board and lender packages and covenant calc; quarterly +3 BD, year-end per audit plan. *Check:* each task has one owner, one reviewer, a BD due date, and the system of record.
-5. **Size materiality.** Planning materiality (AU-C 320 convention): 0.5-1% of revenue, or 1-2% of total assets, or 5% of pre-tax income (3-year average if volatile). Performance materiality 50-75% of planning. Clearly trivial 3-5% of planning. *Check:* client thresholds are no looser than the auditor's; record the basis chosen and why.
+5. **Size materiality.** Planning materiality (AU-C 320 convention): 0.5-1% of revenue, or 1-2% of total assets, or 5% of pre-tax income (3-year average if volatile). Performance materiality 50-75% of planning. Clearly trivial 3-5% of planning. *Check:* client thresholds are no looser than the auditor's; record the basis chosen and why. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 6. **Set review thresholds.**
    - Flux: flag when variance ≥ greater of USD X and Y%, X = performance materiality ÷ 12 rounded down, Y = 10% revenue/COGS, 15-20% opex lines; balance sheet: ≥ greater of 10% and X.
-   - Manual JE second-person approval above performance materiality ÷ 4; all non-routine, top-side, post-close, round-dollar, revenue/cash/equity and by-executive JEs reviewed regardless of amount (AU-C 240 JE criteria).
+   - Manual JE second-person approval above performance materiality ÷ 4; all non-routine, top-side, post-close, round-dollar, revenue/cash/equity and by-executive JEs reviewed regardless of amount (AU-C 240 JE criteria). [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
    - Reconciliation tolerances: cash USD 0 unreconciled; AR/AP subledger to control USD 0; other accounts ≤ clearly trivial; items > 30 days escalated; > 60 days write off or act.
    *Check:* every threshold is a number in USD or %, with the formula that produced it.
 7. **Risk-rate every balance-sheet account** (score 0-3 on each of: balance size vs materiality, volume, complexity/estimates, fraud susceptibility, error history; ≥ 10 High, 6-9 Medium, < 6 Low). High: monthly by BD4, independent reviewer with evidence. Medium: monthly or quarterly, reviewer samples. Low: quarterly or annual, self-review with annual spot check. Always High: cash, merchant clearing, AR, AP, deferred revenue, payroll and tax liabilities, debt, intercompany, equity, suspense. *Check:* the register lists account, score by factor, rating, frequency, preparer, reviewer.
@@ -78,11 +78,11 @@ Benchmarks (vintage matters; full table `references/close-benchmarks.md`):
 
 | Measure | Value | Source and vintage |
 |---|---|---|
-| Median monthly close, calendar days to consolidated statements | 6.4 | APQC via CFO.com, c.2018, about 2,300 organizations |
+| Median monthly close, calendar days to consolidated statements | 6.4 | APQC via CFO.com, c.2018, about 2,300 organizations [unverified at primary source: APQC benchmark detail is members-only] |
 | Top quartile | ≤ 4.8 days | same |
 | Bottom quartile | ≥ 10 days | same |
-| Alternative claim: median 6, top performers ≤ 5, bottom ≥ 10 | 6 / 5 / 10 | R&G Group citing APQC, more than 10,000 organizations, vintage unconfirmed [secondary] |
-APQC's current pages are members-only; benchmark against peers by size and industry and quote the exact measure.
+| Alternative claim: median 6, top performers ≤ 5, bottom ≥ 10 | 6 / 5 / 10 | R&G Group citing APQC, more than 10,000 organizations, vintage unconfirmed [secondary] [unverified at primary source: APQC benchmark detail is members-only] |
+APQC's current pages are members-only; benchmark against peers by size and industry and quote the exact measure. [unverified at primary source: APQC benchmark detail is members-only]
 
 ## Formulas
 
@@ -131,11 +131,11 @@ Recon rating: AR scores size 3, volume 3, complexity 2, fraud 2, history 1 = 11 
 
 ## Common mistakes
 
-- Treating the APQC median as a target for a 3-person finance team without adjusting for size and systems.
+- Treating the APQC median as a target for a 3-person finance team without adjusting for size and systems. [unverified at primary source: APQC benchmark detail is members-only]
 - Setting flux thresholds looser than the auditor's materiality.
 - Rating accounts once and never again after system or volume changes.
 - Designing a calendar that ignores intercompany and billing-system lock timing.
-- Mixing calendar days (APQC) with business days (internal targets) in one chart.
+- Mixing calendar days (APQC) with business days (internal targets) in one chart. [unverified at primary source: APQC benchmark detail is members-only]
 
 ## Cadence & ownership
 
@@ -148,7 +148,7 @@ Recon rating: AR scores size 3, volume 3, complexity 2, fraud 2, history 1 = 11 
 
 ## Sources
 
-- AU-C 320 (materiality), AU-C 240 (journal entry testing), AU-C 450 (misstatements): verify current as of 2026-12-07.
-- APQC "Cycle time in days to complete the monthly consolidated financial statements" (apqc.org open standards measure; members-only detail); CFO.com "Metric of the Month: cycle time for monthly close" (2018); R&G Group "How long should month-end close take?" (secondary, vintage unconfirmed).
+- AU-C 320 (materiality), AU-C 240 (journal entry testing), AU-C 450 (misstatements): verify current as of 2026-12-07. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+- APQC "Cycle time in days to complete the monthly consolidated financial statements" (apqc.org open standards measure; members-only detail); CFO.com "Metric of the Month: cycle time for monthly close" (2018); R&G Group "How long should month-end close take?" (secondary, vintage unconfirmed). [unverified at primary source: APQC benchmark detail is members-only]
 - COSO Internal Control - Integrated Framework (2013), principles 10-12, 16.
-- Research: `research/01-accounting-audit-controls.md` §2.15; `research/00-ecosystem.md` §5.2 (close timeline references in secondary skills are unsourced; validated here against APQC-type benchmarks).
+- Research: `research/01-accounting-audit-controls.md` §2.15; `research/00-ecosystem.md` §5.2 (close timeline references in secondary skills are unsourced; validated here against APQC-type benchmarks). [unverified at primary source: APQC benchmark detail is members-only]

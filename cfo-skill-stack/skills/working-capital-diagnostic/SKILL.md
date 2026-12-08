@@ -80,7 +80,7 @@ Intake questions if `CLIENT.md` is absent (≤5): industry/NAICS; revenue and CO
 | DIO up, margin flat/down | Excess or obsolete build | `inventory-optimization` aging and reserve test |
 | DPO > vendor terms on average | Stretching beyond terms | Quantify late-fee, credit-hold and supply risk; restore to terms |
 | DPO < vendor terms by 10+ days, no discount taken | Leak | Move payment date to due date; value = days × COGS/365 |
-| Negative CCC from customer deposits or annual prepay | Funded by customers | Test refundability and revenue-recognition timing (ASC 606) before treating as permanent funding |
+| Negative CCC from customer deposits or annual prepay | Funded by customers | Test refundability and revenue-recognition timing (ASC 606) before treating as permanent funding [unverified at primary source: fasb.org not reachable from this environment] |
 | NWC % revenue above industry median by 5+ points | Structural gap | Full lever plan; consider the revolver cost of carry |
 | Cost of carry > 15% of EBITDA | Working capital is a profit issue | Elevate to CEO as a margin lever |
 | Any factored or sold receivables | DSO understated | Compute DSO on gross (including factored) receivables as well |
@@ -137,7 +137,7 @@ Files: `Working-Capital-Diagnostic.xlsx` (formulas live, convention cell, one in
 - DPO stretched beyond terms to cover a liquidity gap; vendors on credit hold; late fees showing in other expense.
 - Negative CCC driven by customer deposits that are refundable, or deferred revenue on contracts with termination-for-convenience.
 - Year-end CCC far better than every other month (window dressing: accelerated billing, delayed vendor payments reversed in January).
-- Factoring or supply-chain finance masking DSO or DPO. Buyer-side SCF requires disclosure under ASU 2022-04.
+- Factoring or supply-chain finance masking DSO or DPO. Buyer-side SCF requires disclosure under ASU 2022-04. [unverified at primary source: fasb.org not reachable from this environment]
 - Seasonal peak needing revolver headroom that the diagnostic ignored by using year-end balances only.
 - Benchmarks quoted from a large-company survey against a USD 30M business.
 
@@ -162,10 +162,10 @@ Files: `Working-Capital-Diagnostic.xlsx` (formulas live, convention cell, one in
 
 ## Sources
 
-- Hackett Group, 2025 Working Capital Survey (Aug 2025) and 2026 North American Working Capital Survey: https://www.thehackettgroup.com/2025-working-capital-survey-payables-rebound-receivables-inventory-lag/ (see `references/benchmarks.md` for figures and the verification note).
-- PwC, Working Capital Study 2025/26: https://www.pwc.co.uk/services/value-creation/insights/working-capital-study.html (headline days not retrieved; verify current).
+- Hackett Group, 2025 Working Capital Survey (Aug 2025) and 2026 North American Working Capital Survey: https://www.thehackettgroup.com/2025-working-capital-survey-payables-rebound-receivables-inventory-lag/ (see `references/benchmarks.md` for figures and the verification note). [unverified at primary source: thehackettgroup.com and pwc.co.uk not reachable from this environment]
+- PwC, Working Capital Study 2025/26: https://www.pwc.co.uk/services/value-creation/insights/working-capital-study.html (headline days not retrieved; verify current). [unverified at primary source: thehackettgroup.com and pwc.co.uk not reachable from this environment]
 - J.P. Morgan Working Capital Index (2024 edition, 2023 data): https://www.jpmorgan.com/solutions/treasury-payments/insights/benchmarking-working-capital (2025 edition not retrieved; verify current).
 - RMA Annual Statement Studies (licensed): https://www.rmahq.org
-- FASB ASU 2022-04, Supplier Finance Programs (ASC 405-50): https://www.fasb.org — verify current codification.
-- FASB ASC 606 (contract assets/liabilities, 606-10-45).
+- FASB ASU 2022-04, Supplier Finance Programs (ASC 405-50): https://www.fasb.org — verify current codification. [unverified at primary source: fasb.org not reachable from this environment]
+- FASB ASC 606 (contract assets/liabilities, 606-10-45). [unverified at primary source: fasb.org not reachable from this environment]
 - Research corpus: `research/05-pricing-profit-wc.md` §2.11. Verified via web on 2026-12-07.

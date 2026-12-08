@@ -33,7 +33,7 @@ Pressure/incentive, opportunity, rationalization (Cressey); diamond adds capabil
 ## 3. Annual assessment process (COSO/ACFE Fraud Risk Management Guide)
 1. Scheme inventory by process: cash (skimming, larceny, check tampering, lapping), billing (shell company, personal purchases, pass-through), payroll (ghost employees, falsified hours), expense reimbursement, inventory and assets, revenue (fictitious sales, channel stuffing, side letters, bill-and-hold, premature recognition), corruption (kickbacks, conflicts), financial statements (aggressive estimates, reserves, capitalization), cyber-enabled (BEC, payroll diversion, account takeover).
 2. Rate likelihood and impact 1-5; document controls and residual; add controls where residual ≥ 12.
-3. Management override always assessed (AU-C 240).
+3. Management override always assessed (AU-C 240). [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 4. Anti-fraud program: code and training; third-party hotline; management review; surprise audits; proactive data monitoring; job rotation or mandatory vacation; fraud policy; background checks; external audit.
 
 ## 4. Analytics tests (quarterly)

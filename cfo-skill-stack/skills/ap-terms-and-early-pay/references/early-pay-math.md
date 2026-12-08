@@ -23,8 +23,8 @@ Note: the research file lists 1/15 net 30 as 24.5% in one place and 24.6% in ano
 
 | Item | Range | Source / caveat |
 |---|---|---|
-| Net rebate to payer, B2B virtual card | 1%-2% typical; mid-market 1.0%-1.5%; up to 2.0% at higher volume tiers; 1.25% used as a working assumption | Corpay blog (card-program vendor). No independent survey found. |
-| Visa B2B virtual payments interchange | Single 2% rate from Oct 2025, replacing a tiered 0.80%-2% schedule (as reported by the vendor) | Vendor-cited; verify with the issuer |
+| Net rebate to payer, B2B virtual card | 1%-2% typical; mid-market 1.0%-1.5%; up to 2.0% at higher volume tiers; 1.25% used as a working assumption | Corpay blog (card-program vendor). No independent survey found. [unverified at primary source: vendor claim (Corpay, Visa); issuer/network terms not reachable from this environment] |
+| Visa B2B virtual payments interchange | Single 2% rate from Oct 2025, replacing a tiered 0.80%-2% schedule (as reported by the vendor) | Vendor-cited; verify with the issuer [unverified at primary source: vendor claim (Corpay, Visa); issuer/network terms not reachable from this environment] |
 | Share of AP eligible for card | 40%-70% of AP, by industry and vendor mix | Vendor-sourced |
 | Supplier acceptance | Self-service enrollment 20%-35%; managed enrollment 40%-60%; some mid-market programs >70% (Visa 2024 research as cited by the vendor) | Vendor-cited |
 | Supplier cost of acceptance | Research file: 2.5%-3.5% | `[Est]`; when the supplier surcharges, the net benefit can go negative |

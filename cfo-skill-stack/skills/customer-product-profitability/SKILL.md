@@ -28,7 +28,7 @@ The governing principle: **decide on contribution after avoidable cost, not on f
 | Rank customers or SKUs by profit after cost-to-serve | Why pocket prices differ across similar customers → `pocket-price-waterfall` |
 | Whale curve and ABC-class segmentation | Stocking, EOQ, safety stock, E&O reserves → `inventory-optimization` |
 | Reprice, re-engineer, migrate or exit a customer | Executing the repricing → `price-increase-playbook` |
-| SKU rationalization with demand-transfer estimates | Segment disclosure under ASC 280 → `technical-accounting-memo` |
+| SKU rationalization with demand-transfer estimates | Segment disclosure under ASC 280 → `technical-accounting-memo` [unverified at primary source: fasb.org not reachable from this environment] |
 | Portfolio-level keep-fix-sell for business units | `holdco-capital-allocation` |
 | SaaS customer LTV and CAC | `private-equity:unit-economics` |
 
@@ -66,7 +66,7 @@ The governing principle: **decide on contribution after avoidable cost, not on f
 
 | Condition | Action |
 |---|---|
-| Whale-curve peak > 100% of total profit | Normal shape (Kaplan: roughly 15-20% of customers generate 100%+ of profit in virtually every study, via HBS summary); the tail size is the finding |
+| Whale-curve peak > 100% of total profit | Normal shape (Kaplan: roughly 15-20% of customers generate 100%+ of profit in virtually every study, via HBS summary [unverified at primary source: hbswk.hbs.edu not reachable; secondary summary]); the tail size is the finding |
 | Customers with negative CM-CTS | Reprice before exit; report share of customers (15-30% in distribution is reported as common `[Est]`; no primary source verified) |
 | Negative fully allocated margin, positive contribution after avoidable cost | Keep; reprice or cut cost-to-serve |
 | Negative contribution after avoidable cost, repricing refused, no strategic value | Exit with a transition plan |

@@ -151,5 +151,5 @@ House style applies: currency, units, period on every figure; `[Data]/[Calc]/[Es
 
 - Marn, M. and Rosiello, R., "Managing Price, Gaining Profit," HBR, Sept-Oct 1992 (price waterfall) https://pages.charlotte.edu/wp-content/uploads/sites/868/2014/12/ManagingPrice.pdf
 - McKinsey, "Bringing discipline to pricing" https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/bringing-discipline-to-pricing
-- FASB ASC 606-10-32-5 through 32-9 (variable consideration, price concessions, rebates); verify current codification.
+- FASB ASC 606-10-32-5 through 32-9 (variable consideration, price concessions, rebates); verify current codification. [unverified at primary source: fasb.org not reachable from this environment]
 - Research corpus: `research/05-pricing-profit-wc.md` §2.2. The 25-50% realization factor, 2-3% credit-memo and 15-20% CV thresholds are practitioner heuristics, not published benchmarks: calibrate on client history.

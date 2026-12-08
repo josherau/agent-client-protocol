@@ -17,7 +17,7 @@ ENT entity-level; FIN close and financial reporting; REV revenue/O2C; P2P procur
 1. Final TB (closing and prior year), full-year GL detail in Excel, chart of accounts, adjusting-entry log; consolidated and consolidating workbooks. [FIN]
 2. Org chart; legal-entity chart with ownership; formation documents, operating agreements, bylaws; board and committee minutes including written consents; shareholder/partner agreements; cap table with grants. [ENT, EQU]
 3. Policy manual; prior-year financials; prior management letter and status; prior-year uncorrected misstatements (SUD). [FIN]
-4. System list (ERP, billing, payroll, CRM, expense), data-flow diagram, IT environment (SAS 145): application owners, hosting, user and admin access lists, change-management evidence, SOC reports, backup/DR. [ITG]
+4. System list (ERP, billing, payroll, CRM, expense), data-flow diagram, IT environment (SAS 145): application owners, hosting, user and admin access lists, change-management evidence, SOC reports, backup/DR. [ITG] [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 **B. Cash**
 5. Bank statements all accounts for the year plus the following month; 12 months of reconciliations; outstanding-check list; cutoff statement (first 10 days after year-end); authorized signers; card, lockbox and merchant processor statements. [TRS]
 6. Bank, debt, insurance and custody confirmation authorizations. [TRS, DEB]

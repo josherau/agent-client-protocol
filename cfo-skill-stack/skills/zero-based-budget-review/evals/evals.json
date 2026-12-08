@@ -19,7 +19,7 @@
       "In-year saving 480 x 9/12 = USD 360K",
       "Net first-year USD 300K after USD 60K cost to achieve",
       "Payback 60 / (480/12) = 1.5 months",
-      "Mentions ASC 420 treatment of exit costs and routes the memo to technical-accounting-memo"
+      "Mentions ASC 420 treatment of exit costs and routes the memo to technical-accounting-memo [unverified at primary source: fasb.org not reachable from this environment]"
     ],
     "answer_key": {"in_year_usd_k": 360, "net_first_year_usd_k": 300, "payback_months": 1.5}
   },

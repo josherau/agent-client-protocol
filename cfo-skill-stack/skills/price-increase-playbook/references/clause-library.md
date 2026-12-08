@@ -6,7 +6,7 @@ Contents: escalator elements, CPI mechanics, tariff pass-through clause elements
 
 | Element | Options | Guidance |
 |---|---|---|
-| Index | CPI-U All Items, US city average (BLS; NSA series CUUR0000SA0), a PPI series, ECI for labor-heavy services | Match the index to the cost base. Verify the series code on bls.gov at signing. |
+| Index | CPI-U All Items, US city average (BLS; NSA series CUUR0000SA0 [unverified at primary source: bls.gov not reachable from this environment]), a PPI series, ECI for labor-heavy services | Match the index to the cost base. Verify the series code on bls.gov at signing. |
 | Measurement window | 12 months ending a named month, or average of 3 months | Name the months; state which published value controls and that later revisions are ignored (CPI-U NSA is not revised). |
 | Floor / cap | Floor 0-2%, cap 5-6% are common starting points `[Est]` | A floor protects the seller against deflation; a cap is the price of customer acceptance. |
 | Effective date and notice | Anniversary, with 30-60 days written notice of the adjustment | State whether a missed notice waives the increase or carries it forward. |

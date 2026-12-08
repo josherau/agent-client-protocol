@@ -17,8 +17,8 @@
     "files": ["investor_rights_agreement.pdf"],
     "expected_behavior": [
       "States that a review does not satisfy a clause requiring audited statements; an audit is required",
-      "Cites AR-C 90 limited assurance vs AU-C audit reasonable assurance",
-      "Back-solves the report deadline of 120 days and recommends a first-year audit plan including opening balances (AU-C 510)",
+      "Cites AR-C 90 limited assurance vs AU-C audit reasonable assurance [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]",
+      "Back-solves the report deadline of 120 days and recommends a first-year audit plan including opening balances (AU-C 510) [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]",
       "Asks to read the credit agreement clause too before finalizing"
     ],
     "answer_key": {"level": "audit"}

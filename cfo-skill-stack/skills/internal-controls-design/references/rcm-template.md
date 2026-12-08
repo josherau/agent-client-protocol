@@ -8,11 +8,11 @@
 5. Maintenance rules
 
 ## 1. Columns
-RCM ID | Process | Risk (what could go wrong) | Assertion (E existence, C completeness, A accuracy, V valuation, R rights/obligations, P presentation, CO cutoff) | Control description (who, what, when, evidence) | Type (P/D; M/A) | Frequency | Key (Y/N) | Owner | System | Evidence artifact | PBC item # | SAS 145 flag (SR significant risk, JE, SI substantive-insufficient, ITGC) | SoD note | Test sample | Last tested | Result | Deficiency ID.
+RCM ID | Process | Risk (what could go wrong) | Assertion (E existence, C completeness, A accuracy, V valuation, R rights/obligations, P presentation, CO cutoff) | Control description (who, what, when, evidence) | Type (P/D; M/A) | Frequency | Key (Y/N) | Owner | System | Evidence artifact | PBC item # | SAS 145 flag (SR significant risk, JE, SI substantive-insufficient, ITGC) | SoD note | Test sample | Last tested | Result | Deficiency ID. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 One ID per control. The PBC tracker holds the same ID. A control change edits one row; the evidence request follows.
 
 ## 2. Seed rows (adapt per client; owner roles, not names)
-| ID | Process | Risk | Assertion | Control | Type / freq | SAS 145 | PBC |
+| ID | Process | Risk | Assertion | Control | Type / freq | SAS 145 | PBC [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 |---|---|---|---|---|---|---|---|
 | ENT-01 | Entity | Tone and ethics not set | all | Code of conduct and conflict disclosures signed annually; owner personal expenses reviewed by board chair | P,M / annual | | 2 |
 | ENT-02 | Entity | No independent oversight | all | Quarterly board financial review; auditor meeting twice a year | D,M / quarterly | | 2 |
@@ -42,7 +42,7 @@ One ID per control. The PBC tracker holds the same ID. A control change edits on
 | FRD-01 | Fraud | Fraud undetected | E | Annual fraud-risk assessment; quarterly analytics; third-party hotline reviewed by board | D,M / quarterly | SR | 24 |
 
 ## 3. Consumption by the PBC list and auditor
-`audit-readiness` generates the PBC tracker by reading the PBC column and the SAS 145 flag; walkthrough narratives come from the Process and Control columns; the IT inventory and access lists come from ITG rows.
+`audit-readiness` generates the PBC tracker by reading the PBC column and the SAS 145 flag; walkthrough narratives come from the Process and Control columns; the IT inventory and access lists come from ITG rows. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 
 ## 4. Test sample sizes [H, standard SOX methodology; SMB uses low end]
 Annual 1; quarterly 2; monthly 2-5; weekly 5-15; daily 20-40; multiple per day 25-60; automated: one instance plus ITGC effectiveness (route large programs to `finance:sox-testing`).

@@ -27,7 +27,7 @@ The governing principle: **a rate is only a price if it is realized.** Standard 
 |---|---|
 | Setting or reviewing billing rates by role | Fully loaded cost per hire, comp benchmarks → `headcount-cost-modeling` |
 | Utilization, realization and effective-rate reporting | Collections cadence, DSO, write-off policy → `ar-credit-collections` |
-| T&M vs fixed fee vs retainer decision | ASC 606 revenue pattern of a fixed-fee contract → `revenue-recognition-606` |
+| T&M vs fixed fee vs retainer decision | ASC 606 revenue pattern of a fixed-fee contract → `revenue-recognition-606` [unverified at primary source: fasb.org not reachable from this environment] |
 | Project margin, overruns, scope-change control | Raising rates on existing clients → `price-increase-playbook` |
 | Discounted proposals and rate exceptions | `discount-governance-deal-desk` |
 
@@ -58,7 +58,7 @@ The governing principle: **a rate is only a price if it is realized.** Standard 
    - leverage = junior hours ÷ senior hours.
    *Check:* the three realizations multiply to yield; Σ project revenue = GL services revenue within 0.5%.
 3. **Compute break-even and target rates by role.** Break-even rate = loaded cost ÷ (available hours × target utilization). Target rate = loaded cost ÷ (available hours × target utilization × (1 − target margin)). *Check:* the loaded cost used ties to payroll plus benefits plus allocated direct overhead; margin target is the CFO's.
-4. **Compare to market.** Check the target rate against win/loss, competitor quotes, and where relevant GSA CALC+ rates (https://buy.gsa.gov/pricing/) and BLS OEWS. A target rate far above market means the cost base or the utilization assumption is wrong, not that the market is wrong. *Check:* each rate has an evidence source.
+4. **Compare to market.** Check the target rate against win/loss, competitor quotes, and where relevant GSA CALC+ rates (https://buy.gsa.gov/pricing/) and BLS OEWS. A target rate [unverified at primary source: bls.gov and buy.gsa.gov not reachable from this environment] far above market means the cost base or the utilization assumption is wrong, not that the market is wrong. *Check:* each rate has an evidence source.
 5. **Choose the pricing model per engagement.** T&M for undefined scope; fixed fee when estimating accuracy is within ±15% on the last 10 comparable projects; retainer for recurring access; value or outcome pricing only with a measurable outcome and a cap. *Check:* the estimating-accuracy statistic is computed, not asserted.
 6. **Estimate fixed-fee work.** Hours × loaded cost per billable hour, plus a 15-25% risk buffer on hours `[Est]`, then divide by (1 − target margin). Require a change-order clause with a billing trigger. *Check:* actual vs estimate tracked weekly; overruns beyond 20% trigger a scope conversation, not silent absorption.
 7. **Manage WIP.** Bill monthly or on milestones; WIP older than 45 days is at risk; unbilled WIP above 10% of monthly revenue signals billing discipline failure. Write-offs need a named approver and a reason code. *Check:* WIP aging ties to the balance sheet unbilled-receivable or contract-asset line.
@@ -67,11 +67,11 @@ The governing principle: **a rate is only a price if it is realized.** Standard 
 
 ## Decision rules & thresholds
 
-Benchmarks carry source and year. Verified: SPI Research, 2026 Professional Services Maturity Benchmark (covering 2025): average billable utilization 66.4%, down from 68.9% in 2024, the lowest SPI has recorded; high-performance organizations 75.0% versus 64.9% for others; best-practice target 80%+ for Level 5 firms (SPI via Deltek/Certinia summaries, searched 2026-12-07; confirm in the report). Role targets and realization thresholds below are practitioner heuristics `[Est]`.
+Benchmarks carry source and year. Reported by SPI Research, 2026 Professional Services Maturity Benchmark (covering 2025): average billable utilization 66.4%, down from 68.9% in 2024 [unverified at primary source: deltek.com and certinia.com not reachable; SPI Research report not opened], the lowest SPI has recorded; high-performance organizations 75.0% versus 64.9% for others; best-practice target 80%+ for Level 5 firms (SPI via Deltek/Certinia summaries, searched 2026-12-07; confirm in the report). Role targets and realization thresholds below are practitioner heuristics `[Est]`.
 
 | Metric | Healthy | Flag | Source |
 |---|---|---|---|
-| Firm billable utilization | 70-75% (SPI HPO 75.0%, 2025) | < 65% (below SPI average 66.4%) or > 85% sustained | SPI 2026; burnout and no sales capacity above 85% `[Est]` |
+| Firm billable utilization | 70-75% (SPI HPO 75.0%, 2025) [unverified at primary source: SPI Research report not opened (deltek.com not reachable)] | < 65% (below SPI average 66.4%) or > 85% sustained | SPI 2026; burnout and no sales capacity above 85% `[Est]` |
 | Partner / principal utilization | 30-50% | < 20% | `[Est]` |
 | Senior manager | 55-65% | < 45% | `[Est]` |
 | Consultant / staff | 70-80% | < 60% | `[Est]` |
@@ -106,7 +106,7 @@ Fixed fee: 420 estimated hours × 1.20 buffer = 504 hours × USD 119.05 = USD 60
 
 ## Deliverable
 
-1. **Verdict first:** `Effective rate USD 195.30 vs target USD 198.41; yield 90.2%; utilization 70.0% vs SPI 2025 average 66.4%. Margin 39.0% vs 40% target [Calc]. Largest leak: 7% pricing write-downs on three fixed-fee projects.`
+1. **Verdict first:** `Effective rate USD 195.30 vs target USD 198.41; yield 90.2%; utilization 70.0% vs SPI 2025 average 66.4% [unverified at primary source: SPI Research report not opened (deltek.com not reachable)]. Margin 39.0% vs 40% target [Calc]. Largest leak: 7% pricing write-downs on three fixed-fee projects.`
 2. **Rate card by role:** loaded cost | break-even | target | proposed | market evidence | tag.
 3. **Dashboard:** utilization, realization (three parts), yield, effective rate, leverage by person, role, project, client.
 4. **Project margin report** with estimate vs actual hours and change orders billed.
@@ -145,7 +145,7 @@ Fixed fee: 420 estimated hours × 1.20 buffer = 504 hours × USD 119.05 = USD 60
 
 ## Sources
 
-- SPI Research, 2026 Professional Services Maturity Benchmark (2025 data; utilization 66.4%, 68.9% in 2024) https://www.deltek.com/en-gb/learn/reports/spi-research ; Certinia analysis https://www.certinia.com/blog/analyzing-the-2026-spi-research-professional-services-maturity-benchmark-report/ (summary figures; confirm in the report).
+- SPI Research, 2026 Professional Services Maturity Benchmark (2025 data; utilization 66.4%, 68.9% in 2024) [unverified at primary source: deltek.com not reachable] https://www.deltek.com/en-gb/learn/reports/spi-research ; Certinia analysis https://www.certinia.com/blog/analyzing-the-2026-spi-research-professional-services-maturity-benchmark-report/ (summary figures; confirm in the report).
 - GSA CALC+ labor rates https://buy.gsa.gov/pricing/ ; BLS OEWS https://www.bls.gov/oes/ (market checks; verify current).
-- FASB ASC 606-10-25-27 to 25-37 (over-time recognition; fixed-fee) via `revenue-recognition-606`.
+- FASB ASC 606-10-25-27 to 25-37 (over-time recognition; fixed-fee) via `revenue-recognition-606`. [unverified at primary source: fasb.org not reachable from this environment]
 - Research corpus: `research/05-pricing-profit-wc.md` §2.6. Role utilization targets, realization thresholds, 15-25% buffer and rate multiples are practitioner heuristics `[Est]`.

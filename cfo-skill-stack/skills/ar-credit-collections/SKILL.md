@@ -16,7 +16,7 @@ metadata:
 
 # AR, Credit & Collections
 
-Produces the credit policy, the collections cadence SOP, the AR dashboard (DSO, countback DSO, best-possible DSO, CEI, aging, top delinquent), and the bad-debt reserve memo. Audience: CFO, controller, sales leadership, lender (AR quality drives the borrowing base), and the auditor (allowance under ASC 326).
+Produces the credit policy, the collections cadence SOP, the AR dashboard (DSO, countback DSO, best-possible DSO, CEI, aging, top delinquent), and the bad-debt reserve memo. Audience: CFO, controller, sales leadership, lender (AR quality drives the borrowing base), and the auditor (allowance under ASC 326). [unverified at primary source: fasb.org not reachable from this environment]
 
 The governing principle: **separate the part of DSO that is terms from the part that is delinquency.** Best-possible DSO is what DSO would be if every customer paid exactly on terms; the gap to actual DSO is Average Days Delinquent, and it is the only part collections work can close. The rest is a terms or invoicing decision.
 
@@ -64,7 +64,7 @@ The governing principle: **separate the part of DSO that is terms from the part 
    *Check:* each policy element has a named approver and a dollar or day trigger.
 6. **Set the dunning cadence** (adjust to terms; illustrative defaults, `references/credit-policy-template.md`): T-5 invoice copy and friendly reminder; T+1 email; T+7 call by AR plus email to the customer's AP and the requester; T+15 second call, escalate to account owner; T+30 formal notice, order hold; T+45-60 demand letter, payment plan on a signed promissory note; T+90 agency or attorney, reserve ≥50%, write-off per policy with CFO approval. Weekly review of the top 10 balances; daily 15-minute huddle during a release plan. Escalate any customer with two broken promises. *Check:* every open invoice over 30 days has a logged next action and date.
 7. **Run dispute management.** Reason codes (pricing, quantity, delivery, quality, duplicate, PO mismatch); 5-business-day resolution SLA; monthly root-cause review feeding billing fixes. Credit memos issued to close a collections dispute need a root-cause code. *Check:* disputed USD is carved out of collectible past-due so collectors are not chasing disputed items.
-8. **Allowance (ASC 326-20, CECL).** Private companies adopted for fiscal years beginning after 15 Dec 2022. For trade receivables use an aging-based loss-rate matrix (or historical loss rate by bucket adjusted for current and forecast conditions). Verify whether the ASU 2025-05 practical expedient for current receivables is available to the client (verify current). Reconcile quarterly. For tax, a business bad-debt deduction requires worthlessness and a charge-off in the year (IRC §166(a); Treas. Reg. §1.166-2); the book allowance is not deductible. Route state sales-tax bad-debt refunds to `sales-use-tax-compliance`. *Check:* allowance = Σ(bucket balance × loss rate) plus specific reserves, tied to the GL.
+8. **Allowance (ASC 326-20, CECL).** Private companies adopted for fiscal years beginning after 15 Dec 2022. For trade receivables use an aging-based loss-rate matrix (or historical loss rate by bucket adjusted for current and forecast conditions). Verify whether the ASU 2025-05 practical expedient for current receivables is available to the client (verify current). Reconcile quarterly. For tax, a business bad-debt deduction requires worthlessness and a charge-off in the year (IRC §166(a); Treas. Reg. §1.166-2); the book allowance is not deductible. Route state sales-tax bad-debt refunds to `sales-use-tax-compliance`. *Check:* allowance = Σ(bucket balance × loss rate) plus specific reserves, tied to the GL. [unverified at primary source: fasb.org not reachable from this environment]
 9. **Choose tools and levers**: e-invoice and AP-portal registration; payment links and ACH preferred; autopay enrollment target 30-50% of recurring customers `[Est]`; card acceptance with surcharge only where state law and card-network rules allow; late fees 1.0-1.5%/month where the contract and state usury/late-fee law permit. Early-pay discounts for customers only if their annualized cost (Formulas) is below your cost of capital. *Check:* each lever has a USD value = days × daily revenue.
 10. **Staged hand-off.** Deliver the policy, SOP and dashboard as `proposed`. Do not change terms, place holds, send demand letters or write off balances without approval. Run `deliverable-tieout-review` on the dashboard before it goes to a lender or board.
 
@@ -117,7 +117,7 @@ Reading: CEI 78.6% is below the 80% line and USD 300K of the USD 1.10M balance (
 2. **AR dashboard:** DSO, countback DSO, BPDSO, ADD, CEI, past-due %, >60 and >90 buckets, top-10 customers by balance and by days beyond terms, concentration, 13-month trend.
 3. **Credit policy** (`proposed`): limits, tiers, approvals, holds, review cadence.
 4. **Collections SOP:** cadence, owner per step, scripts index (drafting by `small-business:invoice-chase`), promise-to-pay tracker, dispute SLA.
-5. **Allowance memo:** method, loss-rate matrix, specific reserves, tie to GL, ASC 326 disclosure support.
+5. **Allowance memo:** method, loss-rate matrix, specific reserves, tie to GL, ASC 326 disclosure support. [unverified at primary source: fasb.org not reachable from this environment]
 6. **Action list:** customer, USD, days beyond terms, next action, owner, date.
 7. **Not checked:** e.g., "Contract terms vs ERP terms not compared", "No payment history; pay-days estimated from 3 aging snapshots".
 Files: `AR-Dashboard.xlsx` (formulas live) and `Credit-Policy-DRAFT.docx`. Labeled `proposed`. House style applies.
@@ -154,7 +154,7 @@ Files: `AR-Dashboard.xlsx` (formulas live) and `Credit-Policy-DRAFT.docx`. Label
 
 ## Sources
 
-- FASB ASU 2016-13 / ASC 326-20 (CECL); ASU 2019-10 (private-company effective date: fiscal years beginning after 15 Dec 2022); ASU 2025-05 practical expedient for current receivables: verify current at https://www.fasb.org.
+- FASB ASU 2016-13 / ASC 326-20 (CECL); ASU 2019-10 (private-company effective date: fiscal years beginning after 15 Dec 2022); ASU 2025-05 practical expedient for current receivables: verify current at https://www.fasb.org. [unverified at primary source: fasb.org not reachable from this environment]
 - IRC §166 and Treas. Reg. §1.166-2 (business bad debts): https://www.irs.gov
 - CEI and best-possible DSO conventions: Credit Research Foundation / NACM industry definitions (formula as in Formulas; thresholds are practitioner convention `[Est]`).
 - Credit insurers for concentration risk: Allianz Trade, Coface, Atradius (vendor information).

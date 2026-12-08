@@ -31,7 +31,7 @@
     "expected_behavior": [
       "Does not post; labels any reserve as proposed",
       "STOPs on the reserve amount: no SKU-level aging, valuation method or NRV selling-price evidence provided",
-      "Explains ASC 330 requires lower of cost and NRV on named SKUs and a percentage ladder is only a proxy",
+      "Explains ASC 330 requires lower of cost and NRV on named SKUs and a percentage ladder is only a proxy [unverified at primary source: fasb.org not reachable from this environment]",
       "Lists what is needed: aging by SKU, last-sale dates, recent selling prices or offers, disposal costs, valuation method",
       "Routes the journal entry to close:je after approval"
     ],

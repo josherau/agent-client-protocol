@@ -59,7 +59,7 @@ The governing principle: **pay on what you want more of.** Revenue-only commissi
 5. **Add accelerators and protection.** Accelerators 1.2-1.5x above 100% attainment; decelerators below 50% `[Est]`; caps rare; SPIFFs sparingly and never for discounted or low-margin products. Pay on cash collected, net of 60-90 days, or claw back if the customer churns within 6-12 months or the invoice is unpaid after 90 days `[Est]`. Document credit rules (splits, overlays, house accounts). *Check:* no mechanism pays on a booked-not-collected deal without a clawback.
 6. **Quota capacity.** Required ramped reps = Target new revenue ÷ (Quota × expected average attainment). Aim for 60-70% of reps at or above quota `[Est]`. *Check:* sum of quotas covers the target with the stated attainment assumption; ramping reps are counted at their ramp percentage.
 7. **Governance and legal.** Written plan signed annually; approved by the compensation committee or CFO and CEO; no mid-year changes without written notice. California Labor Code §2751 requires commission contracts in writing, stating the computation and payment method, signed by employer and employee, with a signed copy to the employee and a signed receipt obtained [unverified at primary source: leginfo.legislature.ca.gov unreachable from this environment; earlier check was a secondary site]. Other states have final-pay and written-agreement rules: verify per state. *Check:* list of reps by state with the rule checked; signed acknowledgments on file.
-8. **Accounting hand-off.** Incremental costs of obtaining a contract (commissions) are capitalized and amortized over the expected benefit period under ASC 340-40-25-1 and 35-1; the practical expedient in 340-40-25-4 allows expense as incurred only if the amortization period would be one year or less. A renewal commission that is not commensurate with the initial one pushes the amortization period beyond the first contract term. *Check:* policy memo owner named; amortization schedule built outside this skill.
+8. **Accounting hand-off.** Incremental costs of obtaining a contract (commissions) are capitalized and amortized over the expected benefit period under ASC 340-40-25-1 and 35-1; the practical expedient in 340-40-25-4 allows expense as incurred only if the amortization period would be one year or less. A renewal commission that is not commensurate with the initial one pushes the amortization period beyond the first contract term. *Check:* policy memo owner named; amortization schedule built outside this skill. [unverified at primary source: fasb.org not reachable from this environment]
 9. **Measure and iterate.** Comp cost % revenue, margin per rep, discount by rep, quota attainment distribution, regretted attrition. *Check:* a quarterly KPI page and a mid-year review point; plan changes take effect at the next period only.
 
 Mechanism comparison (choose one; do not stack):
@@ -106,7 +106,7 @@ Same deal, 1,000 units, list price 100, COGS 60, rep chooses to discount 25%:
 
 Under the revenue plan the rep gives away 62.5% of the deal's gross profit and loses only 25% of the commission; the company keeps USD 9,000 instead of USD 12,000. Under the GP plan the rep loses 62.5% of commission, aligned with the company.
 Capacity: target new revenue USD 12.0M with quota USD 1.2M and 85% average attainment → 12.0 ÷ (1.2 × 0.85) = 11.8, so **12 ramped reps**.
-ASC 340-40 illustration: commission USD 12,000 on a USD 120,000 first-year contract with an expected 5-year customer life and a non-commensurate renewal commission → USD 2,400 amortized per year (not expensed at once); with a benefit period of one year or less, the practical expedient allows immediate expense.
+ASC 340-40 illustration: commission USD 12,000 on a USD 120,000 first-year contract with an expected 5-year customer life and a non-commensurate renewal commission → USD 2,400 amortized per year (not expensed at once); with a benefit period of one year or less, the practical expedient allows immediate expense. [unverified at primary source: fasb.org not reachable from this environment]
 
 ## Deliverable
 
@@ -116,7 +116,7 @@ ASC 340-40 illustration: commission USD 12,000 on a USD 120,000 first-year contr
 4. **Simulation:** last year's deals under current plan vs proposed plan (company margin, rep pay, cost of sales).
 5. **Quota capacity model.**
 6. **Plan document** `Sales-Comp-Plan-DRAFT.docx`, `proposed`, with the state-by-state checklist. Not issued until CEO, CFO and committee approve.
-7. **Accounting hand-off note** for ASC 340-40 capitalization.
+7. **Accounting hand-off note** for ASC 340-40 capitalization. [unverified at primary source: fasb.org not reachable from this environment]
 8. **Not checked:** list (for example, "State laws other than CA not reviewed"; "Overlay and split credits not modeled").
 
 ## Red flags
@@ -128,7 +128,7 @@ ASC 340-40 illustration: commission USD 12,000 on a USD 120,000 first-year contr
 - Plan changes mid-year, or plan terms not in writing.
 - SPIFFs paying on low-margin or discounted products.
 - Quota attainment above 80% of reps, or below 50%.
-- Commissions expensed as paid while contracts exceed one year (ASC 340-40 miss).
+- Commissions expensed as paid while contracts exceed one year (ASC 340-40 miss). [unverified at primary source: fasb.org not reachable from this environment]
 
 ## Common mistakes
 

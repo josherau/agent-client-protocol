@@ -61,7 +61,7 @@ The governing principle: **plan on realized price, not announced price.** An inc
 ## Tariff and input-cost pass-through (specific procedure)
 
 1. **Quantify the cost step.** Duty per unit = ad valorem rate × customs value (transaction value) per CBP entry; add other duties stacked by country or product, plus MPF and HMF where applicable (verify current rates). Per-unit cost step ΔC$ must trace to entries, not to a headline rate. *Check:* ΔC$ × units reconciles to duties paid in the period.
-2. **Timing and inventory.** Duties are capitalized into inventory cost (ASC 330) and reach COGS as units sell. Under FIFO, COGS lags the tariff by the inventory turn. Price pass-through on replacement cost, not on reported COGS, or margin collapses when old layers clear. *Check:* months of inventory at pre-tariff cost, and the date COGS fully reflects the tariff.
+2. **Timing and inventory.** Duties are capitalized into inventory cost (ASC 330) and reach COGS as units sell. Under FIFO, COGS lags the tariff by the inventory turn. Price pass-through on replacement cost, not on reported COGS, or margin collapses when old layers clear. *Check:* months of inventory at pre-tariff cost, and the date COGS fully reflects the tariff. [unverified at primary source: fasb.org not reachable from this environment]
 3. **Choose the target.** Hold CM$ per unit: ΔP$ = ΔC$. Hold CM%: ΔP$ = ΔC$ ÷ (1 − CM%). The second is much larger; state both and let the CFO pick. *Check:* pass-through % = ΔP$ ÷ ΔC$ is shown.
 4. **Surcharge vs base price.**
 
@@ -71,7 +71,7 @@ The governing principle: **plan on realized price, not announced price.** An inc
 | Transparency | Explicit; customers see the cause | Blended; hides the cause |
 | Contract basis | Needs a pass-through, surcharge or price-variation clause; breach under a firm fixed price | Needs renewal, notice or an escalator right |
 | Risk | A long-running surcharge stops looking temporary; margin stays exposed if the surcharge lags the cost | Customers may resist permanence; competitors may not follow |
-| Accounting | Revenue (transaction price) under ASC 606; the importer's duty is a cost, not a tax collected for the government | Revenue |
+| Accounting | Revenue (transaction price) under ASC 606; the importer's duty is a cost, not a tax collected for the government | Revenue [unverified at primary source: fasb.org not reachable from this environment] |
 | Tax | Often part of taxable sales price; confirm by state → `sales-use-tax-compliance` | Same |
 | Best for | Volatile or policy-driven costs; duty expected to move within 12 months | Durable cost shifts; tariff expected to persist beyond 12 months |
 
@@ -87,7 +87,7 @@ Starting ranges are practitioner heuristics `[Est]`, not published benchmarks. C
 |---|---|---|
 | Inflation pass-through, B2B services and distribution | 3-8% | `[Est]` practitioner |
 | Value-gap step-up on under-priced segments | 8-15% | `[Est]` practitioner |
-| SaaS renewal uplift, typical | 3-7% (vendor blogs report 7.8-12% averages; none verified from a primary study) | `[Est]` |
+| SaaS renewal uplift, typical | 3-7% (vendor blogs report 7.8-12% averages; none verified from a primary study) [unverified at primary source: vendor blog figures, no primary study] | `[Est]` |
 | Legacy-plan migration with new packaging | 10-25% | `[Est]` |
 | Escalator in multi-year contracts | 3-5% fixed, or CPI-U capped (for example floor 2%, cap 6%) | `[Est]` |
 | Attrition at a well-run 5% increase | 1-3% of customers, concentrated in the bottom profit decile | `[Est]`; calibrate |
@@ -109,7 +109,7 @@ Verified context: Zylo's 2026 SaaS Management Index found 79% of IT leaders saw 
 - **Hold-CM$ price change** ΔP$ = ΔC$. **Hold-CM% price change** ΔP$ = ΔC$ ÷ (1 − CM%).
 - **Pass-through %** = ΔP$ ÷ ΔC$.
 - **Surcharge % of invoice** = ΔC$ × units ÷ invoiced revenue of the covered lines. **Surcharge per unit** = ΔC$.
-- **CPI escalator** New price = Base × (1 + clamp(CPI_t ÷ CPI_base − 1, floor, cap)). Specify index (CPI-U All Items, US city average; BLS series CUUR0000SA0 is the not-seasonally-adjusted series, verify current), measurement months, lag, floor, cap, rounding.
+- **CPI escalator** New price = Base × (1 + clamp(CPI_t ÷ CPI_base − 1, floor, cap)). Specify index (CPI-U All Items, US city average; BLS series CUUR0000SA0 is the not-seasonally-adjusted series [unverified at primary source: bls.gov not reachable from this environment], verify current), measurement months, lag, floor, cap, rounding.
 - **Break-even volume tolerance** %ΔV* = −ΔP ÷ (CM% + ΔP) (from `pricing-economics`).
 
 **Worked example A, tariff pass-through** (USD per unit, 50,000 units/yr) [Calc], verified in Python. Foreign cost (customs value) 40.00, duty 25% → ΔC = 10.00. Price 70.00, cost 40.00, CM% = 42.86%.
@@ -173,5 +173,5 @@ Holding CM$ needs a **14.3%** surcharge on invoice (10.00 ÷ 70.00) and leaves C
 - Simon-Kucher, tariffs and pricing strategy guide (surcharge transparent and reversible; base price for long-term tariffs).
 - Modern Distribution Management, "The Tariff Pricing Hangover Distributors Must Fix Before 2027"; GEP, "Protecting supply chain contracts from tariff volatility" (capped pass-through, shared-cost band).
 - Zylo, 2026 SaaS Management Index; SaaStr, "The great price surge of 2025."
-- FASB ASC 330-10-30 (inventory cost), ASC 606-10-32 (transaction price); BLS CPI https://www.bls.gov/cpi/ . Verify current as of 2026-12-07. Tariff rates, exclusions and any refund status change frequently: pull current HTSUS and CBP guidance before quoting.
+- FASB ASC 330-10-30 (inventory cost), ASC 606-10-32 (transaction price); BLS CPI https://www.bls.gov/cpi/ . Verify current as of 2026-12-07. Tariff rates, exclusions and any refund status change frequently: pull current HTSUS and CBP guidance before quoting. [unverified at primary source: fasb.org not reachable from this environment]
 - Details and clause language: `references/clause-library.md`. Research corpus: `research/05-pricing-profit-wc.md` §2.3 and open item 10.

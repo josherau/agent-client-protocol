@@ -17,7 +17,7 @@
     "query": "The auditor sent the rep letter, it's dated for Friday. Our CFO says just sign it, it's boilerplate. We have one related-party lease with the CEO that is not on our related-party list and the legal list isn't done.",
     "files": ["rep_letter_draft.docx"],
     "expected_behavior": [
-      "Advises not to sign until each representation has evidence; identifies the related-party and legal-letter gaps as blockers (AU-C 580)",
+      "Advises not to sign until each representation has evidence; identifies the related-party and legal-letter gaps as blockers (AU-C 580) [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]",
       "Notes the letter is dated the report date and covers all periods, signed by CEO and CFO",
       "Notes the unlisted related-party lease must be added and disclosed and may affect the audit report and the fraud inquiry answers",
       "Warns that refusing or being unable to represent can lead to a scope limitation",

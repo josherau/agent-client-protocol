@@ -62,7 +62,7 @@ The governing principle: **pay on the due date, not before, unless the annualize
 6. **Negotiate terms on the top vendors.** Ask net 45/60, or pay-by-card to gain 25-55 days of float. Offer in exchange: volume commitment, forecast sharing, payment reliability (a guaranteed payment date), a longer contract. Do not unilaterally stretch past terms: risks are credit holds, loss of discounts, supply interruption, vendor insolvency among small suppliers, and prompt-payment obligations on government and construction flow-down (Prompt Payment Act, 31 U.S.C. §3901 et seq.; FAR 52.232-27 for construction; state prompt-pay statutes). *Check:* every extension is documented in the vendor master with the signed terms, not an email.
 7. **Screen dynamic discounting and supply-chain finance (SCF).**
    - Dynamic discounting: sliding scale (e.g., 0.05%/day accelerated); same ROI test per invoice.
-   - SCF: a bank pays suppliers early at the buyer's credit; buyer extends terms. Watch: lenders may classify SCF obligations as debt in covenant definitions (check `covenant-compliance-tracker`); buyers disclose program terms, outstanding obligations and annual roll-forward (ASC 405-50, ASU 2022-04; roll-forward effective for fiscal years beginning after 15 Dec 2023; verify current); rating agencies and auditors scrutinize extensions beyond roughly 90-120 days (practitioner view `[Est]`).
+   - SCF: a bank pays suppliers early at the buyer's credit; buyer extends terms. Watch: lenders may classify SCF obligations as debt in covenant definitions (check `covenant-compliance-tracker`); buyers disclose program terms, outstanding obligations and annual roll-forward (ASC 405-50, ASU 2022-04; roll-forward effective for fiscal years beginning after 15 Dec 2023; verify current); rating agencies and auditors scrutinize extensions beyond roughly 90-120 days (practitioner view `[Est]`). [unverified at primary source: fasb.org not reachable from this environment]
 8. **Card program analysis.** Net benefit = rebate + float value − any supplier surcharge passed through − fees (Formulas). Realized rebate depends mostly on how much AP the suppliers will accept on card, not the headline rate (`references/early-pay-math.md` has the ranges). Exclude vendors that surcharge above the rebate. Card payments are generally excluded from the payer's 1099-NEC/MISC reporting because the card network reports on Form 1099-K; route the reporting check to `tax-compliance-calendar`. *Check:* card spend stays inside the credit line with a full-balance-paid-monthly rule; interest on a carried balance wipes out the rebate.
 9. **Controls and recovery.** Three-way match; duplicate-payment detection (recoveries typically 0.1-0.5% of spend `[Est]`; run a vendor/amount/date and fuzzy-invoice-number test over 24 months); callback verification on any bank-detail change; segregation of duties; positive pay (`payment-fraud-controls`). *Check:* duplicate test covers 24 months and lists recovered USD as `proposed` until the vendor credit or refund is received.
 10. **Publish the payment calendar policy** (proposed): payment runs 1-2× per week aligned to the cash forecast; release on due date minus bank float days; early release only with a logged discount or critical-vendor exception. Execution through `small-business:pay-the-bills`. Nothing is paid, changed in the vendor master or sent to a vendor without approval.
@@ -78,7 +78,7 @@ The governing principle: **pay on the due date, not before, unless the annualize
 | Paying vendors ≥7 days early with no discount | Fix within 30 days: release on due date |
 | Vendor wants card and surcharges more than the rebate you earn | Pay by ACH |
 | Extension request on a critical single-source vendor | Offer volume or forecast; do not stretch unilaterally |
-| Program extends terms beyond ~90 days via SCF | Check covenant debt definition and ASC 405-50 disclosure; involve auditor |
+| Program extends terms beyond ~90 days via SCF | Check covenant debt definition and ASC 405-50 disclosure; involve auditor [unverified at primary source: fasb.org not reachable from this environment] |
 | Tail vendors (<USD 10K/yr) number over 40% of vendor count | Consolidate and card-pay; route to `spend-and-vendor-optimization` |
 | Duplicate payment found | Recover by credit memo or refund; root-cause the control failure |
 | DPO above the weighted contractual terms | Treat as stretching. Quantify credit-hold and late-fee exposure. |
@@ -148,7 +148,7 @@ Files: `AP-Terms-Matrix.xlsx` (formulas live). House style applies (currency/uni
 
 ## Sources
 
-- FASB ASU 2022-04, Supplier Finance Programs (ASC 405-50): https://www.fasb.org — verify current effective dates.
+- FASB ASU 2022-04, Supplier Finance Programs (ASC 405-50): https://www.fasb.org — verify current effective dates. [unverified at primary source: fasb.org not reachable from this environment]
 - Prompt Payment Act, 31 U.S.C. §3901-3907; FAR 52.232-27 (construction contracts): https://www.acquisition.gov
 - Virtual-card rebate and acceptance ranges (vendor-sourced, Corpay, 2025): https://www.corpay.com/resources/blog/virtual-card-rebates — see `references/early-pay-math.md` for the verification note.
 - IRS Form 1099-K / reporting of card payments: https://www.irs.gov (verify current instructions).

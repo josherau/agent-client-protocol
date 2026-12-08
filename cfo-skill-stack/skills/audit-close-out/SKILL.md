@@ -19,7 +19,7 @@ metadata:
 
 Turns the audit from a request stream into a managed project and ends it with a clean record: every proposed adjustment decided and documented, a representation letter management can truthfully sign, and a deficiency-letter response with owners and dates. Audience: CFO, CEO, audit committee or board, auditor, lender.
 
-Principle: **management owns the financial statements, so management decides each adjustment on its own analysis. It never defaults to "whatever the auditor proposes" and never signs a representation it has not validated.** Relying on the auditor to find material adjustments is itself an indicator of a material weakness under AU-C 265.
+Principle: **management owns the financial statements, so management decides each adjustment on its own analysis. It never defaults to "whatever the auditor proposes" and never signs a representation it has not validated.** Relying on the auditor to find material adjustments is itself an indicator of a material weakness under AU-C 265. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 
 ## When to use / when not
 
@@ -28,7 +28,7 @@ Principle: **management owns the financial statements, so management decides eac
 | Fieldwork is open or about to start | Readiness score, PBC list, auditor selection → `audit-readiness` |
 | Auditor sent proposed adjustments; SUD decision | Controls design to fix root causes → `internal-controls-design` |
 | Management rep letter draft | Posting AJEs → `close:je`, `close:adjust` |
-| AU-C 265 letter received; response plan | Covenant impact of adjustments → `covenant-compliance-tracker` |
+| AU-C 265 letter received; response plan | Covenant impact of adjustments → `covenant-compliance-tracker` [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | Board / audit-committee report on the audit | Board pack → `board-pack-builder` |
 
 ## Inputs
@@ -42,25 +42,25 @@ Principle: **management owns the financial statements, so management decides eac
 | Draft statements, disclosure checklist | Controller | Yes for rep letter | STOP the rep letter; statements must be final. |
 | Auditor's draft rep letter (about 2 weeks before report) | Auditor | Yes | STOP; do not draft generic boilerplate. |
 | Evidence for each representation (minutes, legal list, related-party list, subsequent-events log) | Records | Yes | List each unsupported representation as an open item. |
-| AU-C 265 letter | Auditor | When issued | n/a |
+| AU-C 265 letter | Auditor | When issued | n/a [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 
 ## Procedure
 
 **Model routing:** tracker upkeep, SUD arithmetic, aggregation, rollover/iron-curtain computations and rep-letter evidence matching are mechanical (script/Haiku). Qualitative materiality, the book-or-pass call, deficiency classification and what management can truthfully represent are top model.
 
-1. **Kickoff.** Scope, risk list (revenue and management override are presumed fraud risks, AU-C 240), timeline, a single point of contact, secure portal, read-only ERP access if requested, daily 15-minute status meeting, and ask for the planning-materiality range. *Check:* kickoff notes list significant risks and the auditor's expected adjustments areas.
+1. **Kickoff.** Scope, risk list (revenue and management override are presumed fraud risks, AU-C 240), timeline, a single point of contact, secure portal, read-only ERP access if requested, daily 15-minute status meeting, and ask for the planning-materiality range. *Check:* kickoff notes list significant risks and the auditor's expected adjustments areas. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 2. **Request handling.** SLA 24 hours for simple requests, 72 hours for complex; push back on duplicate or unfocused requests with a one-page answer or walkthrough call; each delivered schedule has a GL tie-out of USD 0. *Check:* tracker shows no item older than SLA without a reason.
 3. **Confirmations.** Bank, AR (positive), AP/vendor, legal, debt: authorizations signed, exceptions resolved within 5 days. Inventory observation: count instructions, auditor test counts, reconcile differences above 1% of tested value to the count sheets [H]. *Check:* exceptions log with disposition.
-4. **Estimates package** (AU-C 540 and 143-type requests): management's method, data, assumptions, sensitivity and prior-year back-test for every significant estimate (allowance, inventory reserve, accruals, impairment, stock comp, taxes). *Check:* each estimate has a back-test row.
-5. **Fraud and JE inquiries (AU-C 240).** Prepare responses on management override, known or suspected fraud, whistleblower reports; have the JE listing with criteria the auditor is likely to use: unusual accounts, period-end, round amounts, top-side, specific users, weekends. *Check:* responses dated and consistent with the fraud assessment in `internal-controls-design`.
+4. **Estimates package** (AU-C 540 and 143-type requests): management's method, data, assumptions, sensitivity and prior-year back-test for every significant estimate (allowance, inventory reserve, accruals, impairment, stock comp, taxes). *Check:* each estimate has a back-test row. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+5. **Fraud and JE inquiries (AU-C 240).** Prepare responses on management override, known or suspected fraud, whistleblower reports; have the JE listing with criteria the auditor is likely to use: unusual accounts, period-end, round amounts, top-side, specific users, weekends. *Check:* responses dated and consistent with the fraud assessment in `internal-controls-design`. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 6. **Daily issue log.** Any potential adjustment escalated within 24 hours with a materiality view. *Check:* each issue has owner, amount, type, status.
-7. **Classify each proposed misstatement:** factual (no doubt), judgmental (differences in estimates or policy), projected (extrapolation of sample errors). Only items above the clearly-trivial threshold (3-5% of planning materiality) are accumulated by the auditor (AU-C 450). *Check:* every item has account, amount, direction (income overstated or understated), type, and root cause tag (cutoff, accrual, estimate, classification, recording, policy).
-8. **Decide book or pass per item and in aggregate.** Rules [H, with AU-C 450 and SAB 99 factors as the frame]: book all factual misstatements at or above clearly trivial unless immaterial and disproportionately costly; pass only if (a) aggregate uncorrected misstatements are below 50% of performance materiality, (b) no qualitative trigger (changes a loss to income or reverses a trend, hides a covenant breach or affects a covenant cushion materially, affects management compensation, involves related parties, concealed illegal act), (c) not covenant-sensitive. Evaluate on both rollover (current-year income statement effect including reversal of prior-year items) and iron-curtain (cumulative balance-sheet effect) bases (SAB 108 dual approach, applied by analogy); pass only if both are immaterial. *Check:* the decision table in the worked example is complete for every item.
+7. **Classify each proposed misstatement:** factual (no doubt), judgmental (differences in estimates or policy), projected (extrapolation of sample errors). Only items above the clearly-trivial threshold (3-5% of planning materiality) are accumulated by the auditor (AU-C 450). *Check:* every item has account, amount, direction (income overstated or understated), type, and root cause tag (cutoff, accrual, estimate, classification, recording, policy). [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+8. **Decide book or pass per item and in aggregate.** Rules [H, with AU-C 450 and SAB 99 factors as the frame]: book all factual misstatements at or above clearly trivial unless immaterial and disproportionately costly; pass only if (a) aggregate uncorrected misstatements are below 50% of performance materiality, (b) no qualitative trigger (changes a loss to income or reverses a trend, hides a covenant breach or affects a covenant cushion materially, affects management compensation, involves related parties, concealed illegal act), (c) not covenant-sensitive. Evaluate on both rollover (current-year income statement effect including reversal of prior-year items) and iron-curtain (cumulative balance-sheet effect) bases (SAB 108 dual approach, applied by analogy); pass only if both are immaterial. *Check:* the decision table in the worked example is complete for every item. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment; sec.gov SAB text not reachable from this environment]
 9. **Book the AJEs** as proposed entries in an "audit adjustments" tag/period; update the TB; then recompute dependents: tax provision (`income-tax-provision`), covenants (`covenant-compliance-tracker`), rev-rec waterfall (`revenue-recognition-606`), disclosures. Label `proposed`; `close:je` posts after approval. *Check:* post-adjustment TB ties to the draft statements.
-10. **Auditor-prepared statements and independence.** The auditor may draft statements only if management has designated an individual with skill, knowledge and experience (SKE) who oversees, accepts responsibility and approves (AICPA ET 1.295). A lack of SKE appears in letters as a deficiency. If no controller exists, use a different CPA firm for drafting. *Check:* SKE designee named in the engagement letter.
-11. **Management representation letter (AU-C 580)** (`references/sud-rep-letter-and-deficiency.md`). Auditor's draft arrives about 2 weeks before the report; management builds each representation from evidence, resolves exceptions, discusses any wording change with the auditor and counsel, and signs only when statements are final. Dated the date of the auditor's report, covers all periods reported on, signed by those with overall responsibility (typically CEO and CFO). Refusing a required representation is a scope limitation (disclaimer or withdrawal risk). *Check:* every line has an evidence cite or an open item; the SUD is attached.
-12. **Subsequent events.** Evaluate through the date statements are available to be issued (ASC 855-10-25-1A for non-SEC filers) and update through the report date. *Check:* log of events reviewed since year-end (legal, debt, customers, covenants, PPP-type items).
-13. **AU-C 265 letter response.** Classify each reported deficiency: control deficiency; significant deficiency (merits attention of those charged with governance); material weakness (reasonable possibility a material misstatement will not be prevented, or detected and corrected on a timely basis). Indicators of material weakness include a material misstatement identified by the auditor that the entity's controls would not have caught, restatement, fraud by senior management, ineffective oversight. Response within 30 days: owner, action, date, evidence of closure, board reporting. *Check:* each item maps to an RCM ID and a remediation date, which feeds `internal-controls-design`.
+10. **Auditor-prepared statements and independence.** The auditor may draft statements only if management has designated an individual with skill, knowledge and experience (SKE) who oversees, accepts responsibility and approves (AICPA ET 1.295 [unverified at primary source: AICPA Code of Professional Conduct (aicpa-cima.com) not reachable from this environment]). A lack of SKE appears in letters as a deficiency. If no controller exists, use a different CPA firm for drafting. *Check:* SKE designee named in the engagement letter.
+11. **Management representation letter (AU-C 580)** (`references/sud-rep-letter-and-deficiency.md`). Auditor's draft arrives about 2 weeks before the report; management builds each representation from evidence, resolves exceptions, discusses any wording change with the auditor and counsel, and signs only when statements are final. Dated the date of the auditor's report, covers all periods reported on, signed by those with overall responsibility (typically CEO and CFO). Refusing a required representation is a scope limitation (disclaimer or withdrawal risk). *Check:* every line has an evidence cite or an open item; the SUD is attached. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+12. **Subsequent events.** Evaluate through the date statements are available to be issued (ASC 855-10-25-1A for non-SEC filers) and update through the report date. *Check:* log of events reviewed since year-end (legal, debt, customers, covenants, PPP-type items). [unverified at primary source: fasb.org not reachable from this environment]
+13. **AU-C 265 letter response.** Classify each reported deficiency: control deficiency; significant deficiency (merits attention of those charged with governance); material weakness (reasonable possibility a material misstatement will not be prevented, or detected and corrected on a timely basis). Indicators of material weakness include a material misstatement identified by the auditor that the entity's controls would not have caught, restatement, fraud by senior management, ineffective oversight. Response within 30 days: owner, action, date, evidence of closure, board reporting. *Check:* each item maps to an RCM ID and a remediation date, which feeds `internal-controls-design`. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 14. **Report timeline.** Fieldwork complete → draft statements → partner review → management review → rep letter → report, typically 2-4 weeks after fieldwork. If the report will miss a lender deadline, request the extension before the deadline. *Check:* lender deadline minus report date ≥ 5 BD, or extension requested.
 15. **Close-out package.** Final AJE/SUD register, rep letter, deficiency response, lessons-learned log with root-cause tags and a KPI trend (AJE count and dollars). *Check:* the register shows year-over-year repeats.
 
@@ -68,15 +68,15 @@ Principle: **management owns the financial statements, so management decides eac
 
 | Condition | Rule | Authority |
 |---|---|---|
-| Factual misstatement ≥ clearly trivial (3-5% of planning materiality) | Book | AU-C 450 / [H] |
+| Factual misstatement ≥ clearly trivial (3-5% of planning materiality) | Book | AU-C 450 / [H] [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | Aggregate uncorrected ≥ 50% of performance materiality | Book enough items to get below, starting with factual | [H] |
-| Qualitative trigger present (trend, covenant, compensation, related party, illegal act) | Book even if small | SAB 99 factors by analogy |
+| Qualitative trigger present (trend, covenant, compensation, related party, illegal act) | Book even if small | SAB 99 factors by analogy [unverified at primary source: sec.gov SAB text not reachable from this environment] |
 | Same PAJE two years in a row | Book; cumulative effect rising | [H] |
-| Auditor proposes > 5 material AJEs | Control environment issue; expect MW discussion | AU-C 265 indicator |
-| Rep letter item cannot be supported | Do not sign; resolve or disclose | AU-C 580 |
+| Auditor proposes > 5 material AJEs | Control environment issue; expect MW discussion | AU-C 265 indicator [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
+| Rep letter item cannot be supported | Do not sign; resolve or disclose | AU-C 580 [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 | Report would miss lender deadline | Extension request before the deadline | credit agreement |
 | Auditor first-year audit adjustments > 2% pre-tax income net | Control problem flag | [H] |
-| Management lacks SKE for auditor-drafted statements | Independence and deficiency issue | ET 1.295 |
+| Management lacks SKE for auditor-drafted statements | Independence and deficiency issue | ET 1.295 [unverified at primary source: AICPA Code of Professional Conduct (aicpa-cima.com) not reachable from this environment] |
 
 ## Formulas
 
@@ -99,7 +99,7 @@ Principle: **management owns the financial statements, so management decides eac
 
 Aggregate before booking items 1-3: 40,000 + 18,000 + 25,000 + 20,000 = 103,000 > 37,500. Book 1+2 = 58,000: remaining 45,000 still above 37,500. Book 3: remaining 20,000 < 37,500 → pass item 4. Booked total **USD 83,000**; passed **USD 20,000**. Rollover (CY income statement) = +20,000 originating − 30,000 reversal = −10,000 (net understated); iron curtain (year-end balance sheet) = 20,000; both below performance materiality 75,000. Covenant screen: leverage cushion USD 800,000 [from `covenant-compliance-tracker`]: 20,000 ÷ 800,000 = 2.5%, below 25%, not sensitive. Item 3 chosen because it is the judgmental item that moves aggregate under the threshold; if the covenant cushion were USD 60,000 (3.3x), the 20,000 would be 33% of cushion: book item 4 as well. Booked entries are proposed; the SUD lists item 4 with the reason.
 
-**Qualitative factors checklist** (any yes means book, or document why not; SAB 99 factors by analogy):
+**Qualitative factors checklist** (any yes means book, or document why not; SAB 99 factors by analogy): [unverified at primary source: sec.gov SAB text not reachable from this environment]
 
 | # | Factor | Evidence to check |
 |---|---|---|
@@ -118,7 +118,7 @@ Aggregate before booking items 1-3: 40,000 + 18,000 + 25,000 + 20,000 = 103,000 
 2. AJE/SUD register: item, account, amount, type, root cause, book/pass decision with reason, entry status (proposed or posted), approver.
 3. Fieldwork tracker and issue log at close.
 4. Management rep letter: evidence matrix with each line cited and open items; draft only, signature by CEO and CFO.
-5. AU-C 265 response plan: deficiency, classification, owner, action, date, RCM ID.
+5. AU-C 265 response plan: deficiency, classification, owner, action, date, RCM ID. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 6. Board / audit-committee report: adjustments trend, deficiency status, next-year fixes.
 7. **Not checked:** auditor's final clearly-trivial figure, unconfirmed legal matters, representations without evidence, covenant impact of items not yet proposed.
 
@@ -150,7 +150,7 @@ Aggregate before booking items 1-3: 40,000 + 18,000 + 25,000 + 20,000 = 103,000 
 
 ## Sources
 
-- AICPA AU-C 450 (evaluation of misstatements), 580 (written representations), 265 (communicating deficiencies), 240 (fraud), 260 (communication with those charged with governance), 540/SAS 143 (estimates), 510; AICPA ET 1.295 (nonattest services): verify current paragraph cites as of 2026-12-07.
-- SEC Staff Accounting Bulletins 99 and 108 (materiality, rollover and iron-curtain): applied by analogy for a private company.
-- ASC 855-10-25-1A (subsequent events).
+- AICPA AU-C 450 (evaluation of misstatements), 580 (written representations), 265 (communicating deficiencies), 240 (fraud), 260 (communication with those charged with governance), 540/SAS 143 (estimates), 510; AICPA ET 1.295 (nonattest services): verify current paragraph cites as of 2026-12-07. [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+- SEC Staff Accounting Bulletins 99 and 108 (materiality, rollover and iron-curtain): applied by analogy for a private company. [unverified at primary source: sec.gov SAB text not reachable from this environment]
+- ASC 855-10-25-1A (subsequent events). [unverified at primary source: fasb.org not reachable from this environment]
 - Research: `research/01-accounting-audit-controls.md` §2.18; `research/00-ecosystem.md` close structures.

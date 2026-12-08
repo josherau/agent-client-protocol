@@ -2,8 +2,8 @@
 
 ## Contents
 1. SUD / AJE register template
-2. Management representation letter evidence matrix (AU-C 580)
-3. AU-C 265 deficiency classification and response template
+2. Management representation letter evidence matrix (AU-C 580) [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
+3. AU-C 265 deficiency classification and response template [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
 4. Fieldwork tracker columns
 5. Report-timeline checks
 
@@ -13,7 +13,7 @@ Aggregate block: sum of passed items; as % of performance materiality; rollover 
 
 ## 2. Management representation letter evidence matrix
 Letter dated the auditor's report date; covers all periods reported; signed by CEO and CFO; final statements only.
-| Representation (AU-C 580) | Evidence | Owner | Status |
+| Representation (AU-C 580) | Evidence | Owner | Status [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment] |
 |---|---|---|---|
 | Management responsible for preparing statements in conformity with GAAP and for internal control | Engagement letter | CFO | |
 | All information and access provided; all transactions recorded | PBC tracker complete | Controller | |
@@ -25,7 +25,7 @@ Letter dated the auditor's report date; covers all periods reported; signed by C
 | Litigation, claims, assessments disclosed and accrued | Legal list, contingency memo | CFO | |
 | Subsequent events evaluated and disclosed | Events log through report date | Controller | |
 | Estimates and assumptions reasonable | Estimate memos and back-tests | Controller | |
-| Going-concern disclosures | ASC 205-40 assessment | CFO | |
+| Going-concern disclosures | ASC 205-40 assessment | CFO | [unverified at primary source: fasb.org not reachable from this environment] |
 | Title to assets, liens, pledges, commitments | Debt agreements, UCC search | Controller | |
 | Debt covenant compliance, waivers, defaults | Compliance certificates | CFO | |
 | Plans or intentions affecting carrying values (restructure, disposal) | Board minutes | CEO | |
@@ -45,4 +45,4 @@ Response template (within 30 days): finding ID | auditor's wording | management 
 Request #, PBC item, description, owner, requested date, SLA (24h/72h), delivered date, tie-out, auditor status, follow-up, escalation.
 
 ## 5. Report-timeline checks
-Fieldwork complete to report 2-4 weeks; lender deadline minus report date at least 5 BD or extension requested; subsequent events through report date; rep letter dated report date; board or audit committee meeting before release for the auditor's required communications (AU-C 260).
+Fieldwork complete to report 2-4 weeks; lender deadline minus report date at least 5 BD or extension requested; subsequent events through report date; rep letter dated report date; board or audit committee meeting before release for the auditor's required communications (AU-C 260). [unverified at primary source: AICPA standard text (aicpa-cima.com) not reachable from this environment]
