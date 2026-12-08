@@ -160,5 +160,5 @@ The remaining 27 gaps were closed later on 2026-12-08: 10 by the new skill [`own
 3. Entry 68 (§245A) and entry 84 (QCD) named skills that did not mention them; both now have sections (2026-12-08).
 4. Entries 35 (§45B) and 36 (§45F) have no "Stack skill" line.
 5. Entry tier vs literature-map tier differs for §1031, §1045, §7872, IC-DISC and reasonable compensation; micro-captive is "[unverified]" in the operations literature map but verified in Part E. This index uses the entry tier.
-6. `tax-controversy-and-risk` records a 2026 court partial vacatur of the micro-captive listing [unverified at primary source]; the atlas still treats it as listed. Resolve at primary source before the next refresh.
+6. `tax-controversy-and-risk` records a 2026 court partial vacatur of the micro-captive listing [unverified at primary source]; the atlas still treats it as listed. Checked 2026-12-08: the Federal Register API lists only TD 10029 (2025-01-14) and the 2023 proposed rule for IRS "micro-captive" documents, with no withdrawal or amendment; court opinions not reachable (courtlistener.com blocked). Treat TD 10029 as in force for disclosure; counsel confirms the scope of any court order.
 7. The Mann Construction note in the easement entry says "listing above" for Notice 2007-83, which appears below it.
