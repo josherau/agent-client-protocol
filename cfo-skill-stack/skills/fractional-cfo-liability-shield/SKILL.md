@@ -101,7 +101,7 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the pr
 ## Formulas
 
 - **Trust fund tax for a quarter** = federal income tax withheld + employee FICA (6.2% Social Security + 1.45% Medicare, up to the Social Security wage base) + any Additional Medicare withheld.
-- **Employee FICA** = wages x 7.65% for wages under the Social Security wage base (USD 184,500 for 2026 [unverified at primary source: Federal Register notice 2025-19763 not reachable through the sandbox proxy]). [Data] IRC §3101(a) 6.2% and (b)(1) 1.45%.
+- **Employee FICA** = wages x 7.65% for wages under the Social Security wage base (USD 184,500 for 2026; verified in references/rates-2026.md of tax-strategy-lens: SSA notice, Fed. Reg. doc. 2025-19763). [Data] IRC §3101(a) 6.2% and (b)(1) 1.45%.
 - **Employer FICA** = wages x 7.65%, borne by the company; not a §6672 amount.
 - **Personal exposure per responsible person** = unpaid trust fund tax (full amount, shared jointly and severally) + interest on the penalty (§6671(a) treats penalties as tax for assessment and collection).
 - **Exposure ratio** = personal exposure / (monthly fee x 12).
