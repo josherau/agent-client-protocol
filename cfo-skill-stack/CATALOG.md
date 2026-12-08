@@ -56,12 +56,26 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 | `audit-close-out` | Fieldwork management, summary of unadjusted differences, AJE/PAJE handling, management rep letter, auditor comms | audit-adjustments-and-reps, audit-fieldwork-and-adjustments | 01, 00 |
 | `internal-controls-design` | COSO-lite scorecard, one risk-and-control matrix shared with the PBC, SoD matrix with compensating controls, delegation of authority, fraud-risk assessment, SOC report reliance, SOX-readiness path | smb-controls-design, coso-controls-assessment, segregation-of-duties-and-doa, fraud-risk-and-red-flags, sox-readiness-ipo-path, soc-report-vendor-reliance | 01, 00 |
 
-## 4 · Tax — compliance & strategy
+## 4A · Tax — compliance & prep
+
+Getting returns, filings and payments right and on time: what is owed, filed, withheld or reported.
 
 | Skill | Produces | Merged from | Src |
 |---|---|---|---|
 | `tax-compliance-calendar` | Per-client federal/state/payroll/1099/estimates calendar | client-tax-calendar | 02 |
 | `year-end-tax-close` | Year-end tax checklist, book-to-tax (M-1/M-3), CPA workpaper package, §163(j) calc | year-end-tax-close, tax-workpaper-package, interest-limitation-163j | 02 |
+| `state-income-tax-nexus` | Nexus & apportionment study, P.L. 86-272, remote employees | — | 02 |
+| `sales-use-tax-compliance` | Economic nexus scan, taxability (incl. SaaS), exposure quantification, VDA plan | multistate-tax-exposure-scan | 02, 00 |
+| `payroll-tax-compliance` | Multi-state withholding, worker classification, 941/940 reconciliation | — | 02 |
+| `accounting-method-changes` | Form 3115 opportunities (automatic vs non-auto), §481(a) | — | 02 |
+| `tax-controversy-and-risk` | Listed-transaction screen, IRS notice response, audit defense, penalty abatement (FTA) | tax-risk-avoid-list, audit-defense-penalty-abatement | 02 |
+
+## 4B · Tax — strategy & planning
+
+Choosing structures, elections and timing so that less tax is owed, legally. Runs on top of 4A data.
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
 | `tax-planning-meeting` | Q3/Q4 projection → strategy menu → quantified savings → implementation checklist (orchestrates the tax skills below) | entity-tax-planning-review | 02, 00 |
 | `entity-selection-conversion` | C vs S vs LLC/partnership modeling, conversion mechanics and traps | — | 02 |
 | `s-corp-owner-compensation` | Reasonable comp, basis/AAA tracking, distribution planning, accountable plan | — | 02 |
@@ -70,14 +84,9 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 | `qbi-199a-planning` | QBI deduction optimization: wage/UBIA limits, SSTB, aggregation | — | 02 |
 | `rd-expensing-and-credit` | §174A domestic expensing elections, §41 credit (ASC), payroll offset | — | 02 |
 | `fixed-asset-tax-depreciation` | Bonus vs §179 vs MACRS, cost segregation, de minimis safe harbor | — | 02 |
-| `state-income-tax-nexus` | Nexus & apportionment study, P.L. 86-272, remote employees | — | 02 |
-| `sales-use-tax-compliance` | Economic nexus scan, taxability (incl. SaaS), exposure quantification, VDA plan | multistate-tax-exposure-scan | 02, 00 |
-| `payroll-tax-compliance` | Multi-state withholding, worker classification, 941/940 reconciliation | — | 02 |
 | `ma-tax-structuring` | Asset vs stock, §338(h)(10)/§336(e)/F-reorg, rollover, earnout tax, §1060, installment & §1031 | ma-tax-structuring, deferral-1031-installment | 02, 03 |
 | `retirement-plan-tax-design` | 401(k)/profit sharing/cash balance design for owner tax deferral | — | 02 |
 | `intercompany-transfer-pricing` | Management fees, intercompany charges, §482 support, state addback risk | multi-entity-intercompany-tax | 02 |
-| `accounting-method-changes` | Form 3115 opportunities (automatic vs non-auto), §481(a) | — | 02 |
-| `tax-controversy-and-risk` | Listed-transaction screen, IRS notice response, audit defense, penalty abatement (FTA) | tax-risk-avoid-list, audit-defense-penalty-abatement | 02 |
 
 ## 5 · Pricing & profitability
 
