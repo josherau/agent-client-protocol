@@ -103,6 +103,11 @@ Written consent in lieu of a meeting: written consent of all directors (DGCL §1
 | KPI without owner | Not shown |
 | Board approval requires a vote the charter reserves to stockholders/members | Separate the approving body in the resolution |
 
+### Secret CFO playbook additions
+- **Three-page cash-first pack option.** P&L month and YTD; EBIT variance waterfall by driver; cash flow with a YTD cash variance waterfall; bullets on each page. Screen every recurring report on the 8 Rs: right measures (under 15 KPIs, ideally under 8), data, benchmarks, format, people (only target, stakeholder and pressure-point readers), medium, time, frequency. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#the-8-rs-of-reporting-and-the-three-page-board-pack)
+- **Label fact vs judgment.** Mark each statement as fact or judgment, link chart beats with "but" or "therefore" rather than "and then", and correct any misleading message in the pack. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#ceo-cfo-relationship-and-the-ceo-tightrope), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#causality-the-audience-2x2-and-the-simple-stick)
+- **Pre-wire.** No director should meet a bad number for the first time in the room: one-to-ones with the Chair and committee chairs before circulation, proposals agreed with the CEO first, never blindside the CEO. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#board-relationships-for-the-cfo)
+
 ## Formulas
 
 - **Variance $** = actual - budget; **variance %** = (actual - budget) / |budget|; favorable/unfavorable by line type.

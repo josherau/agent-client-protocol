@@ -75,6 +75,9 @@ The governing principle: **decide on contribution after avoidable cost, not on f
 | Unallocated cost pools > 30% of cost-to-serve | The result is directional; label every figure `[Est]` |
 | SKU transfer rate unknown | Show 30/50/70% cases; do not report a single net impact |
 
+### Secret CFO playbook additions
+- **Decide on contribution, report on absorption.** Accept or drop orders, SKUs, shifts and customers on incremental revenue and cost (contribution margin); use absorption only for inventory valuation and capacity sanity, because it rewards producing for stock and pricing from cost. Map each cost to its attachment level (unit, batch, line, shift, time) and set the contribution hurdle high enough to cover fixed cost and capital intensity. Size overhead to the recurring base and treat overhead that protects revenue already sold as a cost of doing business. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#overhead-sized-to-the-sustainable-base)
+
 ## Formulas
 
 - **CM1** = Revenue − COGS − variable selling and fulfillment costs.

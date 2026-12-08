@@ -84,6 +84,9 @@ Benchmarks (vintage matters; full table `references/close-benchmarks.md`):
 | Alternative claim: median 6, top performers ≤ 5, bottom ≥ 10 | 6 / 5 / 10 | R&G Group citing APQC, more than 10,000 organizations, vintage unconfirmed [secondary] [unverified at primary source: APQC benchmark detail is members-only] |
 APQC's current pages are members-only; benchmark against peers by size and industry and quote the exact measure. [unverified at primary source: APQC benchmark detail is members-only]
 
+### Secret CFO playbook additions
+- **Close-day target and balance-sheet-first sequence.** Aim to close by working day 8 and discuss performance by day 10, using materiality to decide where precision is needed. Year-end is a bigger month-end: agree risky balance-sheet judgments with auditors early in Q4, solve balance sheet, then P&L, then cash flow, keep a preparer/reviewer grid by account, and treat reconciling items as source-data signals. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#close-speed-target), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#year-end-as-a-bigger-month-end)
+
 ## Formulas
 
 - Planning materiality = revenue × 0.5-1% (or assets × 1-2%, or pre-tax income × 5%); performance = 50-75% × planning; clearly trivial = 3-5% × planning.

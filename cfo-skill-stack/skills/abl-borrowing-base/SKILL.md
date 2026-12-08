@@ -89,6 +89,10 @@ Governing principle: **the loan agreement's definitions of Eligible Accounts, El
 | BBC late | Process red | A late BBC can be an Event of Default or trigger weekly reporting; escalate at BD−3 |
 | Field exam cadence | — | Annual; semi-annual if availability <20% of line |
 
+### Secret CFO playbook additions
+- **Draw policy.** Plan to use about 60% when the lender offers an 80% advance; needing the full advance all the time signals an underlying problem. Lender discretion can raise reserves exactly when dilution rises. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#receivables-finance-fit-guardrails-and-exit)
+- **Controls and exit.** One compliance owner; separate whoever prepares the eligibility certificate from whoever reconciles it to ledger and cash; written invoice-raising rules (no early invoicing to pump the base); send lender reports about five days early; never stack facilities; plan the exit to a conventional bank line from day one. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#receivables-finance-fit-guardrails-and-exit)
+
 ## Formulas
 
 - Eligible AR = gross AR − aged − cross-aged − category exclusions − concentration excess.

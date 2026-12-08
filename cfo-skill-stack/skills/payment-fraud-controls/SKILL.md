@@ -95,6 +95,9 @@ Threat data (verification log in `references/verification-log.md`):
 | AFP 2026 Payments Fraud and Control Survey (data year 2025; 465 treasury practitioners, fielded Jan 2026) | 76% of organizations experienced attempted or actual fraud; check fraud 58%; 74% experienced BEC (63% in 2024); 17% use AI in fraud controls | AFP press release and Truist key highlights; full report member-only [unverified at primary source: AFP host not reachable] |
 | AFP 2026 split by method | ACH debits 30%, wires 25% (research file, Truist highlights) | Verify against the report [unverified at primary source: AFP host not reachable] |
 
+### Secret CFO playbook additions
+- **Incident order.** Formal response and board notice; stop all outbound payments; positive release with an extra sign-off layer and a rebuilt trusted-vendor list; define the blast radius; pursue recovery fast and check crime insurance. Recovery is likely within about 2 days and unlikely after about 10. Treat voice or video confirmation as spoofable: use dual authorisation. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response)
+
 ## Formulas
 
 - **Coverage ratio** = social-engineering sublimit ÷ largest plausible single loss.

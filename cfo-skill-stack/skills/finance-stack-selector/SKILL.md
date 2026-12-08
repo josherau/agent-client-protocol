@@ -93,6 +93,12 @@ Card/spend comparison axes: credit-limit method (cash-balance vs underwriting), 
 | Audited entity | Confirm auditor accepts the system and its SOC 1 Type 2 report (`internal-controls-design`) |
 | Contract term > 3 years or auto-renew uplift > 7% | Negotiate; route `commercial-legal:vendor-agreement-review` |
 
+### Secret CFO playbook additions
+- **Change only under a burning platform.** Replace the ERP only if the business cannot consolidate, fails audit or cannot close; otherwise re-review in about 12 months. Ignore sunk cost; early manufacturers choose the MRP first. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#erp-change-decision-and-rollout-rules)
+- **Whole-life view for core systems.** Beside the 3-year TCO, show a 10-year discounted whole-life cost including the cost of failure, and score vendor strength (independent references) and exit cost (customer or hostage?). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#erp-selection-five-areas-10-year-tco-lock-in)
+- **Buy core, build edge; unbundle consciously.** Never build an ERP; build bespoke tools only at edges the team can maintain, behind a market scan, sandbox and review gate. For each ERP role decide: eliminate, ERP, point tool or spreadsheet. Target stack: transactions, accounting system of record, data integration, intelligence layer. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#buy-core-build-edge-and-vibe-coding-governance), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#unbundle-the-erp-into-a-four-layer-stack)
+- **Rollout rules.** Master data first; best people backfilled and full-time; off-the-shelf over custom code (custom code once cost over USD 500k to change a year-end); a single senior owner with a PMO; a fallback plan; brief auditors early; reconcile BI to the ledger. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#erp-change-decision-and-rollout-rules)
+
 ## Formulas
 
 - **Trigger count** = number of triggers with evidence (>= 2 supports a move).

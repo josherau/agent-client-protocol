@@ -139,7 +139,7 @@ VCSP: contractor payments of USD 300,000 in the most recent year. §3509(a) liab
 
 ## Sources
 
-- IRC §3101, §3111, §3121, §3301, §3402, §3509, §6302, §6656, §6672; Reg. §31.6302-1; Rev. Rul. 87-41; Section 530 of the Revenue Act of 1978; Form 8952 and its instructions; Announcement 2012-45 (I.R.B. 2012-51, VCSP); Notice 2008-1; §§3102(f), 6011, 79.
+- IRC §3101, §3111, §3121, §3301, §3402, §3509, §6302, §6656, §6672; Reg. §31.6302-1; Rev. Rul. 87-41; Section 530 of the Revenue Act of 1978; Form 8952 and its instructions; Announcement 2012-45 (I.R.B. 2012-51, VCSP); Notice 2008-1; §§3102(f), 6011, 79. [unverified at primary source: Rev. Rul. 87-41 not retrievable from irs.gov]
 - SSA 2026 contribution and benefit base USD 184,500: Federal Register doc. 2025-19763 (published 11/3/2025). 2027 base USD 192,300: doc. 2026-21796. Verified at the Federal Register PDF 2026-12-08.
 - OBBBA information-reporting thresholds: IRC §6041(a) (USD 2,000, OBBBA §70433), §6050W (USD 20,000 and 200 transactions); 2026 W-2/W-3 instructions (Box 12 codes TP, TT).
 - Research `02-tax.md` §2.9; `references/rates-2026.md`.

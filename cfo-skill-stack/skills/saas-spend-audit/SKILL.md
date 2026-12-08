@@ -76,6 +76,9 @@ The governing principle: **measure utilization on active users in the last 60-90
 
 Benchmarks in `references/saas-benchmarks.md` (Zylo 2025 and 2026 indices, with source, year and conflicts). Zylo samples are large enterprises: use the percentages for SMB, not the USD figures.
 
+### Secret CFO playbook additions
+- **AI consumption spend.** Seat utilisation no longer covers the cost: meter AI usage by employee, team, model and product; route tasks to the cheapest adequate model; set hard token limits; name one owner of total AI cost; capture benefits only when they show in the P&L (a 10% productivity gain is not one fewer head in ten). Agentic workflows can use 5-30x the tokens of simple prompts (Gartner, as cited). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#ai-economics-cost-buckets-moonshot-pot-token-spend)
+
 ## Formulas
 
 - **License waste USD** = (licenses bought − active users in last 60-90 days) × annual price per license.

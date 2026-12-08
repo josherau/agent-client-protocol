@@ -92,6 +92,12 @@ Assumptions sheet columns: driver | base | downside | severe | start month | ram
 | Lever assumes zero severance, zero lead time | Reject the lever case |
 | Scenario shows only a revenue haircut | Invalid: add cost stickiness, NWC drag and covenant outputs |
 
+### Secret CFO playbook additions
+- **18 & 95 liquidity test.** Size liquidity (cash plus committed undrawn facilities that will fund under the covenants) to survive a reasonable downside for 18 months with about 95% confidence (roughly a 1-in-20 tail). Run base (median), downside and, for fast growth with positive working capital, an upside case that shows the overtrading J-curve. A hole inside 13 weeks is a survival threat; a hole at month 12-18 leaves time for levers (pause capex, cut heads, larger facility). Report the Armageddon buffer: days of survival if sales stop and every cash action is taken. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer)
+- **Amber and red zones.** Set an amber level (partial retention, slow discretionary spend) and a red level (pause all other capital allocation; 100% of cash to the balance sheet) with pre-agreed actions, tested on the forecast, not last month's actuals. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer)
+- **Correlated shock and pre-approved ripcord.** Build at least one scenario where shocks land together (price, volume, working-capital reversal and one financing event such as a refinancing freeze), not one risk at a time: three USD 50m risks at 30% each are not a 2.7% joint event if they share a cause. Pre-approve an emergency liquidity line and hold a small core of liquidity; the yield given up is the insurance premium. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#vulnerability-analysis-and-the-pre-approved-ripcord), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing)
+- **13-week integrity checks before stressing it.** Weeks 1-4 should come from open AR/AP; weeks 5-13 are sales-driven and need a sales forecast first. Review forecast vs prior forecast (this week's week 8 vs last week's week 8), not only vs actuals, and tag each variance as timing or permanent. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast)
+
 ## Formulas
 
 - **Liquidity runway (months)** = (cash + undrawn committed availability) ÷ average monthly net cash burn

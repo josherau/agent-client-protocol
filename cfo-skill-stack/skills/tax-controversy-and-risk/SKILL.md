@@ -20,7 +20,7 @@ metadata:
 
 Produces two deliverables: (1) a **risk gate** that screens any promoted or proposed strategy before the company acts, and (2) a **controversy file** for any notice or exam: classification, deadline, owner, response plan, penalty relief path and dollar exposure. Audience: CFO, CPA or tax counsel, the board (for material positions) and an acquirer (open tax exposure and indemnities).
 
-Governing principle: **deadlines are jurisdictional; positions are documented before they are taken.** A missed 90-day Tax Court window, an unfiled Form 8886 or an unsupported return position cannot be repaired by effort later. Every position gets a stated confidence level (substantial authority, reasonable basis, more likely than not, should) and a named authority. This skill stages responses; it does not sign, file or send. Representation requires Form 2848 signed by the taxpayer.
+Governing principle: **deadlines are treated as jurisdictional; positions are documented before they are taken.** A missed 90-day Tax Court window, an unfiled Form 8886 or an unsupported return position cannot be repaired by effort later. Every position gets a stated confidence level (substantial authority, reasonable basis, more likely than not, should) and a named authority. This skill stages responses; it does not sign, file or send. Representation requires Form 2848 signed by the taxpayer.
 
 ## When to use / when not
 
@@ -47,7 +47,7 @@ Governing principle: **deadlines are jurisdictional; positions are documented be
 
 **Model routing:** Steps 1, 5 and 8 (transcripts, deadline math, document indexing) are mechanical: Haiku/script. Steps 2 to 4, 6 and 7 need judgment and stay with the top model; a licensed practitioner reviews anything sent to the IRS.
 
-1. **Triage the notice.** Identify the type, date, response-by date, tax period and amount. Common types: CP2000 (underreporter proposal; 30 days), CP14/CP501/CP503/CP504 (balance due; CP504 and LT11/Letter 1058 are intent to levy; Collection Due Process request within 30 days, §6330(a)(3)(B), (a)(2)), CP3219A or Letter 531 (**statutory notice of deficiency: 90 days to petition Tax Court; 150 days if addressed outside the US; jurisdictional, §6213(a)**), 4564 (information document request), 30-day letter (Appeals protest), CP2501/5071C (identity). Calendar the deadline the day the notice is received, with T-14 and T-3 alerts. *Check:* the deadline is derived from the letter's stated date and the rule, and appears on the calendar.
+1. **Triage the notice.** Identify the type, date, response-by date, tax period and amount. Common types: CP2000 and CP2501 (underreporter proposals; reply by the date stated on the notice), CP14/CP501/CP503/CP504 (balance due; CP504 and LT11/Letter 1058 are intent to levy; Collection Due Process request within 30 days, §6330(a)(3)(B), (a)(2)), CP3219A or Letter 531 (**statutory notice of deficiency: 90 days to petition Tax Court; 150 days if addressed outside the US; jurisdictional, §6213(a)** [unverified at primary source: whether the §6213(a) deadline is jurisdictional is a case-law question on which courts of appeals differ; opinions not reachable]), 4564 (information document request), 30-day letter (Appeals protest), Letter 5071C (identity verification) [unverified at primary source: irs.gov page for Letter 5071C not reachable]. Calendar the deadline the day the notice is received, with T-14 and T-3 alerts. *Check:* the deadline is derived from the letter's stated date and the rule, and appears on the calendar.
 2. **Authorize and protect.** Obtain Form 2848 signed; request transcripts; if time is short, write for an extension before the deadline (extensions are not automatic). Never let the client speak to the IRS without preparation. *Check:* POA on file; contact log opened.
 3. **Risk gate for any strategy** (run before the strategy is implemented). Ask all of these; any "yes" to 2, 3, 4 or 5 escalates to tax counsel before action:
    1. Is the transaction on the IRS listed-transaction or transaction-of-interest list (`references/rates-2026.md` §2) or a "substantially similar" arrangement?
@@ -82,7 +82,7 @@ Governing principle: **deadlines are jurisdictional; positions are documented be
 | Listed transaction participated in | File Form 8886 with the return and with OTSA copy; late filing penalty applies |
 | Clean 3-year compliance history and penalty on a return type | AEP/FTA first, then reasonable cause |
 | Appeal amount at or below USD 25,000 | Small case request; above: formal written protest |
-| Uncertain tax position | Record unrecognized benefit if not more likely than not (ASC 740-10-25-6) |
+| Uncertain tax position | Record unrecognized benefit if not more likely than not (ASC 740-10-25-6 [unverified at primary source: ASC text is login-only; amending ASU PDF unreachable (fasb.org HTTP 403)]) |
 
 ## Formulas
 
@@ -99,7 +99,7 @@ Governing principle: **deadlines are jurisdictional; positions are documented be
 | FTP 0.5% x 3 months x 40,000 | USD 600 |
 | Combined penalties (5% x 3 = 15%) | **USD 6,000** |
 | If AEP/FTA applies | USD 0 (interest on the tax remains) |
-| Strategy risk: micro-captive deduction USD 300,000 disallowed at 37% | Tax USD 111,000; accuracy 20% = USD 22,200 (40% = USD 44,400 if gross valuation); §6662A 20% on understatement USD 111,000 = USD 22,200 (30% undisclosed = USD 33,300) (penalties do not stack beyond the highest of the applicable accuracy penalties, §6662A(e)); interest additional |
+| Strategy risk: micro-captive deduction USD 300,000 disallowed at 37% | Tax USD 111,000; accuracy 20% = USD 22,200 (40% = USD 44,400 if gross valuation); §6662A 20% on understatement USD 111,000 = USD 22,200 (30% undisclosed = USD 33,300) (penalties do not stack beyond the highest of the applicable accuracy penalties, §6662A(e)(1)-(2)); interest additional |
 | Non-disclosure failure: §6707A on USD 111,000 decrease (75% = USD 83,250) | If only a transaction of interest/reportable: capped at USD 10,000 (individual) or USD 50,000 (other). If listed: USD 83,250 (caps USD 100,000 / USD 200,000) |
 
 ## Deliverable
@@ -141,7 +141,7 @@ Governing principle: **deadlines are jurisdictional; positions are documented be
 
 ## Sources
 
-- IRC §6213, §6501, §6651, §6656, §6662, §6662A, §6698, §6707A, §6226, §6404(e); Reg. §301.6651-1(c); IRM 20.1.1.3.3.2.1; Rev. Proc. 84-35; *United States v. Boyle*, 469 U.S. 241 (1985); Notice 2017-10; TD 10029 (micro-captive, Federal Register doc. 2025-00393, Jan 14, 2025); IRC §§6330, 6532, 6621, 6622, 170(h)(7); OBBBA §70605.
+- IRC §6213, §6501, §6651, §6656, §6662, §6662A, §6698, §6707A, §6226, §6404(e); Reg. §301.6651-1(c); IRM 20.1.1.3.3.2.1; Rev. Proc. 84-35; *United States v. Boyle*, 469 U.S. 241 (1985); Notice 2017-10; TD 10029 (micro-captive, Federal Register doc. 2025-00393, Jan 14, 2025); IRC §§6330, 6532, 6621, 6622, 170(h)(7); OBBBA §70605. [unverified at primary source: IRM 20.1.1.3.3.2.1, Rev. Proc. 84-35 and Boyle, 469 U.S. 241, not retrievable from the IRS or court sites]
 - Micro-captive: TD 10029, Federal Register doc. 2025-00393 (Jan 14, 2025), verified. The April and July 2026 court reports (Bloomberg Tax; captive.com) are secondary and not evidence [unverified at primary source: court opinions not reachable].
 - AEP: IR-2026-83 (Jul 8, 2026), https://www.irs.gov/newsroom/irs-simplifies-penalty-relief-introduces-automatic-process-for-eligible-taxpayers, verified: applies to eligible original returns from tax year 2025 and 2026 quarterly returns; replaces First Time Abate for original due dates on or after Jan. 1, 2027; qualifies with a 3-prior-year (12 consecutive quarters) history; covers failure to file, failure to pay and failure to deposit. ERC: GAO-26-107456 and TAS items [unverified at primary source: not fetched].
 - Research `02-tax.md` §2.20 to §2.21; `references/rates-2026.md`.

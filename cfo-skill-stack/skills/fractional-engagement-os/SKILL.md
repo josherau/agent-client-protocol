@@ -93,6 +93,10 @@ Market ranges here are practitioner ranges [Est], not published standards. Valid
 | Weekly slots | Mon cash/flash (90 min max per client), Tue-Wed client calls, Thu deep work, Fri admin/invoicing/next-week prep |
 | Annual heatmap | Jan: W-2/1099, year-end close, audit PBC. Mar: 1120-S and 1065 due Mar 15, 2027 for CY2026 (Monday; verify each year); Delaware corporation franchise tax and annual report due Mar 1. Apr: 1120 and Q1 estimates. Jun: Q2 estimates; Delaware LLC annual tax Jun 1. Sep-Oct: extension deadlines, budget kickoff. Nov-Dec: budget approval, tax planning, equity grants, 409A refresh. Verify each date against `tax-compliance-calendar` |
 
+### Secret CFO playbook additions
+- **Co-signer test.** Decide whether you are the adviser behind the spreadsheet or the co-signer presenting it; internal decision models must be realistic, an investor pitch may show upside but needs a floor you believe, a board-approved plan is near-binding. If a client's forecast crosses your red line, narrow your exposure in the SOW. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#forecast-co-signer-test)
+- **Rules of engagement in sponsor-owned clients.** Agree in writing before starting: reporting line, standing board and sponsor access, who owns lender relationships, who presents liquidity and covenants, and the escalation path; give CEO and sponsor the same numbers at the same time. Without authority over reporting and protected board access, decline or restructure the role. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#rules-of-engagement-in-a-sponsor-owned-finance-role)
+
 ## Formulas
 
 - **Retainer fee** = included hours x blended rate. **Effective rate** = (fees invoiced) / (hours logged incl. unbilled).

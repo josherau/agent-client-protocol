@@ -89,6 +89,9 @@ Governing principle: **a hurdle that is not built from dated, sourced inputs is 
 
 Hurdles are after-tax, incremental, cash-flow based, with working-capital build and tax effects included. Bonus depreciation (100% for qualified property acquired after 19 Jan 2025, IRC §168(k)(1)(A) as amended by OBBBA) and §179 ($2.56M limit / $4.09M phase-out for 2026, Rev. Proc. 2025-32 §4.24) change project cash flows, not the hurdle. Verify state conformity.
 
+### Secret CFO playbook additions
+- **Marginal-funding discount rate.** Real funding arrives in discrete tranches, not at one blended rate. Discount projects at the higher of the marginal cost of the funding that will pay for them and the post-raise WACC: in the source case an 11.3% WACC with mezzanine above 20% meant discounting at about 20%. Rank competing projects by NPV per dollar invested, and keep an intrinsic-value model (light quarterly, full annual) to judge buybacks (below intrinsic) versus issuance (above). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#discount-rate-higher-of-marginal-cost-and-post-raise-wacc)
+
 ## Formulas
 
 - `Ke = Rf + beta_L × ERP + size + CSRP`

@@ -20,7 +20,7 @@ Triggers: lender, investor or acquirer needs reviewed or audited GAAP; tax accru
 6. Intangibles, capitalized software, goodwill from acquisition documents.
 7. Leases (842) per `technical-accounting-memo` asc-842.
 8. AP: open bills plus unrecorded-liabilities search over 60-90 days of subsequent disbursements and invoices.
-9. Accrued expenses: payroll (days since last pay date), PTO (ASC 710-10-25), bonuses and commissions, payroll taxes, interest, utilities, professional fees, sales/use tax, credit-card balances, customer deposits and gift cards.
+9. Accrued expenses: payroll (days since last pay date), PTO (ASC 710-10-25 [unverified at primary source: ASC login-only; fasb.org 403]), bonuses and commissions, payroll taxes, interest, utilities, professional fees, sales/use tax, credit-card balances, customer deposits and gift cards.
 10. Deferred revenue and contract liabilities.
 11. Debt: lender statements, accrued interest, unamortized costs.
 12. Income taxes: deferred (C-corp), state entity taxes (pass-through) per `income-tax-provision`.

@@ -81,6 +81,11 @@ Governing rule: **hire for control first, then capacity, then analytics.** A CFO
 
 Benchmark ranges (cost of finance as % of revenue): large-company median about 1%, top performers 0.6-0.8%, bottom quartile > 1.5%, and 40-65 finance FTE per USD 1B revenue [Est; APQC Open Standards Benchmarking, Hackett Group, Gartner finance staffing: paywalled, unverified; do not quote externally]. SMB at USD 5-30M revenue: 2-4%, outsourced plus fractional 1.5-3% [Est, practitioner; no published source].
 
+### Secret CFO playbook additions
+- **Place the client on the maturity curve first.** Stages: manual, managed, specialised, connected, integrated, across financial operations, accounting and reporting, FP&A, and strategic finance, with people, tools and data as the muscles; the weakest muscle caps growth and the stage is set by where decisions are made, not headcount. Most businesses can stop at specialised. Founder-run finance usually breaks somewhere around USD 1-3M revenue (author's estimate): build a minimum viable finance function, usually led by a fractional CFO. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#finance-maturity-framework-fmf), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#manual-to-managed-minimum-viable-finance-function-mvff)
+- **Rebuild order.** Controllership, then FP&A, then strategic finance. Do not add heads to a broken process. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-finance-function-repair-while-running)
+- **Five-bucket operating model.** Finance operations, business partnering, technical specialists, planning, leadership. Design the structure blind, then fit people; generalists in small teams, specialists in large; a business partner should spend about 90% of time with their function. Coordination load grows roughly with the square of team size. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#five-bucket-finance-operating-model), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#seven-principles-for-attracting-and-keeping-a-team)
+
 ## Formulas
 
 - **Cost of finance** = (salaries + benefits + payroll taxes of finance staff + outsourced accounting fees + fractional CFO fees + finance software + audit/review/tax fees allocated to finance + share of owner/GM time spent on finance x loaded cost) / TTM revenue.

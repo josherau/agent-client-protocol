@@ -98,6 +98,11 @@ Never initiate, approve or execute a transfer or purchase. All recommendations a
 
 Allocation context (AFP Liquidity Survey, fielded March 2026, 309 US treasury professionals; reported via AFP press release and secondary coverage, full report member-only): bank deposits about 42% of short-term balances, lowest since 2011 (one trade article reports 45%; unresolved); government/Treasury MMFs 19.5% (−0.9 pp vs 2025); bank deposits + MMFs + Treasuries about 83% combined (80% in 2025). Use only as a peer reference, never as a limit.
 
+### Secret CFO playbook additions
+- **Reported cash to usable cash bridge.** Treat functional cash as zero until proven otherwise. Bridge reported cash through restricted and escrow balances, trapped foreign cash, cash collateral for guarantees and letters of credit, operating floats and minimum balances, and uninsured balances. Source case: about USD 100m reported, about USD 20m restricted and most of the rest trapped. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash)
+- **Minimum-liquidity test beside the tier sizing.** Check the operating and reserve tiers against the 18 & 95 test (survive a reasonable downside for 18 months at about 95% confidence) and its drivers: usable credit, revenue quality, working-capital intensity, seasonality, intra-month volatility, operating leverage. Set amber and red levels with pre-agreed actions. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer)
+- **Smaller plate for operating companies.** In a group, let each operating company hold only about 4-8 weeks of expenses and sweep the rest to the centre, so units have a forcing function to self-fund. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#eat-from-a-smaller-plate-operating-company-cash-cap)
+
 ## Formulas
 
 - **T-bill price** P = 100 − d × t/360 (d discount rate, t days to maturity).

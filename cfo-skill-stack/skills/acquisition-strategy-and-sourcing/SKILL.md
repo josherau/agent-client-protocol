@@ -71,6 +71,9 @@ Produces a one-page thesis, a numeric buy box, a weighted scorecard with pass/pu
 | Target EBITDA < USD 0.75-1.0M | Individual-buyer territory; SDE market, owner replacement consumes earnings |
 | Broker CIM only, no proprietary source for 12 months | Adverse-selection risk; add direct channel |
 
+### Secret CFO playbook additions
+- **Buy-side process and deal team.** Stages: longlist, EOI, conditional LOI, diligence with final LOI, negotiation and close. Indicative timing: EOI 2-4 weeks, LOI 4-6, diligence 6-12, exclusivity 4-6; usually 2-3 bidders reach diligence. Tier the buyer or target universe Gold / Silver / Bronze. Map principals and advisers before the LOI; buy only the advice you need, set milestones that limit abort-fee exposure (legal and diligence fees can reach 1-2% of deal value), and shield target management. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#four-stage-buy-side-process), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#deal-team-model-and-advisor-management)
+
 ## Formulas
 
 - Weighted score = Σ(weight_i × score_i) ÷ 5, where weights sum to 100

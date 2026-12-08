@@ -105,6 +105,11 @@ Typical LMM ranges, practitioner convention `[Est]`; show pricing as spread plus
 | Lender count | Solicit 3-5 term sheets: relationship bank, regional bank, SBA preferred lender, non-bank |
 | Cure and amendment pricing context | Amendment fee 10-50 bps plus 25-100 bps margin step-up when done pre-breach `[Est]` (from covenant tracker) |
 
+### Secret CFO playbook additions
+- **Covenant breakpoint.** Stress the plan until each covenant breaks, then ask management how likely that level is (a 1%, 5% or 40% answer changes the decision); check growth sensitivity, since ratios that work at one revenue level can cap growth at three times that. Price the flexibility premium against the chance it is used. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method)
+- **Loan-to-own risk.** A special-situations lender can be a Trojan horse: the author's emergency loan at nearly 20% came with fixed and floating charges, share pledges, a cash sweep and aggressive covenants. Match facility to need (long senior for structural debt, revolver for seasonal, asset-backed for uncertain capex). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#debt-stacking-lender-types-and-loan-to-own-risk)
+- **Receivables finance test.** First ask why: timing (fits) or structural losses (does not). Fully annualised cost can be 2-3x a bank loan. Check stacked liens and MCAs, recourse and buy-back terms, and plan the exit to a bank line before signing. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#receivables-finance-fit-guardrails-and-exit)
+
 ## Formulas
 
 - **Annual constant** (monthly pay) = 12·i ÷ (1 − (1+i)^−12n), i = annual rate ÷ 12. 10-year at 10.00% = 15.86%; at 9.75% = 15.69% [Calc].

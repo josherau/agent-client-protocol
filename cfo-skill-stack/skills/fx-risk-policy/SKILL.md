@@ -89,6 +89,9 @@ Intake if no CLIENT.md (≤5 questions): which currencies and roughly how much p
 | Intercompany loan with settlement planned | P&L noise: restructure or designate long-term only if truly not settled. |
 | Foreign entity, USD functional vs local functional unclear | Resolve through the ASC 830-10-55 analysis before any hedge. |
 
+### Secret CFO playbook additions
+- **Re-forecast before settlement.** Treasury must hear early about supplier switches, cancelled orders and timing changes; re-forecast exposure before each forward settles, because a forward binds even if the order vanishes. Source case: forwards left a manufacturer USD 655k worse off than spot; re-forecasting and re-locking cut it to USD 55k. Check for over-hedging and exposures that have reversed direction, and include hedge collateral calls in the liquidity forecast. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#hedging-method-exposure-first-instrument-second)
+
 ## Formulas
 
 - **Forward rate** F = S × (1 + r_quote × t) ÷ (1 + r_base × t), with S in USD per foreign unit; quote currency USD. Forward points = F − S. Annualized points = (F ÷ S − 1) ÷ t.

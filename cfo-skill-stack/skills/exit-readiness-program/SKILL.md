@@ -78,6 +78,9 @@ Produces a readiness scorecard (0-100) with owners and dates, the 12-24 month re
 | LTM EBITDA declining at launch | Delay launch if feasible |
 | Fee proposal lacks escalator, tail limit or retainer credit | Counter-propose |
 
+### Secret CFO playbook additions
+- **Real earnings vs exit optics.** Do not starve the business to dress EBITDA: diligence discounts anything that reverses or that the buyer must restore. Invest where the return clears a buyer's hurdle (20-25% IRR cited), document genuine one-offs, and sell sustainable earnings. If there is a credibility gap, choose between selling now with structure (earn-out, rollover, seller finance) and fixing first. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#sell-now-or-fix-first-credibility-gap)
+
 ## Formulas
 
 - Readiness score = Σ(weight_i × score_i) ÷ 5, weights sum to 100

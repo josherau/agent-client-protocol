@@ -75,6 +75,9 @@ Counsel drafts binding legal language. This skill drafts economics and definitio
 | "Price subject to QoE" | Reject; require the EBITDA basis and re-trade trigger |
 | SBA with seller note | Model on full standby; counts ≤ 50% of injection |
 
+### Secret CFO playbook additions
+- **Conditional LOI discipline.** Respect the process letter; reduce conditionality at each stage; move funding to binding commitment letters by the final LOI; state the EV-to-equity mechanics (debt, debt-like items, cash, peg). Treat deferred revenue as debt-like or working capital depending on churn and renewals; facilities that survive change of control (floorplan, revolver) are debt-like. Normalise the peg only for conditions existing at closing. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#four-stage-buy-side-process), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg)
+
 ## Formulas
 
 - Cash to sellers at close = EV − Indebtedness − Seller transaction expenses + Cash ± (Estimated NWC − Peg, outside the collar) − Indemnity escrow − Adjustment escrow − Seller note − Rollover value

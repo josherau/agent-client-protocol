@@ -125,6 +125,9 @@ A QoE is a consulting engagement, not an audit or review. It gives no assurance 
 | Aged AP beyond terms (stretched) | Excess over normal DPO | | |
 | Deferred maintenance / capex catch-up | Price item, not debt | | |
 
+### Secret CFO playbook additions
+- **Buying the diligence (eight steps).** Risk-assess; choose reliance vs assistance; scope in three lists (must do, do if, do not do unless); test the scope with a friendly partner; RFP; bake-off (45-60 minute slots); negotiate time-and-materials with caps and a kill fee; finalise the engagement letter. Litmus question for scope: what if we are off by 20%? Use price, seller notes and staging (light, detailed, confirmatory) as diligence for low-risk areas; most large FDDs end with a request for more fees. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#fdd-advisor-engagement-eight-steps), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#financial-due-diligence-scope-price-as-diligence-staging)
+
 ## Formulas
 
 - Diligence-Adjusted EBITDA = Reported EBITDA + accepted management adjustments + diligence adjustments + accepted pro forma adjustments

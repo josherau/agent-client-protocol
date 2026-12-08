@@ -94,6 +94,13 @@ Governing rule: **choose the lightest system that the company will actually run.
 | Next payroll not funded (flash) | Same-day escalation to owner; `turnaround-cfo-playbook` if repeated |
 | Weekly metric not producible by Monday 09:00 | Move to monthly |
 
+### Secret CFO playbook additions
+- **Cashflow accountability grid.** One named owner per cell (MFCF component by division, function or site); annual cash targets cascade into a monthly-phased target grid; a monthly performance grid shows variance, preferably YTD. Chase the red cells even when the total is ahead; variances that are favourable about 90% of the time mean the budget is soft. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid)
+- **Weekly 13-week ritual.** Treasury owns the model, each input has exactly one owner, the whole team shares accuracy. If cash is in bonuses, add anti-gaming checks (customers paying early at period end, overdue payables at year end, the January unwind). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#group-controls-cash-the-business-owns-cashflow)
+- **Cash governance by cadence.** Weekly: 13-week as a scheduling tool. Monthly: MFCF review, a short board cash note (MFCF month and YTD, cash vs plan, timing vs real, one-off vs recurring) and one capital forum for capex, paid acquisition, R&D and dividends. Quarterly: the cash narrative and stable allocation rules. Crisis switch: daily bank visibility, 4-week daily forecast, central payment triage. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#cashflow-operating-system-annual-to-daily-plus-crisis-switch)
+- **Monthly performance review roles.** CEO chairs; CFO challenges; the performance owner presents; a BU CFO or FP&A lead owns number integrity; a secretary logs actions. Hold it 3-5 days after accounts, use a mandated template (hero variances, bridges, risks and opportunities, KPIs), give every action one owner and a date, circulate actions the same day, meet in person at least quarterly. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#monthly-performance-review-mpr-design)
+- **Four Es capacity check.** Classify finance work as Everyday, Events (raise, M&A, budget, system go-live), Emergencies (consequential and urgent) and Evolution. When emergencies crowd out Everyday and Evolution work, the team is in a doom loop: add temporary capacity (contract help, pause a project about three months) rather than turning monthly routines into weekly ones. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#the-four-es-operating-modes)
+
 ## Formulas
 
 - **Scorecard status** = actual / plan (cost metrics inverted); green >= 100%, amber 90-99%, red < 90% [Est convention].

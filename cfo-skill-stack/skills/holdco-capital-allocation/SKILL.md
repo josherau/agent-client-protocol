@@ -91,6 +91,10 @@ Principle (Thorndike, *The Outsiders*): capital allocation is the CEO's central 
 
 Reference points (verified as public statements, not rules for you): Constellation Software's 2021 letter said it lowered hurdle rates for larger transactions while retaining its original hurdles for most small and mid-sized acquisitions; a third-party summary reports tiers of roughly 30%/25%/20% IRR by deal size `[Est]`, and the company's management bonus design (ROIC and organic growth, with a portion invested in shares) is as described in research `[Est, verify in latest annual report]`. Mark Leonard's 2025 role change: `[verify current]`. Use as a design pattern (ROIC + organic growth metrics, size-tiered hurdles), not a number.
 
+### Secret CFO playbook additions
+- **Five-section financial policy.** Board-approved, each section with metrics: objective, debt (leverage guardrail), liquidity (floor and headroom warning level), distributions, capital allocation. Capital has three real uses: strengthen the balance sheet, invest in growth, return cash. Illustrations from the source: a prudent policy capping leverage at 1.5x EBITDA with a minimum cash floor; refinancing 18 months before maturity; raising liquidity in the order working-capital facilities, equity, term debt. For an owner-led SMB the policy can be one sentence. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#financial-policy-five-sections)
+- **Eleven-step annual capital plan.** Strategy; 2-4 long-range-plan scenarios each with base and downside; policy review; quantify capital available; liquidity first; debt paydown to guardrails; hurdle rates; prioritise into capital-budget guardrails; stakeholder management; investment-committee appraisal; post-investment review. Holding cash instead of repaying debt costs the spread (about 2-5% for good credits). (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#eleven-step-capital-allocation-framework)
+
 ## Formulas
 
 - `ROIC = NOPAT ÷ average invested capital`; `Incremental ROIC = ΔNOPAT ÷ ΔIC`

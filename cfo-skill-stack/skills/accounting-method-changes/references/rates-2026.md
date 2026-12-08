@@ -22,7 +22,7 @@ Contents: 1 Key; 2 Procedure status; 3 Spread and timing rules; 4 Thresholds; 5 
 - Automatic: original Form 3115 attached to the timely filed (with extensions) return; duplicate copy to the IRS office specified in the revenue procedure (Rev. Proc. 2015-13 §6.03(1)(a)) [V]; for years governed by Rev. Proc. 2026-32 §6, follow its transition rules.
 - Non-automatic: filed during the year of change (Rev. Proc. 2015-13 §6.03(2); Reg. §1.446-1(e)(3)(i)), user fee [V].
 - Audit protection: change filed before IRS contact on the item (Rev. Proc. 2015-13 §8.01, exceptions §8.02(1)) [V].
-- Eligibility: 5-year same-item rule (§5.04), exam rule, pending request rule, with waivers per change [V] Rev. Proc. 2015-13 §5.
+- Eligibility: 5-year overall-method rule (§5.04), 5-year same-item rule including applied-for changes (§5.05); exam is not an eligibility bar but removes audit protection (§8.02(1)); waivers per change [V] Rev. Proc. 2015-13 §§5, 8.
 
 ## 4. Thresholds
 

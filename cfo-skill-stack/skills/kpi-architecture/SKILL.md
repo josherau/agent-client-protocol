@@ -78,6 +78,9 @@ Governing rule: **start from the model, not the menu.** Metrics come from the co
 | ROIC < WACC (economic profit negative) | Flag to `holdco-capital-allocation` for the keep-fix-sell review |
 | Metric source system TBD | Mark `not yet measurable`; do not populate with an estimate |
 
+### Secret CFO playbook additions
+- **Maintainable free cash flow (MFCF) as the unit cash KPI.** MFCF = cash after the spending needed to sustain the current competitive position. Operating units own MFCF; growth capex, growth R&D and long-payback marketing sit below the line and are allocated centrally. Classify maintenance vs growth by economics, not accounting; charge SBC to department budgets with offsetting notional equity; include interest and tax; reconcile to GAAP. Label it a management metric, not GAAP. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy)
+
 ## Formulas
 
 - **RAG %** = actual / plan (cost metrics: plan / actual).

@@ -102,6 +102,12 @@ Hurdle ladder (IRR, after-tax unless noted). Practitioner ladder [Est]; base WAC
 | Capacity project when current utilization <80% | Challenge: fix utilization first |
 | Initiative >USD 250k | Memo required (`strategic-plan-3yr` rule) |
 
+### Secret CFO playbook additions
+- **Set the envelope before ranking.** Fix the total capex budget first (from the long-range plan: for example a fixed cap, a share of revenue, or the 3-year average depreciation), fund maintenance first and treat growth as the residual; exceeding the envelope is a deliberate decision to a larger envelope, not drift. Triage every request High / Medium / Low before full cases are built and spend evaluation effort on the likely winners; screen growth projects on cash return vs strategic fit and police "maintenance" labels. Rank by payback plus NPV per dollar invested, not IRR alone. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#capex-envelope), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#open-envelope-triage-and-2x2-growth-screen)
+- **Hard vs soft returns.** Cost removal and proven payback have tight outcome ranges; new markets and unproven demand have wide ones. Every soft-return case carries a base case and a reasonable-worst-case column; the gap is execution risk. Fund speculative growth by stage and gate. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case)
+- **Project risk map and J-curve.** Name the project-specific risks (cost overrun, delay, revenue shortfall, operational inefficiency, disruption) and their likely clustering; generic sensitivities (rate +1%, sales -10%) miss them. Show the J-curve cash profile and name the biases in the room (sponsor, opponent, sunk cost). Source case: of 13 projects over USD 10m each, about 2 passed on merit. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve)
+- **Discovery mode.** If a decent case cannot be written (early AI and similar bets), stop pretending: fund many cheap experiments from a ring-fenced pot with graduate / fund / kill gates, baseline before claiming benefits, then back one or two larger swings. (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#false-financialization-and-discovery-stage-ai-spend), (Secret CFO playbook; see resources/secret-cfo/FRAMEWORKS.md#ai-economics-cost-buckets-moonshot-pot-token-spend)
+
 ## Formulas
 
 - **NPV** = −I₀ + Σ CFₜ ÷ (1+r)ᵗ
