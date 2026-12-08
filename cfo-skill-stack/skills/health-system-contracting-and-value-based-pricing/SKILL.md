@@ -92,7 +92,7 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to hospit
 
 | Stage | Payment status | Price implication | Re-anchor trigger |
 |---|---|---|---|
-| Category III code, new | CMS describes Category III codes as describing "new and emerging technologies, services, and procedures"; under the PFS the Category III codes CMS discusses are contractor-priced; the ones it names carry sunset dates | Price on operating value; make no reimbursement claim | AMA or CMS code action |
+| Category III code, new | CMS describes Category III codes as describing "new and emerging technologies, services, and procedures"; under the PFS the Category III codes CMS discusses are contractor-priced, and its health-coaching examples carry a January 2030 sunset date | Price on operating value; make no reimbursement claim | AMA or CMS code action |
 | OPPS New Technology APC | Cost-banded and "generally temporary" until claims data exist; 0764T CY2026 USD 135.93 (status S, APC 5734, row 65), CY2027 USD 150.50 (status O1, APC 1503, row 63), +10.7% `[Calc]`; CMS calls the SaMS policy "an interim first step" | Fixed fee supportable by operating value; hospital may bill; fee unrelated to the amount | November OPPS final rule |
 | Category I code, RVU-based under PFS | 93010 CY2026 USD 8.35 (row 56), CY2027 USD 8.16 (row 60); CY2027 non-qualifying conversion factor down 2.31% (row 53) | Amounts can fall; escalator needs a reopener | November PFS final rule |
 | Coverage | Medicare pays only for items and services that are "reasonable and necessary" (42 USC 1395y(a)(1)(A)); payment code and coverage are separate questions | Do not assume a payable code is covered in every setting | Coverage determination |
@@ -145,12 +145,12 @@ The Category III to Category I conversion runs through the CPT Editorial Panel (
 - **Shortfall true-up** = max(0, minimum units − actual units) × that year's unit price.
 - **Cash, three years** = pilot fee − pilot credit + Σ yearly forecast values (invoiced as contracted).
 - **Waiver cost** = shortfall units × unit price (revenue lost if the minimum is not enforced).
-- **Downside value test** = fees ÷ (billable studies × OPPS amount) (never a price input).
+- **Value test (never a price input)** = vendor fees ÷ (billable studies × OPPS amount).
 - **Shared saving** = bed-days avoided × variable cost per bed-day; payment = min(cap, share × saving) if saving ≥ threshold and guardrails hold, else 0.
 
 **Worked example** `[Calc]` (hypothetical `[Est]`; arithmetic in `references/three-year-contract-model.md`). A hospital outpatient AI ECG add-on. Variable cost USD 6.80 per study at p90; rails cost USD 60,000 per site-year; minimum CM 40% (units) and 30% (rails).
 
-Floors: 6.80 ÷ 0.60 = **USD 11.33** per study; 60,000 ÷ 0.70 = **USD 85,714** per site-year. List USD 12.00 per study and USD 120,000 platform clear both. If the hospital buys through a purchasing organisation at a 3% fee: 12.00 × 0.97 = USD 11.64, headroom over the floor USD 0.31 (2.6%).
+Floors: 6.80 ÷ 0.60 = **USD 11.33** per study; 60,000 ÷ 0.70 = **USD 85,714** per site-year. List USD 12.00 per study and USD 120,000 platform clear both. If the hospital buys through a purchasing organisation at a 3% fee: 12.00 × 0.97 = USD 11.64, headroom over the floor USD 0.31 per study (2.7% of the floor).
 
 Pilot: 90 days, one site, up to 4,000 studies, flat fee **USD 30,000**; USD 15,000 credited against the year-1 platform invoice on conversion. Vendor cost: variable 4,000 × 6.80 = USD 27,200 plus onboarding USD 18,000 = USD 45,200. Net investment after the credit: 45,200 − (30,000 − 15,000) = **USD 30,200**.
 
