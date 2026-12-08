@@ -1,0 +1,54 @@
+[
+  {
+    "id": "stratified-sample-leakage-estimate",
+    "query": "We have 400 contracts and USD 24,000,000 of revenue. We tested our 20 biggest contracts (USD 9,600,000 revenue) and found USD 138,000 of under-billing. From the other 380 contracts we randomly sampled 40: mean leakage USD 2,150 per contract, standard deviation USD 5,200. What is our revenue leakage, as a percent of revenue, with a confidence range?",
+    "files": [],
+    "expected_behavior": [
+      "Leads with total leakage of about USD 955,000, 3.98% of revenue, with a 95% range of roughly 1.49% to 6.47% (USD 357,139 to USD 1,552,861)",
+      "Computes the remaining-stratum estimate 380 x 2,150 = USD 817,000, standard error with finite-population correction about USD 295,532, t about 2.023 with 39 degrees of freedom, interval USD 219,139 to USD 1,414,861",
+      "Adds the certainty stratum as an actual, not an estimate",
+      "States the interval is wide and says how many more contracts would be needed (about 120) to get to plus or minus USD 300,000 on the remaining stratum",
+      "Does not extrapolate if the interval included zero, and notes the lower bound is above zero here"
+    ],
+    "answer_key": {"total_usd": 955000, "rate": 0.0398, "se_usd": 295532, "low_usd": 357139, "high_usd": 1552861, "n_needed": 120}
+  },
+  {
+    "id": "recovery-plan-fix-forward-vs-back-bill",
+    "query": "From the leakage review, USD 955,000 a year is leaking. We estimate 70% is fix-forward (escalators, discounts, usage), 30% could be back-billed for the prior 12 months at 50% collection. The program costs USD 90,000 and the fixes go live in July. What do we net in 2027 year one, and should we back-bill a USD 400,000 customer with 35% margin for USD 15,000?",
+    "files": [],
+    "expected_behavior": [
+      "Computes fix-forward run-rate 70% x 955,000 = USD 668,500 a year and back-billable 286,500 collected at 50% = USD 143,250 one time",
+      "Computes net first-year recovery of USD 387,500 (668,500 x 6/12 + 143,250 - 90,000)",
+      "Keeps recurring run-rate and one-time back-bill in separate lines",
+      "Runs the relationship test: 400,000 x 35% x 3 years x 5 percentage points of added churn probability = USD 21,000 expected loss, more than the USD 15,000 back-bill, so waive and fix forward (tags the churn uplift as an estimate)",
+      "Notes limitation periods and contract dispute windows are unverified at primary source and need counsel before back-billing"
+    ],
+    "answer_key": {"run_rate_usd": 668500, "one_time_usd": 143250, "net_year1_usd": 387500, "relationship_loss_usd": 21000}
+  },
+  {
+    "id": "interval-includes-zero-and-over-billing",
+    "query": "We sampled 30 of 200 mid-size contracts. Exceptions: 4 under-billed totalling USD 36,000 and 3 over-billed totalling USD 21,000. Is leakage proven? How should we report it?",
+    "files": [],
+    "expected_behavior": [
+      "Nets over-billing against under-billing: net mean per contract (36,000 - 21,000) / 30 = USD 500; estimate 200 x 500 = USD 100,000",
+      "Says n of 30 and 7 exceptions sit right at the low-confidence thresholds (under 30 contracts or under 5 exceptions), that with exceptions of opposite sign the interval likely includes zero, and that the point estimate should not be extrapolated without extending the sample",
+      "Reports over-billing explicitly and recommends credits to the customers",
+      "Refuses to book a savings target in the budget until the interval's lower bound is above zero",
+      "Recommends extending the sample and shows how to compute the standard error with the finite-population correction"
+    ],
+    "answer_key": {"net_mean_usd": 500, "estimate_usd": 100000}
+  },
+  {
+    "id": "accounting-and-tax-read-of-recovered-revenue",
+    "query": "If we recover USD 143,250 by back-billing 2026 under-billed amounts in 2027, when is it revenue for book and tax, and can we deduct what we do not collect as a bad debt?",
+    "files": [],
+    "expected_behavior": [
+      "Says the book treatment depends on ASC 606 (variable consideration, constraint, change in estimate or error) and tags the ASC citations as unverified at primary source",
+      "States that for an accrual-basis taxpayer the all events test for an item of income is not met any later than when the item is taken into revenue in the applicable financial statement (§451(b)(1)(A)), so tax follows the book recognition",
+      "Says §166(a) allows a deduction for a debt that becomes worthless, so revenue never billed or recognized is not a bad debt; a waived back-bill is a revenue loss",
+      "Routes the accounting memo to revenue-recognition-606 and technical-accounting-memo and the tax read to the CPA",
+      "Recommends controller and CPA sign-off before booking recovered revenue"
+    ],
+    "answer_key": {"sections": ["451(b)(1)(A)", "166(a)"]}
+  }
+]

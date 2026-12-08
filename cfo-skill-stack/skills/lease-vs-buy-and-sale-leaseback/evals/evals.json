@@ -1,0 +1,56 @@
+[
+  {
+    "id": "usd-400k-equipment-lease-vs-buy",
+    "query": "We are buying a USD 400,000 machine in December 2026. Lessor quotes 5 annual payments of USD 76,000 in advance; the bank would lend 100% at 7.5% over 5 years. Tax rate 25%, 7-year MACRS property, expected residual USD 100,000 after 5 years. Is it better to lease or buy?",
+    "files": [],
+    "expected_behavior": [
+      "Discounts at the after-tax cost of debt 5.625% (7.5% x 0.75), not the equity hurdle",
+      "Uses 100% bonus depreciation for property acquired after 19 January 2025 and puts the USD 100,000 tax shield at year 1",
+      "Reports buy NPV cost USD 248,279 and lease NPV cost USD 260,767, a buy advantage of about USD 12,488",
+      "Shows borrow-to-buy equals buy-cash NPV at the discount rate (financing neutrality)",
+      "Gives the breakeven residual of about USD 78,109 below which leasing wins",
+      "Says the lease passes the ASC 842 operating tests on the numbers (PV 82.6% of fair value, term 71.4% of life) but tags the ASC thresholds as unverified at primary source",
+      "Notes without bonus depreciation the two routes are within about USD 1,932"
+    ],
+    "answer_key": {"after_tax_rate": 0.05625, "buy_npv_usd": -248279.12, "lease_npv_usd": -260767.19, "buy_advantage_usd": 12488.07, "breakeven_residual_usd": 78108.90, "pv_payments_pct_fv": 0.8264}
+  },
+  {
+    "id": "covenant-effect-hidden-debt",
+    "query": "Our credit agreement caps Debt/EBITDA at 2.25x. Debt is USD 6,000,000 and EBITDA USD 3,000,000. If we do the USD 400,000 equipment purchase as an operating lease with USD 76,000 annual rent instead of a loan, are we safe?",
+    "files": [],
+    "expected_behavior": [
+      "Computes base 2.000x; loan route 6,400,000 / 3,000,000 = 2.133x; operating lease with liability excluded 6,000,000 / 2,924,000 = 2.052x; operating lease with the USD 254,548.80 liability counted 2.139x",
+      "Says the answer depends on the credit agreement definition of Indebtedness and whether GAAP is frozen, and asks to read it",
+      "Points out the headroom gained by the lease label is about 0.087x and is bought at a present-value cost of about USD 12,488",
+      "Refuses to recommend the lease solely to manage the ratio and shows the all-in ratio",
+      "Routes covenant tracking to covenant-compliance-tracker and classification to technical-accounting-memo"
+    ],
+    "answer_key": {"base": 2.0, "loan": 2.133, "op_lease_excluded": 2.052, "op_lease_included": 2.139, "lease_liability_day1_usd": 254548.80}
+  },
+  {
+    "id": "sale-leaseback-failed-sale-and-recapture",
+    "query": "We bought a machine two years ago for USD 400,000 and expensed it with bonus depreciation. It is worth USD 360,000 now (book NBV USD 280,000). A buyer offers to purchase it for USD 360,000 and lease it back 36 months at USD 6,900 a month, with an option to repurchase at fair value then (about USD 180,000). Fees are USD 6,000. Tax rate 25%. What do we really net and what does the money cost?",
+    "files": [],
+    "expected_behavior": [
+      "Says tax basis is zero so section 1245 recapture makes the whole USD 360,000 ordinary income, tax USD 90,000, net cash USD 264,000 (354,000 - 90,000)",
+      "Computes the implied pre-tax cost of the leaseback at about 9.07% nominal (9.46% effective) before the recapture tax and compares it with a 7.5% secured loan",
+      "Runs the ASC 842-40 failed-sale screen: a finance leaseback or a repurchase option not at fair value fails the sale and makes the proceeds a liability; tags ASC citations as unverified at primary source",
+      "Recommends borrowing against the asset unless the covenant or collateral position forces the sale, and states the trigger",
+      "Notes the book gain would be USD 80,000 only if the sale qualifies"
+    ],
+    "answer_key": {"net_proceeds_before_tax_usd": 354000, "recapture_tax_usd": 90000, "net_cash_usd": 264000, "implied_rate_nominal": 0.0907, "implied_rate_effective": 0.0946}
+  },
+  {
+    "id": "no-taxable-income-flips-answer",
+    "query": "Same USD 400,000 machine, but we have a USD 900,000 NOL carryforward and expect taxable income of about USD 50,000 for 2026. Does bonus depreciation still make buying better than leasing?",
+    "files": [],
+    "expected_behavior": [
+      "Says the section 179 deduction is limited to taxable income from the active conduct of a trade or business and bonus depreciation would deepen the NOL rather than reduce current tax",
+      "Removes or discounts the year-1 tax shield in the buy case and re-ranks; shows that the lease advantage reverses or narrows",
+      "Notes bonus depreciation applies by default and an election out is available, and routes the election to fixed-asset-tax-depreciation",
+      "Flags state conformity as an input and tags it unverified at primary source",
+      "Recommends rerunning the model with the actual tax rate path and states the trigger"
+    ],
+    "answer_key": {"s179_limited_by_taxable_income": true, "bonus_default": true}
+  }
+]

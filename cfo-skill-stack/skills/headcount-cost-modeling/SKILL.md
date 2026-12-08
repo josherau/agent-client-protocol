@@ -79,7 +79,7 @@ Added 2026-12-08 from the tax strategy atlas (entries 25-26, Ops 2.1 and 2.2; qu
 | Cafeteria plan (pre-tax premiums, FSA) | §125 | Health FSA USD 3,400, carryover USD 680 (Rev. Proc. 2025-32 §4) | Employees; not >2% S shareholders or partners | CORE |
 | HSA with an HDHP | §223 | USD 4,400 self-only / USD 8,750 family; HDHP minimum deductible USD 1,700 / USD 3,400 (Rev. Proc. 2025-19) | Employees in an HDHP | CORE |
 | ICHRA (individual-market premiums by class) | Reg. §54.9802-4 | No dollar cap; same terms within a class, notice required | Employers of any size | PLANNING (class design) |
-| QSEHRA | See atlas 2.1 | 2026 caps not verified [unverified at primary source: Rev. Proc. 2025-25 figures not located] | Small employers with no group plan | CORE |
+| QSEHRA | See atlas 2.1 | 2026 cap USD 6,450 self-only / USD 13,100 family per year (Rev. Proc. 2025-32 §4.63: "cannot exceed $6,450 ($13,100 for family coverage)") | Small employers with no group plan | CORE |
 | >2% S shareholder health insurance | §162(l); Notice 2008-1 | Premium in W-2 Box 1, not FICA wages; deducted on the 1040 | >2% S owners, self-employed | CORE; AVOID if reimbursed outside the Notice 2008-1 mechanics |
 | Dependent care assistance | §129 | USD 7,500 (USD 3,750 MFS) (§129, as raised by OBBBA) | Employees; owner share limits apply | CORE |
 | Educational assistance incl. student loans | §127 | USD 5,250; indexed only after 2026 (§127) | Employees; owner share limits apply | CORE |

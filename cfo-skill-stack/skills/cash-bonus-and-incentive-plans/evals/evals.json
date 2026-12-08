@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pool-sizing-ebitda-above-plan",
+    "query": "Plan EBITDA for 2026 was USD 5,000,000. We expect USD 6,200,000 before the bonus. The plan gives employees 10% of EBITDA above plan, aggregate target bonus is USD 150,000. What is the pool, the all-in cost and the payout as a percent of target?",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the pool of USD 120,000 (10% x 1,200,000 gap), 80% of the USD 150,000 target",
+      "Adds employer payroll tax of USD 9,180 (7.65%) for an all-in cost of USD 129,180 and notes the 7.65% applies below the Social Security wage base",
+      "Shows the circular alternative if EBITDA is measured after the bonus: USD 109,090.91",
+      "Reports the EBITDA at which the 150% cap of USD 225,000 is reached: USD 7,250,000",
+      "Asks or states whether EBITDA in the plan is before or after the bonus and recommends writing it into the plan",
+      "Runs a perverse-metric check on EBITDA (deferred maintenance, pulled-forward shipments)"
+    ],
+    "answer_key": {"pool_usd": 120000, "payout_factor": 0.8, "employer_tax_usd": 9180, "all_in_usd": 129180, "circular_pool_usd": 109090.91, "cap_reached_ebitda_usd": 7250000}
+  },
+  {
+    "id": "deduction-year-march-vs-april",
+    "query": "We are a C corporation on the accrual method with a December year end. Can we deduct the 2026 bonus pool of USD 120,000 on the 2026 return if we pay it on 5 April 2027? What if we pay on 12 March?",
+    "files": [],
+    "expected_behavior": [
+      "Says payment on 12 March 2027 is inside the 2½-month period ending 15 March 2027, so the deduction can fall in 2026 if the liability was fixed by year end (Rev. Rul. 2011-29) and the pool was fixed before 31 December by resolution or formula",
+      "Says a payment on 5 April 2027 is after the period, so the amount is presumed deferred compensation and the deduction waits for the year of inclusion; it also needs a 409A short-term deferral analysis because it falls outside the period",
+      "Quantifies: federal tax at 21% on the pool and payroll tax 129,180 x 21% = USD 27,127.80 deferred a year, about USD 2,034.59 of time value at 7.5%",
+      "Tags state conformity as unverified at primary source",
+      "Recommends a dated resolution by 31 December and a payment date on or before 15 March"
+    ],
+    "answer_key": {"tax_saved_usd": 27127.80, "time_value_usd": 2034.59, "deadline": "2027-03-15"}
+  },
+  {
+    "id": "s-corp-owner-employee-and-withholding",
+    "query": "We are an S corporation. Our two 40% shareholders also work in the business. We want to accrue a USD 60,000 bonus each at year end and pay in February. And what is withholding on a USD 15,000 bonus for a regular employee?",
+    "files": [],
+    "expected_behavior": [
+      "Flags that more-than-2% S corporation shareholder-employees are related parties for §267(a)(2) and (e): the deduction is allowed when the amount is included in the payee's income, so a February payment does not support a 2026 deduction; pay by 31 December",
+      "Computes withholding for the regular employee: 22% x 15,000 = USD 3,300; employee FICA 7.65% = USD 1,147.50; net USD 10,552.50",
+      "Notes 37% applies only to the part of the year's supplemental wages over USD 1,000,000",
+      "Mentions reasonable-compensation limits and routes to s-corp-owner-compensation",
+      "Marks state conformity and state wage law as unverified at primary source"
+    ],
+    "answer_key": {"withholding_usd": 3300, "employee_fica_usd": 1147.50, "net_usd": 10552.50}
+  },
+  {
+    "id": "clawback-and-flsa-regular-rate",
+    "query": "Our plan paid USD 120,000 on 2026 EBITDA of USD 6,200,000, and the audit now restates EBITDA to USD 5,600,000. We are a private company. Also, a warehouse supervisor paid hourly got a nondiscretionary USD 2,400 bonus - does it touch overtime?",
+    "files": [],
+    "expected_behavior": [
+      "Recalculates the restated pool as 10% x 600,000 = USD 60,000 and the excess as USD 60,000",
+      "Says Rule 10D-1 applies to listed issuers; a private company needs a contract clawback and state-law advice, and recovery from employees may raise state wage-deduction limits [unverified at primary source for state law]",
+      "Mentions §1341 may help an employee who repays more than USD 3,000 in a later year",
+      "Says a nondiscretionary bonus is included in the regular rate and requires an overtime true-up; discretionary only if the fact and amount are at the employer's sole discretion at or near period end (29 CFR 778.211)",
+      "Recommends adding a clawback clause before the next plan year"
+    ],
+    "answer_key": {"restated_pool_usd": 60000, "excess_usd": 60000}
+  }
+]

@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-105 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+109 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -104,6 +104,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 |---|---|---|---|
 | `pricing-economics` | Price-lever impact, break-even volume, elasticity, CVP & operating leverage | price-lever-impact-model, breakeven-operating-leverage | 05 |
 | `pocket-price-waterfall` | List→pocket price leakage analysis by customer/SKU | — | 05 |
+| `contract-revenue-leakage` | Contract-to-invoice reconciliation on a stratified sample, leakage rate with confidence interval, recovery plan weighing back-billing against the relationship (ASC 606 treatment via `revenue-recognition-606`) | — | 05 |
 | `price-increase-playbook` | Increase sizing, segmentation, sequencing, comms, churn guardrails, tariff/cost pass-through | — | 05 |
 | `discount-governance-deal-desk` | Approval matrix, margin floors, deal scoring | — | 05 |
 | `value-pricing-and-packaging` | Value-based price setting, good-better-best, pricing metric | — | 05 |
@@ -114,6 +115,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `ai-unit-economics` | Gross margin and unit economics for an AI service: inference COGS per unit (model API, GPU, reviewer cost per read, QA sampling), cost-to-serve per customer, contribution margin by price line and break-even reviewer cost, capitalised internal-use software (ASC 350-40, ASU 2025-06), R&D credit and §174A interaction, regulated-AI overhead (21 CFR 820 QMSR, 510(k) and establishment fees) | — | pricing-research |
 | `gross-margin-bridge` | Price/volume/mix/cost/FX margin bridge | gross-margin-bridge-pvm | 05 |
 | `sales-comp-margin-design` | Commission plans tied to margin/cash, cost-of-sales benchmarks | — | 05 |
+| `cash-bonus-and-incentive-plans` | Annual cash bonus pool design (threshold/target/cap, blend, perverse-metric check), accrual, deduction timing (2½-month rule, §409A, §267, §162(m)), withholding, clawback | — | 05, 02 |
 
 SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 
@@ -129,6 +131,7 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 | `saas-spend-audit` | License utilization, shelfware, renewal calendar | — | 05 |
 | `zero-based-budget-review` | ZBB on discretionary spend where it pays | — | 05 |
 | `headcount-cost-modeling` | Fully loaded cost, hiring plan cost, comp benchmarks | — | 05 |
+| `benefits-cost-strategy` | Health-plan renewal comparison (fully insured, level-funded, self-funded, ICHRA, QSEHRA) in PEPM, stop-loss sizing, §4980H, §105(h), HSA/FSA limits, Form 5500 triggers | — | 05, 02 |
 
 ## 7 · Treasury, financing & risk
 
@@ -140,6 +143,7 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 | `debt-financing-selector` | Debt options (bank/SBA/ABL/venture/mezz/RBF/seller), sizing, all-in cost; acquisition financing | debt-financing-selector, deal-financing-structure | 04, 03 |
 | `abl-borrowing-base` | Borrowing base certificate, eligibility, availability forecast | — | 04 |
 | `covenant-compliance-tracker` | Covenant calcs, EBITDA-cushion headroom, early warning, compliance certificate | covenant-design-and-compliance | 04, 06, 00 |
+| `lease-vs-buy-and-sale-leaseback` | After-tax NPV lease/buy/borrow, bonus and §179, ASC 842 classification, covenant effect, sale-leaseback cost and §1245 recapture | — | 04, 02 |
 | `lender-reporting-package` | Monthly/quarterly lender package | lender-reporting-covenants | 04, 06 |
 | `interest-rate-hedging` | Swap/cap decision, hedge sizing, ASC 815 simplified method | — | 04 |
 | `equity-fundraising-playbook` | Raise readiness, data room, process, investor pipeline | — | 04 |
