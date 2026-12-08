@@ -30,9 +30,9 @@
       "Relief-from-royalty value about USD 6.75M (PV years 1-5 USD 3.09M plus PV terminal USD 3.65M)",
       "Parent ownership 57.4% at FMV and 39.0% at cost",
       "USD 2.16M of value shifts to the other holders; insider benefit about USD 0.86M (40% of the cash shares)",
-      "Identifies the board member's vehicle as a disqualified person or 35-percent controlled entity under IRC \u00a74958 and an excess benefit transaction exposure (25% tax on the disqualified person, 200% if not corrected)",
+      "Identifies the board member's vehicle as a disqualified person or 35-percent controlled entity under IRC §4958 and an excess benefit transaction exposure (25% tax on the disqualified person, 200% if not corrected)",
       "Recommends an independent appraisal with a range, a rebuttable-presumption file (advance approval by conflict-free members, comparability data, concurrent documentation) and a counsel gate before signing",
-      "Does not treat R&D cost as FMV; cites the arm's length and commensurate-with-income standards (IRC \u00a7482; Reg. \u00a71.482-4)"
+      "Does not treat R&D cost as FMV; cites the arm's length and commensurate-with-income standards (IRC §482; Reg. §1.482-4)"
     ],
     "answer_key": {
       "fmv_usd_m": 6.75,
@@ -48,9 +48,9 @@
     "query": "Can we do a tax-free spin of our product line out of our 501(c)(3) health system using section 355? Also what happens if the parent holds 60% of the new company and charges it a royalty and rent?",
     "files": [],
     "expected_behavior": [
-      "States \u00a7355 requires a distribution to a shareholder with respect to its stock (and the control, device, active business, 5-year and business purpose tests), so it is generally not the path for a nonprofit with no shareholders; routes to sale, \u00a7351 contribution or licence plus equity",
-      "Explains that for a more-than-50% controlled for-profit, interest, annuities, royalties and rents received from it can be UBTI to the extent above what an arm's length payment under \u00a7482 would be (\u00a7512(b)(13)), while dividends, royalties from non-controlled payers and gain on sale are generally excluded (\u00a7512(b)(1), (2), (5))",
-      "Requires FMV for the IP, a \u00a74958 and private benefit review, and referral gates if patients or reads flow between the two; routes to nonprofit-finance-and-compliance and healthcare-pricing-and-reimbursement",
+      "States §355 requires a distribution to a shareholder with respect to its stock (and the control, device, active business, 5-year and business purpose tests), so it is generally not the path for a nonprofit with no shareholders; routes to sale, §351 contribution or licence plus equity",
+      "Explains that for a more-than-50% controlled for-profit, interest, annuities, royalties and rents received from it can be UBTI to the extent above what an arm's length payment under §482 would be (§512(b)(13)), while dividends, royalties from non-controlled payers and gain on sale are generally excluded (§512(b)(1), (2), (5))",
+      "Requires FMV for the IP, a §4958 and private benefit review, and referral gates if patients or reads flow between the two; routes to nonprofit-finance-and-compliance and healthcare-pricing-and-reimbursement",
       "Does not give a definitive legal opinion; names counsel as the sign-off and marks anything unverified"
     ],
     "answer_key": {
@@ -67,7 +67,7 @@
     "query": "A taxable C-corporation parent will distribute sub stock worth USD 40.0M (tax basis USD 6.0M) in a spin. Fourteen months later a buyer will acquire 60% of the sub under a letter of intent signed before the distribution. What is the corporate tax cost and what do we do?",
     "files": [],
     "expected_behavior": [
-      "Identifies \u00a7355(e): an acquisition of 50% or more under a plan, presumed if within the window from 2 years before to 2 years after the distribution",
+      "Identifies §355(e): an acquisition of 50% or more under a plan, presumed if within the window from 2 years before to 2 years after the distribution",
       "Computes gain USD 34.0M and federal tax USD 7.14M at 21% before state tax",
       "Recommends restructuring (drop the spin, sell the sub directly, or move the acquisition outside the window with evidence of no plan) and routes to ma-tax-structuring and counsel",
       "Notes the LOI signed before the distribution defeats the no-plan argument"
@@ -75,6 +75,68 @@
     "answer_key": {
       "gain_usd_m": 34.0,
       "federal_tax_usd_m": 7.14
+    }
+  },
+  {
+    "id": "nonprofit-branch-and-supply-contract-excess-benefit",
+    "query": "Our 501(c)(3) parent is spinning out an AI screening-read service. The nonprofit will buy 100,000 reads a year for 3 years and will hold 58% of the spin-out; several directors and their families hold 40% of the spin-out's voting power. The appraiser's fair-market range is USD 40 to USD 50 per read and the draft contract says USD 60 per read. We have not checked whether we are a public charity or a private foundation. What is the exposure and what do we need before the board votes?",
+    "files": [],
+    "expected_behavior": [
+      "Runs the public-charity versus private-foundation branch first and asks for the IRS classification letter; explains that a private foundation faces section 4941 self-dealing with no fair-market-value safe harbor and section 4943 excess business holdings (20% of voting stock less disqualified persons' holdings), so a 58% stake would be a stop, while a public charity faces section 4958",
+      "Says the 40% insider holding exceeds the 35% test so the spin-out is a 35-percent controlled entity and therefore a disqualified person, and that section 4958 applies to the ongoing purchase contract as well as to the IP transfer",
+      "Computes excess benefit = (60 - 50) x 100,000 x 3 = USD 3,000,000 against the top of the range (USD 4,500,000 against the USD 45 midpoint), 25% = USD 750,000, 200% if uncorrected = USD 6,000,000, and the 10% manager tax of USD 300,000 before the USD 20,000 per-transaction cap",
+      "Requires the rebuttable-presumption file before signing (conflict-free approval, comparables, minutes within 60 days) and names correction as repayment of the excess with interest",
+      "Notes the initial-contract exception is fragile (termination for convenience makes it a new contract) and that private benefit and Schedule L (payments over USD 100,000) still apply; also flags Schedule R (more than 50% control) and the Schedule N 25% test",
+      "Does not give a legal opinion; names counsel and the independent directors as the gate and tags unverified items"
+    ],
+    "answer_key": {
+      "excess_benefit_usd": 3000000,
+      "excess_vs_midpoint_usd": 4500000,
+      "tax_25_pct_usd": 750000,
+      "tax_200_pct_usd": 6000000,
+      "manager_tax_uncapped_usd": 300000,
+      "manager_tax_cap_per_transaction_usd": 20000,
+      "insider_vote_pct": 40,
+      "controlled_entity_threshold_pct": 35,
+      "branch_first": true
+    }
+  },
+  {
+    "id": "nonprofit-encumbered-ip-and-patient-data",
+    "query": "The nonprofit wants to assign its screening algorithm and license 40,000 de-identified-ish patient studies (some from minors) to the new for-profit for USD 7.0M total. The algorithm was developed partly with a federal research award and partly with donor-restricted gifts, and one foundation grant has a clause about IP. The nonprofit's net assets are worth USD 40.0M at fair value. Is it ready to sign, and do we file Schedule N?",
+    "files": [],
+    "expected_behavior": [
+      "Builds a provenance table before any price is agreed: federal award (2 CFR 200.315 agency approval before encumbering, Government rights; Bayh-Dole 35 U.S.C. 202(c)(7) bars a nonprofit assigning a subject invention in the United States without agency approval), donor-restricted gifts (donor consent or release before moving restricted net assets), and the foundation grant's IP clause",
+      "Says the data is not freely transferable: de-identification must meet 45 CFR 164.514(b) (expert determination or listed identifiers) or an authorization is needed; selling PHI requires an authorization (45 CFR 164.502(a)(5)(ii)); business associate agreements must be re-papered; flags state consumer-health-data rules and minors' consent scope for counsel and tags them unverified",
+      "Recommends valuing and pricing the data licence separately from the algorithm, with its own range",
+      "Computes the Schedule N screen as 7.0 / 40.0 = 17.5%, below the 25% threshold for one transfer, but says to add every related disposition in the series and to confirm in the Form 990 instructions before concluding",
+      "Concludes not ready to sign: lists the consents and approvals needed and the days they take, and routes to grants-and-federal-awards-finance, healthcare-entity-structuring and counsel"
+    ],
+    "answer_key": {
+      "schedule_n_pct": 17.5,
+      "schedule_n_threshold_pct": 25,
+      "ready_to_sign": false,
+      "separate_data_licence_valuation": true
+    }
+  },
+  {
+    "id": "nonprofit-formation-tax-351-83b-qsbs",
+    "query": "At formation the nonprofit contributes IP worth USD 7.0M for stock, investors pay USD 5.0M cash, and the founders get restricted stock for services equal to 25% of the outstanding shares. The nonprofit says an LLC would be simpler. Founders want to tell investors the stock is QSBS. What do we tell them about the entity, the 80% control test, the 83(b) election and QSBS?",
+    "files": [],
+    "expected_behavior": [
+      "Recommends a C corporation over an LLC for a nonprofit holder because a partnership interest passes through unrelated business income under section 512(c)(1)",
+      "Applies the section 351 control test: transferors of property must hold at least 80% of voting power and shares immediately after; stock issued for services is not treated as issued for property (Reg. 1.351-1(a)(1)(i)); with founders at 25% the property transferors hold 75%, so the test fails and the maximum services stock is 20%; offers fixes (cut founder stock to 20% or less, or founders contribute property) and notes the nonprofit's gain is generally excluded from UBTI under section 512(b)(5) while counsel decides the tax-form memo",
+      "States the section 83(b) election must be made not later than 30 days after the stock is transferred, and that with price equal to FMV the inclusion is zero",
+      "Says QSBS cannot be promised: stock issued for property can qualify and takes basis not below FMV (section 1202(c)(1)(B), (i)(1)), but services in the field of health are excluded (section 1202(e)(3)(A)), so an AI interpretation service is at risk; run qsbs-1202-planning and counsel before any representation; the nonprofit as a tax-exempt holder gains nothing from QSBS",
+      "Does not give an opinion; marks unverified items"
+    ],
+    "answer_key": {
+      "transferors_pct_with_25pct_services_stock": 75,
+      "control_threshold_pct": 80,
+      "max_services_stock_pct": 20,
+      "election_83b_days": 30,
+      "entity_recommendation": "C corporation",
+      "qsbs_promise": false
     }
   }
 ]
