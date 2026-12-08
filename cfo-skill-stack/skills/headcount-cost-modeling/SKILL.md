@@ -69,6 +69,26 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to hiring
 8. **Variance analysis** vs register: rate (pay change), volume (FTE), mix (role/level), overtime, benefits, taxes. *Check:* variance components sum to total variance.
 9. **Scenarios:** base; hiring freeze; delayed starts by 1-3 months; benefit renewal +10%; merit 0/3/5%. Link outputs to `scenario-stress-test` and `cash-flow-model-builder`. Present as `proposed`; no offer, pay change, or contractor engagement is made without approval. Run `deliverable-tieout-review` before the plan goes to the board or lender.
 
+### Tax-advantaged benefits menu (2026)
+
+Added 2026-12-08 from the tax strategy atlas (entries 25-26, Ops 2.1 and 2.2; quotes verified in `resources/tax-strategy-atlas/_work/claims-1.jsonl`). Use it in step 2 when choosing what goes into the loaded cost: a pre-tax benefit costs the company the same cash as wages but buys more after-tax value for the employee, and pre-tax payroll deductions under §125 also cut employer FICA.
+
+| Benefit | IRC | 2026 limit (cite) | Who can use it | Tier |
+|---|---|---|---|---|
+| Employer health coverage and reimbursements | §106, §105 | No cap | Employees | CORE |
+| Cafeteria plan (pre-tax premiums, FSA) | §125 | Health FSA USD 3,400, carryover USD 680 (Rev. Proc. 2025-32 §4) | Employees; not >2% S shareholders or partners | CORE |
+| HSA with an HDHP | §223 | USD 4,400 self-only / USD 8,750 family; HDHP minimum deductible USD 1,700 / USD 3,400 (Rev. Proc. 2025-19) | Employees in an HDHP | CORE |
+| ICHRA (individual-market premiums by class) | Reg. §54.9802-4 | No dollar cap; same terms within a class, notice required | Employers of any size | PLANNING (class design) |
+| QSEHRA | See atlas 2.1 | 2026 caps not verified [unverified at primary source: Rev. Proc. 2025-25 figures not located] | Small employers with no group plan | CORE |
+| >2% S shareholder health insurance | §162(l); Notice 2008-1 | Premium in W-2 Box 1, not FICA wages; deducted on the 1040 | >2% S owners, self-employed | CORE; AVOID if reimbursed outside the Notice 2008-1 mechanics |
+| Dependent care assistance | §129 | USD 7,500 (USD 3,750 MFS) (§129, as raised by OBBBA) | Employees; owner share limits apply | CORE |
+| Educational assistance incl. student loans | §127 | USD 5,250; indexed only after 2026 (§127) | Employees; owner share limits apply | CORE |
+| Transit and parking | §132(f) | USD 340/month each (Rev. Proc. 2025-32 §4.16) | Employees; employer deduction disallowed (§274(a)(4)) [unverified at primary source] | CORE |
+
+- **Worked examples [Calc].** Non-owner employee at 22% receives USD 5,250 of §127 tuition: employee saves 5,250 × (22% + 7.65%) = USD 1,556.63; employer saves 5,250 × 7.65% = USD 401.63. Owner-employee at 35% funds a family HSA to USD 8,750: USD 3,062.50 of income tax saved; payroll-tax saving applies only to non-owners, because >2% shareholders cannot use §125.
+- **Traps.** >2% S shareholders and partners cannot use §125; §127 and §129 benefits to owners are limited by concentration tests [unverified at primary source: §127(b)(3), §129(d)(4) not quoted]; every plan needs a written document and nondiscrimination testing.
+- Spotted by `tax-strategy-lens` (trigger "health plan design", "fringe and education benefits"); owner-specific items execute in `s-corp-owner-compensation`, payroll reporting in `payroll-tax-compliance`, retirement plans in `retirement-plan-tax-design`.
+
 ## Decision rules & thresholds
 
 | Condition | Action |

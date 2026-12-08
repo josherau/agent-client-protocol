@@ -76,6 +76,17 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
    *Check:* plan document and resolution exist; one sample reimbursement traced to its substantiation.
 8. **Document and calendar.** Minutes record the analysis; payroll runs on a regular schedule (not a year-end true-up lump if avoidable); annual review in Q4. *Check:* board minutes dated before the first affected pay date; Form 1125-E (officer compensation; required when total receipts are USD 500,000 or more, per the Form 1120-S and Form 1125-E instructions) matches W-2.
 
+### Augusta Rule: renting the owner's home to the company (IRC §280A(g))
+
+Added 2026-12-08 from the tax strategy atlas (entry 9, Ops "Augusta Rule"; quotes verified in `resources/tax-strategy-atlas/_work/claims-1.jsonl`). Spotted by `tax-strategy-lens`; executed here because it sits beside owner pay and the accountable plan.
+
+- **Rule.** If a dwelling unit used as a residence is "actually rented for less than 15 days during the taxable year," the rental income "shall not be included in the gross income" of the owner (§280A(g)(2)) and no rental deduction is allowed to the owner (§280A(g)(1)). The company deducts fair market rent as a §162(a)(3) rental payment. No dollar cap; the 15th rental day (to anyone, not only the company) loses the exclusion for the whole year.
+- **Worked example [Calc].** 12 days of board and planning meetings at a documented comparable venue rate of USD 1,500/day: the S corp deducts USD 18,000, the owner excludes USD 18,000; at a 37% pass-through rate the saving is USD 6,660, with no payroll tax because it is rent, not wages.
+- **Substantiation file (before the first meeting).** Written rental agreement with the company; agendas, attendee lists and minutes per day; calendar of dates and hours; three local comparable-venue quotes for the same use; invoice and payment from the company's own account; a log showing fewer than 15 rental days across all renters.
+- **Tier.** PLANNING; AGGRESSIVE if the rent is not supported by comparables or the meetings lack business substance. Read *Sinopoli v. Commissioner*, T.C. Memo. 2023-105, before relying on an S corporation Augusta position [unverified at primary source: opinion text not reached, so the holding is not characterized here].
+- **Interactions.** No double dip with a home-office deduction or accountable-plan reimbursement for the same space and days (step 7); the rent reduces the S corp's ordinary income and therefore QBI (`qbi-199a-planning`); exam risk is correlated with the reasonable-comp position, so rate them together (step 4).
+- *Check:* days ≤ 14 for the year across all renters; rent per day ≤ the median comparable quote; minutes exist for every day billed.
+
 ### Escalate to CPA or counsel before proceeding
 
 - Any open year where the owner W-2 was USD 0 or below the 25th percentile: amended 941s, Form 8919 and penalty exposure need counsel [unverified at primary source: Form 8919 instructions not retrieved]; do not self-correct by a year-end bonus alone.

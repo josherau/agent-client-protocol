@@ -57,7 +57,8 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | Request pattern | Chain (→ = then) |
 |---|---|
 | "Should we…", "pressure-test this", "what am I missing", "CFO view on" | `cfo-operating-doctrine` (Full) → skills for each lens that fires → `deliverable-tieout-review` if the answer goes outside |
-| "After-tax answer / tax angle on a strategic decision" | `tax-strategy-lens` **(in build)**; until live → `tax-planning-meeting` or the specific tax skill |
+| "After-tax answer / tax angle on a strategic decision" | `tax-strategy-lens` → the executing tax skill it names |
+| "What tax levers does this open?" / "Is this tax strategy worth it?" / "Is this legit?" / promoter pitch / quarterly tax question review | `tax-strategy-lens` (trigger map, materiality screen, risk ladder; never-list items → `tax-controversy-and-risk`) |
 | "Board meeting / board pack" | `close:close` status check → `advisory:flux` → `fpa-analyst` (forecast) → `covenant-compliance-tracker` (if debt) → `kpi-architecture` (if no KPI dictionary) → `board-pack-builder` → `deliverable-tieout-review` |
 | "Investor update" | `fpa-analyst` → `investor-update-writer` → `deliverable-tieout-review` |
 | "Lender package / covenant / compliance cert" | `covenant-compliance-tracker` → `abl-borrowing-base` (if ABL) → `lender-reporting-package` → `deliverable-tieout-review` |
@@ -92,14 +93,14 @@ At Standard depth, run a lens only where it could change the answer; at Full dep
 
 | Signal in the request or the chain's output | Lens | Add to the chain |
 |---|---|---|
-| Pass-through entity; change to taxable income, distributions, entity, owner pay, deal structure, state footprint; an election or year-end window | Tax | `tax-strategy-lens` **(in build)**; until it ships, the matching tax skill (`tax-planning-meeting`, `ma-tax-structuring`, `entity-selection-conversion`, `ptet-salt-planning`, `qsbs-1202-planning`, `s-corp-owner-compensation`, `state-income-tax-nexus`) |
+| Pass-through entity; change to taxable income, distributions, entity, owner pay, deal structure, state footprint; an election or year-end window | Tax | `tax-strategy-lens`, which routes to the matching tax skill (`tax-planning-meeting`, `ma-tax-structuring`, `entity-selection-conversion`, `ptet-salt-planning`, `qsbs-1202-planning`, `s-corp-owner-compensation`, `state-income-tax-nexus`) |
 | Price, discount, payment term, bundle, new offer, cost pass-through, contract win, cost-to-serve change | Value / pricing | `pricing-economics`, `value-pricing-and-packaging`, `pocket-price-waterfall`, `customer-product-profitability`, `ai-and-usage-based-pricing` (AI, usage or platform offer), `healthcare-pricing-and-reimbursement` (buyer bills a federal health programme) |
 | Growth, capex, M&A, hiring wave, distribution, new debt, term change; anything with a working-capital or covenant effect | Cash and capital | `cash-flow-model-builder`, `working-capital-diagnostic`, `scenario-stress-test`, `cost-of-capital`, `covenant-compliance-tracker` |
 | New process, system, payment flow, approval limit, hedge, counterparty, accounting-policy choice | Risk and controls | `internal-controls-design`, `payment-fraud-controls`, `erm-risk-register`, `technical-accounting-memo` |
 | Bonus, commission, KPI target, reorganization, cuts, key-person dependence | People and incentives | `sales-comp-margin-design`, `equity-incentive-design`, `kpi-architecture`, `headcount-cost-modeling` |
 | Board, lender, investor, buyer, auditor or employee audience; bad news; a decision someone else must approve | Stakeholder and communication | `board-pack-builder`, `lender-reporting-package`, `investor-update-writer`, `reporting-package-system` |
 
-`tax-strategy-lens` is a reserved name for a skill in build. Until its folder exists, route to the named tax skill and note "tax-strategy-lens not yet available" in the chain plan.
+`tax-strategy-lens` is live (dept 4B). It spots, sizes and tiers levers and names the executing skill; it does not compute a lever in depth. Chain it before the executing tax skill whenever the tax lens fires.
 
 ## Event programs
 

@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [cfo-operating-doctrine, client-context-setup, entity-selection-conversion, s-corp-owner-compensation, qsbs-1202-planning, ptet-salt-planning, qbi-199a-planning, rd-expensing-and-credit, fixed-asset-tax-depreciation, ma-tax-structuring, retirement-plan-tax-design, small-business:tax-season-organizer]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-strategy-lens, entity-selection-conversion, s-corp-owner-compensation, qsbs-1202-planning, ptet-salt-planning, qbi-199a-planning, rd-expensing-and-credit, fixed-asset-tax-depreciation, ma-tax-structuring, retirement-plan-tax-design, small-business:tax-season-organizer]
   feeds: [year-end-tax-close, tax-compliance-calendar, board-pack-builder, distributions-and-payout-policy, tax-controversy-and-risk]
 ---
 
@@ -73,7 +73,7 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
    - Estimated-tax position: C-corp required annual payment is the lesser of 100% of current-year tax or 100% of prior-year tax (§6655(d)(1)(B)); a large corporation (taxable income of USD 1M or more in any of the 3 preceding years, §6655(g)(2); Treas. Reg. §1.6655-4) must use 100% of current-year tax and may use prior-year tax only for the first installment (§6655(d)(2)); individuals pay the lesser of 90% of current-year tax or 100% of prior-year tax, 110% if prior-year AGI exceeds USD 150,000 (USD 75,000 MFS) (§6654(d)(1)(B)-(C)). Compute the Q4 payment due (12/15/2026 C-corp; 1/15/2027 owner) and the expected balance due.
    - Marginal rate for each owner: federal + state + the SALT-cap torpedo (48.1% effective federal rate in the MAGI band USD 505,000-606,333 when state tax exceeds the cap; see `ptet-salt-planning`).
    *Check:* baseline total tax reconciles to prior-year effective rate within an explainable bridge (income change × marginal rate). Unexplained gap >10% → re-check inputs.
-3. **Screen the menu.** For every lever below, answer: applicable? input present? deadline still reachable? Drop levers failing any test and list them in "Not evaluated" with the reason.
+3. **Build and screen the menu.** Call `tax-strategy-lens` first: run its trigger map against the year's events (CLIENT.md, GL, owner interview) and its strategic tax questions, and take its materiality screen and risk-ladder tier for each lever; add any lever it opens that is not in the table below. For every lever, answer: applicable? input present? deadline still reachable? Drop levers failing any test and list them in "Not evaluated" with the reason.
 4. **Quantify each surviving lever** with the formula in Formulas. For each: mechanism, authority, USD after-tax cash effect (current year and PV), cash needed now, cash cost of the underlying spend, deadline, risk rating, owner. Delegate the mechanics to the specialist skill and import its number; do not recompute a number the specialist owns.
 5. **Apply the economic-substance and spend filters.**
    - IRC §7701(o): both an objective (meaningful change in economic position) and a subjective (substantial non-tax purpose) prong. A strategy whose only motive is tax is removed.
@@ -86,6 +86,8 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 10. **Update estimates and schedule the January follow-up:** Q4 estimate amounts, true-up of PTET, retirement contribution deadlines (return due date), Form 3115 and election statements to attach to the return. Hand off to `year-end-tax-close` and `tax-compliance-calendar`.
 
 ## Strategy menu (call the specialist)
+
+Built from `tax-strategy-lens` (trigger map, materiality screen, risk ladder and never-list; the full lever list with IRC sections and executing skills is in its trigger map and in `resources/tax-strategy-atlas/INDEX.md`). The rows below are the year-end core; anything the lens tiers AVOID never enters the menu.
 
 | # | Lever | Specialist skill | Typical deadline | Default risk |
 |---|---|---|---|---|

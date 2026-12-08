@@ -455,7 +455,7 @@ Conventions used in every entry:
 
 ### 2.7 §45E small employer pension startup credit
 - **What it does:** Credit for the costs of establishing a retirement plan. VERIFIED: 50% of startup costs ("the small employer pension plan startup cost credit determined under this section for any taxable year is an amount equal to 50 perce[nt]") with a per-year cap of the greater of "(A) $500, or" the per-employee amount for non-highly compensated employees, up to $5,000 [unverified at primary source: per-employee amount, 3-year period and the 100-employee limit are in §45E(b)].
-- **Worked example:** 8-employee employer incurs $6,000 setup and administration cost. Credit = lesser of 50% x $6,000 = $3,000 and the cap of $5,000 = $3,000; the same costs remain deductible reduced by the credit (§280C) [arithmetic].
+- **Worked example:** 8-employee employer (all 8 are eligible non-highly-compensated employees) incurs $6,000 of qualified startup costs in year 1. Rate: 100%, not 50%, for employers with 50 or fewer employees (§45E(e)(4): "subsection (a) shall be applied by substituting "100 percent" for "50 percent""). Cap: greater of $500 or the lesser of $250 × 8 = $2,000 and $5,000, so $2,000 (§45E(b)(1)). Credit = lesser of 100% × $6,000 = $6,000 and $2,000 = **$2,000** per year for the first credit year and the 2 following years (§45E(b)(1)); the same costs are not deductible to the extent of the credit (§45E(e)(2)). A separate employer-contribution credit applies to contributions to a defined contribution plan (§45E(f)) [arithmetic; quotes verified at US Code release point 119-154].
 - **Risk tier:** CORE. **Stack skill:** gap.
 
 ---

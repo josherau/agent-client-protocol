@@ -73,6 +73,19 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to exit r
 9. **Model after-tax proceeds and the walk-away number.** Net = price − debt − banker, legal and QoE/tax fees − taxes − escrows and holdbacks. Taxes: federal long-term capital gain rate plus NIIT where applicable (NIIT may not apply to an active S-corp owner's gain on an active interest under IRC §1411), state, ordinary-income recapture in asset sales (§1245), installment treatment for notes and earnouts (§453). Structure choice goes to `ma-tax-structuring`. *Check:* walk-away EV = the price at which net proceeds equal the owner's target.
 10. **Post-signing readiness.** Hand peg and net debt to `closing-funds-flow-and-true-up`; plan transition (6-24 months consulting), management retention, and seller note or rollover documentation.
 
+### Pre-sale sequencing: charitable remainder trusts and gifts before a binding sale
+
+Added 2026-12-08 from the tax strategy atlas (entries 80 and 92, Capital "Charitable remainder trusts" and "Substance over form and the step transaction doctrine"; quotes verified in `resources/tax-strategy-atlas/_work/claims-2.jsonl`). Spotted by `tax-strategy-lens`; it belongs on the T-24 to T-12 timeline (step 4) because these options close when a sale becomes binding.
+
+- **CRT rule (§664).** A CRAT pays "not less than 5 percent nor more than 50 percent of the initial net fair market value" (§664(d)(1)(A)); a CRUT pays "a fixed percentage (which is not less than 5 percent nor more than 50 percent) of the net fair market value of its assets, valued annually" (§664(d)(2)(A)); the charity's remainder must be at least "10 percent of the initial net fair market value" (§664(d)(1)(D)). The trust sells without immediate tax; the donor is taxed as payouts arrive.
+- **Worked example [Calc].** Founder moves USD 5,000,000 of stock with USD 500,000 basis into a 5% CRUT before the sale: 4,500,000 × 23.8% = USD 1,071,000 of immediate capital gains tax avoided, deferred through payouts (year-1 payout USD 250,000). Charitable deduction = PV of the remainder (typically 20-40% of funding at these terms [Est]).
+- **Sequencing.** The common-law tests (binding commitment, mutual interdependence, end result) can collapse a gift or CRT funding into the sale; a "transaction" "includes any series of steps carried out as part of a plan" (Reg. §1.6011-4(b)(1)). Example from the atlas [Calc]: QSBS gifted to a non-grantor trust on Monday and sold under a binding agreement on Tuesday leaves the USD 1,190,000 tax on a USD 5,000,000 gain with the founder, plus a 20% penalty of USD 238,000 if disallowed. Fund the CRT or complete the gift before an LOI with exclusivity, record the independent reason for each step, and keep each step exposed to real risk. Funding after a binding sale triggers assignment of income (Rev. Rul. 78-197 line) [unverified at primary source: ruling not fetched].
+- **Never-list.** CRAT plus commercial annuity arrangements are a listed transaction effective July 9, 2026; certain CRT distributions (Reg. §1.643(a)-8) are listed and sales of CRT interests (Notice 2008-99) are a transaction of interest. A CRT that follows the §664(b) tier rules is unaffected.
+- **Substantiation file.** Trust instrument (IRS sample forms), qualified appraisal for non-traded stock (Form 8283), dated step plan showing no binding commitment at funding, annual Form 5227, trustee records.
+- **Tier.** PLANNING; CORE when funded with marketable securities before a binding sale; AGGRESSIVE when steps are compressed.
+- **Routing.** CRT drafting and estate work: counsel and `claude-for-financial-advisors:estate-and-tax-brief`; QSBS interaction (§1202 stock gifted to a CRT): `qsbs-1202-planning`; deal structure: `ma-tax-structuring`.
+- *Check:* funding date earlier than any LOI with exclusivity; appraisal dated within the funding window; payout and remainder tests computed.
+
 ## Decision rules & thresholds
 
 | Condition | Rule |

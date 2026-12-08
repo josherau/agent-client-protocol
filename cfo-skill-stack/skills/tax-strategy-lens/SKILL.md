@@ -8,14 +8,14 @@ description: >-
   and the stack skill that executes each lever. Asks the strategic tax questions in value order, screens levers for
   materiality against implementation and defense cost, and grades positions on a CORE / PLANNING / AGGRESSIVE / AVOID
   ladder with a never-list of listed transactions. Use for "tax angle on this", "after-tax answer", "what tax levers
-  does this open", "is this strategy worth it", "is this legit", "what should I be asking about tax". Not for the
+  does this open", "is this strategy worth it", "is this legit". Not for the
   year-end projection and menu (tax-planning-meeting), return prep (year-end-tax-close), or a lever's mechanics (the
   executing skill it routes to).
 metadata:
   as_of: 2026-12-08
   jurisdiction: US
   tax_year: 2026
-  depends_on: [cfo-operating-doctrine, client-context-setup, tax-planning-meeting, tax-controversy-and-risk, entity-selection-conversion, ma-tax-structuring, qsbs-1202-planning, ptet-salt-planning, s-corp-owner-compensation, fixed-asset-tax-depreciation, retirement-plan-tax-design, rd-expensing-and-credit, international-tax-compliance-basics]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-controversy-and-risk, entity-selection-conversion, ma-tax-structuring, qsbs-1202-planning, ptet-salt-planning, s-corp-owner-compensation, fixed-asset-tax-depreciation, retirement-plan-tax-design, rd-expensing-and-credit, international-tax-compliance-basics]
   feeds: [cfo-router, tax-planning-meeting, business-case-evaluator, holdco-capital-allocation, exit-readiness-program, debt-financing-selector, acquisition-strategy-and-sourcing]
 ---
 

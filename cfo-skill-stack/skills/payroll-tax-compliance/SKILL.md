@@ -72,6 +72,18 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to payrol
 7. **Year-end W-2/1099.** W-2 and 1099-NEC due **Feb 1, 2027** (Jan 31 is Sunday); 1099 threshold USD 2,000 for 2026 payments; e-file mandatory at 10 or more returns of all types (Treas. Reg. §301.6011-2); TIN match. *Check:* W-2 Box 1/3/5 totals tie to payroll registers and 941s.
 8. **Remediate and report.** For each break: cause, amount, fix (941-X, 940 correction, state amended), cash, penalty relief path (§6656 reasonable cause; FTA/AEP for filing penalties via `tax-controversy-and-risk`). Report open trust-fund exposure to the CFO monthly. *Check:* closed within 30 days or escalated.
 
+### Hiring the owner's children (IRC §3121(b)(3), §3306(c)(5))
+
+Added 2026-12-08 from the tax strategy atlas (entry 24, Ops "Hiring your children"; quotes verified in `resources/tax-strategy-atlas/_work/claims-1.jsonl`). Spotted by `tax-strategy-lens`; executed here because it is a payroll setup and exemption decision.
+
+- **FICA and FUTA exemptions depend on the employer's form.** FICA does not apply to "service performed by a child under the age of 18 in the employ of his father or mother" (§3121(b)(3)(A)); a partnership qualifies only if "the requisite family relationship exists between the employee and each of the partners" (Reg. §31.3121(b)(3)-1(c)); "Services performed in the employ of a corporation are not within the exception" (Reg. §31.3121(b)(3)-1(d)). FUTA excludes "service performed by a child under the age of 21 in the employ of his father or mother" (§3306(c)(5)). An S or C corporation pays full FICA and FUTA on the child's wages; the income shift still works.
+- **Child's income tax.** A dependent's 2026 standard deduction "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual's earned income" (Rev. Proc. 2025-32 §4.14(2)), capped at USD 16,100 (§4.14(1)).
+- **Worked example [Calc].** Sole proprietor at 37% pays a 16-year-old USD 15,000 for 600 documented hours at USD 25/hour (filing, social media, cleaning). Business deduction saves USD 5,550; the child's standard deduction is the lesser of USD 16,100 and USD 15,450, so her federal income tax is USD 0; no FICA because the employer is a sole proprietorship and she is under 18. A corporate employer would owe 15.3% × 15,000 = USD 2,295 of combined FICA on the same wages.
+- **Payroll setup.** Real W-2 payroll with withholding forms; payroll system flagged for the FICA/FUTA exemption only when the employer form qualifies; wages paid into the child's own account; age-appropriate duties under state child-labor rules [unverified at primary source: state rules not reviewed].
+- **Substantiation file.** Job description, timesheets, payroll records and W-2, bank transfers to the child's account, evidence of work product, comparable wages for similar roles.
+- **Tier.** PLANNING when the work is real and pay is reasonable (§162(a)(1)); AGGRESSIVE with no real work. Household chores are not business expenses. Wages reduce QBI (`qbi-199a-planning`); the child's earned income can fund a Roth IRA.
+- *Check:* employer form tested against the exemption before the first payroll; hourly rate ≤ the market rate for the role; time records support every paid hour.
+
 ## Decision rules & thresholds
 
 | Condition | Action |

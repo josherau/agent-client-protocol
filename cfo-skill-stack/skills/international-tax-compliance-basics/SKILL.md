@@ -5,8 +5,8 @@ description: >-
   or foreign payees: a form-trigger matrix (Forms 5471, 5472, 8865, 8858, 926), a penalty exposure estimate for late
   or missing forms, FBAR (FinCEN 114) and Form 8938 screening, outbound withholding (sections 1441, 1442, 1471; Forms
   W-8, 1042, 1042-S), section 1446(f) on foreign partners, and a short note on the post-OBBBA GILTI and FDII rules (now
-  NCTI and FDDEI). Use when a user says "foreign subsidiary", "Form 5472", "5471", "FBAR", "foreign bank account",
-  "pay a foreign contractor", "W-8BEN", "1042-S", "withholding on royalties", "GILTI", "FDII". Not for transfer pricing
+  NCTI and FDDEI), plus an IC-DISC screen for pass-through exporters. Use when a user says "foreign subsidiary", "Form 5472", "5471", "FBAR", "foreign bank account",
+  "pay a foreign contractor", "W-8BEN", "1042-S", "withholding on royalties", "GILTI", "FDII", "IC-DISC", "export sales". Not for transfer pricing
   (intercompany-transfer-pricing), state nexus, or full international structuring (ma-tax-structuring).
 metadata:
   as_of: 2026-12-07
@@ -126,6 +126,20 @@ Case law on whether the non-willful penalty is per report or per account (Bittne
 ## Post-OBBBA note: GILTI and FDII are now NCTI and FDDEI
 
 P.L. 119-21 (OBBBA) §70321 and §70323 renamed global intangible low-taxed income as net CFC tested income (NCTI) and foreign-derived intangible income as foreign-derived deduction eligible income (FDDEI). For tax years beginning after Dec 31, 2025, §250(a)(1) provides a deduction of 33.34% of FDDEI and 40% of NCTI plus the §78 amount. The §960(d)(1) deemed-paid credit rises to 90%. The BEAT rate in §59A(b)(1)(A) is 10.5%, and a taxpayer is an applicable taxpayer only if average annual gross receipts are at least USD 500,000,000 (§59A(e)(1)(B)). Reference code: §951A(b)(1) defines NCTI. Quantitative modelling of these regimes is out of scope; route a multinational with material CFC income to `ma-tax-structuring` and the CPA. A client still working from 2025 GILTI memos has stale rates.
+
+## IC-DISC for pass-through exporters (IRC §§991-997)
+
+Added 2026-12-08 from the tax strategy atlas (entry 69, Capital "Interest-charge DISC"; quotes verified in `resources/tax-strategy-atlas/_work/claims-2.jsonl`). Spotted by `tax-strategy-lens` when a pass-through or closely held company has export sales.
+
+- **What it does.** A related-supplier company pays a deductible commission to an interest-charge DISC, a domestic corporation that "shall not be subject to the taxes imposed by this subtitle" (§991); the DISC pays the commission out to its shareholders as a dividend. For an S corporation, partnership or sole proprietor this converts ordinary income into dividend income. A C corporation uses the §250 FDDEI deduction instead (note above).
+- **Qualification.** "95 percent or more" of the DISC's gross receipts must be qualified export receipts, and qualified export assets at least 95% of asset basis (§992(a)(1)(A)-(B)); one class of stock with par or stated value "at least $2,500" (§992(a)(1)(C)); an election. Taxable income attributable to qualified export receipts above USD 10,000,000 is deemed distributed (§995(b)(1)(E)); shareholders pay interest on deferred tax at the base-period T-bill rate (§995(f)(1)).
+- **Commission pricing.** "The '4 percent' gross receipts method, the '50-50' combined taxable income method, and the section 482 method" (Reg. §1.994-1(a)); compute all three and use the highest that the facts support.
+- **Worked example [Est].** S corporation exporter, USD 20,000,000 qualified export sales, USD 4,000,000 combined taxable income. 50-50 commission = USD 2,000,000, deductible at 37% (USD 740,000 ordinary tax saved), taxed as a dividend at 20% + 3.8% (USD 476,000) when distributed: net about USD 264,000 a year. The estimate assumes qualified-dividend rates apply to the DISC dividend; confirm against §1(h)(11) before quoting it to a client.
+- **Screen.** Worth an engagement when export receipts exceed about USD 2,000,000 and export net income about USD 500,000 [Est, atlas literature map]; set-up needs a separate corporation, its own bank account, a commission agreement, Form 4876-A election and an annual Form 1120-IC-DISC [unverified at primary source: forms not fetched].
+- **Substantiation file.** Commission agreement; qualified export receipts schedule (ship-to, destination, foreign use); annual DISC return and election; board minutes; DISC bank statements showing commissions actually paid on time.
+- **Tier.** CORE for the statute; PLANNING for commission pricing and "export property" status. A paper DISC with no bank account or late commission payments is the common exam failure.
+- **Interactions.** The commission reduces the operating company's QBI (`qbi-199a-planning`); state conformity varies (`state-income-tax-nexus`); DISC shares can be part of exit structuring (`ma-tax-structuring`).
+- *Check:* 95% receipts and assets tests computed with source data; commission computed under all three methods; cash moved to the DISC account within the year's deadline set by the CPA.
 
 ## Deliverable
 

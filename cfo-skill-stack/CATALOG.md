@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-97 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+98 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -93,6 +93,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `ma-tax-structuring` | Asset vs stock, §338(h)(10)/§336(e)/F-reorg, rollover, earnout tax, §1060, installment & §1031 | ma-tax-structuring, deferral-1031-installment | 02, 03 |
 | `retirement-plan-tax-design` | 401(k)/profit sharing/cash balance design for owner tax deferral | — | 02 |
 | `intercompany-transfer-pricing` | Management fees, intercompany charges, §482 support, state addback risk | multi-entity-intercompany-tax | 02 |
+| `tax-strategy-lens` | Standing tax lens for any decision: event-to-lever trigger map (IRC section, 2026 figure, tier, executing skill), strategic tax questions in value order, materiality screen, CORE/PLANNING/AGGRESSIVE/AVOID ladder with listed-transaction never-list; index in `resources/tax-strategy-atlas/INDEX.md` | — | atlas |
 | `tax-credits-and-incentives` | Credit screen (WOTC status, §45S, §45B, §45E, §41, surviving energy credits) and state incentive capture & clawback file | — | new |
 
 ## 5 · Pricing & profitability
@@ -187,6 +188,6 @@ The stack ships as a Claude Code plugin (`.claude-plugin/plugin.json`, skills in
 - Claude Code: run `/plugin marketplace add <path-or-git-url-to-this-repo>`, then `/plugin install cfo-stack`. Or copy `skills/*` into `~/.claude/skills/`.
 - Claude.ai / Cowork: zip a skill folder (for example `skills/covenant-compliance-tracker/`) and upload it under Settings → Capabilities → Skills.
 - The operating doctrine is always on: the plugin's SessionStart hook (`hooks/hooks.json`) prints `DOCTRINE.md` into context on startup, resume, clear and compact. Outside Claude Code, paste `DOCTRINE.md` into project instructions or user preferences.
-- Reserved name: `tax-strategy-lens` (in build; the router sends tax-lens questions to the existing tax skills until it ships).
+- `tax-strategy-lens` is live: the router and the doctrine tax lens send tax-angle questions to it, and it routes each lever to the executing tax skill. Atlas index and coverage gaps: `resources/tax-strategy-atlas/INDEX.md`.
 - Start every engagement with `client-context-setup` (it writes `clients/<client>/CLIENT.md`), then route through `cfo-router`.
 - Each January: update `scripts/check_canonical_facts.py` to the new tax year, run it, and fix every flagged skill. Then run `python3 scripts/lint_skills.py`.
