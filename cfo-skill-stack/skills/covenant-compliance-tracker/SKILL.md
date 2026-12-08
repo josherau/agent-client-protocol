@@ -17,7 +17,7 @@ metadata:
 
 # Covenant Compliance Tracker
 
-Produces the quarterly (or monthly) covenant test, measured against the credit agreement and not against management's EBITDA. It also produces a forward view showing which covenant binds first and when. Audience: CFO, lender, board, and the auditor, because covenant status drives debt classification under ASC 470-10-45 and the going-concern evaluation under ASC 205-40.
+Produces the quarterly (or monthly) covenant test, measured against the credit agreement and not against management's EBITDA. It also produces a forward view showing which covenant binds first and when. Audience: CFO, lender, board, and the auditor, because covenant status drives debt classification under ASC 470-10-45 and the going-concern evaluation under ASC 205-40 [unverified at primary source: ASC text is login-only and fasb.org returned HTTP 403].
 
 The governing principle: **the credit agreement's definitions control. Industry-standard formulas are only a fallback, and using one is itself a finding.**
 

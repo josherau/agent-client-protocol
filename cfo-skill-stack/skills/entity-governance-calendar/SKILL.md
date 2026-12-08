@@ -91,7 +91,7 @@ Produces one master calendar per legal entity (authority, filing, due date, amou
 
 - **Delaware Authorized Shares tax** = USD 175 if ≤5,000 shares; USD 250 if 5,001-10,000; otherwise USD 250 + USD 85 × ⌈(shares − 10,000) ÷ 10,000⌉; capped at USD 200,000
 - **Delaware APVC tax** = USD 400 × ⌈assumed par capital ÷ USD 1,000,000⌉ (minimum USD 400); assumed par = total gross assets ÷ total issued shares; capital = assumed par × authorized shares (use actual par if higher)
-- **Late cost (Delaware)** = USD 200 penalty + 1.5% interest per month on tax and penalty (8 Del. C. §502(c); corp.delaware.gov)
+- **Late cost (Delaware)** = USD 200 penalty + 1.5% interest per month on tax and penalty (8 Del. C. §502(c) penalty, §504(c) interest; corp.delaware.gov)
 - **Days to deadline** = due date − today, after weekend/holiday roll
 
 **Worked example** (Delaware corporation, FY26 filing due March 1, 2027) [Calc]: authorized 10,000,000 shares; issued 4,000,000; gross assets USD 8.0M. Authorized Shares tax = 250 + 85 × ⌈(10,000,000 − 10,000) ÷ 10,000⌉ = 250 + 85 × 999 = **USD 85,165**. APVC: assumed par = 8.0M ÷ 4.0M = USD 2.00; capital = 2.00 × 10,000,000 = USD 20.0M; tax = 400 × 20 = **USD 8,000**. File under APVC, saving **USD 77,165**; add the USD 50 report fee. If filed three months late: 200 + 1.5% × 3 × (8,000 + 200) = **USD 569** (interest runs on tax and penalty) of penalty and interest, plus the risk of a void or not-in-good-standing status. (Note: the research file's "5M authorized shares → about USD 85k" figure corresponds to 10M shares; at 5M shares the tax is USD 42,665.)
@@ -147,6 +147,6 @@ Produces one master calendar per legal entity (authority, filing, due date, amou
 ## Sources
 
 - FinCEN, Beneficial Ownership Information Reporting: https://www.fincen.gov/boi ; Federal Register, "Beneficial Ownership Information Reporting Requirement Revision," Aug 14, 2026, doc 2026-16576 (text read at govinfo.gov 2026-12-08: "This rule is effective August 14, 2026"). **Verify current as of 2026-12-07.**
-- Delaware Division of Corporations: https://corp.delaware.gov/paytaxes/ (read 2026-12-08: March 1 due date, USD 175/USD 400 minimums, USD 200,000/250,000 caps, USD 50 fee, USD 200 + 1.5% per month; 8 Del. C. §§502, 503; 6 Del. C. §18-1107: USD 400 LLC tax due June 1). The corp.delaware.gov FAQ page still shows USD 300; the Code and the LLC tax page show USD 400.
+- Delaware Division of Corporations: https://corp.delaware.gov/paytaxes/ (read 2026-12-08: March 1 due date, USD 175/USD 400 minimums, USD 200,000/250,000 caps, USD 50 fee, USD 200 + 1.5% per month; 8 Del. C. §§502, 503, 504(c); 6 Del. C. §18-1107: USD 400 LLC tax due June 1). The corp.delaware.gov FAQ page still shows USD 300; the Code and the LLC tax page show USD 400.
 - IRC §§6072(a)-(b), 6081(a)-(b), 7503; Treas. Reg. §1.6081-3(a) (automatic 6-month extension); Form 5500-EZ instructions (7th month; Form 5558 extension up to 2½ months); 8 Del. C. §§502, 503; 6 Del. C. §18-1107; UCC §9-515; 31 C.F.R. §1010.230.
 - Research: `research/06-strategic-cfo-holdco.md` §2.20.

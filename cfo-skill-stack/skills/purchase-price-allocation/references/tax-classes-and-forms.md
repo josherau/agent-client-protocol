@@ -22,7 +22,7 @@ Allocate in order I to VII; no class receives more than its FMV, less amounts al
 |---|---|---|
 | Form 8594 Asset Acquisition Statement | Buyer and seller, each | Attached to the return for the year of sale; supplemental 8594 for later increases or decreases (earnout, true-up) |
 | Form 8023 (§338(h)(10) election) | Buyer and S-corp shareholders | Not later than the 15th day of the 9th month beginning after the month in which the acquisition date occurs (Treas. Reg. §1.338(h)(10)-1(c)(3)) |
-| Form 8883 | Old target and new target | With the returns for the year including the acquisition date |
+| Form 8883 | Old target and new target | Old target: with the return reporting the deemed sale (the final return ending on the acquisition date); new target: with its first return |
 
 Rev. Proc. 2011-29 (§4.01): safe-harbor election to treat 70 percent of a success-based fee as not facilitating the transaction. Facilitative costs capitalized under Treas. Reg. §1.263(a)-5.
 

@@ -31,7 +31,7 @@ Weekend rule: if a due date falls on Saturday, Sunday or a legal holiday, the fi
 | LLC / LP / GP annual tax | USD 400, due Jun 1 (2027: Tuesday); no annual report; USD 200 penalty + 1.5%/month | VERIFIED: 6 Del. C. §18-1107(b),(c),(e) (85 Del. Laws c. 273; earlier USD 300). Which tax year first carries USD 400 not stated in the Code text; confirm with the Division |
 | Authorized Shares Method | USD 175 min (<=5,000 shares); USD 250 (5,001-10,000); +USD 85 per additional 10,000 or portion; cap USD 200,000 | VERIFIED 8 Del. C. §503(a)(1),(c) |
 | APVC Method | USD 400 per USD 1M assumed par capital; USD 400 min; cap USD 200,000; Large Corporate Filer USD 250,000 | Verify current |
-| Late payment | USD 200 penalty + 1.5% interest per month on tax and penalty | VERIFIED 8 Del. C. §502(c); corp.delaware.gov |
+| Late payment | USD 200 penalty + 1.5% interest per month on tax and penalty | VERIFIED 8 Del. C. §502(c) (penalty), §504(c) (interest); corp.delaware.gov |
 | Unpaid tax effect | Loss of good standing; void status after prolonged non-payment | Verify consequence timing with counsel |
 
 ## 3. California, Texas, New York

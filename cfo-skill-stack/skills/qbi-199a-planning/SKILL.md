@@ -34,7 +34,7 @@ Produces the 2026 QBI deduction by owner and by trade or business, the binding l
 |---|---|---|---|
 | Owner taxable income before the QBI deduction, filing status | Owner projection (`tax-planning-meeting`) | Yes | STOP. The threshold test depends on it. |
 | QBI by trade or business (net of deductions attributable: half SE tax, SE health insurance, retirement plan) | K-1s, entity P&L | Yes | STOP and list entities. |
-| W-2 wages paid by each business (§199A(b)(4): the §6051(a)(3) and (8) amounts, i.e. Box 1 wages plus elective deferrals, allocable to QBI and timely filed with SSA), UBIA of qualified property | Payroll (Gusto), fixed-asset register | Yes | STOP. Wages for an S-corp include owner W-2. |
+| W-2 wages paid by each business (§199A(b)(4): the §6051(a)(3) and (8) amounts, i.e. Box 1 wages plus elective deferrals, allocable to QBI and filed with SSA by the 60th day after the due date, including extensions), UBIA of qualified property | Payroll (Gusto), fixed-asset register | Yes | STOP. Wages for an S-corp include owner W-2. |
 | SSTB classification per business | CPA, business description | Yes | Ask. |
 | Common ownership data for aggregation | Cap table, operating agreements | For aggregation | Skip aggregation; note. |
 | Net capital gain, qualified REIT dividends, PTP income, prior-year QBI losses | CPA | Yes | Ask. |

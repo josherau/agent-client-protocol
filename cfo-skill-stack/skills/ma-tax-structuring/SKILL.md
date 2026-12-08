@@ -85,7 +85,7 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 | Buyer step-up PV > seller incremental tax | Pay the gross-up; the buyer still gains. Gross-up = incremental tax ÷ (1 − seller marginal rate on the extra price). |
 | S-corp target, doubts on S validity | F-reorg (buyer gets step-up regardless). |
 | C-corp target, QSBS holders | Stock sale; asset deal destroys exclusion. |
-| LLC/partnership target | Interest sale; buyer step-up via §754/Rev. Rul. 99-6. |
+| LLC/partnership target | Interest sale; buyer step-up via a §754 election (partial purchase) or, if one buyer acquires all interests, Rev. Rul. 99-6 (treated as an asset purchase). |
 | Seller rolls >20% and wants deferral | F-reorg + §721 rollover into buyer partnership. |
 | Earnout contingent on employment | Treat as compensation; do not model as capital gain. |
 | Contingent consideration > 30% of price | Expect a dispute; define the metric (see `loi-term-sheet-builder`). |
@@ -147,7 +147,7 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 | Pre-LOI | Structure matrix | CFO; tax counsel |
 | LOI to SPA | Gross-up, allocation, F-reorg plan | CFO; counsel |
 | Signing to closing | Elections, consents, state filings | Counsel; CPA |
-| Within 9 months post-close | Form 8023/8883 (if (h)(10)); Form 8594 with returns | CPA |
+| By the 15th day of the 9th month after the acquisition month | Form 8023 (if (h)(10); Reg. §1.338(h)(10)-1(c)(3)); Form 8883/8594 with the returns | CPA |
 
 ## Sources
 

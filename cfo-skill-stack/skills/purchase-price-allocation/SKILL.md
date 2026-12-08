@@ -55,7 +55,7 @@ Produces two allocations that must reconcile in their differences: the **book** 
    - **ASU 2014-02** (ASC 350-20-35-62 through 35-66): amortize goodwill straight-line over 10 years or less; test for impairment only on a triggering event, at entity or reporting-unit level (ASU 2021-03 permits the triggering-event assessment at the reporting date only); impairment = excess of carrying amount over fair value, capped at goodwill. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - Elections apply to all future acquisitions and existing goodwill; adopt prospectively at the start of a fiscal year; document preferability for a change. Trade names, technology and favorable terms are still recognized.
    - Lender impact: amortization is non-cash and normally added back to EBITDA, but confirm the credit agreement's definition (`covenant-compliance-tracker`).
-   *Check:* the election register matches the PPA; separate customer-list valuations while claiming ASU 2014-18 is a finding.
+   *Check:* the election register matches the PPA; separate customer-list valuations while claiming ASU 2014-18 is a finding. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 7. **Compute goodwill** = consideration + non-controlling interest + previously held interest − net identifiable assets. A negative amount is a bargain purchase: reassess every input before recognizing the gain (ASC 805-30-25-2 to 25-4). *Check:* goodwill ÷ consideration > 70-80% without intangible analysis invites auditor challenge. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 8. **Measurement period** (ASC 805-10-25-13 to 25-19): up to 1 year from the acquisition date; provisional amounts adjusted when new information about facts at the acquisition date arrives; adjustments recorded in the period identified (ASU 2015-16), not retrospectively. Calendar: provisional entries at 30-60 days; final valuation 60-120 days; NWC true-up and tax adjustments included. *Check:* a tracker lists each provisional amount, owner, and close date. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 9. **Tax allocation** (IRC §1060, Treas. Reg. §1.338-6) for asset purchases and deemed asset purchases (§338(h)(10), §336(e), LLC interests): allocate ADSP and AGUB through classes I-VII in order, residual to class VII. Contingent payments (earnout) enter the allocation only when fixed or paid and increase class VII after other classes are full; a supplemental Form 8594 follows. §197 intangibles (classes VI and VII) amortize over 15 years straight-line, regardless of book life. Agree the allocation schedule in the purchase agreement. *Check:* buyer and seller Forms 8594 match. Details and deadlines in `references/tax-classes-and-forms.md`.
@@ -67,7 +67,7 @@ Produces two allocations that must reconcile in their differences: the **book** 
 |---|---|
 | Single asset holds substantially all fair value | Asset acquisition; capitalize costs; no goodwill |
 | Intangibles > USD 1-2M or auditor requires | Third-party valuation |
-| Non-PBE with acquisitive growth planned | Elect ASU 2014-02 and 2014-18 up front (saves 30-50% of valuation cost [Est]) |
+| Non-PBE with acquisitive growth planned | Elect ASU 2014-02 and 2014-18 up front (saves 30-50% of valuation cost [Est]) [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403] |
 | Earnout forfeited on termination of employment | Compensation expense, not consideration |
 | Goodwill > 70-80% of price | Strengthen intangible analysis |
 | Class V FMV below buyer's wish | Support with appraisal; unsupported shifting is audited |
@@ -87,7 +87,7 @@ Produces two allocations that must reconcile in their differences: the **book** 
 
 **Worked example** (USD K, asset purchase, closed 2026-10-01) [Calc]. Consideration: cash 9,000 + seller note at fair value 800 + earnout fair value 600 = **10,400**. Identifiable at fair value: cash 200, AR 1,100, inventory 900, equipment 1,700, less AP 700, accruals 300, contract liabilities 250 → net tangible **2,650**. Intangibles (specialist): customer relationships 1,800, non-compete 300, trade name 400 = 2,500.
 Full PPA: goodwill = 10,400 − 2,650 − 2,500 = **5,250** (50.5% of consideration); annual intangible amortization 1,800 ÷ 10 + 300 ÷ 5 + 400 ÷ 10 = 280.
-Private alternatives (ASU 2014-18 and 2014-02): customer relationships and non-compete fold in; trade name stays: goodwill = 10,400 − 2,650 − 400 = **7,350**, amortized over 10 years = **735** per year; no customer-list or non-compete valuation needed.
+Private alternatives (ASU 2014-18 and 2014-02): customer relationships and non-compete fold in; trade name stays: goodwill = 10,400 − 2,650 − 400 = **7,350**, amortized over 10 years = **735** per year; no customer-list or non-compete valuation needed. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 Tax at close: ADSP = 9,000 cash + 800 note + liabilities assumed 1,250 = **11,050** (earnout enters when paid). Class I 200; III 1,100; IV 900; V 1,700; VI 2,500; VII = 11,050 − 6,400 = **4,650**. §197 amortization = (2,500 + 4,650) ÷ 15 = **476.7**/yr; when the 600 earnout is paid it adds to class VII (supplemental Form 8594): (7,150 + 600) ÷ 15 = **516.7**/yr. The book-tax difference of 600 on goodwill reverses through the earnout.
 
 ## Deliverable
@@ -103,15 +103,15 @@ Tax at close: ADSP = 9,000 cash + 800 note + liabilities assumed 1,250 = **11,05
 
 - PPA started after audit fieldwork; closing balance sheet not equal to opening balance sheet after true-up.
 - Earnout classified without documenting employment link; no deferred taxes recorded in a stock deal.
-- Separate customer-list valuations while electing ASU 2014-18.
+- Separate customer-list valuations while electing ASU 2014-18. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Goodwill > 70-80% of price with no intangible work.
 - Buyer and seller 8594 mismatch; missed Form 8023 deadline.
-- Ignoring ASU 2021-08 contract liabilities (deferred revenue haircut).
+- Ignoring ASU 2021-08 contract liabilities (deferred revenue haircut). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 
 ## Common mistakes
 
 - Expensing deal costs in an asset acquisition (capitalize) or capitalizing them in a business combination (expense).
-- Applying ASU 2014-18 without ASU 2014-02, or electing for one deal only.
+- Applying ASU 2014-18 without ASU 2014-02, or electing for one deal only. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Treating goodwill amortization as tax relevant: tax follows §197 regardless of book life.
 - Putting contingent consideration into ADSP at close without a fixed amount.
 - Assuming bonus depreciation on class V without checking the current rule (verify with `ma-tax-structuring`).

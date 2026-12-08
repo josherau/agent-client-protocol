@@ -66,7 +66,7 @@ Five intake questions if CLIENT.md is absent: (1) What do you sell (goods, servi
    - **Voluntary disclosure (VDA)** for look-back: anonymous through counsel/CPA before state contact; lookback typically 3 to 4 years; penalty waiver; interest sometimes waived; not available once the state has made contact (and trust-fund taxes collected but not remitted generally disqualify) [unverified at primary source: state VDA terms vary and state DOR sites not reachable]. MTC National Nexus Program handles many states in one process [unverified at primary source: mtc.gov not reachable]. Route controversy to `tax-controversy-and-risk`.
    - **Accept risk** only with a memo to file citing the authority (protected solicitation, no factor presence) and the 'more likely than not' or 'substantial authority' level, plus a re-test date.
    *Check:* each state has a decision, an owner and a date; the memo is signed by the CFO.
-9. **Hand off:** registrations and filings go to `tax-compliance-calendar`; provision effect to `income-tax-provision` (ASC 740-10 uncertain tax positions: record an unrecognized tax benefit if the position is not more likely than not).
+9. **Hand off:** registrations and filings go to `tax-compliance-calendar`; provision effect to `income-tax-provision` (ASC 740-10 uncertain tax positions: record an unrecognized tax benefit if the position is not more likely than not [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]).
 
 ## Decision rules & thresholds
 

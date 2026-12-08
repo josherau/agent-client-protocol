@@ -17,7 +17,7 @@ metadata:
 
 # Payment Fraud Controls
 
-Produces a Payment Control Matrix scored 0–3 per control, a bank configuration checklist, a vendor-bank-change SOP, an incident runbook, and a **control-to-coverage map** showing that each loss path the controls leave open is either insured at an adequate limit or accepted in writing. Audience: CFO/CEO, bank relationship manager, insurance broker, auditor (ICFR, fraud risk under AICPA AU-C 240), and the cyber/crime carrier, whose verification conditions can void a claim.
+Produces a Payment Control Matrix scored 0–3 per control, a bank configuration checklist, a vendor-bank-change SOP, an incident runbook, and a **control-to-coverage map** showing that each loss path the controls leave open is either insured at an adequate limit or accepted in writing. Audience: CFO/CEO, bank relationship manager, insurance broker, auditor (ICFR, fraud risk under AICPA AU-C 240 [unverified at primary source: aicpa.org not reachable from this environment]), and the cyber/crime carrier, whose verification conditions can void a claim.
 
 Governing principle: **design controls and the crime policy together.** A callback control that is not performed as written can void social-engineering coverage; a sublimit far below the largest payment the controls expose is an unfunded loss.
 
@@ -158,6 +158,6 @@ House style applies.
 - AFP 2026 Payments Fraud and Control Survey (financialprofessionals.org); Truist key highlights PDF.
 - Nacha Operating Rules (nacha.org): return code R29 timing; 2026 fraud-monitoring rules. Verify current.
 - UCC Article 4A (§4A-202(b), §4A-204(a) on security procedures and refunds); verify the applicable state version.
-- AICPA AU-C 240; COSO Internal Control Integrated Framework 2013, principle 12.
+- AICPA AU-C 240; COSO Internal Control Integrated Framework 2013, principle 12. [unverified at primary source: aicpa.org not reachable from this environment]
 - FBI IC3 Recovery Asset Team / Financial Fraud Kill Chain public service announcements.
 - Research corpus: `research/04-treasury-capital-risk.md` §2.4, §2.18; `research/01-accounting-audit-controls.md` §2.22.

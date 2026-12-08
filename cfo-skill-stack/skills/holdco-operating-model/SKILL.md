@@ -49,7 +49,7 @@ Governing rule: **every intercompany flow has a written agreement, an arm's-leng
 
 1. **Holdco charter (one page).** Record legal structure, owner tax profile, exit plan, lender requirements, state taxes. Structure options:
    - LLC taxed as partnership: flow-through, step-up flexibility.
-   - S-corp: one class of stock, ≤ 100 eligible shareholders, no entity owners (§1361(b)(1)); QSub (§1361(b)(3), Form 8869) makes 100%-owned subs disregarded. A partnership cannot own S-corp stock.
+   - S-corp: one class of stock, ≤ 100 shareholders, all individuals except estates, qualifying trusts and §1361(c)(6) organizations (§1361(b)(1)); QSub (§1361(b)(3), Form 8869) makes 100%-owned subs disregarded. A partnership cannot own S-corp stock.
    - C-corp: consolidated return under §§1501-1504 at 80% vote and value (Forms 1122/851); QSBS potential on original-issue stock.
    Tax counsel signs off. *Check:* charter names the sign-off and date.
 2. **Opco ownership and ring-fencing.** One legal entity per business; avoid holdco guarantees of opco debt unless priced (guarantee fee) and approved by the holdco lender. *Check:* guarantee register lists every guarantee, beneficiary, fee.
@@ -69,7 +69,7 @@ Governing rule: **every intercompany flow has a written agreement, an arm's-leng
    - Book interest income and expense monthly; eliminate on consolidation.
    *Check:* AFR table month and term bucket recorded on the note; computed imputed interest at 0% shown in the file as the exposure avoided.
 8. **Cash pooling and sweeps.** Choose: (1) zero-balance accounts to a master holdco account with each sweep recorded as an intercompany loan or distribution; (2) target-balance sweeps (opco keeps 5 days of disbursements; excess above 1.5× target swept weekly); (3) holdco revolver funding opcos; notional pooling is rare for US domestic. Rules: opco minimum operating cash (1 payroll + 1 week AP) and maximum; do not mix cash across opcos with different lenders without consent; blocked-account and cash-dominion terms override the sweep design; ring-fence restricted cash (trust, customer deposits, taxes). *Check:* every sweep type is mapped to a loan/distribution classification in the policy and a dual-approval control.
-9. **Upstreaming limits.** Before any dividend/distribution up: (a) opco lender restricted-payments test (no Default, pro forma FCCR ≥ threshold, liquidity ≥ USD X) via `covenant-compliance-tracker`; (b) state solvency (DGCL §§170/173, DLLCA §18-607) and UVTA; (c) minority holders; (d) pass-through tax distributions (estimated tax dates 15 Apr, 15 Jun, 15 Sep, 15 Jan). Never upstream from an opco in default or insolvent. *Check:* each upstream has a signed test sheet.
+9. **Upstreaming limits.** Before any dividend/distribution up: (a) opco lender restricted-payments test (no Default, pro forma FCCR ≥ threshold, liquidity ≥ USD X) via `covenant-compliance-tracker`; (b) state solvency (DGCL §§170/173, DLLCA §18-607) and fraudulent-transfer law (6 Del. C. §§1304-1305; UFTA/UVTA elsewhere); (c) minority holders; (d) pass-through tax distributions (estimated tax dates 15 Apr, 15 Jun, 15 Sep, 15 Jan). Never upstream from an opco in default or insolvent. *Check:* each upstream has a signed test sheet.
 10. **Standard monthly reporting pack.** 12-line P&L, balance sheet, cash and debt, KPI scorecard, backlog/pipeline, headcount, covenants, one-paragraph GM commentary; due BD10; holdco consolidates by BD15; opco-to-holdco CoA mapping table maintained. *Check:* pack received by BD10 for 100% of opcos; late packs escalate.
 11. **Holdco metrics.** Portfolio EBITDA, holdco cost % of opco EBITDA (target ≤ 10-15% `[Est]` for a small holdco), net debt/EBITDA (consolidated and holdco-only), cash at holdco vs opcos, distribution yield on invested capital, weighted ROIC, fee collection rate, opcos below hurdle.
 12. **Stage only.** Agreements, notes and sweep configurations are drafts for counsel/CPA and bank execution. Never sign, fund or configure.
@@ -151,6 +151,6 @@ Governing rule: **every intercompany flow has a written agreement, an arm's-leng
 ## Sources
 
 - IRC §§482, 385, 1274(d), 7872, 243, 1361(b)(3), 1501-1504; Treas. Reg. §1.482-1, §1.482-2(a), §1.482-9(b). AFR tables: IRS monthly Revenue Rulings (irs.gov, search "applicable federal rates"). Verify current as of 2026-12-07; the AFR for the month of origination must be pulled live.
-- Delaware General Corporation Law §§170, 173; Delaware LLC Act §18-607; Uniform Voidable Transactions Act.
+- Delaware General Corporation Law §§170, 173; Delaware LLC Act §18-607; 6 Del. C. §§1304-1305 (Delaware fraudulent transfer act; other states enact UFTA or UVTA).
 - ASC 810 (eliminations; see `holdco-consolidation-pack`).
 - Research corpus: `research/06-strategic-cfo-holdco.md` §2.13; `research/04-treasury-capital-risk.md` §2.16; `research/02-tax.md` §2.18.

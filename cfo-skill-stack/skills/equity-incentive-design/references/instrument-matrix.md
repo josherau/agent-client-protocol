@@ -10,7 +10,7 @@
 
 | Instrument | Entity | Tax to holder at grant | Tax to holder later | Company deduction | 409A | QSBS | ASC 718 class |
 |---|---|---|---|---|---|---|---|
-| Profits interest | LLC (partnership) | None if Rev. Proc. 93-27 / 2001-43 met; protective 83(b) | Capital gain/loss and K-1 allocations; SE tax may apply | None at grant (condition of 2001-43) | Generally outside if a bona fide partner interest `[counsel confirm]` | No (until C-corp conversion) | Typically equity, within scope after ASU 2024-01 analysis |
+| Profits interest | LLC (partnership) | None if Rev. Proc. 93-27 / 2001-43 met; protective 83(b) | Capital gain/loss and K-1 allocations; SE tax may apply | None at grant (condition of 2001-43) | Generally outside if a bona fide partner interest `[counsel confirm]` | No (until C-corp conversion) | Typically equity, within scope after ASU 2024-01 analysis [unverified at primary source: fasb.org returned HTTP 403] |
 | ISO | C-corp | None | AMT on exercise spread; capital gain if qualifying disposition | None if qualifying disposition | Exempt if strike ≥ FMV | Stock issued on exercise | Equity |
 | NSO | C-corp | None | Ordinary income at exercise | At exercise | Exempt if strike ≥ FMV | Stock issued on exercise | Equity |
 | Restricted stock + 83(b) | C-corp | Income = FMV less price (often zero) | Capital gain | At 83(b) inclusion | n/a | Clock starts at transfer | Equity |

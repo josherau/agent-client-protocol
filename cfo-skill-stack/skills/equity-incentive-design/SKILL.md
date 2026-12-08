@@ -85,7 +85,7 @@ Principle: **the entity type decides the instrument.** A good plan on the wrong 
 | Missed 83(b) (30 days) | Ordinary income at each vest | No cure; report to CPA |
 | ISO value first exercisable > USD 100,000 / year | Excess is NSO | Recompute |
 | Pool > 15% (LMM) | Challenge | Check dilution to owners at 1x |
-| Award to non-employee consultant | ASC 718 still applies (ASU 2018-07) | Include in memo |
+| Award to non-employee consultant | ASC 718 still applies (ASU 2018-07) [unverified at primary source: ASC text is login-only and fasb.org returned HTTP 403] | Include in memo |
 
 ## Formulas
 
@@ -94,7 +94,7 @@ Principle: **the entity type decides the instrument.** A good plan on the wrong 
 - `Option intrinsic value = shares × max(0, exit price − strike)`
 - `Pool % (fully diluted) = pool shares ÷ (existing shares + pool shares)`
 - `Required pool top-up for target % post-grant = (T × existing) ÷ (1 − T) − current pool`
-- `ASC 718 annual expense (straight-line) = grant-date fair value × shares ÷ service years`
+- `ASC 718 annual expense (straight-line) = grant-date fair value × shares ÷ service years` [unverified at primary source: ASC text is login-only and fasb.org returned HTTP 403]
 - `Dilution to existing owners at exit = payout ÷ exit equity`
 
 **Worked example** (USD M; LLC taxed as partnership; current equity value 20.00; 10% profits-interest pool; threshold 20.00; no preferred or debt in the waterfall for illustration; 2026-12-07):
@@ -128,7 +128,7 @@ Counsel and CPA sign-off lines are required on the memo. House style applies.
 - Phantom plan payable on employee election or on a date the employee can change.
 - "Promised equity" with no paper; no repurchase mechanics at departure.
 - Pool created post-money vs pre-money confusion; pool > 15% LMM without owner buy-in.
-- Profits interests granted to non-employee consultants without an ASC 718 analysis.
+- Profits interests granted to non-employee consultants without an ASC 718 analysis. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Cap table not reconciled to board minutes; grants dated before approval.
 - 83(b) filed late or without proof of mailing.
 
