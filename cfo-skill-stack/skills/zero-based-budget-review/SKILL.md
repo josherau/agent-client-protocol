@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, annual-budget, fpa-analyst, spend-and-vendor-optimization, headcount-cost-modeling]
+  depends_on: [cfo-operating-doctrine, client-context-setup, annual-budget, fpa-analyst, spend-and-vendor-optimization, headcount-cost-modeling]
   feeds: [annual-budget, quality-of-earnings, covenant-compliance-tracker, board-pack-builder, strategic-plan-3yr, turnaround-cfo-playbook]
 ---
 
@@ -19,6 +19,16 @@ metadata:
 Produces a ranked list of decision packages for a defined discretionary cost pool, a funding line that meets the target, the cost to achieve, the owners, and a savings tracker tied to the GL. Audience: CEO/CFO, department heads (package owners), board, and a lender or buyer who will test whether the savings are in run-rate EBITDA.
 
 The method comes from Peter Pyhrr (Texas Instruments, 1970; "Zero-Base Budgeting," Harvard Business Review, Nov-Dec 1970): every cost starts at zero and must be justified by ranked decision packages. The governing principle: **ZBB is a ranking exercise, not a cut exercise.** The funding line falls where the budget says, and the packages above it are funded by priority, not by who argues loudest.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to zero-based reviews. Lenses firing by default: value (cost to serve), people (budget owners), cash, risk. No tax bullet: the skill does not set a tax position.
+
+- **Cut cost to serve, not the capability customers pay for.** Rank packages by what each does to the value line and to cost-to-serve, so a cut does not weaken the product or service that supports price; a package that protects revenue sits above the line even when its cost is large. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#value-leakage-case-against-blanket-cuts); [FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **Owners pad the minimum level.** Each owner has reason to describe the lowest viable spend as close to today's; challenge the minimum against prior-year actuals and peers, and let owners keep a stated share of realized savings so they reveal slack instead of hiding it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owned-versus-on-loan-budgets-proper-zbb); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Classify each saving as permanent, deferral or avoidance.** A deferred hire, maintenance task or project returns in the next budget, so show it as timing; deferred maintenance in particular borrows from a later year at a higher cost. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#deferred-maintenance-capex-and-refurbish-versus-replace); [FW](../../resources/secret-cfo/FRAMEWORKS.md#savings-baseline-test))
+- **Cost to achieve lands before the savings.** Severance and exit fees are paid in the first months while savings arrive over six to twelve months; show cumulative cash by month and the month it turns positive, so the plan does not strain a covenant or the 13-week. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#early-cash-levers-buy-time); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Set a leading-indicator tripwire before the cut.** A marketing or customer-success cut shows up in pipeline, win rate, churn or regretted attrition one to three quarters later; name the indicator and the level that reopens the decision before approving the package. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#kpi-chain-reaction-system))
 
 ## When to use / when not
 

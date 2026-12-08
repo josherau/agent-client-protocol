@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:close, cash-flow-model-builder, kpi-architecture]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:close, cash-flow-model-builder, kpi-architecture]
   feeds: [ar-credit-collections, ap-terms-and-early-pay, inventory-optimization, scenario-stress-test, quality-of-earnings, abl-borrowing-base, board-pack-builder]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a one-page diagnostic: current vs target days for each component, the USD cash released by each lever, the cost of carrying today's working capital, and a 90-day plan with owners. Audience: CEO/CFO, lender (cash release substitutes for revolver draw), board, and a buyer who will set an NWC peg off the same balances.
 
 The governing principle: **a day-count is meaningless until the numerator, denominator, balance convention and day basis are stated.** Two analysts on the same ledger get DSO 38.9 and 36.5 depending on convention. The diagnostic fixes one convention, labels it, and never mixes it across periods or against a benchmark built on another.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to working capital. Lenses firing by default: cash, value (terms as price), people (component owners), risk. No tax bullet: the skill does not set a tax position.
+
+- **Payment terms are a price concession; cost them.** Fifteen extra days on a customer is daily flow times fifteen times the funding rate, an unquoted discount; show the carrying cost per customer to the deal desk and the sales lead, and weigh a longer term against a price or volume gain in the same deal. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#single-late-paying-customer-diagnosis))
+- **Give each component to the person who controls it.** Sales controls terms and billing delay, operations controls inventory, procurement controls payables; the finance team reports the days, but the targets and the bonus sit with those owners, not with the controller. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#group-controls-cash-the-business-owns-cashflow); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Check the borrowing base before counting a release.** For an asset-based borrower, collecting a receivable or selling inventory also shrinks eligible collateral, so net liquidity gained is the cash collected less the availability lost; state both in the lever table. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#duration-matched-funding-and-the-eight-instruments); [FW](../../resources/secret-cfo/FRAMEWORKS.md#receivables-finance-fit-guardrails-and-exit))
+- **Fund each layer with matching money.** The peg is permanent and belongs on term funding or equity, the seasonal tide on a revolver, and the waves and spray on cash; a peg funded on the revolver is a maturity mismatch that shows up in a bad quarter. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#working-capital-waterline-peg-tide-waves-spray-surge); [FW](../../resources/secret-cfo/FRAMEWORKS.md#duration-matched-funding-and-the-eight-instruments))
+- **Spend root-cause effort on the few accounts that hold the gap.** A handful of customers, SKUs and vendors usually carry most of the excess days; work them one by one and settle the long tail with a policy. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#drill-for-the-oil-rule-of-three-and-variance-classification); [FW](../../resources/secret-cfo/FRAMEWORKS.md#fifteen-drivers-of-working-capital))
+- **Reopen the levers on a drift trigger.** Rerun the diagnostic when any component exceeds the client's own best-quartile level by more than the seasonal band for two consecutive months, or when marginal working capital per USD 1 of sales rises. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales); [FW](../../resources/secret-cfo/FRAMEWORKS.md#mfcf-conversion-ratios))
 
 ## When to use / when not
 

@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cash-flow-model-builder, covenant-compliance-tracker, scenario-stress-test, customer-product-profitability, kpi-architecture]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cash-flow-model-builder, covenant-compliance-tracker, scenario-stress-test, customer-product-profitability, kpi-architecture]
   feeds: [lender-reporting-package, board-pack-builder, investor-update-writer, exit-readiness-program]
 ---
 
 # Turnaround CFO Playbook
 
 Produces the operating package for a company in or near distress: control of cash within 72 hours, a ranked creditor plan, a quantified turnaround plan, a lender package and forbearance term sheet checklist, a communication plan, and a decision memo on the path (operate through, sell, restructure, file, liquidate). Audience: CEO, board or managers, lenders, restructuring counsel. This skill supports counsel; it does not replace it. Legal positions below are stated with their authority, and every document that binds the company needs restructuring counsel review before signing.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to turnaround work. Lenses firing by default: cash and capital, risk, tax, value, people, stakeholders.
+
+- **Value lens: find margin by segment before touching price.** In distress a whole-book price rise accelerates churn from customers with the weakest switching cost, while some segments are underpriced against cost-to-serve; reprice those segments with a floor, and use `customer-product-profitability` before any across-the-board move. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#repricing-after-costing-errors-direct-vs-indirect); [FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium))
+- **Cuts have second-order costs: name them.** A freeze or layoff that removes the people who collect cash, serve the best customers or know the product turns a cash problem into a revenue problem; cut by lever, protect revenue-generating roles, and use a retention agreement for the few people the plan depends on. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#value-leakage-case-against-blanket-cuts); [FW](../../resources/secret-cfo/FRAMEWORKS.md#retention-bonus-in-distress))
+- **Tax lens: price every concession after tax.** A creditor write-down or debt exchange can create cancelled-debt income for the entity and, for a pass-through, for the owners, while an asset sale carries its own character and basis consequences; model the tax cost of each option and of any trust-fund tax left unpaid before choosing. Route to `tax-controversy-and-risk` and `ma-tax-structuring`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cfads-fork-financial-vs-operational-restructuring))
+- **Pay for early bad news, not for hitting the forecast.** Managers who are judged on the 13-week variance will hide a miss until it is large; review forecast against the prior forecast each week, and treat an early flag as the behavior to reward. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-reliability-gate); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Do the two-way moves first; they buy time.** Freezes, terms, a forbearance standstill and vendor agreements can be reversed, while an asset sale, a sale-leaseback, a release of claims or an equity exchange cannot; take the reversible steps in the first weeks, and require counsel and a higher confidence level before the one-way ones. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#early-cash-levers-buy-time); [FW](../../resources/secret-cfo/FRAMEWORKS.md#turnaround-gono-go-and-risk-appetite-guardrails))
+- **Give the lender the downside before they ask.** Credit wants the bad case: lead the package with the reasonable worst case, the covenant breakpoint and the actions already taken, with the same numbers to every creditor at the same time. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
 
 ## When to use / when not
 

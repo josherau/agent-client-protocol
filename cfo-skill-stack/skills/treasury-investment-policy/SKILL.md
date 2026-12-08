@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, cash-flow-model-builder, bank-counterparty-risk, covenant-compliance-tracker]
+  depends_on: [cfo-operating-doctrine, client-context-setup, cash-flow-model-builder, bank-counterparty-risk, covenant-compliance-tracker]
   feeds: [bank-counterparty-risk, payment-fraud-controls, board-pack-builder, holdco-capital-allocation, scenario-stress-test]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces a board-approvable Treasury Policy and IPS (template in `references/ips-template.md`) plus a one-page Cash Yield Review that prices, in USD per year, the gap between where cash sits and where policy says it should sit. Audience: CEO/owner, board or audit committee, lender (permitted-investments definition), auditor (cash and cash-equivalent classification, ASC 230-10-20) [unverified at primary source: ASC codification login-only; fasb.org unreachable].
 
 Governing principle: **safety, then liquidity, then yield, in writing.** Yield is optimized only inside the tier and counterparty limits. The credit agreement's "Permitted Investments" and "Unrestricted Cash" definitions override this policy.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to treasury policy. Lenses firing by default: cash and capital, risk and controls, people (who is paid on yield). No tax or pricing bullet: this skill sets liquidity and counterparty policy, and after-tax yield is a display line, not the decision.
+
+- **Test paydown before yield.** If a revolver or prepayable loan is outstanding, cash above the liquidity tiers earns its best risk-free return by retiring debt, so the Cash Yield Review should show carry against the debt's cost first and treat any investment above the tiers as the second-best use. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leverage-priority-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
+- **Benchmark the treasurer on the Treasury MMF, not on a number.** Anyone measured on yield above a risk-free index will reach for credit, term or a thinly traded fund; set the benchmark at the Treasury or government fund index, report the drag against the best eligible alternative, and prohibit reaching in writing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#treasury-policy-buried-risk-and-the-flip-chart-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Count the lender as a counterparty.** If the operating bank is also the lender, or the MMF sponsor is the same institution, one failure or one setoff right hits cash, the line and the fund together; size the exposure as one correlated number, not three separate limits. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing); [FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Term and penalty-bearing instruments are one-way doors.** A CD or ladder rung that cannot be broken without penalty converts into cash only at maturity, so the rungs should match known outflows rather than a view on rates, and anything beyond the liquidity tiers needs the 13-week trough to cover it first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#duration-matched-funding-and-the-eight-instruments); [FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast))
+- **Make the monthly scorecard drive an action.** Each line of the scorecard should end in a named move (shift X from the operating account to the Treasury fund, ladder a rung, review a bank) with an owner and a date, or be dropped. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#what--why--so-what--now-what-commentary); [FW](../../resources/secret-cfo/FRAMEWORKS.md#monthly-cash-note-and-mbr-lite))
 
 ## When to use / when not
 

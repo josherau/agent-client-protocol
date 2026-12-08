@@ -11,7 +11,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, tax-compliance-calendar, close:close, small-business:tax-season-organizer, small-business:tax-prep, fixed-asset-tax-depreciation, rd-expensing-and-credit, ptet-salt-planning]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-compliance-calendar, close:close, small-business:tax-season-organizer, small-business:tax-prep, fixed-asset-tax-depreciation, rd-expensing-and-credit, ptet-salt-planning]
   feeds: [income-tax-provision, tax-planning-meeting, small-business:tax-prep, deliverable-tieout-review, audit-readiness]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the year-end tax close for each entity: a dated checklist, the tax adjusting entries, a reconciled book-to-tax bridge, the section 163(j) computation, and a CPA-ready workpaper package. Audience: the outside CPA (who files), the CFO (who approves positions) and the owners (who need basis and distribution data). It covers the work between "books are closed for GAAP" and "CPA starts the return".
 
 Governing principle: **the tax return is built from the closed books plus a documented bridge.** Every difference between book and tax has an owner, an authority and a tie-out to a ledger balance. Anything that cannot be tied out is listed as open, never netted.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the year-end tax close. The skill is tax accounting, so the bullets give timing, cash and control consequences. No pricing bullet: this skill sets year-end process and the bridge, not commercial terms. Lenses firing by default: tax, cash, risk and controls.
+
+- **Treat the close as a bigger month-end and spend precision where taxable income moves.** Put reviewer hours on items that change taxable income, the §163(j) limit or an election, and accept estimates on book-only reconciling items; a perfectly tied immaterial account does not help the CPA. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#year-end-as-a-bigger-month-end); [FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target))
+- **Test distributions against basis before December 31.** The failure mode is a distribution above stock basis or capital found at the CPA hand-off, when the fix (a contribution or a documented loan) is no longer available in the year; run the basis check in the lever window. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Carry the interest limit into the next debt decision.** Disallowed interest raises the after-tax cost of the next draw and builds a carryforward the buyer will discount; give `debt-financing-selector` and `cost-of-capital` the after-limit cost, not the coupon. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#debt-capacity-by-four-credit-ratios); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Label each book-to-tax difference temporary or permanent.** Temporary items reverse and permanent ones move the effective rate; showing the split in the bridge keeps the board from reading a tax-rate swing as operating performance. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **Evidence is created when the lever executes.** A placed-in-service record, a signed approval and a payment confirmation made in December are the position; produced in February they are an argument. The approver of each lever owns that file. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
 
 ## When to use / when not
 

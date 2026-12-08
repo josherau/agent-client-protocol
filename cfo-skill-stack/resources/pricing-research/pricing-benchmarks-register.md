@@ -1,24 +1,26 @@
 # Pricing benchmarks register
 
-Compiled 2026-12-08. Tier: PRIMARY (publisher's own document read), SECONDARY (aggregator/trade/search excerpt), VENDOR-CLAIM. "Excerpt" means seen in a web-search result, publisher page not fetched.
+Compiled 2026-12-08; PFS, OPPS and Florida Medicaid rows upgraded to PRIMARY in a second pass the same day. Tier: PRIMARY (publisher's own document read), SECONDARY (aggregator/trade/search excerpt), VENDOR-CLAIM. "Excerpt" means seen in a web-search result, publisher page not fetched.
 
 | Metric | Value | Unit | Period | Source | Date | Tier | Caveat |
 |---|---|---|---|---|---|---|---|
 | Medicare PFS conversion factor, non-qualifying APM (estimated) | 33.4009 | USD per RVU | CY2026 | 90 FR 49266, FR Doc 2025-19787 | 2025-11-05 | PRIMARY | Rule says "estimate"; corrections 2025-11-28 and 2026-03-12 not read; check CMS file |
 | Medicare PFS conversion factor, qualifying APM (estimated) | 33.5675 | USD per RVU | CY2026 | same | 2025-11-05 | PRIMARY | same |
+| Medicare PFS conversion factor, non-qualifying APM / qualifying APM | 32.6286 / 32.9548 | USD per RVU | CY2027 | 91 FR 70992, FR Doc 2026-22743, at 71653 | 2026-11-09 | PRIMARY | Estimated per rule; -2.31% vs 33.4009 non-qualifying |
 | Medicare PFS conversion factor | 32.3465 | USD per RVU | CY2025 | same | 2025-11-05 | PRIMARY | single CF |
 | CY2026 updates | 0.75 / 0.25 | % (qualifying / non-qualifying) plus 2.50% one-year increase | CY2026 | same | 2025-11-05 | PRIMARY | |
-| Medicare national payment CPT 93000 | 15.36 | USD | CY2026 | payerprice.com | accessed 2026-12-08 | SECONDARY | Aggregator; not CMS file; unadjusted national |
-| Medicare national payment CPT 93000 | 13.91 | USD | CY2025 | payerprice.com | accessed 2026-12-08 | SECONDARY | same |
-| Medicare payment CPT 93010 | 7.05 | USD | unspecified (2026 guide) | FCAAP ECG reimbursement guide | 2026-08 | SECONDARY | Year basis and locality not confirmed |
-| Medicare national payment CPT 93005 | not found | n/a | n/a | n/a | n/a | n/a | gap |
-| OPPS payment 0764T/0765T (APC 5734) | 128.90 | USD | 2025 (quarterly update) | Viz.ai announcement via Medical Economics | 2025-07-29 | VENDOR-CLAIM | CY2026 value not checked at Addendum B |
-| OPPS APC 5734 payment (0561T) | 135.93 | USD | CY2026 | CY2026 OPPS summary excerpt (search) | 2025-11 | SECONDARY | Shows APC level only; I found no 0764T text in the OPPS final rule |
+| Medicare national payment CPT 93000 (non-fac = fac RVU 0.46 x 33.4009) | 15.36 | USD | CY2026 | CMS RVU26A PPRRVU2026_Jan_nonQPP.csv (updated 12-29-2025) | 2025-12-29 | PRIMARY | Computed, GPCI 1.0; facility NA in file |
+| Medicare national payment CPT 93000 (0.45 x 32.6286) | 14.68 | USD | CY2027 | CMS RVU27A PPRRVU2027_Jan.csv (released 2026-11-10); CF 91 FR 71653 | 2026-11-10 | PRIMARY | Computed, GPCI 1.0; nonqualifying CF; qualifying 32.9548 gives 14.83. CY2025 13.91 aggregator figure dropped |
+| Medicare national payment CPT 93010 (0.25 x 33.4009 / 0.25 x 32.6286) | 8.35 / 8.16 | USD | CY2026 / CY2027 | RVU26A / RVU27A | 2025-12-29 / 2026-11-10 | PRIMARY | Same in facility and non-facility; supersedes FCAAP 7.05 (SECONDARY, not the national amount) |
+| Medicare national payment CPT 93005 (0.21 x 33.4009 / 0.20 x 32.6286) | 7.01 / 6.53 | USD | CY2026 / CY2027 | RVU26A / RVU27A | 2025-12-29 / 2026-11-10 | PRIMARY | Facility NA in file; OPPS 93005 Q1 APC 5733 $60.27 (CY2026), $65.60 (CY2027) |
+| OPPS payment 0764T/0765T, APC 5734, status S | 135.93 | USD | CY2026 | CMS OPPS Addendum B (2026 NFRM Addendum B.12.11.2025) | 2025-12-11 | PRIMARY | Supersedes 128.90 Viz.ai CY2025 vendor figure |
+| OPPS payment 0764T/0765T, APC 1503, status O1 (SaMS) | 150.50 | USD | CY2027 | CMS-1850-FC Addendum B (2027 FR Addendum B.11.10.26); 91 FR 70284 | 2026-11-10 | PRIMARY | Min. copayment 30.10; comment indicator CH |
+| OPPS APC 5734 rate (0962T, CY2027) | 149.81 | USD | CY2027 | CMS Addendum B 2027 FR | 2026-11-10 | PRIMARY | APC 5734 was 135.93 in CY2026 |
 | AliveCor Kardia 12L AI hospital-outpatient rate | 59.40 | USD | 2024-2026 | AliveCor press release | n/d | VENDOR-CLAIM | |
-| Medicare 92229 national non-facility | 46.76 | USD | CY2026 | payerprice.com; MedCity piece | accessed 2026-12-08 | SECONDARY | Not at CMS file |
+| Medicare 92229 national non-facility (1.40 x 33.4009 / 1.33 x 32.6286) | 46.76 / 43.40 | USD | CY2026 / CY2027 | RVU26A / RVU27A | 2025-12-29 / 2026-11-10 | PRIMARY | Facility NA in file; PE RVU 1.39 -> 1.32 |
 | Medicare 92229 OPPS (APC 5733) | 57.12 | USD | CY2022 | OPPS 2022 per search excerpt | 2021 | SECONDARY | Historic |
-| Medicare 92229 OPPS hospital outpatient | 60.27 | USD | CY2026 | MedCity piece | 2026 | SECONDARY | |
-| Florida Medicaid 93000 as % of Medicare non-facility | 71-78 | % | 2026 | payerprice.com | accessed 2026-12-08 | SECONDARY | Implied about 10.90-13.10 USD is my arithmetic |
+| Medicare 92229 OPPS | 60.27 / 75.50 | USD | CY2026 (APC 5733, S) / CY2027 (APC 1502, O1) | CMS Addendum B | 2025-12-11 / 2026-11-10 | PRIMARY | SaMS designation in CY2027 |
+| Florida Medicaid practitioner rate 93000 / 93005 / 93010 / 92229 (FSI) | 11.95 / 5.34 / 6.49 / 36.37 | USD | 2026 (eff. 2026-01-01) | AHCA 2026 Practitioner Fee Schedule.xlsx, Rule 59G-4.002 | 2026 | PRIMARY | FSI includes 4% increase for certain provider types; about 76-78% of CY2026 Medicare national non-facility (my arithmetic); pediatric add-ons apply |
 | AI company use of hybrid pricing | 56 | % of respondents | 2025 | Stripe survey | n/d | SECONDARY | Vendor survey; n not captured |
 | AI company use of pure usage pricing | 38 | % | 2025 | Stripe survey | n/d | SECONDARY | |
 | Hybrid pricing prevalence | 27 to 41 | % of 240+ companies, 12 months | survey Apr-May 2025 | Poyar, 2025 State of B2B Monetization | 2025 | SECONDARY | Typical respondent $1-20M ARR |
