@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, tax-compliance-calendar, year-end-tax-close, income-tax-provision]
+  depends_on: [cfo-operating-doctrine, client-context-setup, tax-compliance-calendar, year-end-tax-close, income-tax-provision]
   feeds: [tax-planning-meeting, ma-tax-structuring, audit-readiness, quality-of-earnings, board-pack-builder]
 ---
 
@@ -21,6 +21,16 @@ metadata:
 Produces two deliverables: (1) a **risk gate** that screens any promoted or proposed strategy before the company acts, and (2) a **controversy file** for any notice or exam: classification, deadline, owner, response plan, penalty relief path and dollar exposure. Audience: CFO, CPA or tax counsel, the board (for material positions) and an acquirer (open tax exposure and indemnities).
 
 Governing principle: **deadlines are treated as jurisdictional; positions are documented before they are taken.** A missed 90-day Tax Court window, an unfiled Form 8886 or an unsupported return position cannot be repaired by effort later. Every position gets a stated confidence level (substantial authority, reasonable basis, more likely than not, should) and a named authority. This skill stages responses; it does not sign, file or send. Representation requires Form 2848 signed by the taxpayer.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to tax exams and risk screening. The skill is the tax lens, so the bullets give the cash, risk and communication consequences. Lenses firing by default: tax, risk and controls, stakeholders, cash.
+
+- **Price a strategy at its worst case, not its pitch.** Compare the claimed saving with tax, the accuracy penalty, interest, advisor cost and disclosure cost, weighted by the chance the position fails; ask whether any promoter indemnity or insurance would actually pay and who stands behind it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Frame concede, appeal or settle as a decision with a clock.** List the options including do nothing, the expected cost of each and the jurisdictional date that ends the choice; the person who took the position should not alone decide to defend it, and agreeing to an assessment is one-way. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Put the exposure in the cash and covenant view.** Interest and penalty accrue until resolution, so carry the reasonable worst case and the likely payment month in the 13-week and check the credit agreement for tax-claim notice and basket terms. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Tell the lender, auditor and board before they find it.** An open exam is a reserve question for the auditor and may be a notice item for the lender; use one set of facts, give it to each at the same time, and open with the exposure range and the next date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line); [FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
+- **Re-rate position strength when the authority moves.** A court ruling, a new listed transaction or a change in IRS practice can drop a position from should to less than substantial authority; set the re-rate as a trigger on the register so a settled view does not outlive its support. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-co-signer-test))
 
 ## When to use / when not
 

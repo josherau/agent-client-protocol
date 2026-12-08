@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [cfo-operating-doctrine, close:close-setup]
+  depends_on: [close:close-setup]
   feeds: [cfo-router, cfo-operating-doctrine, all stack skills]
 ---
 

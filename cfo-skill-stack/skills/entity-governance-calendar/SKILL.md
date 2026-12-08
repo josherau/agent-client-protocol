@@ -11,13 +11,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, corporate-legal:entity-compliance, corporate-legal:written-consent, corporate-legal:board-minutes, tax-compliance-calendar]
+  depends_on: [cfo-operating-doctrine, client-context-setup, corporate-legal:entity-compliance, corporate-legal:written-consent, corporate-legal:board-minutes, tax-compliance-calendar]
   feeds: [board-pack-builder, holdco-consolidation-pack, exit-readiness-program, tax-compliance-calendar, lender-reporting-package]
 ---
 
 # Entity Governance Calendar
 
 Produces one master calendar per legal entity (authority, filing, due date, amount, owner, status, document link), an entity register, a good-standing tracker, and a quarterly "next 60 days" alert. Audience: CFO, controller, counsel, lender (good standing is a representation in most credit agreements), and a buyer's diligence team. Dates are templates that must be verified per state each January; this skill states which dates were verified and which were not.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the entity calendar. Lenses firing by default: risk and controls, people. No tax or pricing bullet: this skill tracks filings and authority, it takes no tax position and sets no terms.
+
+- **A calendar is owners, not dates.** Each item has one named owner and a named backup; an item due within ten days with no owner goes to the CFO, and the person responsible for each entity's good standing is on the register. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#delegation-of-authority-doa-and-board-decision-hygiene); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Rank by consequence, not fee.** A USD 300 franchise tax lapse can void an entity, break a lender representation and delay a financing or sale; weight each item by probability times impact on a transaction, not by the amount due. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Each entity is fixed cost; dissolve what has no purpose.** Every entity carries filings, a bank account, franchise tax and audit scope; compare a dormant entity's annual carrying cost to its one-time dissolution cost, and clean the structure before a sale, not during diligence. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#overhead-sized-to-the-sustainable-base); [FW](../../resources/secret-cfo/FRAMEWORKS.md#post-merger-integration-in-three-phases))
+- **Unverified dates are labeled, not smoothed over.** A law-dependent date not checked at the state this year carries `verify current` in the calendar and in any summary; presenting it as confirmed is the one error the calendar cannot afford. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#source-spot-checks))
+- **Trigger the cascade from the event.** An ownership change hits the operating agreement, the equity ledger, bank resolutions, S-corporation eligibility and beneficial-ownership status within days; the calendar fires on the event as well as the date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
 
 ## When to use / when not
 

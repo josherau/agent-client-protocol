@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [headcount-cost-modeling, client-context-setup, revenue-recognition-606, pricing-economics]
+  depends_on: [cfo-operating-doctrine, headcount-cost-modeling, client-context-setup, revenue-recognition-606, pricing-economics]
   feeds: [price-increase-playbook, ar-credit-collections, board-pack-builder, kpi-architecture, fractional-engagement-os]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the rate card by role (from break-even rate to target rate, checked against the market), the monthly utilization and realization dashboard by person, project and client, the fixed-fee estimating rule, and the WIP discipline that turns hours into cash. Audience: managing partner or CEO, CFO, practice leads; also a buyer's QoE team testing services-margin quality. Applies equally to a fractional-CFO practice (see `fractional-engagement-os` for engagement scope).
 
 The governing principle: **a rate is only a price if it is realized.** Standard rate × hours is a wish; billed and collected dollars are the revenue.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to services pricing and realization. Lenses firing by default: value, cash, people (delivery and sales). No tax bullet: sales tax on services is routed to `sales-use-tax-compliance`.
+
+- **Read the leak to find the lever.** A low pricing realization points to discounting and the deal desk, a low billing realization to estimating and delivery write-offs, and a low collection realization to client terms; raising the rate card fixes none of them, and a higher card on a firm giving away 20% of it only raises the discount. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions))
+- **Services cash lags profit by WIP plus receivables.** Revenue booked on hours is cash only after billing and collection; compute days of WIP and DSO per client and favor milestone or advance billing for large fixed-fee work, since a growing firm funds its own unbilled time. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#working-capital-requirement-for-project-based-work); [FW](../../resources/secret-cfo/FRAMEWORKS.md#marginal-working-capital-per-1-of-sales))
+- **Utilization alone pays for underpriced work.** Managers measured on billable hours keep staff busy on low-rate or write-off-prone work; set targets on yield and effective rate beside utilization, and compare each manager's utilization with their yield before rewarding the first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#tiered-profitability-targets))
+- **Whoever scopes a fixed fee owns the overrun.** A fee priced by sales and delivered by someone else lets the seller keep the win and the firm absorb the loss; have the delivery lead sign the hours estimate and see overruns on that lead's engagement margin. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contract-costing-sanity-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#long-cycle-sales-review-and-pipeline-accountability))
+- **Read utilization over a rolling quarter.** One month of bench time after a project ends, or a PTO spike, is timing; a rolling three-month dip in yield on the same clients is performance. Trigger a rate or scope review on the trend by client, not a single month. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf); [FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
 
 ## When to use / when not
 

@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, entity-selection-conversion, s-corp-owner-compensation, qsbs-1202-planning, ptet-salt-planning, qbi-199a-planning, rd-expensing-and-credit, fixed-asset-tax-depreciation, ma-tax-structuring, retirement-plan-tax-design, small-business:tax-season-organizer]
+  depends_on: [cfo-operating-doctrine, client-context-setup, entity-selection-conversion, s-corp-owner-compensation, qsbs-1202-planning, ptet-salt-planning, qbi-199a-planning, rd-expensing-and-credit, fixed-asset-tax-depreciation, ma-tax-structuring, retirement-plan-tax-design, small-business:tax-season-organizer]
   feeds: [year-end-tax-close, tax-compliance-calendar, board-pack-builder, distributions-and-payout-policy, tax-controversy-and-risk]
 ---
 
@@ -22,6 +22,17 @@ Produces the year-end decision package for the owner and the CPA: a do-nothing t
 The governing principle: **savings are measured in after-tax cash, not deductions.** A USD 300,000 equipment purchase that creates a USD 111,000 deferral is USD 189,000 of net cash out, not a saving. Only buy what the business needs.
 
 As of 2026-12-07 there are **24 days** to 12/31/2026. Anything needing a third party (actuary, cost-seg engineer, state portal, equipment delivery) must start this week.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to year-end tax planning. The skill is the tax lens, so the bullets give the cash, sequencing and risk consequences. Lenses firing by default: tax, cash, people (advisors and owner), risk.
+
+- **A deferral borrows from next year at that year's rate.** Before accelerating a deduction, check whether the later year carries a higher marginal rate, a sale, an entity change or an income step-up; a deferral that lands in the exit year or loses a QBI or PTET benefit can cost more than it saves. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **A year-end purchase spends covenant-test cash.** Equipment bought to save tax leaves the business in the same month a lender may measure liquidity or fixed charges, and adds a property-tax tail; test each lever against usable cash and the covenant test date, not only after-tax cash. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash))
+- **Whoever sells the lever is not scoring it.** A cost-segregation engineer, actuary or equipment dealer is paid when the owner acts; keep the spend filter and the risk weights with the preparer, and have the CPA rank the menu before any seller presents. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours); [FW](../../resources/secret-cfo/FRAMEWORKS.md#advisor-conflict-clearance-and-warm-bench))
+- **Decide the one-way, long-lead levers first.** Plan adoption, an entity move or an equipment order cannot be undone and need third parties, while prepaids and accruals can be settled in the last week; sequence the decision calendar by lead time and reversibility. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-execution-success-definition-governance-and-fix-playbook); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **Test the ranking at low and high Q4 income.** The baseline rests on a forecast; rerun the plans at both ends and mark which levers only pay in one case as conditional, with the income level that turns them on or off written beside each. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
+- **Log declined levers with the owner's reason and the date to revisit.** A strategy declined this year is often right next year after a sale, a raise or a rate change; record the trigger that reopens it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-purpose-test-default-to-no-re-forecast))
 
 ## When to use / when not
 

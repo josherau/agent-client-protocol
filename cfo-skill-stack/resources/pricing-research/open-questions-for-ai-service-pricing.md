@@ -27,11 +27,11 @@ Written from the viewpoint of a CFO who has priced healthcare and AI services fo
 18. How defensible is our read quality (validation data, FDA status of each algorithm)?
 
 ## D. Reimbursement
-19. For each setting (office, hospital outpatient, Medicaid in target states, commercial), what is the actual paid amount for 93000, 93005, 93010 and for any AI add-on, in CY2026 and CY2027? (CMS files, not aggregators.)
-20. Do 0764T/0765T or successor codes pay in each target setting, and who is the billing entity: the buyer, us, or the reading clinician?
+19. For each setting (office, hospital outpatient, Medicaid in target states, commercial), what is the actual paid amount for 93000, 93005, 93010 and for any AI add-on, in CY2026 and CY2027? (CMS files, not aggregators.) ANSWERED for Medicare national PFS/OPPS and for Florida Medicaid in healthcare-ai-pricing-and-reimbursement.md sections 1.2, 1.3 and 3 (93000 $15.36 CY2026 / $14.68 CY2027; 93010 $8.35 / $8.16); commercial payers and other states remain open.
+20. Do 0764T/0765T or successor codes pay in each target setting (OPPS: yes, APC 5734 $135.93 CY2026; APC 1503 O1 $150.50 CY2027; PFS and Florida Medicaid: no payment line found), and who is the billing entity: the buyer, us, or the reading clinician?
 21. Is our read a service the buyer bills (and thus must be priced under their billing ceiling) or a platform fee the buyer absorbs?
-22. What did CY2027 PFS and OPPS final rules say about SaaS/AI payment, and does it change a 2027 contract?
-23. What is Florida Medicaid's actual rate for each code (AHCA schedule)?
+22. What did CY2027 PFS and OPPS final rules say about SaaS/AI payment, and does it change a 2027 contract? OPPS: SaMS policy, status indicator O1, new technology APCs, interim (91 FR 70612-20); PFS SaaS discussion not read end to end.
+23. What is Florida Medicaid's actual rate for each code (AHCA schedule)? ANSWERED for 2026: 93000 $11.95, 93005 $5.34, 93010 $6.49, 92229 $36.37; 2027 schedule not yet published.
 24. If CMS does not pay for the AI element, what is the buyer's reason to pay, and is it an operating-budget buyer?
 
 ## E. Legal
@@ -39,7 +39,7 @@ Written from the viewpoint of a CFO who has priced healthcare and AI services fo
 26. Is every price element (platform, equipment, reads, data rights, support) at FMV, with an FMV file? Who signs off?
 27. Is any item provided free or below FMV (platform, equipment, pilots, reads)? What safe harbor or analysis supports it?
 28. Does any price vary with federal-program volume, collections or positive findings?
-29. How is the legal structure split between professional reads and MSO/platform services in Florida (Fla. Stat. 458.331(1)(i), CPOM)? Counsel opinion required; text not verified here.
+29. How is the legal structure split between professional reads and MSO/platform services in Florida (Fla. Stat. 458.331(1)(i), CPOM)? Counsel opinion required; statute text of 458.331(1)(i), 456.054 and 817.505 now verified (guardrails file section 4); Florida CPOM case law not verified.
 30. For nonprofit counterparties, has an independent body approved the price with comparables and contemporaneous minutes?
 31. Does the contract grant data rights for model training, and is it priced separately from services? BAA in place for all subprocessors?
 32. Which states beyond Florida, and what do their CPOM, fee-splitting and fee-schedule rules say?

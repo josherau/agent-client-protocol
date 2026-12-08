@@ -10,13 +10,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [quality-of-earnings, lmm-valuation-and-normalization, ma-tax-structuring, qsbs-1202-planning, entity-selection-conversion, audit-readiness, kpi-architecture]
+  depends_on: [cfo-operating-doctrine, quality-of-earnings, lmm-valuation-and-normalization, ma-tax-structuring, qsbs-1202-planning, entity-selection-conversion, audit-readiness, kpi-architecture]
   feeds: [investment-banking:cim-builder, investment-banking:teaser, investment-banking:buyer-list, investment-banking:process-letter, loi-term-sheet-builder, board-pack-builder]
 ---
 
 # Exit Readiness Program
 
 Produces a readiness scorecard (0-100) with owners and dates, the 12-24 month remediation timeline, a sell-side QoE plan, a data room tracker, a banker RFP and fee comparison, a process timeline, and the owner's after-tax walk-away number. Audience: the owner or holdco CEO and board, the CPA, and the banker. The aim is to raise the multiple and shorten the process by fixing what buyers will find before they find it.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to exit readiness. Lenses firing by default: tax, value, cash and capital, people, risk.
+
+- **Tax lens: the walk-away number is after tax, in the structure a buyer will use.** Ask whether the sale is of assets or stock, whether QSBS or a rollover changes the owner's net, what the entity form and state do to proceeds, and what must be elected or restructured before launch; route to `ma-tax-structuring`, `entity-selection-conversion` and `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Rank gaps by value at stake and by time to fix.** Some gaps (customer concentration, owner dependence) cannot be closed in twelve months; for those, plan structure (earnout, transition consulting) in place of remediation, and spend the time on gaps that move the multiple inside the window. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#sell-now-or-fix-first-credibility-gap); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
+- **Value lens: fix price and terms before the trailing period closes.** Price below value, discount leakage and missing renewal indexation show up in trailing EBITDA a buyer will pay a multiple on; make only fixes that persist after sale, because a buyer discounts anything that reverses. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Owner dependence is the gap money cannot buy fast.** The owner's relationships, pricing authority and approvals need a named successor and a documented handover; test whether the improvement survives the owner stepping back for a quarter. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#durability-test-and-redeploying-disruptive-talent); [FW](../../resources/secret-cfo/FRAMEWORKS.md#founder-transition-design))
+- **Set the working-capital method before the QoE starts.** The peg and net-debt definitions are price terms; settle the seasonal peg method, the cash-to-accrual conversion and the debt-like items with the sell-side QoE, so the buyer's team does not set them first. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg))
+- **A failed process is a one-way door.** A launch that stalls or re-trades leaves the business marked; launch only at the readiness threshold, keep the circle small and write the leak and walk-away conditions before engaging a banker. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#conduct-guardrails-when-ceo-runs-a-confidential-sale); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
 
 ## When to use / when not
 

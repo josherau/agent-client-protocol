@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, covenant-compliance-tracker, cash-flow-model-builder, s-corp-owner-compensation, holdco-capital-allocation]
+  depends_on: [cfo-operating-doctrine, client-context-setup, covenant-compliance-tracker, cash-flow-model-builder, s-corp-owner-compensation, holdco-capital-allocation]
   feeds: [holdco-capital-allocation, board-pack-builder, tax-planning-meeting, scenario-stress-test, year-end-tax-close]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces an approval-ready distribution package for a quarter or event: the amount by owner, the proof that it passes liquidity, covenant, legal and tax gates, the entries to stage, and the basis/AAA update. Audience: the board or managers who must approve in writing, the lender (restricted-payments certificate), the CPA (basis and K-1 tie-out), and owners who expect cash on the estimated-tax dates.
 
 Principle: **a distribution is four tests, not one number.** Failing any gate stops the payment; passing three of four is a stop.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to owner distributions. Lenses firing by default: cash and capital, tax (gate 4), risk, people. No pricing bullet: this skill moves cash to owners, it does not set price.
+
+- **Pay from earned cash after the reserve, not from the revolver.** A distribution is deployment, decided after maintenance spend and the growth envelope; paying out while drawing the line, or in the quarter before a capex or covenant squeeze, moves the problem to the next quarter's liquidity test. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#maintainable-free-cash-flow-mfcf-earn-vs-deploy); [FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **Run the downside through the liquidity gate.** The 13-week test passes in a good quarter; add the 18-month downside and the covenant breakpoint, since the payment that fails nothing today can be the cause of a squeeze two quarters on. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer); [FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method))
+- **Tax lens: the tax distribution is a fixed obligation, the rest is discretionary.** Owners owe tax on allocated income whether or not the entity pays out, on dates they cannot move; compute the tax distribution from allocated income net of any PTET paid by the entity, protect it first, and treat everything above it as the board's choice. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Disproportionate payment is an S-corporation one-way door.** Paying owners off ratio can put the election at risk and needs a catch-up cure, so check the share-class and ratio before wires, not in the cure memo. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **Owner signals must match the ask.** Large distributions taken while the team is asked to cut spend or defer pay damage credibility and retention; test the package against what the owners are asking of managers, and sequence it after the planned cost actions. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#founder-pay-versus-runway-signal-test))
+- **The lender gets the same numbers first.** A restricted-payments certificate shows pro forma FCCR and cushion after the distribution; send it with the approval package so the lender does not meet the payment in the next compliance report. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-lessons-on-managing-banks))
 
 ## When to use / when not
 

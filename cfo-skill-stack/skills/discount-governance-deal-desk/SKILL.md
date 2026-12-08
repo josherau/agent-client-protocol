@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [pricing-economics, pocket-price-waterfall, client-context-setup, revenue-recognition-606]
+  depends_on: [cfo-operating-doctrine, pricing-economics, pocket-price-waterfall, client-context-setup, revenue-recognition-606]
   feeds: [sales-comp-margin-design, price-increase-playbook, board-pack-builder, kpi-architecture]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the control system for price concessions: who may approve which discount and which non-price term, the floor below which no deal closes without the CFO, the give-get rule, a deal score, and the weekly and monthly reporting that shows whether discounts earn wins. Audience: CEO, CFO, CRO and the deal desk; also a buyer's QoE team testing revenue quality.
 
 The governing principle: **discount authority follows deal margin, not deal size, and approvals must be fast enough that reps do not route around them** (SLA 24 hours; 4 hours for small deals).
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to discount control. Lenses firing by default: value, cash, tax (taxability), people, risk.
+
+- **Compare deals on cash-adjusted pocket price.** A deal at 10% off with net 90 and a free onboarding month can be worse than 15% off paid annually in advance; score every concession in the same currency (discount, free periods, payment terms, usage caps) before the approval band is set. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-megaphone-chess-vs-poker); [FW](../../resources/secret-cfo/FRAMEWORKS.md#subscriber-cash-lifecycle-versus-cac-payback))
+- **Reps cluster at the cliff, and the approver owns what sits just under it.** Authority bands create a pile of deals just below each limit; the manager who approves up to a limit owns the error under it, so move the band edges when more than a fifth of deals sit at one and report that cluster by approver. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Today's discount becomes the next renewal's price.** A concession granted to one account sets its renewal baseline and, through MFN clauses and talk between buyers, the reference price for others; write the get as a term that expires, and index renewals so the discount does not roll forward unchanged. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inflation-pass-through-mechanisms))
+- **Value lens: price the cost-to-serve the deal triggers.** Free ramp periods, custom terms and uncapped usage bring fixed onboarding and support cost the floor may not hold; test the deal's contribution including those, and check the inputs were priced on today's costs, not stale ones. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contract-win-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#contract-costing-sanity-check))
+- **Tax lens: concessions can change the taxable base.** Free months, bundled credits and moves from list to usage pricing can change what is taxable, and where, in states that tax software or digital goods; route to `sales-use-tax-compliance` before a new concession type is added to the price book. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Side letters are the revenue-quality risk.** An unwritten concession or side agreement undermines revenue recognition and what a buyer's quality-of-earnings team will accept; require every non-price term in the CRM record, and test closed deals against signed contracts each quarter. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#balance-sheet-fraud-scan); [FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist))
 
 ## When to use / when not
 

@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, kpi-architecture, covenant-compliance-tracker, insurance-program-review, bank-counterparty-risk, payment-fraud-controls]
+  depends_on: [cfo-operating-doctrine, client-context-setup, kpi-architecture, covenant-compliance-tracker, insurance-program-review, bank-counterparty-risk, payment-fraud-controls]
   feeds: [board-pack-builder, insurance-program-review, scenario-stress-test, strategic-plan-3yr, audit-readiness]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a living register of 10–20 risks that are each tied to a dollar-scaled impact, an owner, a control, a leading indicator with a threshold, a response (accept, reduce, transfer, avoid) and, where transferred, the insurance policy and limit. Audience: owner/CEO, board or lender-required risk committee, auditor (entity-level risk assessment, COSO principle 6–9), insurance broker.
 
 Governing principle (COSO ERM 2017, five components: governance and culture; strategy and objective-setting; performance; review and revision; information, communication and reporting): **a risk is only managed if it has a numeric threshold, an owner and a date.** A register of "medium" risks without owners is a finding.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the risk register. Lenses firing by default: risk and controls, people, stakeholders. No tax or pricing bullet: this skill ranks and owns risks, it does not make commercial decisions.
+
+- **Scale each impact against cash and covenants as well as EBITDA.** A 3% EBITDA loss reads as low on an EBITDA scale but can erase the covenant cushion or push liquidity under the floor; for each risk record the effect on the cash low point and on covenant headroom beside the EBITDA hit. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer))
+- **Add a joint-event row.** Customer concentration, receivable slowdown and a covenant tightening usually arrive together; score the combined scenario and its cash effect separately from the three single rows, so the register does not understate the one event that matters. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **Logging a risk is not owning it.** Executives log risks faster than opportunities because the entry hands the problem to the register; each row needs an owner who accepts the action and the date, and the register shows opportunities alongside. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#risks-and-opportunities-ro-challenge))
+- **Would the policy pay on this event?** The coverage ratio uses the limit that responds to the specific loss, after exclusions, retention and the waiting period; where the policy would not respond, treat the risk as untransferred in the residual score. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#insurance-reality-check))
+- **Buy the leanest control that moves the score.** Record the control's benefit as points of residual removed against its cost and friction, and prefer the cheapest control that takes a critical risk below the high band; "Unknown" effectiveness stays Ineffective until tested. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#five-stage-control-evolution))
+- **Give every KRI a ripcord.** Each indicator names the threshold, the pre-approved action at that threshold and who pulls it, so a breach prompts a decision made in advance rather than a meeting. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#vulnerability-analysis-and-the-pre-approved-ripcord); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
 
 ## When to use / when not
 

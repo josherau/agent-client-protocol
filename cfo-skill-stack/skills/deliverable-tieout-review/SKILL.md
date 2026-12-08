@@ -10,13 +10,23 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup]
+  depends_on: [cfo-operating-doctrine, client-context-setup]
   feeds: [board-pack-builder, investor-update-writer, lender-reporting-package, covenant-compliance-tracker, quality-of-earnings, audit-close-out, tax-planning-meeting]
 ---
 
 # Deliverable Tie-Out Review
 
 The last gate before a number leaves the building. The reviewer does not trust the preparer: it **re-derives each figure from source**, and a figure it cannot re-derive is a finding. Output is a verdict the CFO can act on in 30 seconds, plus a ledger that shows exactly what was checked and what was not.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the final tie-out gate. Lenses firing by default: risk and controls, stakeholders and communication. No tax or pricing bullet: this skill verifies other skills' numbers and creates none.
+
+- **Independence is the control.** The reviewer must not be the preparer or share its context: a check run by the author of the deck tests what the author already believes. Name the reviewer in the verdict, and treat any figure marked checked without a re-derivation path as unchecked. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#ai-review-burden-and-human-on-the-loop); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
+- **Re-derive the decision figures first.** The numbers that drive a covenant status, a price, a distribution or a board vote get a full re-derivation to source; decorative figures are sampled. Spend time where a wrong figure would change what a reader does. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target); [FW](../../resources/secret-cfo/FRAMEWORKS.md#speed-read-of-an-account-set-four-steps))
+- **Test the labels as hard as the numbers.** A "timing" or "one-off" tag on a variance is a claim the ledger can test: check it against the prior periods, since a one-off that appears again is run-rate, and a MISLABELED "EBITDA" for "Adjusted EBITDA" misleads as much as a wrong total. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#drill-for-the-oil-rule-of-three-and-variance-classification))
+- **Same numbers, same version, for every audience.** The board pack, the lender certificate and the investor update must agree on revenue, EBITDA and cash for the same period; when a number moved between versions, list the sentences it made untrue and confirm every recipient gets the corrected version together. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#shareholder-types-and-communication-principles); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line))
+- **Forecast and estimate figures are tested against their model.** A forecast cannot be re-derived from the ledger, so tie it to the model run that produced it, label it estimate not fact, and check that the downside case is shown alongside the base. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-reliability-gate))
 
 ## When to use / when not
 

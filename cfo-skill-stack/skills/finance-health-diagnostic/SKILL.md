@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:intake, cash-flow-model-builder, advisory:flux]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:intake, cash-flow-model-builder, advisory:flux]
   feeds: [cfo-router, fractional-engagement-os, finance-stack-selector, finance-org-design, internal-controls-design, close-process-design, turnaround-cfo-playbook]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces a scored, evidence-cited assessment of a finance function and the sequenced plan that follows from it. Audience: the owner/CEO (decision on what to fix first), the engagement CFO (scope and hours), and the board or lender where a baseline is required. It absorbs the former CFO capability assessment: the 12 domains roll up to the Deloitte "Four Faces of the CFO" (Steward, Operator, Strategist, Catalyst) so the same score answers "where is the function weak" and "which face of the CFO job can the client afford yet".
 
 The governing rule: **no score without evidence, and steward domains gate strategy.** `cfo-router` reads this skill's output to decide whether strategy work is provisional.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the finance health diagnostic. Lenses firing by default: cash and capital, risk and controls, people, stakeholders. No tax or pricing bullet: this skill scores the function and sequences repairs, it makes no commercial or tax-position decision.
+
+- **Open with runway on usable cash.** The first number the owner needs is weeks of runway after restricted, trapped and float cash and the known payment obligations are removed, not the bank balance; lead the verdict with it, and let a short runway reorder every other finding. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cash-first-crisis-sequence))
+- **Repair the stage the function is in, not the next one.** An index in the Foundation band means controllership before FP&A tooling and strategy; a planning package or dashboard bought on top of an unreconciled ledger scores as spend with no gain. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#manual-to-managed-minimum-viable-finance-function-mvff); [FW](../../resources/secret-cfo/FRAMEWORKS.md#inherited-finance-function-first-look-diagnostics))
+- **Normalized EBITDA is where the owner's interest shows.** Each add-back needs evidence and a class (one-off, recurring, owner-discretionary); an item that appears in three consecutive periods is run-rate, and an add-back that cannot be supported stays out of the figure. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build))
+- **Rank the first five fixes by consequence, not by dollars.** Unpaid payroll tax deposits carry personal exposure for the owner and outrank larger efficiency items; order by liquidity, lender, audit and tax consequence, and let materiality exclude fixes that change no decision. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#close-speed-target); [FW](../../resources/secret-cfo/FRAMEWORKS.md#correlated-risk-sizing))
+- **A flat re-score is a capacity or authority finding.** If 90 days of hours moves the index by less than the threshold, the constraint is the team's skills, time or the authority to change a process, so name which in the owner memo and do not re-run the same plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#strategy-fit-and-the-team-stage-gap); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-finance-function-repair-while-running))
+- **Tell the owner the worst finding first, in writing.** Unpaid deposits, bank-detail changes without callback and a closed steward gate go to the owner with the facts, the exposure and the next action before the full report, not inside it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bad-news-protocol-timing-owner-facts-opening-line))
 
 ## When to use / when not
 

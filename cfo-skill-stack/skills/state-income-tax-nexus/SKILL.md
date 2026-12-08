@@ -11,7 +11,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, income-tax-provision, payroll-tax-compliance, sales-use-tax-compliance, ptet-salt-planning]
+  depends_on: [cfo-operating-doctrine, client-context-setup, income-tax-provision, payroll-tax-compliance, sales-use-tax-compliance, ptet-salt-planning]
   feeds: [tax-compliance-calendar, income-tax-provision, ma-tax-structuring, tax-controversy-and-risk, year-end-tax-close]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces a state-by-state nexus conclusion, an apportionment view, a ranked exposure table and a recommendation (register prospectively, file a voluntary disclosure for look-back, or accept risk with a documented position). Audience: CFO, CPA, and the buyer's diligence team (state nexus is a standard quality-of-earnings and tax-diligence item; route to `quality-of-earnings`).
 
 Governing principle: **nexus is a legal conclusion per state per tax type per year.** Income/franchise nexus is separate from sales tax nexus and from payroll nexus; a conclusion in one does not carry to the others. State rules change yearly; every conclusion cites the state statute or regulation and the date checked. Reference table: `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to state income tax nexus. The skill is the tax lens, so the bullets give the cash, structure and exit consequences. Lenses firing by default: tax, cash, people (hiring and owners), risk.
+
+- **Every remote hire, inventory move and new rep is a nexus event.** The people deciding them are in HR, operations and sales, not tax; add a nexus check to the hiring approval and the 3PL or fulfillment decision, so the cost of a state per employee is known before the offer goes out. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#scale-up-guardrails-and-the-purchase-order-firebreak))
+- **Unfiled years stay open and the disclosure window can close.** Delay does not shrink exposure; it adds years and interest, and a state contact can end the option of an anonymous approach. Put the decision date before that risk, with the CFO as decider and the exposure sized in USD per state. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#vulnerability-analysis-and-the-pre-approved-ripcord))
+- **Combined reporting makes structure a tax decision.** In unitary states one affiliate's activity can pull in the group, so moving intercompany services, IP or a holdco charge changes the base in every such state; model state tax before any restructuring is agreed. Route to `intercompany-transfer-pricing`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Whoever signs the accept-risk memo owns the position.** The CFO's memo should name the authority level (protected solicitation, no factor presence), the evidence and a re-test date, and the activity that would void it. A memo without those is an undocumented risk acceptance. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-lines-for-ethical-grey-zones); [FW](../../resources/secret-cfo/FRAMEWORKS.md#forecast-co-signer-test))
+- **Clear the exposure before a sale or raise.** Unfiled states reach a buyer or lender as debt-like items and a reserve question, so sequence disclosure ahead of diligence, and set triggers for the re-test: a new employee location, a state threshold crossed, or a state letter. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#quality-of-earnings-four-layer-adjusted-ebitda))
 
 ## When to use / when not
 

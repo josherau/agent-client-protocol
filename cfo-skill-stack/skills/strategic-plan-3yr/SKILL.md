@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, finance-health-diagnostic, kpi-architecture, fpa-analyst, annual-budget, business-case-evaluator, scenario-stress-test, cost-of-capital]
+  depends_on: [cfo-operating-doctrine, client-context-setup, finance-health-diagnostic, kpi-architecture, fpa-analyst, annual-budget, business-case-evaluator, scenario-stress-test, cost-of-capital]
   feeds: [board-pack-builder, scenario-stress-test, holdco-capital-allocation, covenant-compliance-tracker, exit-readiness-program]
 ---
 
 # Strategic Plan (3-Year)
 
 Produces the three-year plan the board approves: where the company will be in year 3 (revenue, EBITDA, cash flow, ROIC, tied to enterprise value), the choices and initiatives that get it there, the financial model that proves it reconciles, the capital it needs, and the governance that keeps it alive. Audience: board, lenders (leverage path), equity holders, and the management team that must execute. The plan is a reconciliation exercise: initiative impacts plus base momentum equal the target, within capacity.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the three-year plan. Lenses firing by default: cash and capital, value, tax, people and incentives, risk.
+
+- **Set the capital envelope before ranking initiatives.** Bound the plan by usable cash, covenant headroom at each test date and the distribution the owners expect, then fund initiatives in score order until the envelope is used; scoring first and finding the money later produces a plan nobody can fund. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-envelope); [FW](../../resources/secret-cfo/FRAMEWORKS.md#eleven-step-capital-allocation-framework))
+- **Name which value line each initiative moves.** The plan should show revenue split into volume, price realization and mix, and cost per unit, so growth bought by discounting or a cost line that crept is visible; a price fix for a weak value line is a short-term answer and should be labeled so. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#price-cost-and-value-equilibrium); [FW](../../resources/secret-cfo/FRAMEWORKS.md#revenue-mix-and-lagging-monetisation-bridge))
+- **Tax lens: plan on owner-level cash and dated structure moves.** Free cash flow in the plan is before owner tax, and at a pass-through the owner tax distribution comes first; a conversion, raise or exit in the three years is a dated structure decision that changes basis, exclusion eligibility and state footprint. Route to `entity-selection-conversion`, `qsbs-1202-planning`, `state-income-tax-nexus`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Normalize the base year before setting year-3 targets.** One-offs in the diagnostic year (a lost contract, a large settlement, a favorable timing swing) inflate or deflate every target; run baseline ROIC and EBITDA on a normalized figure and show the bridge. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#adjusted-ebitda-bridge-review-and-mfcf-build); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **Initiative owners own the promised return.** Scores are written by the people who want the funding, so probability-adjust them, require a 12- and 36-month post-audit, and link bonus to controllable results with a causal line, not to the plan's revenue target alone. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#three-layer-capital-allocation-with-post-investment-review); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Stage-gate the one-way doors and set kill triggers.** Fund acquisitions, footprint and fixed headcount in tranches against an observable (orders, margin, a signed customer) and write the kill condition next to each initiative; fixed cost is easier to add than remove, so year-2 and year-3 hiring is contingent, not scheduled. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#four-ways-to-grow-with-stage-gate-funding); [FW](../../resources/secret-cfo/FRAMEWORKS.md#overhead-sized-to-the-sustainable-base))
 
 ## When to use / when not
 

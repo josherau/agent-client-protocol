@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, close:categorize, commercial-legal:vendor-agreement-review, commercial-legal:renewal-tracker]
+  depends_on: [cfo-operating-doctrine, client-context-setup, close:categorize, commercial-legal:vendor-agreement-review, commercial-legal:renewal-tracker]
   feeds: [saas-spend-audit, ap-terms-and-early-pay, zero-based-budget-review, annual-budget, board-pack-builder, quality-of-earnings]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Produces the spend cube (supplier × category × business unit × time), the Pareto and tail analysis, an opportunity pipeline by lever with owner and timing, a contract and renewal calendar, and a savings register in which only savings that reach the general ledger are counted. Audience: CFO, CEO, department heads, and a buyer or lender who will test whether claimed cost savings are in run-rate EBITDA.
 
 The governing principle: **a saving is real only if the GL shows it against a defined baseline.** Quotes, rate cards and "negotiated discounts" are pipeline, not savings. The register separates cost reduction, cost avoidance and one-time items so avoidance never inflates an EBITDA bridge.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to supplier spend. Lenses firing by default: value (cost lever), cash, risk (concentration), people. No tax bullet: this skill sets purchasing levers; deductibility timing is routed elsewhere.
+
+- **Squeezing a critical supplier is a risk decision.** A price cut on a sole-source or hard-to-replace vendor trades margin for fragility: a squeezed supplier cuts service or fails, and consolidation raises switching cost. Rate each category on replaceability before choosing price over spec or volume levers. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#critical-supplier-rescue-structure); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Terms are cash; extending them is not a saving.** A longer payment term releases cash once and reverses if the vendor prices it back or tightens terms; show the cash release separately from hard savings, and test early-pay discounts against the funding rate. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom); [FW](../../resources/secret-cfo/FRAMEWORKS.md#procure-to-pay-discipline))
+- **Reduce demand before negotiating price.** Specification, quantity and usage cuts compound with any later rate cut, so negotiate the reduced volume, and cut by lever and category, not by an across-the-board percentage that starves the lines that earn money. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#value-leakage-case-against-blanket-cuts); [FW](../../resources/secret-cfo/FRAMEWORKS.md#owned-versus-on-loan-budgets-proper-zbb))
+- **Pay buyers on realized savings.** A buyer paid on the negotiated discount has reason to start from an inflated quote; pay out only after the six-month realization audit against the GL, and pay budget owners a share of realized demand cuts so they do not hide slack. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#savings-baseline-test))
+- **Set the re-bid trigger in the contract file.** Record the price index or market move, the expiry 120 days out and the supplier performance miss that reopens the sourcing decision, so renewals are decisions rather than auto-renewals. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#inflation-pass-through-mechanisms); [FW](../../resources/secret-cfo/FRAMEWORKS.md#eight-moves-for-tech-and-ai-spend))
 
 ## When to use / when not
 

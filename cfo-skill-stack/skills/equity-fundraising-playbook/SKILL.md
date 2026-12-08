@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, fpa-analyst, kpi-architecture, equity-round-economics, cash-flow-model-builder, qsbs-1202-planning, entity-governance-calendar]
+  depends_on: [cfo-operating-doctrine, client-context-setup, fpa-analyst, kpi-architecture, equity-round-economics, cash-flow-model-builder, qsbs-1202-planning, entity-governance-calendar]
   feeds: [equity-round-economics, investor-update-writer, board-pack-builder, equity-incentive-design, cost-of-capital]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the plan and the artifacts to run a raise: a readiness scorecard with gaps and owners, a justified raise amount and instrument, a numbered data room, an investor pipeline with funnel targets, a dated process calendar, and a closing and post-close checklist. Audience: CEO/founder, board, prospective investors (their diligence team), securities counsel, and the CPA.
 
 Principle: **raise what the plan needs to hit the next milestone with 18-24 months of runway, in a compressed window, with a clean data room before the first meeting.** Economics of the offers (conversion, dilution, waterfall) are computed in `equity-round-economics`; this skill gets you to the term sheets and through closing.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to a raise. Lenses firing by default: cash and capital, tax, value (revenue quality), people, stakeholders.
+
+- **Size the raise on the downside burn, not the plan.** Amount follows burn to the next milestone, but run burn at the plan's reasonable worst case and ask whether runway still reaches the milestone; a raise sized on a plan that holds only half the time buys a second raise on worse terms. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#guidance-and-forecast-calibration-95-floor); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
+- **Equity is the dearest money; test the cheaper instrument first.** Fast-cycling working-capital needs belong on short debt and receivables lines, and equity should fund the structural, uncertain part of the plan; show which slice of the amount is which before the deck is built. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#duration-matched-funding-and-the-eight-instruments); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capital-raise-game-plan))
+- **Tax lens: the instrument and the entity decide the owner's position.** Ask whether the entity can take a preferred class or a non-conforming SAFE without losing its S status, whether the new shares start a QSBS holding period, and whether any grants need an election within days; route to `entity-selection-conversion` and `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Value lens: revenue quality sets the price you can ask.** Investors price recurring share, concentration, gross-margin consistency and customer cohorts before they price growth; fixing a top-customer share or a discount habit during readiness moves the valuation more than a better negotiation. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Split the founder's pitch from the CFO's numbers.** The founder sells the vision while the CFO owns the model, the data room and the single set of figures investors see; a number that differs between the deck and the data room ends a process faster than a weak market view. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#founder-cfo-split-in-fundraising-make-the-founder-dangerous))
+- **Every term in this round is the next round's baseline.** Preferences, pro-rata rights and a pool top-up set the floor the next investor will ask for; model the next round's cap table on today's terms before signing. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#equity-class-anatomy-and-archetypes); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
 
 ## When to use / when not
 

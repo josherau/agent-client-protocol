@@ -10,13 +10,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, qsbs-1202-planning, s-corp-owner-compensation, qbi-199a-planning, ptet-salt-planning]
+  depends_on: [cfo-operating-doctrine, client-context-setup, qsbs-1202-planning, s-corp-owner-compensation, qbi-199a-planning, ptet-salt-planning]
   feeds: [tax-planning-meeting, ma-tax-structuring, holdco-operating-model, equity-incentive-design]
 ---
 
 # Entity Selection and Conversion
 
 Produces a recommendation memo with a Year 1-5 plus exit total-tax model for each candidate structure, a sensitivity table (payout ratio, growth, rate scenario), and a dated conversion plan. Audience: owner(s), outside CPA and counsel, and investors where equity is being raised. The rules of thumb are inputs to the model, never the answer: **run the model**.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to entity choice. Lenses firing by default: tax (this skill is the tax lens, so bullets state the cash and value consequence of each structure), value (exit), people, risk. No pricing bullet.
+
+- **Compare after-tax cash to the owners over the hold, not entity tax.** Year-1 to year-5 plus exit, with the owners' realistic hold horizon and payout; a structure that saves tax in the operating years and costs more at sale is not a saving, and the horizon the owners actually intend decides which candidate wins. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#patient-long-hold-capital-design); [FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda))
+- **The payout ratio is a cash fact.** Pass-through owners pay tax on income the business keeps, so a high-retention plan needs tax distributions that are not available for reinvestment; show the breakeven payout beside the cash the owners need each year. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#owner-distributions-that-outrun-cash))
+- **A conversion is a one-way door with a clock.** Election dates, the built-in-gain period and any QSBS holding period start or reset on conversion, and reversing costs time and fees; set a go/no-go date before the election deadline and record what would reopen the decision. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Value lens: the entity shapes what a buyer will pay.** Asset versus stock treatment, basis step-up and rollover options differ by form, so model the buyer's preferred structure and the price discount a buyer may ask for a form that gives no step-up. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#exit-readiness-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#ev-to-equity-bridge-and-working-capital-peg))
+- **Pre-mortem the eligibility.** Investor preferred stock, a non-US holder or a disproportionate distribution ends S status; list the events that would break eligibility and gate the equity raise and the share-class design on them before the election is filed. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#equity-class-anatomy-and-archetypes); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capital-raise-game-plan))
+- **Co-owners may want different answers.** Owners differ in state, basis, QSBS candidacy and cash needs; map who gains and who loses under each structure before the memo goes out, and settle any side payment in writing rather than in the model. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#intent-hierarchy-and-the-eight-political-faces))
 
 ## When to use / when not
 

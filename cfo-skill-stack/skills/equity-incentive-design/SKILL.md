@@ -10,7 +10,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, entity-selection-conversion, technical-accounting-memo, qsbs-1202-planning, s-corp-owner-compensation]
+  depends_on: [cfo-operating-doctrine, client-context-setup, entity-selection-conversion, technical-accounting-memo, qsbs-1202-planning, s-corp-owner-compensation]
   feeds: [technical-accounting-memo, holdco-capital-allocation, board-pack-builder, ma-tax-structuring, exit-readiness-program]
 ---
 
@@ -19,6 +19,17 @@ metadata:
 Produces the instrument recommendation memo, the dilution and payout waterfall at three exit values, the award term sheet, the approval resolutions, and the tax and accounting checklist. Audience: owners and board, the key managers receiving awards, tax counsel and the CPA (who sign off), and the auditor (ASC 718).
 
 Principle: **the entity type decides the instrument.** A good plan on the wrong instrument creates a tax cost (409A, second class of stock, ordinary income at vesting) larger than the award.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to equity incentives. Lenses firing by default: people and incentives, tax (the cash consequence of each instrument), cash and capital, risk.
+
+- **Name the behavior each instrument buys.** A profits interest with a threshold at today's value pays for growth beyond today; time-vested stock pays for staying; an exit-only award pays for the exit price. Pick the instrument by the causal line from the manager's decisions to the payout, and say which behavior is not being paid for. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check); [FW](../../resources/secret-cfo/FRAMEWORKS.md#sweat-equity-and-clean-up-conversation))
+- **An exit-linked award pays for dressing EBITDA.** Managers whose payout rises with the sale price have reason to defer maintenance, hold back hires and pull revenue forward in the year before a sale; add a holdback, a post-sale vesting tail or an earnings-quality condition. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#real-earnings-versus-exit-optics))
+- **Phantom and cash-settled awards are deferred cash calls.** Model the payout at 1x, 2x and 3x exit values and at a downside, then test it against liquidity and covenants at the payment date; cash-settled awards that vest on a liquidity event can arrive when the company can least fund them. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#retention-bonus-in-distress); [FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers))
+- **Tax lens: who owes tax, when, and with what cash.** Restricted stock and vesting events can create tax for the employee with no market to sell into, and the wrong instrument for the entity type can create a company-level cost larger than the award; confirm the entity and election position before the term sheet and route to `entity-selection-conversion` and `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **The pool is a price the owners pay.** Show the owners' dilution and payout at 1x before sizing the pool, and note that a later round's pool top-up lands on existing holders; a grant that has vested cannot be undone, so grant in tranches against milestones. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#equity-class-anatomy-and-archetypes); [FW](../../resources/secret-cfo/FRAMEWORKS.md#four-ways-to-grow-with-stage-gate-funding))
+- **Who is in and who is out is a signal.** Three to ten recipients means the next layer sees who was left out; document the selection rule, and test whether pay and equity together keep the team without one hero. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-principles-for-attracting-and-keeping-a-team); [FW](../../resources/secret-cfo/FRAMEWORKS.md#durability-test-and-redeploying-disruptive-talent))
 
 ## When to use / when not
 

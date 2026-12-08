@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, payroll-tax-compliance, rd-expensing-and-credit, retirement-plan-tax-design, tax-compliance-calendar, year-end-tax-close]
+  depends_on: [cfo-operating-doctrine, client-context-setup, payroll-tax-compliance, rd-expensing-and-credit, retirement-plan-tax-design, tax-compliance-calendar, year-end-tax-close]
   feeds: [year-end-tax-close, tax-compliance-calendar, tax-controversy-and-risk, quality-of-earnings, exit-readiness-program]
 ---
 
@@ -21,6 +21,16 @@ metadata:
 Produces a credit screen (credit, eligibility test, status after the 2025 legislation, amount, form, owner), a capture workflow with a documentation file per credit, a general-business-credit usage schedule, and an incentive-agreement register with clawback dates. Audience: the CFO (cash tax and forecast), the controller (the documents and the book effect), the outside CPA (the forms) and, in a deal, the buyer's diligence team.
 
 Governing principle: **a credit exists only if the facts, the documents and the effective date line up, and the last of the three is the one most often wrong.** P.L. 119-21 (OBBBA, signed July 4, 2025) made some credits permanent, ended others on fixed dates, and left WOTC lapsed. A client working from a 2024 credit checklist will claim credits that no longer exist or miss ones that now do. Every legal figure below was read at the Code, the Act or the Treasury text and is cited; anything not read is tagged [unverified at primary source: reason].
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to credits and incentives. The skill is the tax lens, so the bullets give the decision, cash and clawback consequences. Lenses firing by default: tax, cash, value (net return), risk.
+
+- **A credit is never the reason for the decision.** Test the hire, the location or the project without the credit, and add the credit only as an upside; a project that works only with the credit and a clawback-bound incentive is a below-hurdle project with a dated exit. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve))
+- **Value a credit when it is usable, not at face.** The general business credit limit and carryforwards defer cash, so discount the credit to the year it will offset tax and treat a long carryforward as a soft return; show the PV beside the face amount in the schedule. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#timing-versus-performance-ytd-and-rolling-12-month-mfcf))
+- **Treat a sunset date as a decision deadline, not a reason to accelerate.** Energy and similar credits turn on start or in-service dates; commit before the date only if the project clears its hurdle without the credit, since starting construction is a one-way door and the next rule change may not restore it. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#unfunded-model-and-conditional-triggers); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capex-risk-map-and-j-curve))
+- **Clawbacks turn a downsizing lever into a cost.** A layoff, relocation or investment shortfall can trigger repayment of a state incentive, so list each incentive's promise and clawback in the scenario levers and the exit schedule, and give the executive who signed the jobs promise ownership of the measurement. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Spend capture effort by net value.** Rank credits by value after documentation cost, vendor fees, the credit limit and the deduction disallowed under §280C; skip rows below that, and carry only rows marked Applies, never Cannot tell, into the plan. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#contribution-margin-and-incrementality-for-decisions); [FW](../../resources/secret-cfo/FRAMEWORKS.md#buying-professional-services-on-outcomes-not-hours))
 
 ## When to use / when not
 

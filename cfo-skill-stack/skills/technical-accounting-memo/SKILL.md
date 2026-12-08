@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, accounting-foundation-setup, revenue-recognition-606, close:je]
+  depends_on: [cfo-operating-doctrine, client-context-setup, accounting-foundation-setup, revenue-recognition-606, close:je]
   feeds: [audit-readiness, audit-close-out, purchase-price-allocation, covenant-compliance-tracker, income-tax-provision, equity-incentive-design]
 ---
 
@@ -20,6 +20,16 @@ metadata:
 Converts a transaction into a memo an auditor can sign off without re-deriving the answer: question, answer first with USD impact, facts tied to contract language, ASC paragraph analysis, alternatives rejected, draft entries and disclosure. Audience: auditor, controller, lender, buyer's QoE team.
 
 The stack's rule: **conclusion without a paragraph-level cite, or facts not tied to a contract section, is not a memo.** And a memo written after the entry was booked, with different logic, is the red flag auditors remember.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to technical accounting memos. No tax or pricing bullet: this skill documents accounting conclusions, not commercial terms.
+
+- **Choose memos by who reads the result.** Beyond ASC complexity, write one where the conclusion could move covenant EBITDA, a valuation input, an earnout calculation or a lender's reading of leverage; a routine-looking item that changes any of those is non-routine for this skill. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accountant-in-chief-test); [FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule))
+- **Ask who benefits from each reading.** Draft the aggressive and the conservative conclusions first with their USD effect, then name who gains from each (a bonus, a covenant, an earnout, a sale price); the reviewer should not be the sponsor of the transaction. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#refusing-fraudulent-addbacks); [FW](../../resources/secret-cfo/FRAMEWORKS.md#bonus-design-causal-link-blend-and-perverse-metric-check))
+- **Record the effective date of every election.** A policy election or change applies from the start of a fiscal year, not mid-year, and creates catch-up or transition effects that must be labeled as policy in the next flux and board pack so they are not read as performance. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#accounting-policy-changes-not-mid-year); [FW](../../resources/secret-cfo/FRAMEWORKS.md#variance-taxonomy-and-overlap-check))
+- **Show the life-of-contract profile and the covenant effect.** The unit-of-account and classification choice sets the shape of expense or revenue for years, such as front-loaded interest, remeasurement through earnings or back-loaded amortization; show the year-by-year profile and the effect at each covenant test date. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Use the pre-clear as the pre-mortem.** Ask the auditor what would change their view, record the answer, and set the re-test trigger (contract amendment, rate change, term change) in the log with a named owner, not just the annual re-read. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case); [FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules))
 
 ## When to use / when not
 

@@ -11,13 +11,24 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, fpa-analyst, cash-flow-model-builder, covenant-compliance-tracker, kpi-architecture]
+  depends_on: [cfo-operating-doctrine, client-context-setup, fpa-analyst, cash-flow-model-builder, covenant-compliance-tracker, kpi-architecture]
   feeds: [board-pack-builder, strategic-plan-3yr, turnaround-cfo-playbook, lender-reporting-package, debt-financing-selector]
 ---
 
 # Scenario and Stress Test
 
 Produces the scenario set that tells management and the board how much adverse movement the business can absorb, when cash or a covenant breaks first, and which pre-approved actions restore the position, with their cost, speed and savings. Audience: CFO, board, lender, and owners deciding on distributions, leverage or an acquisition. Liquidity decisions are managed to the downside and severe case, never to the expected case; probability weighting is for valuation only.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to scenario and stress testing. Lenses firing by default: cash and capital, risk and controls, people (trigger owners). No tax or pricing bullet: this skill tests resilience; it does not set commercial terms.
+
+- **Stress the decision that is pending, not only the plan.** The scenario set should include the dividend, acquisition, capex release or refinancing management is about to approve, run as a base and a reasonable worst case; a generic downside that ignores the live decision answers a question nobody is asking. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#downside-case-test-for-large-strategic-bets); [FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda))
+- **Measure minimum cash on usable cash.** The minimum-cash month should net restricted, trapped, float and intra-month trough cash, and count undrawn facilities only if they will fund under the covenants in that scenario; a scenario that passes on reported cash and fails on usable cash has failed. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#reported-cash-versus-usable-cash); [FW](../../resources/secret-cfo/FRAMEWORKS.md#intra-month-cash-map-and-four-part-funding-need))
+- **Net levers by type: timing levers reverse.** Stretching payables and accelerating collections shift cash into the scenario window and must be repaid inside the 24 months; cost, capex and hiring levers keep their effect. Show the net-of-reversal figure so a timing lever is not counted as a cure for a performance shortfall. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#early-cash-levers-buy-time); [FW](../../resources/secret-cfo/FRAMEWORKS.md#supplier-terms-and-ap-as-a-cash-symptom))
+- **Each lever has a backlash; list it.** Stretching suppliers invites tighter terms or deposits from the same suppliers in the same scenario, a hiring freeze slows the growth the plan needs, and a layoff triggers notice rules and severance. Put the backlash in the lever row as a second-order cost and a lead time. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#critical-supplier-rescue-structure))
+- **A trigger needs an owner with authority to pull it.** Assign each trigger-action line to a named executive whose pre-approval is on file and whose bonus does not depend on the metric that would be missed; otherwise the lever is debated while cash runs out. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid); [FW](../../resources/secret-cfo/FRAMEWORKS.md#turnaround-gono-go-and-risk-appetite-guardrails))
+- **Read the breakpoint against the client's own history.** State the reverse-stress decline as a multiple of the worst 12-month move in this business's own revenue; a breakpoint inside history is a plan to change now, one far outside it is a note in the register. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#covenant-breakpoint-method); [FW](../../resources/secret-cfo/FRAMEWORKS.md#liquidity-sizing-the-18--95-rule-and-armageddon-buffer))
 
 ## When to use / when not
 

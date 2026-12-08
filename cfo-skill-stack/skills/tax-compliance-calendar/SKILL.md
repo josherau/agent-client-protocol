@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   tax_year: 2026
-  depends_on: [client-context-setup, entity-governance-calendar, ptet-salt-planning, payroll-tax-compliance, sales-use-tax-compliance]
+  depends_on: [cfo-operating-doctrine, client-context-setup, entity-governance-calendar, ptet-salt-planning, payroll-tax-compliance, sales-use-tax-compliance]
   feeds: [year-end-tax-close, cash-flow-model-builder, board-pack-builder, tax-controversy-and-risk]
 ---
 
@@ -21,6 +21,16 @@ metadata:
 Produces one dated calendar per client (every entity, every jurisdiction, every owner-level dependency) with a named owner for each deadline, an extension decision date, and a cash view of payments due. Audience: the CFO, the outside CPA who files, and the CEO who signs. The calendar is the control: a missed date creates penalties under IRC §6651, §6656, §6698/§6699, §6721/§6722 and §6655 that no later skill can undo cheaply.
 
 Governing rule: **a due date is computed, never remembered.** Start from the statutory rule (IRC §6072, §6081, §6655, §7503 weekend roll), apply it to the entity's fiscal year-end, then check the state rule. All 2026-specific values are in `references/rates-2026.md`.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the tax calendar. No pricing bullet: this skill sets dates and owners, not commercial terms. Lenses firing by default: cash, risk and controls, people (RACI), tax (as cash timing).
+
+- **Put the tax cash peaks on the 13-week.** Extensions move filing, not payment, and December stacks PTET payments, corporate estimates, payroll deposits and year-end bonuses before the January owner estimate; show the first week cumulative tax payments exceed usable cash, and route the amounts to `cash-flow-model-builder`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#13-week-direct-cash-forecast); [FW](../../resources/secret-cfo/FRAMEWORKS.md#intra-month-cash-map-and-four-part-funding-need))
+- **Rank rows by consequence, not by count.** A missed election date or appeal window can cost more than any penalty, and a late payroll deposit carries personal exposure; tier the calendar so the few rows where a miss is permanent or personal get early alerts and a second named checker. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#leanest-effective-control-principles-over-rules); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **An outside preparer still needs an inside owner.** When the CPA files, the CFO funds and the owner signs, nobody holds the proof; name an internal person who retains the filing confirmation and payment evidence per row, and who confirms before the status flips to done. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#audit-relationship-rule); [FW](../../resources/secret-cfo/FRAMEWORKS.md#cashflow-accountability-grid-target-grid-and-performance-grid))
+- **Update the calendar on events, not just in January.** A new state hire, entity, registration, acquisition or election adds rows and deadlines the day it happens; tie updates to those events in the hiring, M&A and legal-entity workflows, and re-check against `state-income-tax-nexus` and `ptet-salt-planning`. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist); [FW](../../resources/secret-cfo/FRAMEWORKS.md#post-merger-integration-in-three-phases))
+- **Test who sees the notice when someone is away.** Registered agent, responsible-party address and the shared mailbox are single points of failure; run a check each quarter that a mailed notice reaches a named person and a backup within two business days. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#payment-fraud-eight-controls-and-incident-response); [FW](../../resources/secret-cfo/FRAMEWORKS.md#rebuilding-a-broken-control-environment))
 
 ## When to use / when not
 

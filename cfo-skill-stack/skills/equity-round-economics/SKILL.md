@@ -11,7 +11,7 @@ description: >-
 metadata:
   as_of: 2026-12-07
   jurisdiction: US
-  depends_on: [client-context-setup, equity-fundraising-playbook, equity-incentive-design, qsbs-1202-planning, cost-of-capital]
+  depends_on: [cfo-operating-doctrine, client-context-setup, equity-fundraising-playbook, equity-incentive-design, qsbs-1202-planning, cost-of-capital]
   feeds: [equity-fundraising-playbook, board-pack-builder, equity-incentive-design, scenario-stress-test, loi-term-sheet-builder, strategic-plan-3yr]
 ---
 
@@ -20,6 +20,17 @@ metadata:
 Produces the numbers behind an equity decision: what every SAFE, note and new investor converts into, who owns what after the round, what each holder receives at each exit value, and how a down round or a preference stack changes that. Audience: founders and owners, the board, investors' counsel, and the CPA preparing the cap table for the 409A and tax reporting.
 
 Principle: **headline valuation is not the economics.** Compare term sheets by proceeds to common at exits of USD 15M, 30M, 60M, 100M and 250M, with the option pool, preference, participation and anti-dilution in the model. Every figure in this skill was verified by script (`references/worked-cases.md` reproduces the code); rerun it on client inputs and show the calculation.
+
+## Operating lens
+
+Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to equity round economics. Lenses firing by default: value (terms against headline), tax (flags), cash and capital, people.
+
+- **Pick the exit grid from what the board believes.** Compare offers at exit values the board thinks plausible, find the crossover exit where one term sheet overtakes another, and state the probability of exits below it; a higher headline that pays common less below the crossover is a bet, not an upgrade. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#decision-first-agenda); [FW](../../resources/secret-cfo/FRAMEWORKS.md#hard-vs-soft-returns-and-reasonable-worst-case))
+- **The effective pre-money is headline minus the pool top-up.** An option pool created in the pre-money dilutes existing holders only, so compare offers on effective pre-money and on the pool sized to the hiring plan, not on the headline. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#seven-capital-features); [FW](../../resources/secret-cfo/FRAMEWORKS.md#capital-raise-game-plan))
+- **Treat redemption and accruing preferences as debt-like claims.** A redemption right at preference plus accrued dividends is a cash call years out; test it against the company's funding capacity and covenants, and show the accrued preference at the redemption date beside the headline. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#equity-class-anatomy-and-archetypes))
+- **Sign each convertible with the model open.** Every SAFE or note adds conversion at the next round; show founders the post-conversion ownership after each new instrument, since stacked forms dilute them by more than the last cheque suggests. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#second--and-third-order-effects-checklist))
+- **Tax lens: the round resets clocks.** A priced round invalidates the old option strike and starts holding periods on new stock, so freeze grants from the term sheet and route valuation and election questions to `equity-incentive-design` and `qsbs-1202-planning`. ([doctrine](../cfo-operating-doctrine/SKILL.md#tax-lens-house-addition))
+- **Read control as price.** Board composition, drag-along and veto rights transfer value without appearing in the waterfall; map who controls each reserved matter before comparing economics. ([FW](../../resources/secret-cfo/FRAMEWORKS.md#director-types-and-board-design-2x2); [FW](../../resources/secret-cfo/FRAMEWORKS.md#board-types-by-ownership-and-control-of-votes))
 
 ## When to use / when not
 
