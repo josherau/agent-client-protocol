@@ -12,7 +12,7 @@ metadata:
   as_of: 2026-12-07
   jurisdiction: US
   depends_on: [cfo-operating-doctrine, pricing-economics, client-context-setup, revenue-recognition-606]
-  feeds: [discount-governance-deal-desk, price-increase-playbook, business-case-evaluator, strategic-plan-3yr, board-pack-builder]
+  feeds: [discount-governance-deal-desk, price-increase-playbook, business-case-evaluator, strategic-plan-3yr, board-pack-builder, ai-and-usage-based-pricing, healthcare-pricing-and-reimbursement]
 ---
 
 # Value Pricing and Packaging
@@ -43,6 +43,8 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to pricin
 | Free tier or freemium economics | SaaS payback, NRR, cohort math → `private-equity:unit-economics` |
 | Usage, bundle or tiered-rate revenue treatment | `revenue-recognition-606` |
 | Investment in a new product | `business-case-evaluator` |
+| AI, usage-based or platform offer: rails vs reads, credits, outcome pricing, human-in-the-loop cost at p90 | `ai-and-usage-based-pricing` |
+| Buyer bills Medicare/Medicaid, or any referral link (reimbursement anchor, AKS/Stark/FMV gates) | `healthcare-pricing-and-reimbursement` |
 
 ## Inputs
 

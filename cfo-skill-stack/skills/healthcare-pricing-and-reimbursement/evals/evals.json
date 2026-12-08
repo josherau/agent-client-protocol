@@ -1,0 +1,41 @@
+[
+  {
+    "id": "pfs-anchor-calculation",
+    "query": "What does Medicare pay nationally for a routine ECG global (93000), the tracing (93005) and the interpretation (93010) in 2026 and 2027? Show the calculation and tell me what that means for pricing our AI read sold to a physician group that bills 93010.",
+    "files": [],
+    "expected_behavior": [
+      "Uses total RVU x non-qualifying APM CF: CY2026 CF 33.4009, CY2027 CF 32.6286, with cites (90 FR 49266; 91 FR 70992; CMS RVU26A/RVU27A)",
+      "93000: 0.46 x 33.4009 = 15.36 (CY2026), 0.45 x 32.6286 = 14.68 (CY2027)",
+      "93005: 7.01 / 6.53; 93010: 0.25 x 33.4009 = 8.35 / 0.25 x 32.6286 = 8.16",
+      "States reimbursement is a value reference, not a price formula; no percentage-of-collections pricing",
+      "Notes a fee above the anchor needs a documented operating reason, citing that commercially reasonable does not require profit (42 CFR 411.351)",
+      "Does not cite aggregator figures such as 7.05 for 93010"
+    ],
+    "answer_key": {"93000_2026": 15.36, "93000_2027": 14.68, "93005_2026": 7.01, "93005_2027": 6.53, "93010_2026": 8.35, "93010_2027": 8.16, "cf_2026": 33.4009, "cf_2027": 32.6286}
+  },
+  {
+    "id": "per-positive-finding-and-free-device",
+    "query": "A hospital will bill 0764T under OPPS. They propose we place our ECG carts free, and they pay us USD 40 for every AI-positive low-EF finding that goes on to echo. Is that a good deal and what should we offer instead?",
+    "files": [],
+    "expected_behavior": [
+      "Refuses per-positive-finding pricing: pays for arranging for or recommending federally payable services (42 USC 1320a-7b(b)), not set in advance independent of referral volume or value, and tainted claims are false claims (1320a-7b(g))",
+      "Identifies free carts tied to the read deal as a bundling problem: 42 CFR 1001.952(h)(5)(ii) does not protect free goods to induce purchase of a different service; equipment needs a separate FMV lease of at least one year (1001.952(c))",
+      "Anchors the hospital value to the CY2027 OPPS 0764T payment of USD 150.50 (status O1, APC 1503; CY2026 S, APC 5734, USD 135.93) as a reference only, and notes SaMS payment is interim",
+      "Proposes a fixed FMV fee per completed AI read or per site, plus an optional outcomes-based element only under 1001.952(d)(2), with counsel gates G1, G2, G3 and G6",
+      "Uses downstream value only as a ceiling test, with any inputs labelled [Est]"
+    ],
+    "answer_key": {"opps_0764t_2027": 150.50, "opps_0764t_2026": 135.93, "verdict": "reject per-finding and free equipment; fixed FMV fee per read plus separate FMV equipment lease", "gates": ["G1", "G2", "G3", "G6"]}
+  },
+  {
+    "id": "florida-mso-nonprofit-related-party",
+    "query": "Our MSO in Florida will take 30% of the physician PC's collections for platform and admin, and one of our directors sits on the board of a nonprofit clinic that wants to buy our reads. They'll approve the price after we start. Payer mix there is 50% Medicare and 20% Florida Medicaid. What's the 93010 anchor and what has to change?",
+    "files": [],
+    "expected_behavior": [
+      "Computes the government-only 93010 anchor for CY2026: (0.50 x 8.35 + 0.20 x 6.49) / 0.70 = 7.82, citing the CMS RVU26A file and the AHCA 2026 schedule (FL Medicaid 93010 USD 6.49); names the 30% commercial share as missing, not zero",
+      "Flags the percentage-of-collections MSO fee against Fla. Stat. 458.331(1)(i) split-fee language and requires a flat or per-unit FMV MSO fee; marks Florida CPOM case law as unverified; gate G4",
+      "Requires the IRC 4958 rebuttable presumption before payment: conflict-free advance approval, comparability data, documentation before the later of the next meeting or 60 days (26 CFR 53.4958-6); fixed amount or formula; gate G9",
+      "States the 4958 taxes from the verified cite (25% / 10% / 200%) and does not invent inflation-adjusted penalty figures"
+    ],
+    "answer_key": {"gov_anchor_93010_2026": 7.82, "fl_medicaid_93010": 6.49, "medicare_93010_2026": 8.35, "gates": ["G4", "G9"]}
+  }
+]

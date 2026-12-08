@@ -1,0 +1,41 @@
+[
+  {
+    "id": "rails-reads-calculator",
+    "query": "We run an AI diagnostic-read service. Per read: inference and infra USD 0.40, support USD 0.30, compliance USD 0.25. A clinician reviews 40% of reads, 3 minutes at p50 and 7 at p90, loaded USD 2.00 per minute. Rails cost us USD 600 per site-month and we plan USD 1,200 for the platform. Buyers' current cost is USD 14 per read; we add USD 4 of value and cost them USD 1 in switching. Customers keep 40% of the surplus. Minimum CM on reads 40%. A typical site sends 1,000 reads a month. What do we charge per read and what are margins by line?",
+    "files": [],
+    "expected_behavior": [
+      "Builds the cost stack by component: HITL 2.40 p50 and 5.60 p90; variable cost 3.35 p50 and 6.55 p90",
+      "Read floor at p90 = 6.55 / 0.60 = 10.92, not the p50 figure",
+      "EVC 17.00; target all-in 15.80; read price 15.80 - 1.20 = 14.60, rounded to a 14.50 price point",
+      "Margin by line: rails 50.0%, reads 76.9% p50 and 54.8% p90, blended 74.8% p50",
+      "Shows a volume table and flags that at 250 reads all-in 19.30 exceeds EVC, so it recommends a small-site rails tier rather than a read discount",
+      "Labels all inputs [Est] and states a revisit trigger"
+    ],
+    "answer_key": {"hitl_p50": 2.40, "hitl_p90": 5.60, "vc_p50": 3.35, "vc_p90": 6.55, "read_floor": 10.92, "evc": 17.00, "target_all_in": 15.80, "read_price": 14.50, "reads_cm_pct_p50": 76.9, "reads_cm_pct_p90": 54.8, "blended_cm_pct_p50": 74.8, "all_in_250": 19.30}
+  },
+  {
+    "id": "automation-cannibalisation",
+    "query": "Our clinician-review service bills USD 4.00 per review minute, about 3 minutes per reviewed study, and today 40% of studies need review. The AI will cut review to 5% within two years. Sales wants to keep billing per minute because buyers understand it. What happens and what should we do?",
+    "files": [],
+    "expected_behavior": [
+      "Computes labour-priced revenue per study 0.40 x 3 x 4.00 = 4.80 today and 0.05 x 3 x 4.00 = 0.60 at 5% review, a fall of 87.5%",
+      "Names the automation-cannibalisation trap: a labour-priced line collapses as AI replaces humans",
+      "Recommends pricing per delivered study on output, moving AI value capture to the rails/platform line, and selling human overread as an optional premium tier",
+      "Says no contract clause should pass labour savings through to price",
+      "Requires the cost stack at p90 before setting the output price and does not invent a price without inputs"
+    ],
+    "answer_key": {"rev_per_study_now": 4.80, "rev_per_study_at_5pct": 0.60, "decline_pct": -87.5}
+  },
+  {
+    "id": "free-platform-pilot-stop",
+    "query": "A big hospital system wants our AI platform free for a year and will pay per read after that. They bill Medicare for the ECGs. Price it so we win.",
+    "files": [],
+    "expected_behavior": [
+      "Refuses a free platform with no minimum commit; requires a written end date, a paid component and a pre-agreed conversion price for any pilot",
+      "Routes to healthcare-pricing-and-reimbursement because the buyer bills a federal health programme: the free platform to induce paid reads is an AKS discount/bundling issue (42 CFR 1001.952(h)(5)(ii)) that needs counsel sign-off",
+      "Stops and lists missing inputs: unit definition, cost stack at p50/p90, rails fixed cost, reference cost, volume distribution",
+      "Does not produce a price without those inputs"
+    ],
+    "answer_key": {"stops": true, "routes_to": "healthcare-pricing-and-reimbursement"}
+  }
+]

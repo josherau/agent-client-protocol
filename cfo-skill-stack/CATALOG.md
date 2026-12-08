@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-95 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+97 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -106,6 +106,8 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `value-pricing-and-packaging` | Value-based price setting, good-better-best, pricing metric | — | 05 |
 | `services-rate-card-realization` | Rate cards, utilization/realization/leverage, WIP | — | 05 |
 | `customer-product-profitability` | Cost-to-serve, whale curve, SKU/customer rationalization | — | 05 |
+| `ai-and-usage-based-pricing` | AI/platform/usage rate card: per-unit cost stack (inference, human-in-the-loop p50/p90, support, compliance), value metric, rails-vs-reads split, architecture choice (hybrid, rails + service, credits, enterprise licence, outcome), automation-cannibalisation test, price books, fences, WTP research, pilots, red-team | — | pricing-research |
+| `healthcare-pricing-and-reimbursement` | Reimbursement-anchored healthcare pricing (CY2026/CY2027 PFS and OPPS AI codes, payer mix, global/professional/technical billing map, MSO-PC) with AKS safe-harbor, FMV, Stark, Florida fee-splitting, beneficiary-inducement and IRC 4958 tests and counsel sign-off gates | — | pricing-research |
 | `gross-margin-bridge` | Price/volume/mix/cost/FX margin bridge | gross-margin-bridge-pvm | 05 |
 | `sales-comp-margin-design` | Commission plans tied to margin/cash, cost-of-sales benchmarks | — | 05 |
 

@@ -71,6 +71,8 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Sales tax / nexus" | `sales-use-tax-compliance` → `state-income-tax-nexus` |
 | "Raise prices / margins down" | `gross-margin-bridge` → `customer-product-profitability` → `pricing-economics` → `price-increase-playbook` |
 | "Discounting out of control" | `pocket-price-waterfall` → `discount-governance-deal-desk` |
+| "Price our AI / usage-based / platform product", "platform fee vs per read", "rails and reads", "credits or outcome pricing" | `customer-product-profitability` (cost-to-serve) → `ai-and-usage-based-pricing` → `revenue-recognition-606` (commits, credits, ramps) → `discount-governance-deal-desk` |
+| "Price a healthcare service / AI read / device", "what does Medicare pay", "equipment for reads", "free pilot for a clinic", "MSO fee", "nonprofit related-party price" | `ai-and-usage-based-pricing` (cost stack, architecture) → `healthcare-pricing-and-reimbursement` (reimbursement anchor, guardrails, counsel gates) → `commercial-legal:review` |
 | "Cut costs" | `spend-and-vendor-optimization` → `saas-spend-audit` → `headcount-cost-modeling` → `zero-based-budget-review` |
 | "Idle cash / bank risk / SVB-type worry" | `bank-counterparty-risk` → `treasury-investment-policy` |
 | "Need financing / refinance" | `debt-financing-selector` → `cost-of-capital` → `covenant-compliance-tracker` (pro forma) |
@@ -91,7 +93,7 @@ At Standard depth, run a lens only where it could change the answer; at Full dep
 | Signal in the request or the chain's output | Lens | Add to the chain |
 |---|---|---|
 | Pass-through entity; change to taxable income, distributions, entity, owner pay, deal structure, state footprint; an election or year-end window | Tax | `tax-strategy-lens` **(in build)**; until it ships, the matching tax skill (`tax-planning-meeting`, `ma-tax-structuring`, `entity-selection-conversion`, `ptet-salt-planning`, `qsbs-1202-planning`, `s-corp-owner-compensation`, `state-income-tax-nexus`) |
-| Price, discount, payment term, bundle, new offer, cost pass-through, contract win, cost-to-serve change | Value / pricing | `pricing-economics`, `value-pricing-and-packaging`, `pocket-price-waterfall`, `customer-product-profitability` |
+| Price, discount, payment term, bundle, new offer, cost pass-through, contract win, cost-to-serve change | Value / pricing | `pricing-economics`, `value-pricing-and-packaging`, `pocket-price-waterfall`, `customer-product-profitability`, `ai-and-usage-based-pricing` (AI, usage or platform offer), `healthcare-pricing-and-reimbursement` (buyer bills a federal health programme) |
 | Growth, capex, M&A, hiring wave, distribution, new debt, term change; anything with a working-capital or covenant effect | Cash and capital | `cash-flow-model-builder`, `working-capital-diagnostic`, `scenario-stress-test`, `cost-of-capital`, `covenant-compliance-tracker` |
 | New process, system, payment flow, approval limit, hedge, counterparty, accounting-policy choice | Risk and controls | `internal-controls-design`, `payment-fraud-controls`, `erm-risk-register`, `technical-accounting-memo` |
 | Bonus, commission, KPI target, reorganization, cuts, key-person dependence | People and incentives | `sales-comp-margin-design`, `equity-incentive-design`, `kpi-architecture`, `headcount-cost-modeling` |
