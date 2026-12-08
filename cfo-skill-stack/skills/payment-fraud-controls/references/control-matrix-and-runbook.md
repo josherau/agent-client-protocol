@@ -82,7 +82,7 @@ Rules: buy up when coverage ratio is under 50%. If the policy states a verificat
 ## 5. Incident runbook (BEC wire sent)
 **Hour 0-1**
 - Call the bank's wire/fraud desk; request recall and, for international wires, SWIFT gpi recall. Give: date, amount, beneficiary, reference numbers.
-- File an IC3 complaint (ic3.gov) the same hour. For wires reported quickly (the FBI Financial Fraud Kill Chain has applied mainly to international wires above USD 50K within about 72 hours; verify current criteria) request FFKC action.
+- File an IC3 complaint (ic3.gov) the same hour. For wires reported quickly (the IC3 Recovery Asset Team's Financial Fraud Kill Chain covers domestic and international transfers; in 2025 it handled 3,900 incidents and froze USD 679,013,183, a 58% success rate, per the IC3 2025 report p. 17; the earlier USD 50K / 72-hour criteria are not in that report [unverified at primary source]) request FFKC action.
 - Freeze further payments to the affected vendor; freeze vendor master edits.
 - Notify CFO, CEO, outside counsel.
 

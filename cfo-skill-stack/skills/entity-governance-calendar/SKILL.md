@@ -148,5 +148,5 @@ Produces one master calendar per legal entity (authority, filing, due date, amou
 
 - FinCEN, Beneficial Ownership Information Reporting: https://www.fincen.gov/boi ; Federal Register, "Beneficial Ownership Information Reporting Requirement Revision," Aug 14, 2026, doc 2026-16576 (text read at govinfo.gov 2026-12-08: "This rule is effective August 14, 2026"). **Verify current as of 2026-12-07.**
 - Delaware Division of Corporations: https://corp.delaware.gov/paytaxes/ (read 2026-12-08: March 1 due date, USD 175/USD 400 minimums, USD 200,000/250,000 caps, USD 50 fee, USD 200 + 1.5% per month; 8 Del. C. §§502, 503; 6 Del. C. §18-1107: USD 400 LLC tax due June 1). The corp.delaware.gov FAQ page still shows USD 300; the Code and the LLC tax page show USD 400.
-- IRC §§6072, 6081, 7503; Treas. Reg. §1.6081-3; UCC §9-515; 31 C.F.R. §1010.230.
+- IRC §§6072(a)-(b), 6081(a)-(b), 7503; Treas. Reg. §1.6081-3(a) (automatic 6-month extension); Form 5500-EZ instructions (7th month; Form 5558 extension up to 2½ months); 8 Del. C. §§502, 503; 6 Del. C. §18-1107; UCC §9-515; 31 C.F.R. §1010.230.
 - Research: `research/06-strategic-cfo-holdco.md` §2.20.

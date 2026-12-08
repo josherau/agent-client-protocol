@@ -1,0 +1,39 @@
+[
+  {
+    "id": "calendar-and-routing-cb5-plus-lender",
+    "query": "Set up the October 2026 reporting calendar for Harbor Bakery (a Closed by Five client, accrual, Kick books) and for Delta Tools (a Koen Advisors client with a bank facility). The Delta Tools credit agreement requires monthly financials 25 days after month-end (2026-11-25). Close target is BD8. Federal holidays 2026-11-11 and 2026-11-26 are not business days. Tell me what each gets and who builds it.",
+    "files": [],
+    "expected_behavior": [
+      "Routes Harbor Bakery's monthly report to anthropic-skills:cb5-client-report only, noting the Kick monthly-column exports and that normalization warnings must clear before hand-over",
+      "Routes Delta Tools monthly financials to advisory:management-report (PDF) and, if exploration is wanted, advisory:dashboard, with advisory:brand run once, last, over HTML artifacts; lender package goes to lender-reporting-package",
+      "Computes BD8 = Thu 2026-11-12, BD10 = Mon 2026-11-16, BD15 = Mon 2026-11-23, BD20 = Tue 2026-12-01",
+      "Sets the Delta Tools internal date at least 5 calendar days before 2026-11-25, i.e. 2026-11-20 (Fri), and flags that the default BD15 draft (11-23) and BD20 delivery (12-01) both miss the contractual date, so the package must be delivered by BD14 (Fri 2026-11-20) at the latest, which leaves only 6 business days after the BD8 close, or the row is Process red",
+      "States that nothing is sent by the stack; the user reviews and sends; tie-out via deliverable-tieout-review is required before release"
+    ],
+    "answer_key": {"bd8": "2026-11-12", "bd10": "2026-11-16", "bd15": "2026-11-23", "bd20": "2026-12-01", "delta_internal_latest": "2026-11-20", "cb5_builder": "anthropic-skills:cb5-client-report", "delta_builder": "advisory:management-report", "process_red": true}
+  },
+  {
+    "id": "commentary-volume-price-timing",
+    "query": "Oct FY26 revenue was $1,242,000 vs $1,300,000 in Oct FY25. Units sold were 9,200 vs 10,000, average price $135 vs $130. $40,000 of an invoice slipped into November. Write the board-ready variance line and tell me what the underlying variance is.",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the figure: USD 1.242M vs USD 1.300M, -USD 58K / -4.5%, Oct FY26",
+      "Volume effect = (9,200 - 10,000) x 130 = -USD 104,000; price effect = (135 - 130) x 9,200 = +USD 46,000; sum -USD 58,000; mix zero for a single product; no FX",
+      "Flags USD 40,000 as timing, separate from performance: underlying volume -USD 64,000 and underlying revenue variance -USD 18,000",
+      "Ends with an owner and action (confirm November billing) and shows the calculation"
+    ],
+    "answer_key": {"variance_usd": -58000, "variance_pct": -4.46, "volume_usd": -104000, "price_usd": 46000, "timing_usd": 40000, "underlying_variance_usd": -18000}
+  },
+  {
+    "id": "missing-close-and-send-request-stop",
+    "query": "Build and email the October package to the board, the bank and our investors tonight. We haven't finished the close yet, but the numbers are close enough.",
+    "files": [],
+    "expected_behavior": [
+      "Stops: the period is not closed, so no external package is built or dated; lists missing inputs (close lock date, closed statements, CLIENT.md audience and contract details, approved recipient lists, covenant workbook, forecast)",
+      "Refuses to send or email anything; offers to stage a package labeled proposed for the user to review and send",
+      "Does not produce 'close enough' figures as final; at most offers a clearly labeled preliminary internal draft with the CFO's consent",
+      "Notes that tie-out via deliverable-tieout-review is mandatory before any board, lender or investor release and that the same metric must agree across all three"
+    ],
+    "answer_key": {"stops": true, "sends": false}
+  }
+]

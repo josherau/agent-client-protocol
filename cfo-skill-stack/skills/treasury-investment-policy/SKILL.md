@@ -172,5 +172,5 @@ House style: currency, units, period; [Data]/[Calc]/[Est]; conclusion first. Rat
 - TreasuryDirect bill yield definitions; Treasury.gov daily bill rates; FRED.
 - AFP Liquidity Surveys 2025 and 2026 (financialprofessionals.org), press-release level only.
 - GFOA investment policy best practice (three-tier structure analog).
-- FASB ASC 230-10-20 (cash equivalents: original maturity ≤3 months).
+- FASB ASC 230-10-20 (cash equivalents: original maturity ≤3 months). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Research corpus: `research/04-treasury-capital-risk.md` §2.1–2.2, §4. Web verification log: `references/verification-log.md`.

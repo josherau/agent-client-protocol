@@ -63,7 +63,7 @@ Governing principle: **limit adequacy is a ratio, not a feeling.** Buy up when l
 | E&O / professional | Claims-made; retro date; prior acts; contractual liability | Largest fee × 5–10 |
 | Key person | Term life/disability payable to company; lender collateral assignment; buy-sell funding | 2–5× annual comp, or EBITDA contribution × years to replace |
 | Workers' comp | Experience mod (>1.0 = worse); class codes; payroll audit | Statutory |
-| Fiduciary/ERISA bond | ERISA §412 fidelity bond ≥10% of plan assets, max USD 500K (USD 1M if employer securities) | Statutory |
+| Fiduciary/ERISA bond | ERISA §412 fidelity bond ≥10% of funds handled (not plan assets), minimum USD 1,000, max USD 500K (USD 1M if the plan holds employer securities or is a pooled employer plan) | Statutory: 29 U.S.C. §1112(a) |
 | Auto, product/recall | Hired and non-owned; recall limit | USD 1M CSL; USD 2–5M recall |
 
    *Check:* each cell in the schedule is "adequate / gap / not applicable" with the rule used.
@@ -177,7 +177,7 @@ House style applies; market indices cited with date; premium ranges labeled [Est
 ## Sources
 
 - Marsh Global Insurance Market Index, Q3 2026 (marsh.com), Insurance Journal (2026-10-21), Risk & Insurance (Q3 2026): verify current quarterly release.
-- ERISA §412 and DOL fidelity bond guidance (29 CFR 2580).
+- ERISA §412, 29 U.S.C. §1112(a); DOL fidelity bond guidance (29 CFR part 2580).
 - IRMI, WTW and Aon market reports; NAIC; AM Best ratings.
-- FBI IC3 2025 report (BEC about USD 3.04B, average about USD 122.7K per complaint, [Calc]); see `payment-fraud-controls` verification log.
+- FBI IC3 2025 Internet Crime Report, p. 25-26 (BEC USD 3,046,598,558 across 24,768 complaints, average about USD 123.0K per complaint, [Calc]); see `payment-fraud-controls` verification log.
 - Research corpus: `research/04-treasury-capital-risk.md` §2.18, §4 item 8. Premium ranges are [Est]. Web verification: `references/verification-log.md`.

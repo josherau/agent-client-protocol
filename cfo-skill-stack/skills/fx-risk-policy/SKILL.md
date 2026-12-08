@@ -48,11 +48,11 @@ Intake if no CLIENT.md (≤5 questions): which currencies and roughly how much p
 
 **Model routing:** Steps 1, 2 and 6 (balance pulls, sensitivity arithmetic, MTM schedules) are mechanical: Haiku or a script. Steps 3, 4, 5, 7 and 8 need judgment: top model.
 
-1. **Classify each exposure** and determine functional currency using ASC 830-10-55-5 to 55-7 indicators (cash flows, sales prices and markets, expenses, financing, intercompany):
-   - **Transaction exposure:** foreign-currency receivables, payables, loans. Remeasured at each balance sheet date through P&L (ASC 830-20-35-1 and 35-2).
-   - **Translation exposure:** subsidiary with non-USD functional currency; assets and liabilities at period-end rate, income at average rate; difference in cumulative translation adjustment in OCI (ASC 830-30-45-12).
+1. **Classify each exposure** and determine functional currency using ASC 830-10-55-5 to 55-7 indicators (cash flows, sales prices and markets, expenses, financing, intercompany): [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
+   - **Transaction exposure:** foreign-currency receivables, payables, loans. Remeasured at each balance sheet date through P&L (ASC 830-20-35-1 and 35-2). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
+   - **Translation exposure:** subsidiary with non-USD functional currency; assets and liabilities at period-end rate, income at average rate; difference in cumulative translation adjustment in OCI (ASC 830-30-45-12). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **Remeasurement:** if the functional currency is USD, remeasurement gains and losses hit P&L (ASC 830-10-45).
-   - **Intercompany loans of a long-term-investment nature** (settlement not planned or anticipated): FX to OCI (ASC 830-20-35-3(b)). Others hit P&L.
+   - **Intercompany loans of a long-term-investment nature** (settlement not planned or anticipated): FX to OCI (ASC 830-20-35-3(b)). Others hit P&L. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **Economic exposure:** competitive effect (supplier priced in CNY, competitor in EUR).
    *Check:* each balance and forecast line tagged with type, currency, functional-currency basis, and the ASC paragraph.
 2. **Build the exposure map.** Net by currency and month: forecast inflows − outflows over 12 months, plus balance-sheet items. Show gross and net. *Check:* totals tie to the ERP aging and forecast; net exposure in currency units and USD at spot with the rate date.
@@ -68,10 +68,10 @@ Intake if no CLIENT.md (≤5 questions): which currencies and roughly how much p
 | >12–18 months | None for SMB (case-by-case with board approval) |
 
    Options or collars only for uncertain or bid-stage exposure (cost typically 1–3% of notional [Est]). Compare carry: selling a high-rate currency forward gives away large forward points (MXN/BRL points can be 4–8% annualized [Est, verify live]). Use a rolling monthly layering process. *Check:* hedge ratio table by month, notional, tenor, forward rate, counterparty, and comparison of at least two bank quotes for trades above USD 100K.
-6. **Choose the accounting** (ASC 815; verify current):
+6. **Choose the accounting** (ASC 815; verify current): [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - **No hedge accounting, natural offset:** a forward on a *recognized* receivable or payable offsets remeasurement in P&L automatically (both through earnings). Simplest and normally sufficient.
-   - **Cash flow hedge** of forecasted transactions (ASC 815-20-25): formal designation and documentation at inception (hedging instrument, item, risk, how effectiveness is assessed); gains and losses in OCI until the transaction affects earnings. The forecast must be probable. ASU 2017-12 allows private companies to delay the initial effectiveness assessment to the first quarterly date; the private-company *simplified* hedge accounting alternative covers interest rate swaps, not FX forwards, so do not assume it applies.
-   - **Net investment hedge** (ASC 815-35) for a foreign subsidiary: result in CTA.
+   - **Cash flow hedge** of forecasted transactions (ASC 815-20-25): formal designation and documentation at inception (hedging instrument, item, risk, how effectiveness is assessed); gains and losses in OCI until the transaction affects earnings. The forecast must be probable. ASU 2017-12 allows private companies to delay the initial effectiveness assessment to the first quarterly date; the private-company *simplified* hedge accounting alternative covers interest rate swaps, not FX forwards, so do not assume it applies. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
+   - **Net investment hedge** (ASC 815-35) for a foreign subsidiary: result in CTA. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    *Check:* a designation memo exists before the trade if hedge accounting is chosen; otherwise the memo states the natural-offset approach.
 7. **Write the policy** (sections): objectives (reduce volatility, not speculate); exposure measurement and reporting frequency; hedge ratios (table above); permitted instruments (spot, forwards ≤12 months, plain vanilla options); counterparties (relationship banks rated investment grade; max exposure per counterparty; ISDA or bank FX line); limits (max notional USD [x], max tenor 12 months, VaR or stop-loss on unhedged position); authority (CFO executes within policy; CEO/board for trades above USD [x] or exceptions; two-person confirm and settlement approval); documentation (confirmations, designation memo); reporting (monthly MTM, hedge ratio vs policy, effectiveness); prohibited (speculation, hedging beyond exposure, embedded leverage, exotic options). Include the Dodd-Frank end-user position for physically settled FX forwards (exempt from clearing; swap-dealer counterparty handles reporting) [verify current with counsel].
 8. **Execution mechanics.** Bank FX settlement line and pre-settlement limit; quote comparison; trade confirmation reconciled to the GL; settlement cutoffs; dual approval for the wire. Spread guide for relationship-bank trades: roughly 0.15–0.50% for majors; fintech platforms (Wise Business, Airwallex, Convera, Corpay) quote around 0.20–0.60% on smaller flows [U, verify with live quotes]. *Check:* every trade ticket ties to a forecast line and a policy limit. All trades `proposed` until the authorized officer executes.
@@ -154,7 +154,7 @@ House style applies. Rates and forward points are pulled live and stamped with t
 
 ## Sources
 
-- FASB ASC 830-10-55, 830-20-35, 830-30-45 (functional currency, remeasurement, translation); ASC 815-20, 815-35; ASU 2017-12. Verify current codification.
+- FASB ASC 830-10-55, 830-20-35, 830-30-45 (functional currency, remeasurement, translation); ASC 815-20, 815-35; ASU 2017-12. Verify current codification. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - AFP FX risk management guidance; bank treasury publications (J.P. Morgan, Citi).
 - Dodd-Frank Title VII; Treasury FX forward and swap determination (2012): verify with counsel.
 - Forward point and rate inputs: pull live from the bank and Treasury/FRED; none carried from this file.

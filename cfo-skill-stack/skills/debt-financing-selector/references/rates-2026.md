@@ -75,7 +75,7 @@ Policy Notice 5000-879058 (dated 2026-05-18, effective 2026-07-04): cumulative 7
 | USD 10-25M | n/a | 3.5-4.5x | Unitranche |
 | >USD 25M | n/a | 4.5-5.5x | Unitranche |
 
-McKinsey reports private-credit average leverage of 4.9x EBITDA in 2025 (5.0x in 2024); that is upper-middle-market and must not be applied to LMM. GF Data LMM senior ~2x and total ~3x is unverified here.
+McKinsey reports private-credit average leverage of 4.9x EBITDA in 2025 (5.0x in 2024) [unverified at primary source: McKinsey report not retrieved]; that is upper-middle-market and must not be applied to LMM. GF Data LMM senior ~2x and total ~3x is unverified here.
 
 Pricing `[Est]`: bank cash-flow loan SOFR+3.0-4.5%; unitranche SOFR+5.5-8.0% LMM; mezz 12-16% all-in; SBA see §3.
 

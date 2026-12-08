@@ -155,7 +155,7 @@ Two pages plus appendices. Label `proposed`.
 
 ## Sources
 
-- Treas. Reg. §1.409A-1(b)(5)(iv) (independent appraisal presumption for illiquid stock): https://www.law.cornell.edu/cfr/text/26/1.409A-1 (verify current).
+- Treas. Reg. §1.409A-1(b)(5)(iv)(B)(2)(i) (independent appraisal within 12 months presumed reasonable) and (iii) (start-up illiquid stock): eCFR title 26 §1.409A-1.
 - Capital One, "Capital One completes acquisition of Brex" (April 2026): https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/ (verified 2026-12-07).
 - AICPA SOC 1 / SOC 2 reporting guidance for vendor reliance: https://www.aicpa-cima.com.
 - Trigger list, stage table and implementation ranges: `research/06-strategic-cfo-holdco.md` §2.5 [Est, practitioner]; vendor pricing must be re-quoted.

@@ -66,9 +66,9 @@ Principle: **raise what the plan needs to hit the next milestone with 18-24 mont
    - Diligence: answer within 24-48 hours; disclosure schedule drafted from the Q&A log; no new facts after term sheet without telling the lead.
    - Definitive documents: NVCA model documents (stock purchase agreement, certificate of incorporation, investors' rights, voting, ROFR/co-sale, management rights letter) from nvca.org; a fall 2026 update (reported release 2026-11-16, seven documents, market-practice changes) follows the October 2025 tranched-financing update and an April 2026 ROFR refresh; confirm the version counsel is using.
    - Closing: checklist, funds-flow memo, wire instructions verified by callback (`payment-fraud-controls`), board and stockholder approvals.
-   - **Securities compliance:** Rule 506(b) allows up to 35 non-accredited sophisticated purchasers with no general solicitation; Rule 506(c) allows general solicitation only with verified accredited investors; bad-actor (Rule 506(d)) questionnaires for covered persons; Form D within 15 calendar days after the first sale; state notice filings (blue sky); no promises of returns.
+   - **Securities compliance:** Rule 506(b) allows up to 35 non-accredited sophisticated purchasers in any 90-calendar-day period with no general solicitation (17 CFR 230.506(b)(2)(i)); Rule 506(c) allows general solicitation only with verified accredited investors (230.506(c)(2)(ii)); bad-actor (Rule 506(d)) questionnaires for covered persons; Form D within 15 calendar days after the first sale (17 CFR 230.503(a)(1); next business day if the 15th falls on a weekend or holiday); state notice filings (blue sky); no promises of returns.
    - Post-closing: update cap table and stock ledger, issue shares or book-entry, new 409A within 30-45 days of a priced round, adopt pool increase, D&O insurance update, board cadence set.
-   *Check:* each closing item has owner and date; the Form D and state-filing clock starts on the date of first sale (first binding commitment per the SEC rule); never file, wire or sign from this skill.
+   *Check:* each closing item has owner and date; the Form D and state-filing clock starts on the date of first sale (first binding commitment per the Form D instructions [unverified at primary source: Form D instruction text not retrieved; 17 CFR 230.503 itself does not define it]); never file, wire or sign from this skill.
 9. **Post-close investor reporting.** Monthly (early-stage/VC) or quarterly (LMM/growth) update by BD10-15: TL;DR, metrics table (revenue, ARR, gross margin, burn, runway, headcount, cash), highlights, lowlights, specific asks, next quarter priorities; annual meeting and audited financials within 120-180 days. Route drafting to `investor-update-writer`. *Check:* first update sent within 30 days of closing.
 
 ## Decision rules & thresholds
@@ -82,7 +82,7 @@ Principle: **raise what the plan needs to hit the next milestone with 18-24 mont
 | Process window | 4-8 weeks; time to close 60-120 days total |
 | SAFE stack | Total SAFE ownership >25-30% or mixed forms: restructure before the priced round |
 | Option pool | Post-money 10-15% at Series A; pool shuffle in pre-money >15% is a negotiation point |
-| Dilution typical | Seed 15-25%, Series A 18-25% (Carta, verify current `[Est]`) |
+| Dilution typical | Seed 15-25%, Series A 18-25% (Carta, verify current `[Est]`) [unverified at primary source: carta.com benchmark data not retrieved] |
 | Entity | S-corp: no preferred, no non-conforming SAFE/note without counsel sign-off |
 | 409A | New valuation within 30-45 days after a priced round; freeze grants from term sheet to new 409A |
 | Securities | General solicitation only under 506(c) with verification; Form D within 15 days of first sale |
@@ -164,8 +164,8 @@ House style applies: currency, units, period on every figure; [Data]/[Calc]/[Est
 
 ## Sources
 
-- SEC Regulation D, Rules 503 (Form D), 506(b), 506(c), 506(d): sec.gov/education/smallbusiness/exemptoffering. Verify current.
-- NVCA Model Legal Documents: nvca.org/model-legal-documents. Fall 2026 update (reported 2026-11-16, seven documents) per Baker Donelson alert, secondary; October 2025 update per Foley; confirm on nvca.org.
+- SEC Regulation D, 17 CFR 230.503, 230.506(b)-(d) (eCFR current to 2026-12-01). Verified 2026-12-08.
+- NVCA Model Legal Documents: nvca.org/model-legal-documents. Fall 2026 update (reported 2026-11-16, seven documents) per Baker Donelson alert, secondary [unverified at primary source: nvca.org not reachable]; October 2025 update per Foley; confirm on nvca.org.
 - Treas. Reg. §1.1361-1(l) (second class of stock); IRC §409A; IRC §83(b); IRC §1202 (see `qsbs-1202-planning`).
 - Y Combinator SAFE documents; Carta State of Private Markets (dilution benchmarks; verify current year).
 - Craft Ventures, "The Burn Multiple" (2020) `[Est]` thresholds.

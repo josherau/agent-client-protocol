@@ -12,24 +12,24 @@
 
 | Item | 2026 value | Source | Verified |
 |---|---|---|---|
-| Social Security (OASDI) wage base | USD 184,500 | SSA Automatic Determinations; Federal Register notice (3 Nov 2025) | 2026-12-07 |
-| OASDI employer rate | 6.2% (employee 6.2%) | SSA | 2026-12-07 |
-| Maximum employer OASDI tax per employee | USD 11,439 (6.2% × 184,500) | SSA | 2026-12-07 |
-| SSA statutory calc | 1994 base USD 60,600 indexed → 184,548.71, rounded down to 184,500 | SSA | 2026-12-07 |
-| Medicare (HI) employer rate | 1.45% uncapped | IRC §3111(b) | statutory |
-| Additional Medicare Tax 0.9% | Employee only, above USD 200,000 wages; no employer match | IRC §3101(b)(2) | statutory; verify current |
-| FUTA gross rate / credit / net | 6.0% / up to 5.4% / 0.6% on first USD 7,000 = USD 42 per employee | IRC §3301-3302 | statutory; verify current |
-| "Old-law" OASDI base | USD 137,100 (SSA special minimum/Railroad Retirement only; not for payroll tax) | SSA | 2026-12-07 |
+| Social Security (OASDI) wage base | USD 184,500 | SSA notice, Federal Register Doc. 2025-19763 (3 Nov 2025), "contribution and benefit base ... $184,500 for remuneration paid in 2026" | 2026-12-08, primary |
+| OASDI employer rate | 6.2% (employee 6.2%) | IRC §3111(a); §3101(a) | statutory, 2026-12-08 |
+| Maximum employer OASDI tax per employee | USD 11,439 (6.2% × 184,500) | IRC §3111(a) × SSA base | calc 2026-12-08 |
+| SSA statutory calc | 1994 base USD 60,600 indexed → 184,548.71, rounded down to 184,500 | Fed. Reg. 2025-19763 (SSA) | 2026-12-08, primary |
+| Medicare (HI) employer rate | 1.45% uncapped | IRC §3111(b) | statutory, 2026-12-08 |
+| Additional Medicare Tax 0.9% | Employee only; employer withholds on wages above USD 200,000; no employer match | IRC §3101(b)(2); §3102(f)(1) | statutory, 2026-12-08 |
+| FUTA gross rate / credit / net | 6.0% / up to 5.4% / 0.6% on first USD 7,000 = USD 42 per employee | IRC §3301(2); §3302(a)-(c); §3306(b)(1); Form 940 (2026) instructions | statutory, 2026-12-08 |
+| "Old-law" OASDI base | USD 137,100 (used by the Railroad Retirement program, not for payroll tax) | Fed. Reg. 2025-19763 (SSA) | 2026-12-08, primary |
 
 ## 2. FUTA credit reduction, 2026
 
 | Jurisdiction | Credit reduction | Effective FUTA rate | Per-employee impact | Status |
 |---|---|---|---|---|
-| California | 1.5% | 2.1% (0.6% + 1.5%) | USD 105 more (1.5% × USD 7,000); total USD 147 | Final per payroll industry reports of 13 Nov 2026; the DOL waived a benefit-cost-rate add-on for 2026 |
-| U.S. Virgin Islands | 0.0% | 0.6% | none | Paid off its loans by the 10 Nov 2026 deadline |
-| All other states | 0.0% | 0.6% | USD 42 | Per the reports above |
+| California | 1.5% | 2.1% (0.6% + 1.5%) | USD 105 more (1.5% × USD 7,000); total USD 147 | Schedule A (Form 940) 2026 instructions: "The credit reduction rate for California is 0.015 (1.5%)" |
+| U.S. Virgin Islands | 0.0% | 0.6% | none | Not a credit reduction state for 2026 per IRS: "California is the only credit reduction state" |
+| All other states | 0.0% | 0.6% | USD 42 | Form 940 (2026) instructions: California is the only credit reduction state |
 
-Caveats: one payroll provider table showed California's net FUTA at 2.1%, consistent with the calculation above. The official list is Schedule A (Form 940) for 2026, published for filing in January 2027: **verify current** before filing. The credit reduction is paid with the Form 940 filed for 2026 (due 31 Jan 2027 or 10 Feb if all deposits were timely). Route filing to `payroll-tax-compliance`.
+Source: the official list is Schedule A (Form 940) for 2026 and the 2026 Instructions for Form 940 (both IRS, created 17 Nov 2026). The credit reduction is paid with the Form 940 filed for 2026, due 1 Feb 2027 (31 Jan 2027 is a Sunday), or 10 Feb 2027 if all FUTA deposits were timely. Route filing to `payroll-tax-compliance`.
 
 ## 3. State items
 
@@ -41,10 +41,10 @@ Caveats: one payroll provider table showed California's net FUTA at 2.1%, consis
 
 | Series | Value | Source |
 |---|---|---|
-| ECEC, private industry, June 2026 | Total compensation USD 46.89/hour worked; wages and salaries USD 32.82 (70.0% of employer cost) | BLS ECEC release of 9 Sept 2026 |
+| ECEC, private industry, June 2026 | Total compensation USD 46.89/hour worked; wages and salaries USD 32.82 (70.0% of employer cost) | BLS ECEC release of 9 Sept 2026 [unverified at primary source: bls.gov unreachable from this environment (no connection)] |
 | Implied total ÷ wages | 46.89 ÷ 32.82 = 1.429× | Calc |
-| ECI, 12 months ended Sept 2026 | Private-industry compensation costs +3.4% (NSA); civilian benefit costs +3.9% | BLS ECI release of 30 Oct 2026 |
-| Next ECEC | 16 Dec 2026 (September 2026 data) | BLS schedule; workers' compensation removed from ECEC starting December 2026 data, so later figures are not comparable |
+| ECI, 12 months ended Sept 2026 | Private-industry compensation costs +3.4% (NSA); civilian benefit costs +3.9% | BLS ECI release of 30 Oct 2026 [unverified at primary source: bls.gov unreachable] |
+| Next ECEC | 16 Dec 2026 (September 2026 data) | BLS schedule; workers' compensation removed from ECEC starting December 2026 data, so later figures are not comparable [unverified at primary source: bls.gov unreachable] |
 
 ## 5. Defaults used in worked examples (all `[Est]`, replace with client actuals)
 
@@ -60,8 +60,9 @@ Caveats: one payroll provider table showed California's net FUTA at 2.1%, consis
 | Medical trend | +8-10%/yr |
 | Vacancy factor | 3-5% |
 
-## 6. Verification log (web, 2026-12-07)
+## 6. Verification log (primary sources, 2026-12-08)
 
-- 2026 Social Security wage base USD 184,500: confirmed on ssa.gov and the Federal Register notice.
-- FUTA 2026: California 1.5% reduction, USVI 0%: confirmed via payroll.org and Paylocity; official Schedule A pending.
-- BLS ECEC June 2026 wage share 70.0%: confirmed via BLS Economics Daily and the release listing.
+- 2026 Social Security wage base USD 184,500, 1994 base, 184,548.71 calculation and old-law base USD 137,100: read in the Federal Register notice (Doc. 2025-19763, govinfo PDF).
+- FUTA 2026: California 1.5% and no other credit reduction state: read in the IRS 2026 Schedule A (Form 940) instructions and 2026 Instructions for Form 940.
+- IRC §§3101, 3102, 3111, 3301, 3302, 3306: read in the US Code, release point 119-154.
+- BLS ECEC and ECI figures: not verified (bls.gov unreachable); labeled in section 4.

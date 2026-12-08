@@ -76,8 +76,8 @@ The governing principle: **the credit agreement's definitions control. Industry-
    - debt paydown needed;
    - an amendment proposal (reset levels, covenant holiday, definition change), with an indicative fee of 10–50 bps plus legal and a margin step-up of 25–100 bps.
 8. **Accounting consequence check.** If a breach exists or is probable at the balance sheet date:
-   - Evaluate current vs non-current classification under ASC 470-10-45-11. A waiver must run >12 months from the balance sheet date, or the breach must be probable of cure within the grace period.
-   - Evaluate the going-concern assessment under ASC 205-40.
+   - Evaluate current vs non-current classification under ASC 470-10-45-11. A waiver must run >12 months from the balance sheet date, or the breach must be probable of cure within the grace period. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
+   - Evaluate the going-concern assessment under ASC 205-40. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
    - Notify the auditor before the waiver is signed, not after.
 9. **Draft the compliance certificate** in the agreement's exhibit form:
    - financial statements attached and a consistency statement;
@@ -186,7 +186,7 @@ House style applies: currency, units and period on every figure; [Data]/[Calc]/[
 
 ## Sources
 
-- FASB ASC 470-10-45-11 (callable obligations, waivers); ASC 205-40 (going concern) — verify current codification.
+- FASB ASC 470-10-45-11 (callable obligations, waivers); ASC 205-40 (going concern) — verify current codification. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - LSTA model credit agreement provisions (definitions, equity cure conventions).
 - OCC Comptroller's Handbook, "Commercial Loans" and "Loan Portfolio Management".
 - SBA SOP 50 10 8 (effective 2025-06-01; Procedural Notice 5000-872764 eff. 2025-09-30) and SOP 50 10 8.1 (Information Notice 5000-880695; loans numbered on/after 2026-10-01) — DSCR requirements for 7(a). **Verify the current SOP text before quoting any SBA threshold** [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy].

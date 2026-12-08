@@ -103,7 +103,7 @@ Produces a one-page thesis, a numeric buy box, a weighted scorecard with pass/pu
 - Treating folklore funnel ratios as client data after 50+ contacts exist.
 - Letting an enthusiastic seller story override a kill criterion.
 - Setting the EBITDA floor below owner-replacement cost.
-- Quoting search-fund returns (Stanford aggregate IRR 33.9% at 12/31/2025) as expected holdco returns; they are survivorship-weighted and equity-only.
+- Quoting search-fund returns (Stanford aggregate IRR 33.9% at 12/31/2025 [unverified at primary source: gsb.stanford.edu not reachable]) as expected holdco returns; they are survivorship-weighted and equity-only.
 
 ## Cadence & ownership
 

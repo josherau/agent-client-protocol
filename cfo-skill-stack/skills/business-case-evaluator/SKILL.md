@@ -47,7 +47,7 @@ Produces a decision-ready business case for a single investment: incremental aft
 **Model routing:** steps 2-3 (cash-flow table, metric calculations, tornado) are mechanical: script or Haiku subagent; verify with Excel `NPV`/`IRR` or python. Steps 1, 4-7 need judgment.
 
 1. **Frame the decision against the alternative.** State do-nothing and mutually exclusive options. Include only incremental cash flows. Exclude sunk costs; include opportunity costs (use of existing space, staff time at redeployment value), cannibalization, and any lost revenue. *Check:* every line is labeled incremental vs do-nothing; sunk costs listed and excluded.
-2. **Build incremental after-tax cash flow by year:** ΔEBITDA − Δcash taxes − capex − ΔNWC (+ salvage/terminal value). Cash taxes use actual tax depreciation. For property acquired after January 19, 2025, 100% bonus depreciation is permanent under P.L. 119-21 (OBBBA); §179 expensing for 2026 is USD 2,560,000 with phase-out beginning at USD 4,090,000 (Rev. Proc. 2025-32; verified via secondary sources, confirm against the Revenue Procedure). With bonus, the year-1 tax shield ≈ capex × tax rate; many states decouple from federal bonus, so use state tax depreciation for the state component. *Check:* tax column ties to a depreciation schedule; NWC change has its own row with DSO/DIO/DPO drivers.
+2. **Build incremental after-tax cash flow by year:** ΔEBITDA − Δcash taxes − capex − ΔNWC (+ salvage/terminal value). Cash taxes use actual tax depreciation. For property acquired after January 19, 2025, 100% bonus depreciation applies under IRC §168(k)(1)(A) as amended by P.L. 119-21 (OBBBA), with no phase-down in the statute; §179 expensing for 2026 is USD 2,560,000 with phase-out beginning at USD 4,090,000 (IRC §179(b)(1)-(2); Rev. Proc. 2025-32 §4.24). With bonus, the year-1 tax shield ≈ capex × tax rate; many states decouple from federal bonus, so use state tax depreciation for the state component. *Check:* tax column ties to a depreciation schedule; NWC change has its own row with DSO/DIO/DPO drivers.
 3. **Compute metrics.**
    - NPV = Σ CFₜ ÷ (1+r)ᵗ (Excel `=NPV(rate, CF1:CFn)+CF0`; `XNPV` for irregular dates).
    - IRR (`IRR`/`XIRR`); MIRR (`MIRR(values, finance_rate, reinvest_rate)`) when cash flows change sign more than once (IRR is not unique).
@@ -153,6 +153,6 @@ Hurdle ladder (IRR, after-tax unless noted). Practitioner ladder [Est]; base WAC
 
 ## Sources
 
-- IRC §168(k) as amended by P.L. 119-21 (OBBBA): 100% bonus for property acquired after Jan 19, 2025. IRC §179; Rev. Proc. 2025-32 (2026 limits: USD 2,560,000; phase-out USD 4,090,000) [verified via secondary tax sources, confirm in the Revenue Procedure].
+- IRC §168(k)(1)(A) as amended by P.L. 119-21 (OBBBA): 100% bonus for property acquired after Jan 19, 2025. IRC §179(b); Rev. Proc. 2025-32 §4.24 (2026 limits: USD 2,560,000; phase-out USD 4,090,000; verified against the Revenue Procedure).
 - Damodaran industry datasets: https://pages.stern.nyu.edu/~adamodar/ ; Koller et al., *Valuation*.
 - Research corpus: `research/06-strategic-cfo-holdco.md` §2.17. Hurdle ladder and hire-cost ratios are practitioner ranges [Est].

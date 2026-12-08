@@ -18,8 +18,8 @@
 | SAR | Any | None | Ordinary W-2 at exercise/payment | At payment | Exempt if strike ≥ FMV on service-recipient stock | No | Liability if cash-settled |
 
 ## 2. S-corp constraints
-- Second class of stock turns on governing provisions (Reg. §1.1361-1(l)(1)-(2)). Deferred-comp phantom or SAR plans are not stock if: no voting rights, unfunded and unsecured promise, issued to an employee in connection with services, not transferable (Reg. §1.1361-1(b)(4)).
-- Call options are a second class only if substantially certain to be exercised and strike is substantially below FMV; strike ≥ 90% of FMV is a safe harbor (Reg. §1.1361-1(l)(4)(iii)). `[verify current]`
+- Second class of stock turns on governing provisions (Reg. §1.1361-1(l)(1)-(2)). Deferred-comp phantom or SAR plans are not outstanding stock if: no voting rights, unfunded and unsecured promise to pay, issued to an employee or independent contractor in connection with services (and not excessive), under a plan where the holder is not taxed currently (Reg. §1.1361-1(b)(4)(i)-(iv)).
+- Call options are a second class only if substantially certain to be exercised and strike is substantially below FMV; strike at least 90% of FMV is a safe harbor (Reg. §1.1361-1(l)(4)(iii)(C)).
 - Restricted stock is not outstanding stock until the 83(b) election or vesting (Reg. §1.1361-1(b)(3)).
 - Profits interests are unavailable to a corporation.
 
@@ -29,6 +29,6 @@
 - Repurchase funding: check the credit agreement restricted-payments basket first (`distributions-and-payout-policy`).
 
 ## 4. Verification status
-- QSBS tiers and caps: web-verified 2026-12-07. §1045 holding period under OBBBA: not verified.
-- ASU 2024-01 non-PBE date (annual periods beginning after 15 Dec 2025): single-source (KPMG); confirm in the ASU.
-- Reg. §1.1361-1 paragraph cites: from practitioner knowledge; confirm against eCFR.
+- QSBS tiers and caps: verified in 26 U.S.C. §1202 (release point 119-154). §1045: more than 6 months, 60-day replacement.
+- ASU 2024-01 non-PBE date (annual periods beginning after 15 Dec 2025): [unverified at primary source: fasb.org returned 403]; confirm in the ASU.
+- Reg. §1.1361-1 paragraph cites: verified against eCFR (2026-12-01 version).

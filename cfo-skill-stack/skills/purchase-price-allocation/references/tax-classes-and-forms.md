@@ -21,10 +21,10 @@ Allocate in order I to VII; no class receives more than its FMV, less amounts al
 | Form | Who | When |
 |---|---|---|
 | Form 8594 Asset Acquisition Statement | Buyer and seller, each | Attached to the return for the year of sale; supplemental 8594 for later increases or decreases (earnout, true-up) |
-| Form 8023 (§338(h)(10) election) | Buyer and S-corp shareholders | By the 15th day of the 9th month after the acquisition month |
+| Form 8023 (§338(h)(10) election) | Buyer and S-corp shareholders | Not later than the 15th day of the 9th month beginning after the month in which the acquisition date occurs (Treas. Reg. §1.338(h)(10)-1(c)(3)) |
 | Form 8883 | Old target and new target | With the returns for the year including the acquisition date |
 
-Rev. Proc. 2011-29: 70% safe-harbor election for success-based fees. Facilitative costs capitalized under Treas. Reg. §1.263(a)-5.
+Rev. Proc. 2011-29 (§4.01): safe-harbor election to treat 70 percent of a success-based fee as not facilitating the transaction. Facilitative costs capitalized under Treas. Reg. §1.263(a)-5.
 
 ## 3 Buyer vs seller tension
 
@@ -32,6 +32,6 @@ Seller prefers allocation to Class VII goodwill (capital gain) and away from Cla
 
 ## 4 Items to verify before use (not verified this session)
 
-- Bonus depreciation: 100% for property acquired after 2025-01-19 under P.L. 119-21 (OBBBA §70301): confirm with `fixed-asset-tax-depreciation` and `ma-tax-structuring`.
-- §179 limit USD 2.5M with USD 4M phase-out start for 2025 onward: confirm in `ma-tax-structuring/references/rates-2026.md`.
+- Bonus depreciation: 100% for property acquired after 2025-01-19 (IRC §168(k); P.L. 119-21 §70301; a binding written contract before that date means not acquired after it). Verified in the USC cache (release point 119-154); confirm placement with `fixed-asset-tax-depreciation` and `ma-tax-structuring`.
+- §179 limit USD 2.5M with USD 4M phase-out start for taxable years beginning in 2025 (Rev. Proc. 2025-32 §3, modifying Rev. Proc. 2024-40); for taxable years beginning in 2026 the limit is USD 2,560,000 with phase-out beginning above USD 4,090,000 (Rev. Proc. 2025-32 §4.24). Cross-check `ma-tax-structuring/references/rates-2026.md`.
 - Form 8594 applies to goodwill-bearing asset purchases including deemed asset purchases; confirm current instructions on irs.gov.

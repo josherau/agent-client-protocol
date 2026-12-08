@@ -66,7 +66,7 @@ Produces the two documents that move the money: the pre-close funds flow memo th
 | Estimated NWC differs from buyer view by > collar | Negotiate before close; otherwise carry to true-up with a reservation |
 | Adjustment > adjustment escrow | Recourse to sellers (check agreement); alert counsel |
 | Peg and closing statement use different policies | Finding: stop, align to the Accounting Principles |
-| Adjustment escrow ≈ 1% of transaction value | Sizing prior (SRS Acquiom median) |
+| Adjustment escrow ≈ 1% of transaction value | Sizing prior (SRS Acquiom median) [unverified at primary source: study PDF gated; srsacquiom.com gives 1.23% for lower-middle-market deals] |
 | Dispute unresolved after negotiation window | Send to independent accountant; do not litigate the accounting |
 
 ## Formulas
@@ -118,5 +118,5 @@ True-up: final NWC 1,012 vs peg 1,170 → −158; already paid at close −80 (e
 ## Sources
 
 - SRS Acquiom M&A Deal Terms Study (2025/2026): adjustment escrow median about 1% of transaction value. Frequency and size of adjustments were not retrieved: verify current.
-- ABA Private Target Deal Points Study; AICPA; ASC 805-10-25-13 to 25-19 (measurement period).
+- ABA Private Target Deal Points Study; AICPA; ASC 805-10-25-13 to 25-19 (measurement period). [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Research: `research/03-mna.md` §2.7. Timelines [Est] unless the agreement states them.

@@ -45,14 +45,14 @@ Governing principle: **insurance is per depositor, per insured bank, per ownersh
 
 **Model routing:** Steps 1, 2 and 3 (account mapping, insured-amount arithmetic, Call Report pulls, score table) are mechanical: Haiku or a script. Steps 4 to 8 need judgment: top model.
 
-1. **Classify each depositor and category** (12 CFR Part 330; fdic.gov/deposit-insurance; verify current). Standard maximum deposit insurance amount (SMDIA) is USD 250,000 per depositor, per insured bank, per ownership category:
+1. **Classify each depositor and category** (12 CFR Part 330, eCFR current to 2026-12-01; verify current). Standard maximum deposit insurance amount (SMDIA) is USD 250,000 (12 CFR 330.1) per depositor, per insured bank, per ownership category:
 
 | Category | Rule that matters to a company |
 |---|---|
 | Corporation, partnership, unincorporated association (business) | One category per legal entity: **all** its accounts at one bank aggregate to USD 250K. A separately incorporated subsidiary is its own depositor only if it is a distinct legal entity engaged in an independent activity; a division or d/b/a is not. |
 | Single (sole proprietor, individual) | USD 250K across all single accounts of that person at the bank; a sole proprietorship's business accounts are the owner's single category. |
 | Joint | USD 250K per co-owner. |
-| Trust (revocable and irrevocable, combined by the rule effective April 1, 2024) | USD 250K per owner per unique beneficiary, maximum USD 1.25M per owner per bank (5+ beneficiaries). |
+| Trust (revocable and irrevocable, combined by the rule effective April 1, 2024, 87 FR 4455) | USD 250K per owner per unique beneficiary, maximum USD 1.25M per owner per bank (5+ beneficiaries); 12 CFR 330.10(b)(1)-(2). |
 | Certain retirement accounts (IRA, self-directed 401(k) held in the plan's name) | USD 250K per owner. |
 | Employee benefit plan, escrow, fiduciary/custodial funds | Pass-through to each beneficial owner per FDIC recordkeeping conditions (12 CFR 330.5, 330.7). Coverage fails if records at the bank or intermediary are inadequate. |
 
@@ -80,14 +80,14 @@ Governing principle: **insurance is per depositor, per insured bank, per ownersh
    - **Brex and Rho:** Brex account is a program-bank sweep with advertised multi-million coverage plus Brex Treasury (government MMF/Treasuries, not FDIC); Rho Treasury is MMF-based plus partner-bank accounts. [U] vendor-reported; obtain the same diligence set.
    - **Diligence list:** program banks and their health scores (step 3 applies to each); sweep waterfall order; withdrawal timing; FDIC pass-through language and titling ("FBO customers"); who keeps the ledger (bank or fintech); reconciliation attestation (frequency, auditor); what happens if the fintech, not the bank, fails; SOC 1/SOC 2 report.
    *Check:* a one-page program memo per fintech with each item answered or "not provided".
-7. **Apply the post-Synapse lessons** (Synapse Financial Technologies filed Chapter 11 in April 2024; reported more than 100,000 end users and about USD 265M locked, with ledger mismatches between Synapse and partner banks, notably Evolve Bank & Trust):
+7. **Apply the post-Synapse lessons** (Synapse Financial Technologies filed Chapter 11 in April 2024; reported more than 100,000 end users and about USD 265M locked [unverified at primary source: court and press figures, not retrievable], with ledger mismatches between Synapse and partner banks, notably Evolve Bank & Trust):
    - FDIC insurance protects against **bank failure**. It does not guarantee prompt access when a **middleware or fintech** fails and the ledger of "who owns which dollar" is unreliable. Pass-through insurance depends on the bank's own records.
    - Prefer structures where the bank, not the fintech, holds the ledger of record, or where you hold a direct account titled in your company's name.
    - Obtain direct-to-bank statements and online access to the partner bank, not only the fintech's dashboard. Reconcile monthly.
    - FDIC proposed (September 2024, RIN 3064-AG07, 12 CFR Part 375) custodial-account recordkeeping and daily reconciliation requirements. No final rule was found in a Dec 2026 search: treat it as proposed.
    - Keep a 5-business-day operating buffer outside any fintech-held balance.
 8. **Contingency plan ("bank fails Friday").** Pre-opened, KYC-complete second operating account with online wires enabled; 5-business-day buffer (payroll plus critical vendors) outside the primary bank; standing instructions for payroll provider, EFTPS and state tax payments to switch accounts; customer remit-to change letter pre-drafted for AR; recovery time objective 1 business day; tested annually. FDIC makes insured deposits available generally within 1–2 business days of a failure; uninsured balances become receivership claims with an advance dividend and an unknown recovery. *Check:* a dated test record (a live USD test wire from and to the backup account).
-9. **Reporting.** Quarterly review memo to CFO/CEO, annual to board, `erm-risk-register` KRI line "uninsured cash %" (threshold below). Disclose concentrations above FDIC limits per ASC 825-10-50-20 in the footnotes.
+9. **Reporting.** Quarterly review memo to CFO/CEO, annual to board, `erm-risk-register` KRI line "uninsured cash %" (threshold below). Disclose concentrations above FDIC limits per ASC 825-10-50-20 in the footnotes. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 
 Stage everything; never open, close or fund accounts, and never move cash. Label recommendations `proposed`.
 
@@ -104,7 +104,7 @@ Stage everything; never open, close or fund accounts, and never move cash. Label
 | Lender requires cash dominion at a bank scoring amber/red | Negotiate a DACA at a stronger bank or collateralization; list in the lender conversation. |
 | Single bank holds >50% of total liquidity | Red flag on the dashboard regardless of score. |
 
-Context ([Data], FDIC/press): SVB failure March 2023, ~93–94% uninsured deposits, about USD 42B outflow in a day.
+Context ([Data], FDIC/press): SVB failure March 2023, ~93–94% uninsured deposits, about USD 42B outflow in a day [unverified at primary source: fdic.gov and federalreserve.gov not reachable].
 
 **Deposit insurance reform status** (searched Dec 2026): bills introduced March 2026 (Main Street Depositor Protection Act and companion proposals for USD 5M–10M coverage of non-interest-bearing transaction accounts); a House Financial Services subcommittee hearing June 4, 2026; **no enactment found**. Plan on USD 250,000. Re-verify on congress.gov before any client statement.
 
@@ -169,11 +169,11 @@ House style applies: currency, units, period; [Data]/[Calc]/[Est] tags; conclusi
 
 ## Sources
 
-- FDIC deposit insurance rules: fdic.gov/deposit-insurance; 12 CFR Part 330; trust accounts final rule effective April 1, 2024 (verified).
+- FDIC deposit insurance rules: fdic.gov/deposit-insurance; 12 CFR Part 330; trust accounts final rule, "Simplification of Deposit Insurance Rules", 87 FR 4455 (Jan. 28, 2022), effective April 1, 2024 (verified in the Federal Register; 12 CFR 330.10).
 - FFIEC CDR / FDIC BankFind (banks.data.fdic.gov), Call Report Schedules RC-O, RC-R, RC-B.
 - Federal Reserve, "Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank" (April 2023); FDIC "Options for Deposit Insurance Reform" (May 2023).
-- FDIC NPR on custodial deposit accounts, 89 Fed. Reg. 80135 (Oct. 2, 2024), RIN 3064-AG07.
+- FDIC NPR "Recordkeeping for Custodial Accounts", 89 Fed. Reg. 80135 (Oct. 2, 2024), RIN 3064-AG07 (verified as a Proposed Rule in the Federal Register; no final rule found there as of 2026-12-08).
 - IntraFi (intrafi.com) program terms; Mercury support "Understanding FDIC insurance" and mercury.com/vault (vendor-reported; verify on review date).
 - ABA Banking Journal (Mar 2026) on deposit insurance bills.
-- FASB ASC 825-10-50-20 (concentrations of credit risk). Verify current codification.
+- FASB ASC 825-10-50-20 (concentrations of credit risk). Verify current codification. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - Research corpus: `research/04-treasury-capital-risk.md` §2.3, §4. Web verification: `references/verification-log.md`.

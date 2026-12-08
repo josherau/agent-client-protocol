@@ -166,7 +166,7 @@ House style applies: currency, units, period on every figure; [Data]/[Calc]/[Est
 ## Sources
 
 - Credit agreement reporting covenants and compliance-certificate exhibit (controls). LSTA model credit agreement conventions for notices and deemed delivery.
-- ASC 470-10-45 (classification of debt, current vs non-current); ASC 205-40 (going concern) via `covenant-compliance-tracker`.
+- ASC 470-10-45 (classification of debt, current vs non-current); ASC 205-40 (going concern) via `covenant-compliance-tracker`. [unverified at primary source: ASC codification is login-only and fasb.org ASU PDFs returned HTTP 403]
 - SBA SOP 50 10 8 / 8.1 servicing and reporting expectations for 7(a) borrowers; verify current SOP [unverified at primary source: sba.gov SOP/notice pages redirect to legacy.sba.gov, blocked by the egress proxy].
 - Research: `research/04-treasury-capital-risk.md` §2.8; `research/06-strategic-cfo-holdco.md` §2.9 (reporting calendar, covenant conventions). Package contents and cadence are practitioner convention `[Est]`.
 - Templates: `references/package-templates.md`.

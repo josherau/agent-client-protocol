@@ -49,8 +49,8 @@ Governing principle: **a hurdle that is not built from dated, sourced inputs is 
 **Model routing:** pulling Rf, beta tables and prior-period inputs, and the ROIC arithmetic, are mechanical (script or Haiku). Choosing the size decile, the CSRP points, the target structure and the risk-class mapping is judgment and stays with the top model.
 
 1. **State the purpose and the premise.** Internal hurdle: the build-up below. Third-party-reviewed value (fairness opinion, ASC 820/805 work): the same inputs but the valuation firm owns the final rate; this skill prepares the challenge, not the opinion. *Check:* the purpose line is on the first tab.
-2. **Risk-free rate.** Spot 20-year US Treasury at the valuation date. Kroll's guidance pairs its 5.0% ERP with the spot 20-yr yield, using a normalized floor of 3.5% when spot is lower (Kroll, reaffirmed 2 Sep 2026). *Check:* date-stamped source and the higher-of test shown as a formula.
-3. **ERP.** Kroll recommended US ERP **5.0%** (lowered from 5.5% on 5 Jun 2024, reaffirmed Mar 2026 and 2 Sep 2026). If a different ERP is used (Duff & Phelps legacy 5.5%, Damodaran implied), the workbook shows both and the delta in WACC. *Check:* ERP is paired with the matching Rf basis (spot 20-yr), never a 10-yr spot with a 20-yr-based ERP.
+2. **Risk-free rate.** Spot 20-year US Treasury at the valuation date. Kroll's guidance pairs its 5.0% ERP with the spot 20-yr yield, using a normalized floor of 3.5% when spot is lower (Kroll, reaffirmed 2 Sep 2026). [unverified at primary source: kroll.com blocked automated access (Cloudflare); figures not re-read at the publisher] *Check:* date-stamped source and the higher-of test shown as a formula.
+3. **ERP.** Kroll recommended US ERP **5.0%** (lowered from 5.5% on 5 Jun 2024, reaffirmed Mar 2026 and 2 Sep 2026). [unverified at primary source: kroll.com blocked automated access (Cloudflare); figures not re-read at the publisher] If a different ERP is used (Duff & Phelps legacy 5.5%, Damodaran implied), the workbook shows both and the delta in WACC. *Check:* ERP is paired with the matching Rf basis (spot 20-yr), never a 10-yr spot with a 20-yr-based ERP.
 4. **Beta.** Take the industry unlevered beta, relever at the target structure: `beta_L = beta_U × [1 + (1 − t) × D/E]`. Do not use the raw regression beta of one tiny comp. *Check:* D/E equals the weights used in step 8.
 5. **Size premium.** Pick the Kroll CRSP decile from the **equity** value (market value of common), not enterprise value or revenue. Micro-cap (< ~USD 300M equity) falls in decile 10 or its sub-deciles 10a/10b/10w/10x/10y/10z. Omitting the size premium for a USD 20M-EBITDA company understates Ke by several points. Exact current decile values are Navigator-only: record the pull date, or label `[Est]`. *Check:* decile, equity value used, and source on the tab.
 6. **Company-specific risk premium (CSRP).** Score each factor; sum; cap at 5.0 pts absent distress. A point needs a written fact:
@@ -87,7 +87,7 @@ Governing principle: **a hurdle that is not built from dated, sourced inputs is 
 | Single hurdle proposed across mixed classes | Reject unless spread of class premiums < 3 pts | Use ladder |
 | CSRP > 5 pts | Treat as distress or double counting | Document or reduce |
 
-Hurdles are after-tax, incremental, cash-flow based, with working-capital build and tax effects included. Bonus depreciation (100% for qualified property acquired after 19 Jan 2025, OBBBA) and §179 ($2.56M limit / $4.09M phase-out for 2026, Rev. Proc. 2025-32) change project cash flows, not the hurdle. Verify state conformity.
+Hurdles are after-tax, incremental, cash-flow based, with working-capital build and tax effects included. Bonus depreciation (100% for qualified property acquired after 19 Jan 2025, IRC §168(k)(1)(A) as amended by OBBBA) and §179 ($2.56M limit / $4.09M phase-out for 2026, Rev. Proc. 2025-32 §4.24) change project cash flows, not the hurdle. Verify state conformity.
 
 ## Formulas
 
@@ -152,7 +152,7 @@ All outputs labelled `proposed`. House style applies.
 
 ## Sources
 
-- Kroll, Recommended US Equity Risk Premium and Corresponding Risk-Free Rates: kroll.com/en/reports/cost-of-capital/recommended-us-equity-risk-premium-and-corresponding-risk-free-rates. Verified by web search 2026-12-07: ERP 5.0% reaffirmed 2 Sep 2026; Rf = higher of 3.5% or spot 20-yr. BVResources summary 16 Sep 2026.
+- Kroll, Recommended US Equity Risk Premium and Corresponding Risk-Free Rates: kroll.com/en/reports/cost-of-capital/recommended-us-equity-risk-premium-and-corresponding-risk-free-rates. ERP 5.0% reaffirmed 2 Sep 2026; Rf = higher of 3.5% or spot 20-yr (via web search and BVResources summary only). [unverified at primary source: kroll.com blocked automated access (Cloudflare); figures not re-read at the publisher]
 - Kroll Cost of Capital Navigator (CRSP deciles) — subscription; size premium values not verified here.
 - Damodaran datasets: pages.stern.nyu.edu/~adamodar. Koller et al., *Valuation* (McKinsey), 8th ed.
 - Mauboussin & Callahan, "Calculating Return on Invested Capital" (incremental ROIC).

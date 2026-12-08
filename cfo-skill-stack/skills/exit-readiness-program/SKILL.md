@@ -130,7 +130,7 @@ Banker fee at USD 10,000K: Lehman = 50 + 40 + 30 + 20 + 1% × 6,000 = 60 → **2
 
 ## Sources
 
-- GF Data (2025 average 7.2x TTM Adjusted EBITDA, USD 10-500M TEV) via Mercer Capital; Gulfstar commentary (USD 100-250M about 10x H1 2025); Stanford and Yale research on recurring revenue (titles verified).
+- GF Data (2025 average 7.2x TTM Adjusted EBITDA, USD 10-500M TEV) via Mercer Capital [unverified at primary source: gfdata.com not reachable]; Gulfstar commentary (USD 100-250M about 10x H1 2025); Stanford and Yale research on recurring revenue (titles verified).
 - Banker fee structures, retainers, tails, process durations and re-trade rates: practitioner [Est]; confirm via a banker RFP and IBBA / M&A Source market pulse.
 - IRC §§1202, 1245, 1411, 453 (confirm current law; OBBBA changes to §1202 are in `qsbs-1202-planning`).
 - Research: `research/03-mna.md` §2.11. Verify current: after-tax rates and state rate, QSBS limits.

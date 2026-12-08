@@ -163,7 +163,7 @@ Files: `Finance-Health-Diagnostic-<client>-<date>.docx` (memo), `diagnostic_scor
 ## Sources
 
 - Deloitte, "The Four Faces of the CFO" (Deloitte CFO Program, 2013): Steward, Operator, Strategist, Catalyst; https://www2.deloitte.com (search title). Taxonomy only; no survey statistics quoted.
-- IRC §6672 (trust fund recovery penalty): https://www.law.cornell.edu/uscode/text/26/6672 (verify current).
+- IRC §6672(a) (trust fund recovery penalty equal to the total amount of tax not collected or paid over): Office of the Law Revision Counsel, 26 U.S.C. §6672.
 - COSO, Internal Control - Integrated Framework (2013): https://www.coso.org (domain 5 anchors).
 - AFP Treasury competency model for treasury rows: https://www.afponline.org.
 - Rubric, weights, bands and gate thresholds: author synthesis from `research/06-strategic-cfo-holdco.md` §2.1-2.2 [Est]; the router gate is defined in `skills/cfo-router/SKILL.md`.
