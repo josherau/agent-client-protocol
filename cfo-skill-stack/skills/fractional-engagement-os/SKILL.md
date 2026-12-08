@@ -171,3 +171,7 @@ House style applies. Fee figures are `[Est]` until the practitioner confirms the
 - AICPA Code of Professional Conduct, Independence (ET 1.200) and Statement on Standards for Consulting Services No. 1 (CS 100) for consulting engagement terms: https://www.aicpa-cima.com (verify current).
 - Practitioner pricing and hours ranges: `research/06-strategic-cfo-holdco.md` §2.3-2.4 [Est]; no published source.
 - Delaware annual tax dates: https://corp.delaware.gov/paytaxes/ (verify current); IRS filing due dates: https://www.irs.gov (verify current).
+
+## Related
+
+- `fractional-cfo-liability-shield`: personal exposure for the practitioner (trust fund recovery penalty, signature authority, D&O/E&O, rep letters, exit protocol); its clause bank extends this SOW's liability and exclusions terms.

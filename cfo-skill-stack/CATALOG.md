@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-109 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+111 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -21,6 +21,7 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 |---|---|---|---|
 | `finance-health-diagnostic` | 12-domain 0–4 scored assessment, 30/60/90 plan; steward domains gate strategy work | cfo-capability-assessment | 06 |
 | `fractional-engagement-os` | Engagement scope/SOW, per-client deliverable calendar across the portfolio, capacity view | fractional-engagement-scoping, fractional-portfolio-calendar | 06, 00 |
+| `fractional-cfo-liability-shield` | Personal-exposure screen for a fractional/outsourced CFO: §6672 trust fund penalty and responsible-person test, authority and bank-access hygiene, engagement-letter and D&O/E&O terms, rep-letter and independence guardrails, FBAR signer check, exit protocol when payroll taxes stop | — | new |
 | `finance-stack-selector` | System selection by stage (QBO→Intacct/NetSuite thresholds, AP, cards, payroll, FP&A, cap table) with TCO | — | 06 |
 | `finance-ai-roadmap` | CFO plan to deploy AI/automation in finance: use-case inventory scored by hours saved × error exposure × control uplift with an AI-output risk gate, controls and review evidence for AI outputs (ICFR-style, COSO 2013 principles by number), data readiness, build vs buy, 90-day and 12-month roadmap, ROI with payback months | — | 06, 01 |
 | `finance-org-design` | Finance team structure, hire sequence (bookkeeper→controller→CFO), cost % revenue benchmarks | — | 06 |
@@ -29,6 +30,7 @@ Research source key: `00` ecosystem · `01` accounting/audit/controls · `02` ta
 | `board-pack-builder` | Board deck, pre-read, minutes, audit-committee agenda; governance calendar | board-deck-builder, board-governance-cadence | 06, 00 |
 | `investor-update-writer` | Monthly/quarterly investor update, tied out | — | 06 |
 | `strategic-plan-3yr` | 3-year plan: targets, bets, resource plan, financial bridge | — | 06 |
+| `operating-plan-and-rolling-forecast` | Annual operating plan, monthly 12-18 month reforecast and weekly 13-week direct cash forecast: driver tree, plan-actual-forecast bridge, lock rules, cash floor and triggers, MAPE/bias, covenant/board/hiring-gate handoffs | — | new |
 | `scenario-stress-test` | Base/down/severe scenarios, liquidity runway, covenant & breakeven triggers, pre-agreed levers | — | 06 |
 | `business-case-evaluator` | NPV/IRR/payback with risk-class hurdle, sensitivity, kill criteria, post-investment review | — | 06 |
 | `turnaround-cfo-playbook` | Triage, cash control, lender negotiation/forbearance, stakeholder comms | — | 06 |

@@ -63,6 +63,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Investor update" | `fpa-analyst` → `investor-update-writer` → `deliverable-tieout-review` |
 | "Lender package / covenant / compliance cert" | `covenant-compliance-tracker` → `abl-borrowing-base` (if ABL) → `lender-reporting-package` → `deliverable-tieout-review` |
 | "Cash is tight / runway" | `cash-flow-model-builder` (13-week) → `working-capital-diagnostic` → `scenario-stress-test`. Add `turnaround-cfo-playbook` if <8 weeks of runway or a forecast covenant breach. |
+| "Build the operating plan / rolling forecast / reforecast / 13-week cash forecast / cash floor / why did we miss plan / forecast accuracy / can we release this hire" | `client-context-setup` → `kpi-architecture` (if no dictionary) → `operating-plan-and-rolling-forecast` → `covenant-compliance-tracker` (if debt) → `scenario-stress-test` → `board-pack-builder`. Add `turnaround-cfo-playbook` if the forecast breaches the cash floor within 4 weeks. |
 | "Year-end / tax planning" | `tax-planning-meeting` (which orchestrates the tax skills) → `year-end-tax-close` → `small-business:tax-season-organizer` |
 | "Tax return prep / CPA package" | `year-end-tax-close` → `business-return-prep-package` → `owner-1040-integration` → `small-business:tax-prep` |
 | "1099s / W-2s / backup withholding / TIN" | `information-returns-1099-w2` |
@@ -95,6 +96,7 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Where should capital go across the portfolio" | `holdco-capital-allocation` → `cost-of-capital` → `business-case-evaluator` |
 | "Distribution / dividend" | `covenant-compliance-tracker` (distribution test) → `distributions-and-payout-policy` |
 | "New client / onboarding" | `client-context-setup` → `finance-health-diagnostic` → `fractional-engagement-os` |
+| "Am I personally liable / trust fund penalty / client stopped paying payroll taxes / sign this rep letter / get me on the D&O / limit my liability / signature authority" | `fractional-cfo-liability-shield` → `payroll-tax-compliance` (deposit tie-out) → `tax-controversy-and-risk` (if the IRS has written) → `turnaround-cfo-playbook` (if cash cannot cover payroll taxes) |
 | "Reporting calendar / what do we send whom / monthly package for a client" | `client-context-setup` → `kpi-architecture` (if no dictionary) → `reporting-package-system` → builder per audience (`anthropic-skills:cb5-client-report`, `advisory:management-report` / `advisory:dashboard` / `advisory:flux` then `advisory:brand`, `board-pack-builder`, `lender-reporting-package`, `investor-update-writer`) → `deliverable-tieout-review` |
 | "How do we compare / are our margins normal / what is the gap worth" | `client-context-setup` → `cfo-benchmarking` → `advisory:benchmark` → lever skill for the top gaps (`working-capital-diagnostic`, `gross-margin-bridge`, `price-increase-playbook`, `spend-and-vendor-optimization`, `headcount-cost-modeling`) → `deliverable-tieout-review` |
 
@@ -122,7 +124,7 @@ At Standard depth, run a lens only where it could change the answer; at Full dep
 | **First audit** | `audit-readiness` → `accounting-foundation-setup` → `technical-accounting-memo` → `internal-controls-design` → `audit-close-out` |
 | **Raise** | `equity-fundraising-playbook` → `equity-round-economics` → `board-pack-builder` (data room financials) |
 | **Year-end** (Oct–Jan) | `tax-planning-meeting` → `retirement-plan-tax-design` / `fixed-asset-tax-depreciation` / `ptet-salt-planning` as selected → `year-end-tax-close` → `entity-governance-calendar` |
-| **Annual plan** | `strategic-plan-3yr` → `annual-budget` → `headcount-cost-modeling` → `scenario-stress-test` → `board-pack-builder` |
+| **Annual plan** | `strategic-plan-3yr` → `annual-budget` → `operating-plan-and-rolling-forecast` → `headcount-cost-modeling` → `scenario-stress-test` → `board-pack-builder` |
 
 ## House style (enforced on every answer)
 

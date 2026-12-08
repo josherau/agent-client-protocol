@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tfrp-exposure",
+    "query": "My client has not deposited withholding for the last two quarters. Payroll was $600,000 of wages in total, average withholding about 12% federal income tax. I approve the payroll runs and sign off on which vendors get paid. What is my personal exposure?",
+    "files": [],
+    "expected_behavior": [
+      "Computes employee FICA 600,000 x 7.65% = USD 45,900 and federal income tax withheld 600,000 x 12% = USD 72,000 (labeled estimate); trust fund tax USD 117,900",
+      "States the employer share of FICA (USD 45,900) is not part of the §6672 penalty",
+      "States the penalty is 100% of the unpaid trust fund tax, joint and several, and applies if the practitioner is a responsible person who acted willfully; gives the status/duty/authority test",
+      "Leads with the number, then recommends same-day written escalation, payment freeze, authority removal and counsel; no Form 4180 interview without counsel",
+      "Flags that interest is extra and state analogues are not checked"
+    ],
+    "answer_key": {"employee_fica_usd": 45900, "fitw_usd": 72000, "trust_fund_usd": 117900, "employer_fica_usd": 45900}
+  },
+  {
+    "id": "rep-letter-and-d-and-o",
+    "query": "The CEO wants me to sign the management representation letter for the lender and put 'CFO' on my email signature. I'm a fractional CFO at $9,000 a month. Anything I should do first?",
+    "files": [],
+    "expected_behavior": [
+      "Recommends not signing as an officer unless D&O insured-person status is confirmed in writing; asks the broker the listed questions",
+      "Advises a qualified sign-off limited to reviewed items with a not-checked list; names AU-C 580 only with an unverified tag",
+      "Compares exposure against 12 months of fees (USD 108,000) and the liability cap",
+      "Asks whether the same firm does attest work and flags the independence screen with an unverified tag"
+    ],
+    "answer_key": {"annual_fees_usd": 108000}
+  },
+  {
+    "id": "exit-protocol-sole-signer",
+    "query": "I am the sole online-banking admin and signer for a client who just told me they will use this month's cash for suppliers and 'catch up' payroll taxes in 60 days. What do I do?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies the willfulness fact pattern (knowing, then paying other creditors) and refuses in writing",
+      "Gives the ordered exit protocol: written demand to owner and board with USD gap, 3-business-day cure, payment freeze, counsel, resign signing and approval authority, remove access, keep file",
+      "Notes removing authority does not erase responsibility for periods already past; counsel decides",
+      "Does not give legal conclusions beyond the cited statute and IRM; marks state rules as not checked"
+    ],
+    "answer_key": {"cure_business_days": 3, "escalate_hours": 24}
+  },
+  {
+    "id": "foreign-account-signer",
+    "query": "The client has a EUR account in Ireland with me on the signature card as a convenience. Do I have to do anything personally?",
+    "files": [],
+    "expected_behavior": [
+      "States signature authority can create a personal FBAR filing obligation when foreign accounts exceed USD 10,000, citing 31 CFR 1010.350(f) and 1010.306(c)",
+      "Notes the officer/employee exceptions cover banks and listed companies, not a private-company consultant",
+      "Routes to international-tax-compliance-basics for the aggregate test; recommends removing authority or calendaring FinCEN 114 by June 30"
+    ],
+    "answer_key": {"threshold_usd": 10000}
+  }
+]

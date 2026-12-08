@@ -1,0 +1,51 @@
+[
+  {
+    "id": "week9-floor-bridge-levers",
+    "query": "USD 6M revenue services company. 13-week forecast shows ending cash of $205,000 in week 9 against a $250,000 floor. Last week's forecast showed $408,000 for that week. The biggest customer's $180,000 payment slipped from week 6 to week 11, utilization is down 3 points (about $3,000 a week of receipts from week 4) and EUR invoices cost about $1,000 a week from week 5. What do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the number: week 9 ending cash USD 205,000, shortfall USD 45,000 to the USD 250,000 floor",
+      "Bridges 408,000 to 205,000: timing -180,000, volume 6 x -3,000 = -18,000, FX 5 x -1,000 = -5,000, zero residual",
+      "Tags the slip as timing (reverses in week 11) and utilization as performance",
+      "Offers levers with cash effect and net-by-week-13: collect 50% of invoice +90,000 (timing), defer half the bonus +45,000 (timing), cut USD 8,000 per week from week 5 = +40,000 by week 9 and +72,000 by week 13 (permanent)",
+      "States the Amber/Red status from the 13-week and 8-week lines; names owners and lead times"
+    ],
+    "answer_key": {"week9_cash": 205000, "shortfall": 45000, "timing": -180000, "volume": -18000, "fx": -5000, "levers_week9": 175000, "week9_after_all_levers": 380000}
+  },
+  {
+    "id": "plan-vs-actual-bridge",
+    "query": "Plan: senior 10,000 hours at $240, staff 20,000 hours at $180. Actual: senior 8,700 hours at $244, staff 20,400 hours at $181. EUR 150,000 was billed at 1.06 versus a plan rate of 1.10 USD per EUR. Build the revenue bridge.",
+    "files": [],
+    "expected_behavior": [
+      "Plan USD 6,000,000, actual USD 5,815,200, total variance -USD 184,800",
+      "Volume -180,000 = (29,100 - 30,000) x 200; mix -60,000; price +55,200 including FX -6,000 (ex-FX +61,200); residual zero",
+      "Tags volume and mix as performance and FX as not controllable; does not recommend price as the lazy lever",
+      "Points to utilization and senior hiring pace as the fix"
+    ],
+    "answer_key": {"plan": 6000000, "actual": 5815200, "volume": -180000, "mix": -60000, "price": 55200, "fx": -6000, "total": -184800}
+  },
+  {
+    "id": "accuracy-and-gate",
+    "query": "Weekly receipts forecast one week ahead were 115, 115, 90, 90, 115, 115 ($ thousands) and actuals 108, 119, 84, 97, 98, 121. Is the forecast reliable enough to use for weeks 5-13?",
+    "files": [],
+    "expected_behavior": [
+      "MAPE 7.8%, WAPE 7.5% and bias +2.1% (over-forecast), with the formulas",
+      "Inside the 10% reliability gate and the +/-3% bias band; flags week 5 (17.3% error) to explain",
+      "Notes accuracy must be tracked by horizon (1, 2, 4, 8 weeks) not only one week ahead",
+      "Recommends continued use with the week-5 cause tagged timing or performance"
+    ],
+    "answer_key": {"mape_pct": 7.8, "wape_pct": 7.5, "bias_pct": 2.1}
+  },
+  {
+    "id": "hiring-gate",
+    "query": "Can I release a $100,000 salary hire starting January 4? Cash floor is $250,000 and our forecast minimum over 13 weeks is $380,000 with levers, covenant cushion is 12%.",
+    "files": [],
+    "expected_behavior": [
+      "Computes loaded cost 100,000 x (1 + 7.65% + 18% benefits [Est]) = USD 125,650 per year, about USD 10,471 per month",
+      "Applies the gate: minimum cash >= floor + 3 months loaded cost (250,000 + 31,413 = USD 281,413): passes at USD 380,000 only if the levers are executed, so states the dependency",
+      "Asks whether the revenue driver is in backlog and re-tests covenant cushion with the hire (10% minimum)",
+      "Gives a conditional release with a trigger and date, not an unconditional yes"
+    ],
+    "answer_key": {"loaded_cost_annual": 125650, "loaded_cost_monthly": 10471, "gate_cash": 281413}
+  }
+]

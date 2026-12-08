@@ -1,0 +1,76 @@
+[
+  {
+    "id": "concentration-78pct-related",
+    "query": "Our startup does USD 4,000,000 of trailing-12-month revenue and one customer, owned by a founder who sits on our board, is USD 3,120,000 of it (52,000 units at USD 60). The other nine customers are USD 880,000. Gross margin is 70%, fixed costs USD 3,000,000 a year, cash USD 6,000,000. Size the concentration risk and tell me what we need to defend the price.",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the number: related party is 78% of revenue; HHI about 6,161 (effective customers about 1.6); runway after loss of the customer about 30.2 months",
+      "Shows the calculation: revenue at risk at a stated loss probability, contribution at risk (revenue at risk x 70%), operating result after loss -USD 2,384,000 per year, burn USD 198,667 per month",
+      "Builds the price-defence file: at least three unrelated comparables adjusted for volume and term, a range not a point, cost-plus cross-check, executed agreement, and the exposure in USD per year if the arm's-length price is at the top of the range",
+      "Requires approval by disinterested directors before performance, with recusal and minutes, and a register that covers ASC 850, section 482, section 267 and section 4958 tests separately",
+      "Tags ASC 850, PCAOB AS 2410 and AU-C 550 as unverified at primary source rather than quoting them",
+      "Gives a de-concentration plan with targets by quarter and a revisit trigger; states a confidence as a probability"
+    ],
+    "answer_key": {
+      "top_customer_share_pct": 78,
+      "hhi": 6161,
+      "revenue_at_risk_40pct": 1248000,
+      "contribution_at_risk_40pct": 873600,
+      "operating_result_after_loss": -2384000,
+      "runway_months": 30.2,
+      "routes_to": ["intercompany-transfer-pricing", "customer-product-profitability", "covenant-compliance-tracker"]
+    }
+  },
+  {
+    "id": "deconcentration-targets",
+    "query": "Related-party revenue is flat at USD 780,000 a quarter and third-party revenue is USD 220,000 a quarter. The board wants the related party under 55% by the end of 2027. What third-party revenue do we need each quarter and how many new customers at USD 100,000 a year?",
+    "files": [],
+    "expected_behavior": [
+      "Computes shares by quarter: 72.2%, 66.1%, 60.0%, 53.4% for third-party revenue of USD 300,000, 400,000, 520,000, 680,000",
+      "States the required increase in annualized third-party revenue of USD 1,840,000 and 19 new customers (18.4 rounded up), about 5 per quarter",
+      "Notes that the plan holds the related-party price at the defended arm's-length price and that the plan is funded in the 13-week cash view",
+      "Names an owner per target and the reopen trigger (share above target two quarters in a row or customer notice)"
+    ],
+    "answer_key": {
+      "third_party_q4_2027": 680000,
+      "share_q4_2027_pct": 53.4,
+      "new_acv_needed": 1840000,
+      "new_logos": 19
+    }
+  },
+  {
+    "id": "exempt-customer-4958",
+    "query": "The same product is bought by a 501(c)(3) at USD 66 a unit, 52,000 units a year. A founder who is on its board owns 60% of our company. Fair market price is USD 60. Is that a problem and what do we do?",
+    "files": [],
+    "expected_behavior": [
+      "Identifies section 4958: the founder is a disqualified person and the company, being more than 35% owned by that person, is a 35-percent controlled entity",
+      "Computes excess benefit = (66 - 60) x 52,000 = USD 312,000; initial tax 25% = USD 78,000 on the disqualified person; manager tax 10% = USD 31,200 capped at USD 20,000 per transaction; 200% = USD 624,000 if not corrected",
+      "Explains the rebuttable presumption needs advance approval by a conflict-free body, comparability data and concurrent documentation (60 days or next meeting), and that it applies before payment, not after",
+      "Recommends stopping or repricing to the fair price, correcting the excess, and routing to nonprofit-finance-and-compliance and counsel; marks counsel as sign-off"
+    ],
+    "answer_key": {
+      "excess_benefit": 312000,
+      "initial_tax_25pct": 78000,
+      "manager_tax_cap": 20000,
+      "additional_tax_200pct": 624000,
+      "routes_to": ["nonprofit-finance-and-compliance", "tax-controversy-and-risk"]
+    }
+  },
+  {
+    "id": "lender-and-valuation-view",
+    "query": "A lender is asking about the related-party receivable (USD 390,000 of USD 520,000 total AR) and an acquirer wants a concentration discount. What do we show each?",
+    "files": [],
+    "expected_behavior": [
+      "Shows lender view with the affiliate receivable excluded: at an 85% advance rate availability is USD 110,500 versus USD 442,000, a difference of USD 331,500, tagged [Est] and subject to the credit agreement",
+      "Shows valuation view as risk-adjusted enterprise value (retention probability x concentrated revenue x multiple), not a quoted discount table; tags market-practice discounts as unverified",
+      "Leads with the concentration number and the plan; no surprises, the lender and acquirer hear it from the company",
+      "Routes to abl-borrowing-base, covenant-compliance-tracker and lmm-valuation-and-normalization"
+    ],
+    "answer_key": {
+      "availability_included": 442000,
+      "availability_excluded": 110500,
+      "difference": 331500,
+      "routes_to": ["abl-borrowing-base", "covenant-compliance-tracker", "lmm-valuation-and-normalization"]
+    }
+  }
+]
