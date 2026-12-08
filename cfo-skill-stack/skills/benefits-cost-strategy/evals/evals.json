@@ -1,0 +1,58 @@
+[
+  {
+    "id": "renewal-level-funded-vs-insured",
+    "query": "We have 60 full-time employees, 48 enrolled, employer pays 75%. Our fully insured renewal for 1 January 2027 is up 14% from USD 712.00 per enrolled employee per month. A broker offers a level-funded plan: expected claims USD 498.00, admin USD 62.00, stop-loss USD 80.00 per enrolled employee per month, aggregate attachment 120% of expected claims. Should we switch?",
+    "files": [],
+    "expected_behavior": [
+      "Leads with the expected annual saving and the worst-case saving in USD, not the premium",
+      "Computes renewal PEPM 811.68 and annual 467,527.68; level-funded fixed 640.00 PEPM and 368,640.00 a year",
+      "Computes the maximum annual cost 426,009.60 (739.60 PEPM) from the aggregate attachment 344,217.60 plus admin and stop-loss premium",
+      "Computes employer expected cost 276,480.00 and employer worst case 333,849.60 against 350,645.76 for the renewal",
+      "Tags broker quotes, claims and attachment factors as [Est] and asks for 24 months of claims, lasers and the stop-loss contract basis",
+      "Names the next-renewal re-rate or laser risk after a large claim and a trigger that reopens the decision"
+    ],
+    "answer_key": {"renewal_pepm": 811.68, "renewal_annual": 467527.68, "level_funded_annual": 368640.00, "max_annual": 426009.60, "max_pepm": 739.60, "employer_expected_saving": 74165.76, "employer_worst_case_saving": 16796.16}
+  },
+  {
+    "id": "employer-mandate-60-employees",
+    "query": "If we dropped group coverage for 2027 and gave employees a cash stipend instead, what would the employer shared responsibility penalty be? We have 60 full-time employees and at least one would buy a subsidized Exchange plan.",
+    "files": [],
+    "expected_behavior": [
+      "Says the company is an applicable large employer (average of at least 50 full-time employees) so section 4980H applies",
+      "Computes the 4980H(a) payment as (60 - 30) x USD 3,780 = USD 113,400 for 2027 and cites Rev. Proc. 2026-22",
+      "Notes the payment is not deductible (section 275(a)(6)) and the stipend is taxable wages",
+      "Mentions the 4980H(b) amount of USD 5,670 per premium-tax-credit recipient, capped at the (a) amount",
+      "Does not recommend QSEHRA because an applicable large employer is not an eligible employer",
+      "Points out that an ICHRA offer that is affordable is the compliant alternative and needs 90 days notice before the plan year"
+    ],
+    "answer_key": {"penalty_a_2027_usd": 113400, "per_employee_b_2027_usd": 5670, "ale_threshold_fte": 50, "reduction": 30}
+  },
+  {
+    "id": "ichra-timing-and-affordability",
+    "query": "Today is 8 December 2026. Can we start an ICHRA on 1 January 2027 for all 48 enrolled employees with a USD 425 monthly allowance? The lowest-cost silver self-only premium in our area is about USD 540 a month.",
+    "files": [],
+    "expected_behavior": [
+      "States the notice must be given at least 90 calendar days before the beginning of the plan year, so a 1 January 2027 start is not feasible if notice has not been given; earliest plan-year start is 8 March 2027",
+      "Computes the required HRA contribution as 540 - 425 = USD 115 a month and tests it against 10.22% of household income divided by 12 for plan years beginning in 2027",
+      "Computes the minimum annual W-2 wages at which it is affordable: USD 13,502.94",
+      "Flags the same-terms rule within a class and the minimum class size of 10 for an employer under 100 employees",
+      "Notes that the offer must be by class and cannot be a choice between an ICHRA and a group plan for the same person",
+      "Tags the USD 540 premium as an estimate and asks for rating-area and age-band quotes"
+    ],
+    "answer_key": {"earliest_start": "2027-03-08", "required_contribution_usd": 115, "affordability_pct_2027": 10.22, "min_w2_wages_usd": 13502.94}
+  },
+  {
+    "id": "form-5500-and-self-insured-tests",
+    "query": "We are moving to a self-funded plan with a trust and 70 participants. Do we file a Form 5500, and do we need any nondiscrimination testing?",
+    "files": [],
+    "expected_behavior": [
+      "Says a welfare plan with fewer than 100 participants is exempt from Form 5500 only if it is unfunded, fully insured or both; a plan funded through a trust must file even below 100 participants",
+      "Gives the due date: last day of the 7th month after plan year end, extendable up to 2.5 months with Form 5558, and the penalty of up to USD 2,739 a day",
+      "Applies section 105(h) to a self-insured plan: eligibility test of 70% of all employees, or 80% of those eligible if 70% are, and the highly compensated individual definition (5 highest paid officers, more than 10% shareholders, highest paid 25%)",
+      "States the consequence: highly compensated individuals include the excess reimbursement in income",
+      "Flags that written plan documents, an SPD and a stop-loss contract review are needed and routes ERISA drafting to counsel",
+      "Tags the treatment of level-funded stop-loss structures under section 105(h) as unverified at primary source"
+    ],
+    "answer_key": {"form_5500_required": true, "trigger": "funded through trust", "penalty_per_day_usd": 2739, "eligibility_pct": "70/80"}
+  }
+]
