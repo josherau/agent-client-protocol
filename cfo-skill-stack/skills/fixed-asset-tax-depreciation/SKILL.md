@@ -130,7 +130,7 @@ Added 2026-12-08 from the tax strategy atlas (entry 41); quotes verified and log
 - **Mechanics.** Elect by omitting the gain from the return for the year realized and attaching a statement; if replacement fails, amend the year of realization. Use one regime per property: it stacks poorly with §1031, and the portion of an award received over time may fall under §453.
 - **Substantiation file.** Casualty or condemnation notice (proves seizure or threat), proceeds trace, replacement purchase documents, election statement.
 - **Tier.** CORE. The "similar or related in service or use" test is functional for owner-users and looser for investors.
-- *Check:* proceeds trace to replacement cost; calendar the 2- or 3-year deadline on the day of the award; deferred gain and the lower basis carried into `fixed-assets` depreciation schedules.
+- *Check:* proceeds trace to replacement cost; calendar the 2- or 3-year deadline on the day of the award; deferred gain and the lower basis carried into the depreciation schedules above.
 
 ## Deliverable
 
