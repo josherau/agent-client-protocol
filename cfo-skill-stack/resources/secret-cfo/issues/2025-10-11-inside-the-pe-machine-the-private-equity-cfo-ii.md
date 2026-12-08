@@ -38,7 +38,7 @@ The article's last point is that the fund's priorities can override the company'
 
 ## Maps to skills
 
-- returns-analysis via the private-equity plugin is outside this skill stack, so the closest folder match is equity-round-economics (preference stack, sweet equity, dilution)
+- equity-round-economics (preference stack, sweet equity, dilution)
 - scenario-stress-test (good and bad exit cases, hold-period sensitivity)
 - kpi-architecture (value creation bridge as the anchor for dashboards)
 - debt-financing-selector (recapitalization and leverage decisions)
@@ -46,6 +46,6 @@ The article's last point is that the fund's priorities can override the company'
 ## Gaps or disagreements
 
 - The worked example is a clean, illustrative model. Real fund waterfalls involve timing of contributions and distributions, which the article acknowledges but does not model.
-- The IRR figures in the example differ from the MOIC-based figures it quotes elsewhere, and the arithmetic should be checked before reuse.
+- The example quotes several IRR and DPI figures (for instance 15.6 percent, 17.5 percent, 51 percent and 53.9 percent) for closely related cases. They should be recomputed before reuse.
 - The "2 and 20" model is described as market standard. Fee terms vary, and the article does not cover the fee offsets and hurdle variants used in practice.
 - The article repeats that management carries 10 percent of sweet equity, and gives the CFO's share as about 10 percent of that. Individual terms vary widely, and this figure is not a benchmark.

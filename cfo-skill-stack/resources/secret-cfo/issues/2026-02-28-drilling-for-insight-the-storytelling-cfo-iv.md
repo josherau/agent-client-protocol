@@ -50,7 +50,7 @@ Financial storytelling needs the right level of detail. Top-down "what" stories 
 - Reg FD and disclosure rules apply to any public-company use of operational detail.
 
 ## Maps to skills
-`flux` is not in the stack: use `gross-margin-bridge` (price, volume, mix, cost and FX bridge), `kpi-architecture` (driver tree and KPI owners), `board-pack-builder` (three-driver board pack), `deliverable-tieout-review` (number checks behind the narrative), `scenario-stress-test` (risk ranges such as the $100m+ exposure), `pocket-price-waterfall` (price leakage drivers), `lender-reporting-package` (variance commentary to lenders).
+`gross-margin-bridge` (price, volume, mix, cost and FX bridge), `kpi-architecture` (driver tree and KPI owners), `board-pack-builder` (three-driver board pack), `deliverable-tieout-review` (number checks behind the narrative), `scenario-stress-test` (risk ranges such as the $100m+ exposure), `pocket-price-waterfall` (price leakage drivers), `lender-reporting-package` (variance commentary to lenders).
 
 ## Gaps or disagreements
 - The stack has no standalone variance-classification skill (recurring, one-off, timing, structural). The existing `finance:variance-analysis` skill (from the existing finance set, not in this stack) could cover it; `gross-margin-bridge` covers only margin drivers.
