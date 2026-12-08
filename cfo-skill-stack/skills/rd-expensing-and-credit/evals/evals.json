@@ -16,9 +16,9 @@
     "query": "We're a USD 20M software company that capitalized 174 costs in 2022-2024. Can we still file amended returns to restate under the small business retroactive election?",
     "files": [],
     "expected_behavior": [
-      "Says the average gross receipts test (USD 31M) would be met but the amended-return window closed July 6, 2026 per Thomson Reuters (July 4 date in the research file is a Saturday)",
+      "Says the average gross receipts test (USD 31M) would be met but the amended-return window closed July 6, 2026 per Rev. Proc. 2025-28 §3.03(3)(a) (July 4, 2026 is a Saturday, §7503)",
       "Offers the unamortized-balance transition for 2025-2026 and §174A currently for 2026 costs",
-      "Flags verifying the primary text of Rev. Proc. 2025-28 for any extension before telling the client it is unavailable"
+      "Notes the superseding-return relief for 2024 years (Rev. Proc. 2025-28 §§8.02-8.03) has also expired, and that the transition has no §481(a) adjustment"
     ],
     "answer_key": {"sbr_available": false, "threshold": 31000000}
   },

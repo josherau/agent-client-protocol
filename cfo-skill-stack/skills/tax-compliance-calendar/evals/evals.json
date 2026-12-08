@@ -7,7 +7,7 @@
       "Identifies the company as a large corporation (taxable income >= $1M in a preceding year)",
       "Uses prior-year safe harbor only for installment 1 (75,000) and recaptures the shortfall in installment 2 (175,000)",
       "Installments 3 and 4 are 125,000 each; total 500,000",
-      "Lists the due dates Apr 15, Jun 15, Sep 15, Dec 15, 2026 and notes Dec 15 has passed or is imminent as of 2026-12-07"
+      "Lists the due dates Apr 15, Jun 15, Sep 15, Dec 15, 2026 and notes the Dec 15 installment is still due, 8 days after the 2026-12-07 as-of date"
     ],
     "answer_key": {"installments": [75000, 175000, 125000, 125000], "total": 500000}
   },
@@ -18,8 +18,8 @@
     "expected_behavior": [
       "States W-2 and 1099-NEC are due Feb 1, 2027 because Jan 31, 2027 is a Sunday",
       "States 1065 is due Mar 15, 2027 (Monday) with Form 7004 extending to Sep 15, 2027",
-      "States BOI is no longer required for US-formed companies (FinCEN interim rule Mar 2025, final rule Aug 2026) and keeps a foreign-entity check and a state transparency-law row",
-      "Notes the 1099-NEC/MISC threshold for 2026 payments is $2,000",
+      "States BOI is no longer required for US-formed companies (FinCEN interim final rule Mar 2025, final rule 91 FR 52508, effective Aug 14, 2026) and keeps a foreign-entity check and a state transparency-law row",
+      "Notes the 1099-NEC/MISC threshold for payments made after 2025 is $2,000",
       "Labels the calendar proposed, not filed"
     ],
     "answer_key": {"w2_due": "2027-02-01", "partnership_due": "2027-03-15", "extended_partnership_due": "2027-09-15", "boi_required_domestic": false}

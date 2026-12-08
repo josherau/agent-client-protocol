@@ -59,7 +59,7 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 2. **Build the do-nothing baseline.** For each entity and owner, project 2026 taxable income: YTD actual plus Q4 forecast, adjusted for book-to-tax items known (meals 50%, §174A, depreciation, PTET).
    - Federal: use `references/rates-2026.md`. Pass-through owners: ordinary at up to 37%, §199A, SE/FICA, NIIT 3.8% where applicable. C-corp: 21%.
    - State: each state's rate on its apportioned base.
-   - Estimated-tax position: C-corp safe harbor is 100% of current-year tax (large corporations, taxable income ≥ USD 1M in any of the 3 prior years, may use prior-year tax only for the first installment, IRC §6655(d)(2)); individuals 100% of prior-year tax (110% if prior-year AGI > USD 150,000; IRC §6654(d)). Compute the Q4 payment due (12/15/2026 C-corp; 1/15/2027 owner) and the expected balance due.
+   - Estimated-tax position: C-corp required annual payment is the lesser of 100% of current-year tax or 100% of prior-year tax (§6655(d)(1)(B)); a large corporation (taxable income of USD 1M or more in any of the 3 preceding years, §6655(g)(2); Treas. Reg. §1.6655-4) must use 100% of current-year tax and may use prior-year tax only for the first installment (§6655(d)(2)); individuals pay the lesser of 90% of current-year tax or 100% of prior-year tax, 110% if prior-year AGI exceeds USD 150,000 (USD 75,000 MFS) (§6654(d)(1)(B)-(C)). Compute the Q4 payment due (12/15/2026 C-corp; 1/15/2027 owner) and the expected balance due.
    - Marginal rate for each owner: federal + state + the SALT-cap torpedo (48.1% effective federal rate in the MAGI band USD 505,000-606,333 when state tax exceeds the cap; see `ptet-salt-planning`).
    *Check:* baseline total tax reconciles to prior-year effective rate within an explainable bridge (income change × marginal rate). Unexplained gap >10% → re-check inputs.
 3. **Screen the menu.** For every lever below, answer: applicable? input present? deadline still reachable? Drop levers failing any test and list them in "Not evaluated" with the reason.
@@ -81,7 +81,7 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 | a | Equipment: 100% bonus / §179, placed in service by 12/31 | `fixed-asset-tax-depreciation` | In service 12/31/2026 | Low |
 | b | Cost segregation study (catch-up via Form 3115) | `fixed-asset-tax-depreciation`, `accounting-method-changes` | Study before return filing; asset owned at 12/31 | Low-Medium |
 | c | PTET election and payment | `ptet-salt-planning` | State-specific; many 12/31 or return due date | Low |
-| d | 401(k) + profit sharing + cash balance | `retirement-plan-tax-design` | Plan adoption 12/31 (CB); deferrals via payroll by 12/31 | Low |
+| d | 401(k) + profit sharing + cash balance | `retirement-plan-tax-design` | Plan adoption 12/31 (CB; §401(b)(2) allows adoption through the return due date including extensions: confirm with the actuary); deferrals via payroll by 12/31 | Low |
 | e | S-corp reasonable comp reset, accountable plan | `s-corp-owner-compensation` | Payroll before 12/31 | Medium |
 | f | §174A election, §41 credit, payroll offset | `rd-expensing-and-credit` | Return due date | Low-Medium |
 | g | QBI optimization (wages, aggregation, SSTB split) | `qbi-199a-planning` | Mostly 12/31 payroll | Medium |
@@ -95,9 +95,9 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 
 ### Timing levers (owned here)
 
-- **Cash method:** deduct expenses charged or mailed by 12/31; 12-month rule for prepaids (Treas. Reg. §1.263(a)-4(f)); defer invoicing only where no constructive receipt (income is taxed when available).
-- **Accrual method:** bonuses accrued at 12/31 and paid within 2.5 months are deductible in 2026 (Treas. Reg. §1.404(b)-1T), **except** amounts owed to a >50% C-corp owner, any S-corp shareholder or any partner, which are deductible only when paid (IRC §267(a)(2), (b), (e)). Recurring-item exception: 8.5 months (§461(h)). Advance payments: §451(c) deferral.
-- **Write-offs:** bad debts by specific charge-off with documented collection effort; obsolete inventory sold, destroyed, or offered at reduced price by 12/31; abandoned assets; worthless stock (§165(g)); §1244 ordinary loss up to USD 50,000 / 100,000 MFJ.
+- **Cash method:** deduct expenses charged or mailed by 12/31; 12-month rule for prepaids (Treas. Reg. §1.263(a)-4(f)(1): the benefit may not extend beyond the earlier of 12 months after it is first realized or the end of the next taxable year); defer invoicing only where no constructive receipt (income is taxed when available).
+- **Accrual method:** bonuses accrued at 12/31 and paid within 2.5 months are deductible in 2026 (Treas. Reg. §1.404(b)-1T), **except** amounts owed to a >50% C-corp owner, any S-corp shareholder or any partner, which are deductible only when paid (IRC §267(a)(2), (b), (e)). Recurring-item exception: 8½ months after year-end (§461(h)(3)(A)(ii)(II)). Advance payments: §451(c) one-year deferral election.
+- **Write-offs:** bad debts by specific charge-off with documented collection effort; obsolete or subnormal inventory valued at bona fide selling prices less cost of disposition (Treas. Reg. §1.471-2(c)), or sold or destroyed by 12/31; abandoned assets; worthless stock (§165(g)); §1244 ordinary loss up to USD 50,000 / 100,000 MFJ.
 - **Charitable:** C-corp deduction only above 1% of taxable income, 10% ceiling, 5-year carryforward; plan a gift only if donating anyway.
 - **Distributions:** S-corp distributions pro rata and within basis (Form 7203); see `s-corp-owner-compensation`.
 
@@ -105,14 +105,14 @@ Send the request list 7 days before the meeting. Read `clients/<client>/CLIENT.m
 
 | Date | Event | Evidence to retain |
 |---|---|---|
-| By 12/31/2026 | **Placed in service** (ready and available for its specific use: delivered, installed, tested). An invoice or deposit alone fails. | In-service memo, delivery receipt, photo/commissioning log |
-| 12/31/2026 | **Cash balance plan adopted** (signed plan document and board/owner resolution); 401(k) deferral elections effective via payroll by last 2026 pay date | Executed adoption agreement, actuary engagement letter |
+| By 12/31/2026 | **Placed in service** (placed in a condition or state of readiness and availability for a specifically assigned function: Treas. Reg. §1.167(a)-11(e)(1); delivered, installed, tested). An invoice or deposit alone fails. | In-service memo, delivery receipt, photo/commissioning log |
+| 12/31/2026 | **Cash balance plan adopted** (signed plan document and board/owner resolution). 12/31 is the conservative date: §401(b)(2) lets an employer that adopts a plan after year-end but before the return due date (including extensions) elect to treat it as adopted on the last day of the taxable year, so confirm the later date with the actuary and CPA before relying on it; 401(k) deferral elections effective via payroll by last 2026 pay date | Executed adoption agreement, actuary engagement letter |
 | 12/31/2026 | **PTET** payment where the state requires a 2026 payment (state specific; some allow the return due date) | State payment confirmation by electronic reference |
-| 12/31/2026 | **OZ 1.0 deferred gain recognized** (IRC §1400Z-2(b)(1)); tax due with the 2026 return, Form 8997/8949 | QOF statements, Form 8997 |
+| 12/31/2026 | **OZ 1.0 deferred gain recognized** (IRC §1400Z-2(b)(1)); tax due with the 2026 return, Form 8997/8949 [unverified at primary source: Form 8997 and 8949 instructions not retrieved] | QOF statements, Form 8997 |
 | 12/15/2026 | C-corp 4th estimated payment | EFTPS confirmation |
 | 12/31/2026 | Accountable plan written; owner comp reset runs through payroll before 12/31 | Plan document, payroll register |
 | 1/15/2027 | Owner 4th estimate (individual) | IRS Direct Pay confirmation |
-| Return due date (3/15/2027 S-corp/partnership if calendar; 4/15/2027 C-corp and individual; extended dates) | Profit-sharing contributions; §174A statements; Form 3115; election statements | Filed return copy |
+| Return due date (3/15/2027 S-corp/partnership if calendar, §6072(b); 4/15/2027 C-corp and individual, §6072(a); extended dates) | Profit-sharing contributions (deductible if made by the return due date including extensions, §404(a)(6)); §174A statements; Form 3115; election statements | Filed return copy |
 
 Verify each date against `tax-compliance-calendar` and each state's current rules before the meeting.
 

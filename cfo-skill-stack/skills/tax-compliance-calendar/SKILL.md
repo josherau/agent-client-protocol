@@ -50,38 +50,38 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
 
 1. **Build the entity master.** One row per entity: EIN, type, federal tax year, state tax year (can differ), FYE, filing responsibility (who files: CPA, in-house), signer, owners with tax year. *Check:* every entity has a federal form assigned (1120, 1120-S, 1065, 1040 Schedule C/E/F for a disregarded entity) and a CPA or preparer named.
 2. **Generate federal due dates from the rule, not a template.**
-   - Calendar-year 1065 and 1120-S: 15th day of the 3rd month (IRC §6072(b),(f)) = **Mar 15, 2027 (Mon)**. Extended 6 months via Form 7004: **Sep 15, 2027**.
-   - Calendar-year 1120: 15th day of the 4th month = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027**. June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (verify, §6072(a) as amended).
+   - Calendar-year 1065 and 1120-S: 15th day of the 3rd month (IRC §6072(b)) = **Mar 15, 2027 (Mon)**; §6081(b) six-month extension for years beginning after 2025. Extended 6 months via Form 7004: **Sep 15, 2027**.
+   - Calendar-year 1120: 15th day of the 4th month = **Apr 15, 2027 (Thu)**; extended 6 months: **Oct 15, 2027**. June 30 FYE C-corps: due Oct 15 for years beginning after 2025 (Pub. L. 114-41 §2006(a)(3)(B)).
    - Fiscal-year pass-throughs: 15th day of the 3rd month after FYE. Fiscal-year C-corps: 15th day of the 4th month.
    - If a date falls on a weekend or legal holiday, roll to the next business day (§7503). 2027 examples: Jan 31 is a Sunday so W-2/1099-NEC fall due **Feb 1, 2027**; Jul 31 (Sat) rolls to Aug 2; Oct 31 (Sun) rolls to Nov 1.
    *Check:* print the weekday beside every date; no date lands on a weekend.
 3. **Payments, not just filings.** Extensions extend filing, not payment (Form 7004 instructions; §6651(a)(2)).
-   - C-corp estimates (IRC §6655): 15th day of months 4, 6, 9, 12. 2026 installments: Apr 15, Jun 15, Sep 15, Dec 15 (Dec 15, 2026 has passed as of Dec 7; list it with status "due in 8 days" if today is earlier). 2027: Apr 15, Jun 15, Sep 15, Dec 15.
-   - **Large corporation** (taxable income >= USD 1,000,000 in any of the 3 preceding years): prior-year safe harbor only for the first installment; the shortfall moves to installment 2 (Reg. §1.6655-1). Others: lesser of 100% of current-year tax or 100% of prior-year tax.
-   - Owners (§6654): 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI > USD 150,000; USD 75,000 if MFS). Q4 2026 individual estimate due **Jan 15, 2027 (Fri)**.
+   - C-corp estimates (IRC §6655): 15th day of months 4, 6, 9, 12. 2026 installments: Apr 15, Jun 15, Sep 15, Dec 15 (§6655(c)(2); as of Dec 7, 2026 the Dec 15 installment has not passed: status "due in 8 days"). 2027: Apr 15, Jun 15, Sep 15, Dec 15.
+   - **Large corporation** (taxable income >= USD 1,000,000 in any of the 3 preceding years): prior-year safe harbor only for the first installment; the shortfall moves to installment 2 (§6655(d)(2), (g)(2); Reg. §1.6655-4). Others: lesser of 100% of current-year tax or 100% of prior-year tax.
+   - Owners (§6654(d)(1)(B)-(C)): 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI > USD 150,000; USD 75,000 if MFS). Q4 2026 individual estimate due **Jan 15, 2027 (Fri)**.
    - PTET payments: state-specific deadlines, many fall in 2026 (Dec 31) to deduct in 2026 (route to `ptet-salt-planning`). *Check:* each PTET state has a deadline row and an election-made status.
    *Check:* a payments table reconciles to the 13-week forecast (route amounts to `cash-flow-model-builder`).
 4. **Information returns and payroll.**
-   - W-2/W-3 and 1099-NEC: **Feb 1, 2027**. 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file). Reporting threshold for 2026 payments: **USD 2,000** (OBBBA); keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 indexation (see `references/rates-2026.md`).
-   - e-file required when the aggregate of all information returns is >= 10 (Reg. §301.6011-2).
+   - W-2/W-3 and 1099-NEC: **Feb 1, 2027**. 1099-MISC: recipients Feb 1, IRS Mar 31, 2027 (e-file). Reporting threshold for payments made after 2025: **USD 2,000** (§6041(a), (h); OBBBA §70433), indexed after 2026; keep W-9 collection at the old USD 600 level as a buffer for state rules and the 2027 indexation (see `references/rates-2026.md`).
+   - e-file required when the aggregate of all information returns is >= 10 (§6011(e)(5)(A)(iii); Reg. §301.6011-2(c)).
    - Form 941: last day of the month after quarter end (Q4 2026: Feb 1, 2027; Form 941 may be filed Feb 10 if all deposits were timely). Form 940: Feb 1, 2027 (Feb 10 if all FUTA deposited). Form 945: Feb 1, 2027.
    - Deposits: monthly depositor by the 15th of the next month; semiweekly Wed/Fri; next-day when accumulated liability >= USD 100,000 (§6302; Reg. §31.6302-1).
-5. **State overlay.** For each state: income/franchise return and extension rule, annual report, franchise tax, PTET election and payment, nonresident composite/withholding, sales tax frequency (monthly returns typically the 20th), payroll withholding and SUI frequency, unclaimed property (Nov 1 or Mar 1 typical, verify). Delaware franchise tax and annual report: Mar 1 for corporations (verify). Texas franchise: May 15 (rolls to May 17, 2027 because May 15 is a Saturday). *Check:* every state row cites the state DOR page and the date it was checked.
+5. **State overlay.** For each state: income/franchise return and extension rule, annual report, franchise tax, PTET election and payment, nonresident composite/withholding, sales tax frequency (monthly returns typically the 20th), payroll withholding and SUI frequency, unclaimed property (Nov 1 or Mar 1 typical, verify). Delaware franchise tax and annual report: Mar 1 for corporations (8 Del. C. §502(a), §504(a)). Texas franchise: May 15 (rolls to May 17, 2027 because May 15 is a Saturday) [unverified at primary source: Texas statute site blocked]. *Check:* every state row cites the state DOR page and the date it was checked.
 6. **Decide extensions on a date, not at the deadline.** Decision date = due date minus 30 days. Rule: file Form 7004 for **every** pass-through unless the K-1 package was complete by Mar 1 and all owners confirmed they will not extend; always extend a C-corp whose provision is not final by Mar 15. File the 7004 by the due date; an e-filed 7004 takes minutes and costs nothing. *Check:* each extension row carries the confirmation number.
-7. **BOI / Corporate Transparency Act.** Remove BOI rows for US-formed companies. Verified 2026-12-07: FinCEN's interim final rule (Mar 26, 2025) exempted domestic companies and US persons; a final rule published Aug 2026 (RIN 1506-AB67; issued Aug 11 or 14 per differing secondary sources) made that permanent; only entities formed under foreign law and registered to do business in a US state remain reporting companies. Keep one calendar row: "foreign-formed entity check" at each new entity or new state registration. Keep a row for state-level beneficial ownership laws (for example the New York LLC Transparency Act): verify scope each quarter, because those laws are separate from the federal rule. *Check:* the rows removed are listed in the change log with the source.
+7. **BOI / Corporate Transparency Act.** Remove BOI rows for US-formed companies. Verified at primary source 2026-12-08: FinCEN's interim final rule (Mar 26, 2025, 90 FR 13688) exempted domestic companies and US persons; the final rule (RIN 1506-AB67; FR Doc 2026-16576, 91 FR 52508, published and effective Aug 14, 2026) adopts it; only entities formed under foreign law and registered to do business in a US state remain reporting companies (about 28,000 in total, about 13,000 already reported as of Dec 31, 2025). Keep one calendar row: "foreign-formed entity check" at each new entity or new state registration. Keep a row for state-level beneficial ownership laws (for example the New York LLC Transparency Act): verify scope each quarter, because those laws are separate from the federal rule. *Check:* the rows removed are listed in the change log with the source.
 8. **Output the calendar and the RACI.** Columns: date | weekday | entity | jurisdiction | form/payment | amount basis | preparer | reviewer | signer | status | source rule. Add a **Next-60-days** tab sorted by date with Red (<=10 days and open), Amber (11 to 30 days), Green (>30 days or done). Export CSV and ICS (reminders at T-30, T-10, T-3). Label the calendar `proposed` until the CPA confirms. *Check:* count of rows equals count of entity-jurisdiction-form combinations in the master; spot-check 5 dates by hand.
 
 ## Decision rules & thresholds
 
 | Condition | Rule | Authority |
 |---|---|---|
-| Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081; Form 7004 |
-| C-corp provision not final by Mar 15 | Extend; pay estimated balance by Apr 15 | §6081; §6151 |
-| Corporate taxable income >= USD 1,000,000 in any of last 3 years | "Large corporation": no prior-year safe harbor after installment 1 | §6655(d)(2) |
+| Pass-through K-1 package not final by Mar 1 | File 7004 by Mar 15 | §6081(b); Form 7004 |
+| C-corp provision not final by Mar 15 | Extend; pay estimated balance by Apr 15 | §6081(b); §6151 |
+| Corporate taxable income >= USD 1,000,000 in any of last 3 years | "Large corporation": no prior-year safe harbor after installment 1 | §6655(d)(2), (g)(2) |
 | Seasonal or lumpy income | Use annualized installment method, Form 2220 Schedule A | §6655(e) |
 | Owner prior-year AGI > USD 150,000 | 110% prior-year safe harbor | §6654(d)(1)(C) |
 | Aggregate information returns >= 10 | Must e-file all types | Reg. §301.6011-2 |
-| Payee has no W-9 by first payment | Collect before pay; 24% backup withholding when TIN missing and payments reach the threshold | §3406 |
+| Payee has no W-9 by first payment | Collect before pay; 24% backup withholding on reportable payments when the TIN is missing | §3406(a)(1) |
 | Payroll lookback liability <= USD 50,000 | Monthly depositor | Reg. §31.6302-1(b)(2) |
 | State requires entity-level PTET election by a date inside the tax year | Calendar the election as a hard date, ahead of the federal due date | State statute; see `ptet-salt-planning` |
 | Entity added or state added | Re-run steps 1 to 5 within 10 business days | Internal |
@@ -89,10 +89,10 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
 ## Formulas
 
 - **Required annual payment (C-corp, non-large)** = min(100% x current-year tax, 100% x prior-year tax). **Large:** installment 1 may use 25% of prior-year tax; installments 2 to 4 recover the shortfall.
-- **Late partnership/S-corp return penalty** = penalty per owner per month x number of owners x months late (max 12). Per-owner per-month amount is set annually under §6698/§6699; USD 245 for returns due in 2025 per the research file, verify the 2026 figure [Est].
+- **Late partnership/S-corp return penalty** = penalty per owner per month x number of owners x months late (max 12). Per-owner per-month amount is set annually under §6698/§6699; USD 260 per owner per month for returns required to be filed in 2027 (Rev. Proc. 2025-32 §§4.55, 4.56; §6698(b)(1), §6699(b)(1)); USD 255 for returns filed in 2026 (Rev. Proc. 2024-40).
 - **Failure to file (corporate/individual)** = 5% of unpaid tax per month, max 25%; failure to pay 0.5% per month, max 25%; in a month where both apply FTF drops to 4.5% (§6651(a),(c)).
-- **Failure to deposit** = 2% (1 to 5 days late), 5% (6 to 15), 10% (16+), 15% (10 days after demand) (§6656(b)).
-- **Information return penalty** tiers under §6721/§6722 are inflation-indexed each year; load the current amounts from `references/rates-2026.md`.
+- **Failure to deposit** = 2% (1 to 5 days late), 5% (6 to 15), 10% (16+), 15% (if not deposited by the earlier of 10 days after the first §6303 delinquency notice or a §6861/§6862/§6331(a) demand) (§6656(b)(1)).
+- **Information return penalty** tiers under §6721/§6722 are inflation-indexed each year; for returns required to be filed in 2027: USD 340 general, USD 60 if corrected within 30 days, USD 130 if corrected by Aug 1; intentional disregard the greater of USD 690 or 10% (Rev. Proc. 2025-32 §§4.57-4.58).
 
 **Worked example** [Calc], large C-corp, calendar 2026: current-year tax USD 500,000; prior-year tax USD 300,000; taxable income was USD 1.4M in 2024, so "large".
 
@@ -104,7 +104,7 @@ Governing rule: **a due date is computed, never remembered.** Start from the sta
 | 4 (Dec 15, 2026) | 25% x 500,000 | USD 125,000 |
 | Total | 75,000 + 175,000 + 125,000 + 125,000 | **USD 500,000** |
 
-Late-filing example: a 6-partner partnership files Form 1065 two months late (filed May 17 vs Mar 15): 245 x 6 x 2 = **USD 2,940** [Est, rate unverified]. Rev. Proc. 84-35 can eliminate it for small partnerships (<= 10 partners, all natural persons or estates, all reported income) on a first request; route to `tax-controversy-and-risk`.
+Late-filing example: a 6-partner partnership files Form 1065 late (filed May 17 vs Mar 15, 2027: 3 months or fraction, §6698(b)): 260 x 6 x 3 = **USD 4,680** [Calc]. Rev. Proc. 84-35 can eliminate it for small partnerships (<= 10 partners, all natural persons or estates, all reported income) on a first request; route to `tax-controversy-and-risk`.
 
 ## Deliverable
 
@@ -148,7 +148,6 @@ House style applies: currency, units and period on every figure; [Data]/[Calc]/[
 
 ## Sources
 
-- IRC §6072, §6081, §6151, §6302, §6651, §6654, §6655, §6656, §6698, §6699, §6721, §6722, §7503; Reg. §1.6655-1, §31.6302-1, §301.6011-2.
-- OBBBA (P.L. 119-21) 1099 threshold changes: CPA Practice Advisor https://cpapracticeadvisor.com/2025/07/30/one-big-beautiful-bill-act-changes-1099-thresholds/165863/ ; IRS 1099-K FAQ https://irs.gov/newsroom/irs-issues-faqs-on-form-1099-k-threshold-under-the-one-big-beautiful-bill-dollar-limit-reverts-to-20000 (verified by search 2026-12-07; primary pages not fetched).
-- FinCEN BOI final rule: Federal Register https://public-inspection.federalregister.gov/2026-16576.pdf ; BDO, Mayer Brown, Harvard Corp Gov summaries (Aug 2026).
+- IRC §6041, §6050W(e), §6072, §6081, §6151, §6302, §6651, §6654, §6655, §6656, §6698, §6699, §6721, §6722, §7503; Reg. §1.6655-4, §31.6302-1, §301.6011-2; P.L. 119-21 §§70432-70433; Rev. Proc. 2025-32 §§4.52, 4.55-4.58; Rev. Proc. 2024-40.
+- FinCEN BOI final rule: 91 FR 52508 (Aug 14, 2026), FR Doc 2026-16576. Verified at primary source 2026-12-08.
 - Research: `research/02-tax.md` §2.1. Verify every date against irs.gov and the state DOR page on the date of use.
