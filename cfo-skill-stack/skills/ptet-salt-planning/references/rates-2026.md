@@ -25,7 +25,7 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 | Collectibles / §1202 non-excluded gain rate | 28% | IRC §1(h)(1)(F), (h)(4), (h)(7) | [V] |
 | Unrecaptured §1250 gain | 25% | IRC §1(h)(1)(E), (h)(6) | [V] |
 | Corporate charitable floor | Deduction only above 1% of taxable income; 10% ceiling; 5-yr carryforward | IRC §170(b)(2)(A), (d)(2); OBBBA §70426 | [V] |
-| Excess business loss §461(l) | Permanent (no 2028 sunset) | IRC §461(l)(1); OBBBA §70601 | [V] |
+| Excess business loss §461(l) | Permanent (no 2028 sunset); 2026 threshold USD 256,000 single / USD 512,000 joint | IRC §461(l)(1), (3)(C); OBBBA §70601; Rev. Proc. 2025-32 §4.31 | [V] |
 
 ## 3. Depreciation and expensing
 
@@ -39,7 +39,7 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 | §280F passenger auto limit, year 1 | USD 12,300 without bonus; USD 20,300 with bonus; later years USD 19,800 (yr 2), USD 11,900 (yr 3), USD 7,160 (each succeeding year) | **Rev. Proc. 2026-15** §4.01(2), Tables 1-2 (not Rev. Proc. 2025-32) | [V] |
 | De minimis safe harbor | USD 2,500 per item/invoice without AFS (Notice 2015-82; the regulation text says USD 500); USD 5,000 with AFS | Treas. Reg. §1.263(a)-1(f)(1)(i)(D), (ii)(D); Notice 2015-82 | [V] |
 | Small taxpayer safe harbor, buildings | Avg receipts ≤ USD 10M; UBIA ≤ USD 1M; repairs ≤ lesser of USD 10,000 or 2% UBIA | Treas. Reg. §1.263(a)-3(h)(3)-(5) | [V] |
-| Mid-quarter convention | >40% of depreciable basis (ex-real property, ex-§179) placed in service in Q4 | IRC §168(d)(3)(A) | [V] |
+| Mid-quarter convention | >40% of depreciable basis placed in service in Q4 (nonresidential real and residential rental property excluded; basis expensed under §179 excluded; bonus basis still counts) | IRC §168(d)(3)(A)-(B); Treas. Reg. §1.168(d)-1(b)(4) | [V] |
 | Qualified production property §168(n) | 100% of nonresidential real property that is an integral part of a qualified production activity; election required; original use with the taxpayer; construction begins after 1/19/2025 and before 1/1/2029; placed in service before 1/1/2031; office/administrative space excluded | IRC §168(n)(1), (2)(A), (C); OBBBA §70307 | [V] |
 
 ## 4. Research and experimental (R&E)
@@ -99,18 +99,18 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 | Catch-up, age 50+ | USD 8,000 (2025: 7,500) | Notice 2025-67 | [V] |
 | Super catch-up, age 60-63 | USD 11,250 (replaces the 8,000, not additive) | Notice 2025-67; SECURE 2.0 §109 | [V] |
 | §415(c) DC limit | USD 72,000 (2025: 70,000), excluding catch-up | Notice 2025-67 | [V] |
-| Roth catch-up wage threshold | Prior-year FICA wages > USD 150,000 (2025 wages for 2026): catch-up must be Roth (2025: 145,000) | Notice 2025-67; SECURE 2.0 §603 | [V] |
+| Roth catch-up wage threshold | Prior-year FICA wages > USD 150,000 (2025 wages for 2026): catch-up must be Roth (2025: 145,000). Final regs T.D. 10033 apply to taxable years beginning after 12/31/2026 (good-faith standard before) | Notice 2025-67; IRC §414(v)(7); T.D. 10033 (Fed. Reg. doc. 2025-17865) | [V] |
 | §401(a)(17) compensation limit | USD 360,000 | Notice 2025-67 | [V] |
 | §415(b) DB limit | USD 290,000 | Notice 2025-67 | [V] |
 | SIMPLE IRA | USD 17,000 | Notice 2025-67 | [V] |
 | IRA | USD 7,500 | Notice 2025-67 | [V] |
-| Startup credit, SECURE 2.0 | 100% of eligible startup cost (≤50 employees) for 3 yrs; credit limited to the greater of USD 500 or the lesser of USD 250 × non-HCE eligible employees or USD 5,000 | IRC §45E(a), (b), (e) | [V] |
+| Startup credit, SECURE 2.0 | 50% of qualified startup costs, or 100% if ≤50 employees; per-year cap is the greater of USD 500 or the lesser of USD 250 × non-HCE eligible employees or USD 5,000; first 3 years | IRC §45E(a), (b), (e)(4) | [V] |
 
 ## 9. Payroll and information reporting
 
 | Item | 2026 | Status |
 |---|---|---|
-| SS wage base | USD 184,500 | [V] SSA notice, 90 FR 49047 (Nov 3, 2025) |
+| SS wage base | USD 184,500 (2027: USD 192,300) | [V] SSA notice, 90 FR 49047 (Fed. Reg. doc. 2025-19763, Nov 3, 2025); 2027: Fed. Reg. doc. 2026-21796 |
 | FICA | 12.4% OASDI to wage base; 2.9% Medicare; +0.9% additional Medicare over USD 200,000 single / 250,000 MFJ (employee side) | [V] IRC §3101(b)(2), §3102(f)(1); additional Medicare threshold for MFJ is USD 250,000 (§1401(b)(2)) |
 | 1099-NEC / MISC threshold | USD 2,000 for payments after 12/31/2025 | [V] IRC §6041(a), (h); OBBBA §70433 |
 | IRS mileage rate | 72.5 cents (2026) | [V] Notice 2026-10 |
@@ -122,7 +122,7 @@ Swap this file each January. Skills never hard-code these numbers in prose; they
 |---|---|---|
 | OZ 1.0 deferred gain recognized | **12/31/2026** (tax due with the 2026 return) | IRC §1400Z-2(b)(1) [V] |
 | OZ 2.0 decennial designations (first determination date July 1, 2026); designation effective the January 1 following certification | IRC §1400Z-1(c)(2)(C), (e); OBBBA §70421 [V] |
-| §338(h)(10) Form 8023 | 15th day of 9th month after acquisition month | Form 8023 instructions [V] |
+| §338(h)(10) Form 8023 | 15th day of 9th month after the month of the acquisition date | Form 8023 instructions; Treas. Reg. §1.338(h)(10)-1(c)(3) [V] |
 | S election Form 2553 | 2 months 15 days after start of tax year | IRC §1362(b)(1) [V] |
 | C-corp Q4 estimate | 12/15/2026 (calendar year) | IRC §6655(c)(2) [V] |
 | Individual Q4 estimate | 1/15/2027 | IRC §6654(c)(2) [V] |

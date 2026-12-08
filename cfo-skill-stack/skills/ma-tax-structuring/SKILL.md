@@ -75,7 +75,7 @@ Produces a structure memo with a matrix of seller net after-tax proceeds and buy
 |---|---|---|
 | §1031 | Real property only (post-2017) held for investment or business; qualified intermediary required | 45 days to identify (3-property, 200%, 95% rules); 180 days to close or return due date; boot taxable; Form 8824; recapture carries over; related-party 2-year hold |
 | Installment §453 | Gain as payments received; interest at AFR | See Step 6 |
-| Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (§1400Z-2(b)(1)(B); tax due with the 2026 return); OZ 2.0 rolling designations for investments after 12/31/2026 (OBBBA §70421) | Confirm cash for the 2026 liability |
+| Opportunity zones | OZ 1.0: deferred gain **recognized 12/31/2026** (§1400Z-2(b)(1)(B); tax due with the 2026 return); OZ 2.0: zones designated in 10-year rounds; first decennial determination date July 1, 2026; new rules apply to investments after 12/31/2026 (IRC §1400Z-1(c)(2)(C); OBBBA §70421) | Confirm cash for the 2026 liability |
 | QSBS §1045 | Reinvest within 60 days into QSBS | See `qsbs-1202-planning` |
 
 ## Decision rules & thresholds
