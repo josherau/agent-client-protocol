@@ -103,6 +103,19 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to relate
 
 Intercompany loan: USD 2,000,000 at 3.00% stated rate when the applicable AFR is 4.20% (illustrative, not a current AFR; use the Rev. Rul. for the origination month). Foregone interest = 2,000,000 x (4.20% - 3.00%) = **USD 24,000** a year of imputed interest under §7872 (treated as paid and, for a gift/compensation/dividend loan, recharacterized per the loan type).
 
+## Related-party sales of depreciable property and family loans (IRC §§1239, 7872)
+
+Added 2026-12-08 from the tax strategy atlas (entries 57, 76); quotes verified and logged in `verification/wealth-results.jsonl`.
+
+- **§1239 ordinary-income trap.** "Any gain recognized to the transferor shall be treated as ordinary income if such property is, in the hands of the transferee, of a character which is subject to the allowance for depreciation" (§1239(a)). It applies automatically between a person and a "controlled entity", for example a corporation "more than 50 percent of the value of the outstanding stock of which is owned (directly or indirectly) by or for such person" (§1239(c)(1)(A)). Loss on the same sale is separately disallowed under §267(a)(1), and §453(g) applies the same logic to installment sales.
+- **Worked example [Calc].** Owner sells a building (not the land) with USD 400,000 of gain to a wholly owned LLC taxed as a corporation: ordinary at 37% = USD 148,000 versus 20% capital gain = USD 80,000; extra tax USD 68,000. Land and non-depreciable property are outside the rule.
+- **When it bites.** Owners moving real estate or equipment into a new management or operating entity (see the management-fee steps above). Fix before closing: lease instead of sell, or sell to an unrelated party.
+- **Family and shareholder loans (§7872).** A below-market gift loan is treated as if the forgone interest were "transferred from the lender to the borrower, and (B) retransferred by the borrower to the lender as interest" (§7872(a)(1)). The same section covers "any below-market loan directly or indirectly between a corporation and any shareholder of such corporation" (§7872(c)(1)(C)). Gift loans between individuals carry a "$10,000 de minimis exception" (§7872(c)(2)(A)), and for loans that do not exceed USD 100,000 the interest treated as received is capped at the borrower's net investment income (§7872(d)(1)).
+- **Family example [Calc].** USD 1,000,000 loan to an adult child at an assumed 4% AFR [Est] versus 0%: at 0% the forgone USD 40,000 a year is a gift and income to the lender; at the AFR there is no gift and USD 40,000 is interest income to the lender. Use the AFR for the loan month and term (monthly IRS revenue ruling; the December 2026 rate was not fetched).
+- **Substantiation file.** Appraisals and sale documents; related-party analysis; signed note, payment history and AFR table for the loan month.
+- **Tier.** CORE (trap avoidance). Loans never repaid or forgiven are gifts; forgiven notes can create income to the borrower. Estate and gift consequences: `owner-wealth-and-estate-planning`.
+- *Check:* no depreciable asset sold to a controlled entity without a §1239 computation; every shareholder or family loan has a note at no less than the AFR and interest actually paid.
+
 ## Deliverable
 
 1. **Verdict line:** `Intercompany charges TY2026: USD 1.05M chargeable pool allocated across 3 subs (USD 630K / 315K / 105K); SCM supportable; 1 loan below AFR (USD 24K imputed interest); 1 management fee to owner LLC unsupported (USD 180K at risk).`

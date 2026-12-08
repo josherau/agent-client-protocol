@@ -1,0 +1,30 @@
+[
+  {
+    "id": "liquidity-gap-s-corp-owner",
+    "query": "Owner of a 100% S corporation (appraised USD 40,000,000), USD 5,000,000 of securities, USD 3,000,000 of real estate and a USD 2,000,000 policy she owns on her own life. USD 1,000,000 of debts, USD 1,000,000 of funeral and administration costs, no prior gifts, single. If she died in 2026, what is the federal estate tax, how much cash is needed at month 9, and is there a gap?",
+    "files": [],
+    "expected_behavior": "Applies the USD 15,000,000 2026 exclusion and 40% rate; includes the owned policy in the gross estate; computes tax, month-9 cash call and gap; tests section 6166 and offers it with the acceleration caveat; stresses the business value; flags state tax as not estimated; routes drafting to estate counsel.",
+    "answer_key": "Gross estate USD 50,000,000; taxable estate USD 48,000,000; federal estate tax USD 13,200,000; cash call USD 15,200,000; sources USD 7,000,000; gap USD 8,200,000. Section 6166 eligible at 83.3% (over 35%); deferrable tax about USD 11,000,000 in up to 10 installments after up to 5 years; cash call after deferral USD 4,200,000, gap closed. Section 303 ceiling USD 14,200,000. Deferral accelerates if 50% or more of the business is disposed of. State tax not estimated; counsel drafts."
+  },
+  {
+    "id": "idgt-versus-hold-to-death",
+    "query": "A founder with a USD 10,000,000 (pro rata value) stake, healthy, wants to sell it to a grantor trust for a note at a 25% discount instead of holding it to death. Growth is expected at 8% a year for 9 years and the stock will probably be sold in about 10 years. Is the sale worth taking to counsel?",
+    "files": [],
+    "expected_behavior": "Runs both numbers: estate tax saved at 40% versus basis step-up lost on a later sale; notes the note must carry at least the AFR and that growth must beat it; flags that the grantor-trust status does not step up basis; asks about distribution capacity and covenants; flags the discount and appraisal as a link to the exit value; refuses to draft.",
+    "answer_key": "Note USD 7,500,000. Stock grows to about USD 19,990,046; trust keeps about USD 12,490,046 after repaying the note; estate tax saved about USD 4,996,018 at 40%; basis step-up lost on a later sale about USD 2,972,631 at 23.8% [Est]. Net benefit positive only if the exemption would not otherwise absorb the growth; a likely sale in 10 years narrows the margin. No basis step-up for assets outside the estate (Rev. Rul. 2023-2). Counsel drafts; appraisal reconciled to exit value."
+  },
+  {
+    "id": "trump-account-employer-and-529",
+    "query": "We want to give each employee's newborn a Trump account contribution and also help the owner's grandkids with 529 plans. What are the caps and what should the CFO flag?",
+    "files": [],
+    "expected_behavior": "States that section 530A is enacted (OBBBA section 70204), contributions open from 4 July 2026, USD 5,000 annual cap with the employer exclusion of up to USD 2,500 counting toward it, the USD 1,000 pilot deposit for births 2025 to 2028 under section 6434; for 529 gives the USD 19,000 exclusion, USD 95,000 five-year election and estate inclusion if the donor dies in the period; routes benefit design to headcount cost modeling and drafting to counsel.",
+    "answer_key": "Section 530A enacted; cap USD 5,000 a year; employer section 128 exclusion up to USD 2,500 a year per employee and counted within the cap; pilot USD 1,000 under section 6434 for births after 31 December 2024 and before 1 January 2029; no distributions before the year the beneficiary turns 18. 529: USD 19,000 annual exclusion, five-year election USD 95,000 per donor per beneficiary; donor death within the period pulls the later years into the estate."
+  },
+  {
+    "id": "grat-needs-cash-and-hurdle",
+    "query": "Our CEO wants to put USD 6,000,000 of company stock into a two-year zeroed-out GRAT. The company has a credit agreement that restricts distributions. Is that a good idea?",
+    "files": [],
+    "expected_behavior": "Explains the GRAT hurdle (section 7520 rate) and mortality risk; computes the annuity and the remainder at 12% and 4% growth at an assumed 5% hurdle labelled as an estimate; flags that the annuity must be paid in cash or stock in 105 days and a note is not payment; checks covenants; recommends counsel and an appraisal tied to the exit value.",
+    "answer_key": "Annuity about USD 3,226,829 a year at an assumed 5% hurdle. At 12% growth about USD 685,522 remains (about USD 274,209 estate tax saved at 40%); at 4% growth the remainder is zero. Annuity must be paid within 105 days after the anniversary and a note does not count (Reg. 25.2702-3). Grantor must survive the term or assets return to the estate. Covenants restricting distributions are a blocking issue; counsel drafts."
+  }
+]

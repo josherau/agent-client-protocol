@@ -1,6 +1,6 @@
 # CFO Skill Stack — Catalog
 
-98 new skills in 11 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
+102 new skills in 12 departments, built to sit on top of the 60+ finance skills already installed (marked **[existing]**; this stack routes to them, never duplicates them).
 
 Consolidation: 134 skills proposed across 7 research files → 86. Merges are noted in the `Merged from` column so nothing researched is lost.
 
@@ -95,6 +95,7 @@ Choosing structures, elections and timing so that less tax is owed, legally. Run
 | `intercompany-transfer-pricing` | Management fees, intercompany charges, §482 support, state addback risk | multi-entity-intercompany-tax | 02 |
 | `tax-strategy-lens` | Standing tax lens for any decision: event-to-lever trigger map (IRC section, 2026 figure, tier, executing skill), strategic tax questions in value order, materiality screen, CORE/PLANNING/AGGRESSIVE/AVOID ladder with listed-transaction never-list; index in `resources/tax-strategy-atlas/INDEX.md` | — | atlas |
 | `tax-credits-and-incentives` | Credit screen (WOTC status, §45S, §45B, §45E, §41, surviving energy credits) and state incentive capture & clawback file | — | new |
+| `owner-wealth-and-estate-planning` | Liquidity-at-death calculator, 2026 estate/gift/GST exemption (USD 15M), buy-sell funding, §6166/§2032A, GRAT/IDGT/§2036 trap screen, §2704 discounts, foundations, 529/§530A; QSBS and exit coordination (counsel drafts) | — | new |
 
 ## 5 · Pricing & profitability
 
@@ -164,6 +165,14 @@ SaaS unit economics → **[existing]** `private-equity:unit-economics`.
 |---|---|---|---|
 | `reporting-package-system` | Audience matrix (owner, management, board, lender, investor, holdco) with cadence, due BD, KPI pack and sign-off; commentary standard; brand/builder routing (Closed by Five, Koen Advisors, board/lender/investor skills); tie-out gate; per-client reporting calendar, version and send log | — | 06, 00 |
 | `cfo-benchmarking` | Benchmark program: families, source hierarchy with vintage and access route, normalization, quartile position, gap-to-USD sizing, prioritized action plan routed to lever skills (`advisory:benchmark` retrieves and renders) | — | 05, 06 |
+
+## 10 · Nonprofit, grants & government contracts
+
+| Skill | Produces | Merged from | Src |
+|---|---|---|---|
+| `nonprofit-finance-and-compliance` | Form 990 and schedule calendar with penalties; net-asset and functional-expense schedule; public-support computation; UBIT screen and Form 990-T decision; Section 4958 register with rebuttable-presumption files; §4960 covered-employee check; spin-out arm's-length file (IP at FMV, shared services, parent equity, board independence); state registration matrix | — | 02, 06 |
+| `grants-and-federal-awards-finance` | 2 CFR 200 (Oct 2024 revision) allowability screen, budget and justification, de minimis vs negotiated indirect strategy, time-and-effort and drawdown plan, subaward file, closeout and single-audit calendar; SBIR/STTR eligibility memo (ownership, affiliation, STTR split); ARPA-H indirect-reporting map | — | 02, 05 |
+| `government-contracts-pricing` | FAR-based cost build and rate sheet (fringe, overhead, G&A, wrap), contract-type memo with fee caps, TINA and CAS screens, DCAA-ready accounting checklist, ARPA-H and OTA pricing view, negotiation range | — | 05, 06 |
 
 ## Routing to existing skills (not rebuilt)
 

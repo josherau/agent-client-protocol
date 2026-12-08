@@ -119,6 +119,19 @@ If `clients/<client>/CLIENT.md` is absent, ask these before starting, then offer
 | Cost seg: building USD 3,000,000 (ex land); 25% reclassified | 750,000 deduction year 1 × 37% = 277,500 | PV of 39-yr SL on same 750,000 at 7% = 94,385 → **PV gain USD 183,115** before study cost (USD 15,000 [Est]) |
 | State add-back (state decouples; state rate 6%) | 400,000 × 6% cash tax now, recovered over MACRS life | Show per state |
 
+## Involuntary conversions (IRC §1033)
+
+Added 2026-12-08 from the tax strategy atlas (entry 41); quotes verified and logged in `verification/wealth-results.jsonl`.
+
+- **What it does.** If property is destroyed, stolen, seized or condemned and the proceeds are reinvested "into property similar or related in service or use", "no gain shall be recognized" (§1033(a)(1)); if the proceeds go to the owner as money, gain is deferred to the extent they are spent on similar property (§1033(a)(2)).
+- **Window.** Replacement is due by the end of "2 years after the close of the first taxable year in which any part of the gain upon the conversion is realized" (§1033(a)(2)(B)(i)); for condemned real property held for business or investment, "subsection (a)(2)(B)(i) shall be applied by substituting "3 years" for "2 years"" (§1033(g)(4)). Replacing with stock requires control of a corporation (§1033(a)(2)(A)).
+- **Basis.** Replacement property has a basis equal to "the cost of such property decreased in the amount of the gain not so recognized" (§1033(b)(2)), so the gain is deferred, not erased.
+- **Worked example [Calc].** Condemnation award USD 1,500,000 on property with basis USD 400,000 (gain USD 1,100,000); replacement real property bought for USD 1,600,000 within 3 years. Recognized gain USD 0; replacement basis USD 500,000 (USD 1,600,000 less USD 1,100,000); tax deferred 23.8% × USD 1,100,000 = USD 261,800.
+- **Mechanics.** Elect by omitting the gain from the return for the year realized and attaching a statement; if replacement fails, amend the year of realization. Use one regime per property: it stacks poorly with §1031, and the portion of an award received over time may fall under §453.
+- **Substantiation file.** Casualty or condemnation notice (proves seizure or threat), proceeds trace, replacement purchase documents, election statement.
+- **Tier.** CORE. The "similar or related in service or use" test is functional for owner-users and looser for investors.
+- *Check:* proceeds trace to replacement cost; calendar the 2- or 3-year deadline on the day of the award; deferred gain and the lower basis carried into `fixed-assets` depreciation schedules.
+
 ## Deliverable
 
 1. **Verdict first:** `2026 additions USD 1.12M: USD 940,000 qualify for 100% bonus (in service by 12/31), USD 90,000 SUV bonus, USD 90,000 deferred to 2027 (not in service). Federal tax deferred USD 347,800; PV benefit USD 80,200 [Est]. Cost seg on 100 Main St: PV gain USD 183,115.` (format; fill from data)

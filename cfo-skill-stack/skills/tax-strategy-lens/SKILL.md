@@ -101,11 +101,11 @@ Figures: 2026 unless stated. Cites point to the atlas entry (verified quote in `
 | 23 | Energy-efficient construction | §179D / §45L | §179D, §45L | §179D none if construction begins after 6/30/2026; §45L none for homes acquired after 6/30/2026 | PLANNING | `tax-credits-and-incentives` |
 | 24 | Owner's rental or short-term rental losses | Non-passive loss route | §469; Reg. §1.469-1T(e)(3)(ii)(A) | Average stay ≤ 7 days; REP > 750 hours; then §461(l) USD 256,000 / 512,000 (Rev. Proc. 2025-32 §4.31) | PLANNING; AGGRESSIVE with reconstructed logs | `owner-1040-integration` |
 | 25 | Swapping investment real estate | Like-kind exchange | §1031 | Identify 45 days, close 180 days; related-party 2-yr rule (§1031(f)) | CORE / PLANNING | `ma-tax-structuring` |
-| 26 | Property condemned or destroyed | Involuntary conversion | §1033 | Replace within 2 years (3 for condemned business real property) | CORE | gap |
+| 26 | Property condemned or destroyed | Involuntary conversion | §1033 | Replace within 2 years (3 for condemned business real property) | CORE | `fixed-asset-tax-depreciation` (§1033 section) |
 | 27 | Raising equity / C corp formation | QSBS | §1202 | 50/75/100% at 3/4/5 yrs; cap greater of USD 15,000,000 or 10× basis; gross assets ≤ USD 75,000,000 (stock after 7/4/2025) | CORE | `qsbs-1202-planning` |
 | 28 | Founder stock that may fail | Ordinary loss | §1244 | USD 50,000 / 100,000 MFJ per year; capital received ≤ USD 1,000,000 | CORE | `tax-planning-meeting` |
 | 29 | Contributing property to an entity | Tax-free formation | §351, §721 | 80% control (§368(c)); liabilities over basis taxed (§357(c)) | CORE | `entity-selection-conversion` |
-| 30 | Partner contributes, then takes cash | Disguised-sale trap | §707(a)(2); Reg. §1.707-3 | Transfers within 2 years presumed a sale | CORE (trap) | gap |
+| 30 | Partner contributes, then takes cash | Disguised-sale trap | §707(a)(2); Reg. §1.707-3 | Transfers within 2 years presumed a sale | CORE (trap) | `entity-selection-conversion` (§707 section) |
 | 31 | Borrowing | Interest deductibility | §163(j) | 30% of ATI with D&A add-back (permanent, OBBBA §70303); exempt if receipts ≤ USD 32M | CORE | `debt-financing-selector` |
 | 32 | Loans to family or affiliates | AFR loans | §7872 | AFR or above; gift loans ≤ USD 10,000 exempt (§7872(c)(2)) | CORE | `intercompany-transfer-pricing` |
 | 33 | Annual prepaid contracts | Advance-payment deferral | §451(c) | One-year deferral of the non-AFS portion | CORE | `revenue-recognition-606` |
@@ -120,25 +120,25 @@ Figures: 2026 unless stated. Cites point to the atlas entry (verified quote in `
 | 42 | Year-end, pass-through profit | QBI deduction | §199A | 20%; threshold USD 201,750 single / 403,500 MFJ; phase-in USD 75,000 / 150,000 (Rev. Proc. 2025-32 §4.26) | CORE | `qbi-199a-planning` |
 | 43 | Entity choice or conversion | C vs S vs partnership | §11(b), §1362 | 21% C rate vs 37% top individual; Form 2553 within 2 months 15 days | CORE / PLANNING | `entity-selection-conversion` |
 | 44 | Several related entities | Management company, fees | §482, §269, §267 | Arm's length; no rate benefit without real staff | PLANNING; AGGRESSIVE without staff | `intercompany-transfer-pricing` |
-| 45 | LLC with many investors or a trading platform | PTP trap | §7704 | Corporate tax unless ≥ 90% qualifying income | CORE (trap) | gap |
+| 45 | LLC with many investors or a trading platform | PTP trap | §7704 | Corporate tax unless ≥ 90% qualifying income | CORE (trap) | `entity-selection-conversion` (§7704 section) |
 | 46 | Owner hosts business meetings at home | Augusta Rule | §280A(g) | Rented < 15 days: income excluded, payer deducts FMV rent | PLANNING | `s-corp-owner-compensation` |
-| 47 | Owner works from home | Home office | §280A(c) | Exclusive, regular use; simplified USD 5/sq ft up to 300 sq ft (Pub. 587) | CORE | `s-corp-owner-compensation` (S corp); sole prop gap |
-| 48 | Owner sells the home | Home sale exclusion | §121 | USD 250,000 / 500,000; 2 of 5 years; post-5/6/1997 depreciation not excluded | CORE | gap |
+| 47 | Owner works from home | Home office | §280A(c) | Exclusive, regular use; simplified USD 5/sq ft up to 300 sq ft (Pub. 587) | CORE | `owner-1040-integration` (sole prop); `s-corp-owner-compensation` (S corp) |
+| 48 | Owner sells the home | Home sale exclusion | §121 | USD 250,000 / 500,000; 2 of 5 years; post-5/6/1997 depreciation not excluded | CORE | `owner-1040-integration` (§121 section) |
 | 49 | Loss year | NOL; excess business loss | §172, §461(l) | NOL offsets 80% of taxable income, no expiry; EBL over USD 256,000 / 512,000 becomes NOL | CORE | `owner-1040-integration`, `income-tax-provision` |
 | 50 | Failed subsidiary or worthless stock | Ordinary loss | §165(g)(3) | 80% owned, > 90% active receipts; 7-yr refund window (§6511(d)(1)) | PLANNING | `tax-planning-meeting` |
 | 51 | Selling the business | Structure and basis step-up | §338(h)(10), §336(e), §368(a)(1)(F), §1060, §197 | Buyer amortizes step-up over 15 yrs; Form 8023 by 15th day of 9th month (rates §10) | CORE / PLANNING | `ma-tax-structuring`, `purchase-price-allocation` |
 | 52 | Exit after heavy bonus or cost seg | Recapture | §1245, §1250 | Ordinary rates on §1245; 25% unrecaptured §1250 (§1(h)(1)(E)) | CORE | `ma-tax-structuring` |
-| 53 | Seller financing or earnout | Installment sale | §453, §453A, §453B | Recapture in year of sale; interest charge above USD 5,000,000 of notes; gifting the note triggers gain | CORE | `ma-tax-structuring` (§453B gap) |
+| 53 | Seller financing or earnout | Installment sale | §453, §453A, §453B | Recapture in year of sale; interest charge above USD 5,000,000 of notes; gifting the note triggers gain | CORE | `ma-tax-structuring` (§453B section) |
 | 54 | Selling QSBS early | QSBS rollover | §1045 | Held > 6 months; reinvest within 60 days | PLANNING | `qsbs-1202-planning` |
 | 55 | Selling or buying a partnership interest | Hot assets; inside step-up | §751, §743(b), §754 | Mandatory adjustment if built-in loss > USD 250,000 (§743(d)) | CORE | `ma-tax-structuring` |
 | 56 | Change-of-control payments | Golden parachute | §280G, §4999 | ≥ 3× base amount; 20% excise | PLANNING | `ma-tax-structuring` |
-| 57 | Capital gain to reinvest | Opportunity Zone 2.0 | §1400Z-2 | Invest within 180 days; 5-yr inclusion, 10% step-up (30% rural); OZ 1.0 gain recognized 12/31/2026 | PLANNING | `tax-planning-meeting` (OZ 2.0 gap) |
-| 58 | Gifting to family | Annual exclusion; exemption | §2503(b), §2010(c) | USD 19,000 per donee (Rev. Proc. 2025-32 §4.42); USD 15,000,000 exemption, 40% top rate | CORE | gap |
-| 59 | Moving business value to heirs | GRAT, IDGT sale, discounts | §2702, §§671-679, §2704, §2036 | Hurdle = §7520 rate; grantor must survive the term; §2036 pulls back retained interests | PLANNING / AGGRESSIVE | gap |
+| 57 | Capital gain to reinvest | Opportunity Zone 2.0 | §1400Z-2 | Invest within 180 days; 5-yr inclusion, 10% step-up (30% rural); OZ 1.0 gain recognized 12/31/2026 | PLANNING | `ma-tax-structuring` (OZ 2.0 section); `tax-planning-meeting` (OZ 1.0 inclusion) |
+| 58 | Gifting to family | Annual exclusion; exemption | §2503(b), §2010(c) | USD 19,000 per donee (Rev. Proc. 2025-32 §4.42); USD 15,000,000 exemption, 40% top rate | CORE | `owner-wealth-and-estate-planning` |
+| 59 | Moving business value to heirs | GRAT, IDGT sale, discounts | §2702, §§671-679, §2704, §2036 | Hurdle = §7520 rate; grantor must survive the term; §2036 pulls back retained interests | PLANNING / AGGRESSIVE | `owner-wealth-and-estate-planning` |
 | 60 | Charitable intent before an exit | CRT | §664 | Payout 5-50%; remainder ≥ 10%; fund before a binding sale | PLANNING | `exit-readiness-program` |
-| 61 | Large annual giving | DAF bunching; foundation | §170, §4966, §4940 | 0.5% AGI floor (§170(b)(1)(I)); corp 1% floor, 10% cap; foundation 1.39% excise, 5% payout | CORE / PLANNING | `year-end-tax-close` (DAF, foundation gap) |
-| 62 | Owner 70½+ with an IRA | QCD | §408(d)(8) | USD 111,000 (Notice 2025-67), direct to a public charity, not a DAF | CORE | gap |
-| 63 | Children's education | 529 superfunding; Trump account | §529, §530A | 5 × USD 19,000 = USD 95,000 per donor; K-12 USD 20,000 (§529(e)(3)(A)); §530A up to USD 5,000/yr (OBBBA §70204) | CORE | gap |
+| 61 | Large annual giving | DAF bunching; foundation | §170, §4966, §4940 | 0.5% AGI floor (§170(b)(1)(I)); corp 1% floor, 10% cap; foundation 1.39% excise, 5% payout | CORE / PLANNING | `owner-1040-integration` (DAF); `owner-wealth-and-estate-planning` (foundation); `year-end-tax-close` (corporate floor) |
+| 62 | Owner 70½+ with an IRA | QCD | §408(d)(8) | USD 111,000 (Notice 2025-67), direct to a public charity, not a DAF | CORE | `owner-1040-integration` (QCD section) |
+| 63 | Children's education | 529 superfunding; Trump account | §529, §530A | 5 × USD 19,000 = USD 95,000 per donor; K-12 USD 20,000 (§529(e)(3)(A)); §530A up to USD 5,000/yr (OBBBA §70204) | CORE | `owner-wealth-and-estate-planning` |
 | 64 | Expanding into a new state | Nexus, apportionment, PTET, sales tax | State law | No federal figure; state rules per executing skill | CORE | `state-income-tax-nexus`, `sales-use-tax-compliance` |
 | 65 | Promoter pitch (captive, easement, ERC, foreign pension) | Never-list screen | §6707A, §7701(o) | See risk ladder | AVOID | `tax-controversy-and-risk` |
 

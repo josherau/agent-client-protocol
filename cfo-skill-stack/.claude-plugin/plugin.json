@@ -1,7 +1,7 @@
 {
   "name": "cfo-stack",
   "version": "1.0.0",
-  "description": "86 CFO skills for a US fractional CFO/COO and holdco CEO: accounting policy, audit readiness, internal controls, tax compliance and strategy (2026, post-OBBBA), pricing and profitability, working capital and spend, treasury and risk, debt and equity financing, M&A buy-side/sell-side/integration, board and investor reporting, holdco capital allocation. Routes to existing close, FP&A, PE and IB skills instead of duplicating them.",
+  "description": "CFO skill stack for a US fractional CFO/COO and holdco CEO, run on an always-on operating doctrine (SessionStart hook): accounting policy, audit readiness, internal controls, tax compliance and strategy (2026, post-OBBBA), pricing and profitability, working capital and spend, treasury and risk, debt and equity financing, M&A buy-side/sell-side/integration, board and investor reporting, holdco capital allocation, AI and healthcare pricing, tax strategy lens, nonprofit, grants and government contracts. Routes to existing close, FP&A, PE and IB skills instead of duplicating them.",
   "author": { "name": "cfo-stack" },
   "keywords": ["cfo", "finance", "accounting", "tax", "treasury", "pricing", "m&a", "audit", "fractional-cfo", "holdco"]
 }

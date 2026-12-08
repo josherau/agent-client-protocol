@@ -141,6 +141,18 @@ Added 2026-12-08 from the tax strategy atlas (entry 69, Capital "Interest-charge
 - **Interactions.** The commission reduces the operating company's QBI (`qbi-199a-planning`); state conformity varies (`state-income-tax-nexus`); DISC shares can be part of exit structuring (`ma-tax-structuring`).
 - *Check:* 95% receipts and assets tests computed with source data; commission computed under all three methods; cash moved to the DISC account within the year's deadline set by the CPA.
 
+## Foreign dividends deduction (IRC §245A)
+
+Added 2026-12-08 from the tax strategy atlas (entry 68); quotes verified and logged in `verification/wealth-results.jsonl`. The earlier atlas pointer to this skill had no matching section until now.
+
+- **What it does.** A domestic C corporation that is a U.S. shareholder of a specified 10-percent owned foreign corporation takes a deduction "equal to the foreign-source portion of such dividend" (§245A(a)). Tax on the dividend falls from 21% to zero when the deduction applies.
+- **Holding period.** The shares must be held more than 365 days in a 731-day period: §246(c)(5)(A) applies the §246(c) holding rules to §245A "by substituting "365 days" for "45 days" each place it appears".
+- **Worked example [Calc].** Domestic parent receives a USD 2,000,000 dividend from a 100%-owned foreign subsidiary, foreign-source, holding period met: deduction USD 2,000,000, U.S. tax USD 0 versus USD 420,000 at 21%.
+- **Limits.** No foreign tax credit on a dividend that qualifies for the deduction (§245A(d)) [unverified at primary source: not quoted]; hybrid dividends are excluded (§245A(e)) [unverified at primary source: not quoted]; extraordinary disposition rules in Reg. §1.245A-5 [unverified at primary source: not fetched]. The earnings are usually taxed first under NCTI (§951A, above); §964(e) recharacterizes gain on a sale of the stock as a dividend.
+- **Filing.** Form 1120 Schedule C. Substantiation file: subsidiary earnings and dividend ledger, ownership chart, holding-period evidence.
+- **Tier.** CORE. Individuals and pass-through owners do not qualify; a pass-through owner of a foreign subsidiary should look at the §962 election and `entity-selection-conversion`.
+- *Check:* ownership and holding period traced to dates; dividend sourced as foreign; NCTI computed first so earnings are not double counted.
+
 ## Deliverable
 
 1. **Form-trigger matrix** (entity, form, filer category, owner, due date, status). 2. **Foreign-account register** (account, institution, country, maximum USD value, FBAR and Form 8938 flags). 3. **Withholding register** (payee, payment type, source, form on file, expiry, rate, withheld, deposited, 1042-S filed). 4. **Exposure table** (form, entity, year, formula, USD) and a cure recommendation. 5. **One-paragraph CFO summary** stating the largest single exposure, the cure path and the owner. Everything is a draft; no filing or payment occurs without sign-off from the CFO and the CPA.

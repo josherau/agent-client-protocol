@@ -43,6 +43,7 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to a rais
 | S-corp / LLC structure effects of taking equity | `entity-selection-conversion`, `qsbs-1202-planning` |
 | Hurdle rate and cost of equity | → `cost-of-capital` |
 | Selling the company | → `acquisition-strategy-and-sourcing` and M&A skills |
+| Non-dilutive funding (SBIR/STTR, NIH, ARPA-H, grants) as an alternative or complement to equity; spin-out from a nonprofit | → `grants-and-federal-awards-finance`, `government-contracts-pricing`, `nonprofit-finance-and-compliance` |
 
 ## Inputs
 

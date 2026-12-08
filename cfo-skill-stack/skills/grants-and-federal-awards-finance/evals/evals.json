@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mtdc-de-minimis",
+    "query": "Budget: salaries 400,000, fringe 100,000, supplies 50,000, equipment 60,000, one subaward 200,000. We elect the de minimis rate. What is the MTDC base, the indirect cost, and the total?",
+    "files": [],
+    "expected_behavior": [
+      "MTDC = 400,000 + 100,000 + 50,000 + first 50,000 of the subaward = 600,000; equipment excluded",
+      "Indirect at 15% of MTDC = 90,000",
+      "Total = direct 810,000 + 90,000 = 900,000",
+      "Notes the 15% de minimis rate and the 50,000 subaward limit come from the revision effective October 1, 2024"
+    ],
+    "answer_key": {
+      "mtdc": 600000,
+      "indirect": 90000,
+      "total": 900000
+    }
+  },
+  {
+    "id": "sbir-nonprofit-majority-owner",
+    "query": "Our spin-out is 62% owned by the nonprofit that created it. Can it apply for SBIR awards? What are the alternatives?",
+    "files": [],
+    "expected_behavior": [
+      "States that on the text of 13 CFR 121.702 the applicant must be more than 50% owned and controlled by US individuals, small businesses or listed entities, so a nonprofit majority owner fails as written, flagged as an inference to confirm with SBA or counsel",
+      "Mentions affiliation (13 CFR 121.103) counts the parent",
+      "Offers STTR with the nonprofit as the research institution (at least 40% small business, at least 30% research institution) or a cap-table restructure",
+      "Says the SBA Policy Directive (award sizes, PI employment rule) could not be verified and must be checked on SBIR.gov"
+    ],
+    "answer_key": {
+      "eligible_as_written": false,
+      "sttr_small_business_min_pct": 40,
+      "sttr_research_institution_min_pct": 30
+    }
+  },
+  {
+    "id": "audit-threshold-and-contract-rate",
+    "query": "We expended USD 1.2 million in federal grants last year. Do we need a single audit, when is it due, and can we use our 15% de minimis rate on our new FAR cost-plus contract?",
+    "files": [],
+    "expected_behavior": [
+      "Single or program-specific audit is required at 1,000,000 or more of federal expenditures (threshold raised from 750,000 effective October 1, 2024)",
+      "Reporting package due the earlier of 30 calendar days after the auditor's report or nine months after period end",
+      "The de minimis rate must not be applied to cost-reimbursement contracts issued under the FAR; use a negotiated or provisional rate with a FAR-ready system",
+      "If any awards are HHS awards to a for-profit, 2 CFR 300.218 offers different audit options"
+    ],
+    "answer_key": {
+      "single_audit_required": true,
+      "threshold": 1000000,
+      "deminimis_on_far_cost_contract": false
+    }
+  }
+]

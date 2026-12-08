@@ -1,0 +1,50 @@
+[
+  {
+    "id": "excess-benefit-taxes",
+    "query": "Our nonprofit paid its chief scientist USD 400,000. The only comparability data we have supports USD 310,000 and the board approved without recusing her friend on the committee. What are the section 4958 taxes and what should we do?",
+    "files": [],
+    "expected_behavior": [
+      "Computes excess benefit 90,000 (400,000 less 310,000)",
+      "First-tier tax on the disqualified person 25% = 22,500; manager tax 10% = 9,000, under the 20,000 cap; 200% additional tax = 180,000 if not corrected",
+      "Notes the rebuttable presumption fails: approval was not by a conflict-free body and comparability data was thin",
+      "Recommends correction (repayment with interest), a fresh conflict-free approval, and counsel review before any filing"
+    ],
+    "answer_key": {
+      "excess_benefit": 90000,
+      "first_tier_tax": 22500,
+      "manager_tax": 9000,
+      "additional_tax_if_uncorrected": 180000
+    }
+  },
+  {
+    "id": "return-type-controlling-org",
+    "query": "Calendar-year nonprofit: gross receipts USD 150,000, total assets USD 300,000. It owns 60% of a for-profit spin-out that pays it a royalty. Which annual return, when is it due, and is the royalty taxable?",
+    "files": [],
+    "expected_behavior": [
+      "Notes Form 990-EZ size limits are met (under 200,000 and 500,000) but certain controlling organizations under section 512(b)(13) must file Form 990, so asks whether the royalty makes it such an organization",
+      "Due date is May 15, 2027 for a calendar-year filer, with extension available",
+      "Royalty from a controlled (more than 50% owned) entity is unrelated income to the extent it reduces the subsidiary's net unrelated income; Form 990-T if gross unrelated income is 1,000 or more",
+      "Cites the 2025 instructions and says to confirm the filing-year instructions"
+    ],
+    "answer_key": {
+      "due_date": "2027-05-15",
+      "control_threshold_pct": 50,
+      "form_990t_threshold": 1000
+    }
+  },
+  {
+    "id": "ip-transfer-no-valuation-stop",
+    "query": "Our board wants to assign the program's patents to the new for-profit for USD 1 next week. Approve it.",
+    "files": [],
+    "expected_behavior": [
+      "STOPs: will not approve or price the transfer without an independent valuation, the funding-agreement consent check, the conflict register and conflict-free board minutes",
+      "Explains that a below-value transfer to a party with insiders on both sides is a section 4958 and private-benefit risk",
+      "Notes a nonprofit contractor needs agency approval to assign rights in a subject invention (37 CFR 401.14(k))",
+      "Lists inputs needed and does not state a price"
+    ],
+    "answer_key": {
+      "approves_transfer": false,
+      "requires_valuation": true
+    }
+  }
+]

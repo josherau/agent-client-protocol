@@ -66,9 +66,13 @@ Use for multi-domain or ambiguous requests and for event-driven programs (raise,
 | "Year-end / tax planning" | `tax-planning-meeting` (which orchestrates the tax skills) → `year-end-tax-close` → `small-business:tax-season-organizer` |
 | "Tax return prep / CPA package" | `year-end-tax-close` → `business-return-prep-package` → `owner-1040-integration` → `small-business:tax-prep` |
 | "1099s / W-2s / backup withholding / TIN" | `information-returns-1099-w2` |
+| "Form 990 / 990-T / UBIT / excess benefit / 4958 / public support / nonprofit net assets / spin-out from a nonprofit (IP, shared services, board independence)" | `nonprofit-finance-and-compliance` → `tax-strategy-lens` (structure) → `healthcare-pricing-and-reimbursement` (if referral or FMV pricing) → `deliverable-tieout-review` |
+| "NIH / SBIR / STTR / grant budget / indirect rate / de minimis / single audit / allowable cost / ARPA-H grant" | `grants-and-federal-awards-finance` → `nonprofit-finance-and-compliance` (if a nonprofit parent or partner) → `equity-fundraising-playbook` (non-dilutive vs equity) |
+| "Price a government proposal / FAR / wrap rate / fringe overhead G&A / TINA / CAS / DCAA / cost-plus / OTA / ARPA-H contract" | `government-contracts-pricing` → `grants-and-federal-awards-finance` (if grant or cooperative agreement) → `internal-controls-design` (accounting system) → `deliverable-tieout-review` |
 | "Property tax / unclaimed property / escheat" | `property-tax-and-unclaimed-property` |
 | "Foreign sub / 5472 / FBAR / paying a foreign vendor" | `international-tax-compliance-basics` |
 | "Tax credits / WOTC / incentives / clawback" | `tax-credits-and-incentives` → `rd-expensing-and-credit` |
+| "Estate tax / what if I die / buy-sell funding / gift shares / GRAT / IDGT / family entity discount / 529 / Trump account / foundation" | `owner-wealth-and-estate-planning` → `qsbs-1202-planning` → `exit-readiness-program` (route drafting to estate counsel) |
 | "Sales tax / nexus" | `sales-use-tax-compliance` → `state-income-tax-nexus` |
 | "Raise prices / margins down" | `gross-margin-bridge` → `customer-product-profitability` → `pricing-economics` → `price-increase-playbook` |
 | "Discounting out of control" | `pocket-price-waterfall` → `discount-governance-deal-desk` |

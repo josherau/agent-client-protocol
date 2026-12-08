@@ -118,6 +118,20 @@ Applies [`cfo-operating-doctrine`](../cfo-operating-doctrine/SKILL.md) to the ye
 
 State conformity differs: some states decouple from the OBBBA §163(j) change (Michigan, Pennsylvania [unverified at primary source: state statutes not retrieved]), creating a state add-back and a separate state carryforward.
 
+## Meals policy and account mapping (IRC §274 as changed by OBBBA §70305)
+
+Added 2026-12-08 from the tax strategy atlas (entry 7); quotes verified and logged in `verification/wealth-results.jsonl`.
+
+- **Entertainment.** No deduction for an item "with respect to an activity which is of a type generally considered to constitute entertainment, amusement, or recreation" (§274(a)(1)(A)), whatever the business purpose. Client sports and theater tickets are zero.
+- **Business meals.** The deduction "shall not exceed 50 percent of the amount of such expense" (§274(n)(1)).
+- **Employee events.** "Expenses for recreational, social, or similar activities (including facilities therefor) primarily for the benefit of employees" are excepted from the entertainment disallowance (§274(e)(4)); the exception covers events for employees other than highly compensated employees (§414(q)), so open holiday parties and picnics to all employees and keep an eligibility list.
+- **Employer-convenience meals.** After OBBBA, "any expense for meals described in section 119(a)" is nondeductible (§274(o)(2)) for amounts paid or incurred after December 31, 2025 (P.L. 119-21 §70305). Office cafeterias, free lunches and snacks therefore lose the deduction for 2026 and later (previously partly deductible). A new exception covers remote-site food for workers on fishing vessels and processing facilities (§274(n)(2)(C)(v)).
+- **Substantiation.** Amount, time and place, business purpose and business relationship, supported by "adequate records or by sufficient evidence corroborating the taxpayer's own statement" (§274(d)). Where a meal and an entertainment event are billed together, the costs must be separately stated [unverified at primary source: separate-statement rule is in Reg. §1.274-12, not quoted].
+- **Account mapping.** Four GL accounts: (1) meals 50%, (2) meals 100% (§274(e) exceptions, such as items sold to customers), (3) employee events 100%, (4) nondeductible entertainment and employer-convenience meals. Capture attendees and purpose on the receipt or card memo.
+- **Worked example [Calc].** USD 20,000 of client meals (50%) = USD 10,000; USD 8,000 holiday party (100%) = USD 8,000; USD 5,000 client sports tickets = USD 0. Deduction USD 18,000; at 37%, USD 6,660 saved. An office cafeteria subsidy of USD 30,000 that was 50% deductible [Est] now adds USD 15,000 of taxable income for 2026 (about USD 5,550 of tax at 37%).
+- **Tier.** CORE. State conformity varies (`state-income-tax-nexus`).
+- *Check:* the GL maps to the four accounts; M-1 adjustments for meals and entertainment tie to the accounts; the 2026 cafeteria and snack spend is moved to nondeductible.
+
 ## Deliverable
 
 1. **Verdict line:** `Year-end tax close, TY2026, 4 entities: 3 ready for CPA, 1 open (basis data). 163(j): limit USD 4.10M vs BIE USD 5.00M, carryforward USD 0.90M. Dec 31 actions open: 2 (PTET payment, equipment in service).`

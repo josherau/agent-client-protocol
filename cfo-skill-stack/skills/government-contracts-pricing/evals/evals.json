@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wrap-rate-price-build",
+    "query": "Pools: direct labor 1,000,000; fringe pool 280,000; overhead pool 350,000 on labor plus fringe; G&A pool 420,000 on total cost input of 1,930,000. Proposal direct labor 500,000, other direct 100,000, fee 8%. Compute the rates, total cost and price.",
+    "files": [],
+    "expected_behavior": [
+      "Fringe 28%; overhead 350,000/1,280,000 = 27.34%; G&A 420,000/1,930,000 = 21.76%",
+      "Fringe 140,000; overhead 175,000; total cost input 915,000; G&A 199,119",
+      "Total cost 1,114,119; fee 8% = 89,130; price 1,203,249",
+      "Notes the 8% fee is a house planning assumption and that research CPFF fee is capped at 15% of estimated cost"
+    ],
+    "answer_key": {
+      "fringe_pct": 28.0,
+      "overhead_pct": 27.34,
+      "ga_pct": 21.76,
+      "total_cost": 1114119,
+      "price": 1203249
+    }
+  },
+  {
+    "id": "tina-and-fee-cap",
+    "query": "We are bidding a USD 2.2 million cost-plus-fixed-fee research prime contract. A reviewer wants a 17% fee and says TINA applies at USD 2 million. Who is right?",
+    "files": [],
+    "expected_behavior": [
+      "Current FAR 15.403-4 threshold is USD 2.5 million for prime contracts awarded on or after July 1, 2018 (raised from USD 2 million by the rule effective October 1, 2025), so certified cost or pricing data is not triggered at 2.2 million absent modifications that push the cumulative pricing adjustment over the threshold",
+      "Fee on experimental, developmental or research CPFF work cannot exceed 15% of estimated cost, so 17% is not allowed",
+      "Notes some FAR examples still show the old number and that exceptions and modifications must be tested",
+      "Recommends counsel review before any certification"
+    ],
+    "answer_key": {
+      "tina_threshold": 2500000,
+      "tina_triggered": false,
+      "max_research_fee_pct": 15
+    }
+  },
+  {
+    "id": "arpa-h-ota-cas",
+    "query": "ARPA-H wants us to bid an other transaction. Do CAS, TINA and DCAA audits apply, and how should we price it?",
+    "files": [],
+    "expected_behavior": [
+      "Confirms ARPA-H has authority to enter other transactions and must use competitive procedures to the maximum extent practicable",
+      "States that OT exemption from FAR, CAS and TINA is a house inference that must be confirmed in the agreement and is not verified at primary source",
+      "Prices from a FAR-style cost build mapped to milestones, with cost share and payment terms negotiated",
+      "Advises keeping the books FAR-ready and reading the agreement's audit and records clauses"
+    ],
+    "answer_key": {
+      "states_unverified": true,
+      "ota_exemption_verified": false
+    }
+  }
+]

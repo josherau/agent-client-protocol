@@ -121,6 +121,18 @@ Comparison at 2x: a 5% phantom plan with base value 20.00 pays 5% × 20.00 = **1
 
 ASC 718 example (C-corp): 100,000 options, calculated-value fair value USD 2.50 each, 4-year vest: total expense **USD 250,000**; straight-line **USD 62,500 per year** [Calc]; cap-table and expense schedule must tie.
 
+## Nonqualified deferred compensation and split-dollar (IRC §§409A, 404(a)(5), 101(j); Reg. §§1.61-22, 1.7872-15)
+
+Added 2026-12-08 from the tax strategy atlas (entry 30); quotes verified and logged in `verification/wealth-results.jsonl`.
+
+- **§409A design test.** A plan must permit distribution only on defined events: "compensation deferred under the plan may not be distributed earlier than" separation from service, disability, death, a specified time, a change in control or an unforeseeable emergency (§409A(a)(2)(A)), and elections must be made on time. A failure includes the amount in income and adds an additional tax of "20 percent of the compensation which is required to be included in gross income" (§409A(a)(1)(B)(i)(II)), plus interest at "the underpayment rate plus 1 percentage point" back to the deferral year (§409A(a)(1)(B)(ii)). Treat every deferral, severance and bonus-delay clause as in scope.
+- **Employer deduction timing.** The employer deducts deferred pay in the year it is "includible in the gross income of employees participating in the plan" (§404(a)(5)), not when accrued; model the book-tax difference. A rabbi trust protects against employer discretion but not creditors.
+- **Employer-owned life insurance (§101(j)).** Death proceeds are limited to premiums paid unless an exception applies: "In the case of an employer-owned life insurance contract with respect to which the notice and consent requirements of paragraph (4) are met, paragraph (1) shall not apply to any of the following" (§101(j)(2)). Get written notice and consent before issuance; a missing consent turns the excess proceeds into income. Tier AVOID without it.
+- **Split-dollar.** Two regimes: the economic benefit regime ("Paragraph (d) of this section sets forth rules for the taxation of economic benefits provided under a split-dollar life insurance arrangement", Reg. §1.61-22(a)) and the loan regime (Reg. §1.7872-15). Pick the regime in the documents before the first premium; the owner of the policy and who is entitled to the cash value decide it. Gift and estate consequences when the insured is an owner: `owner-wealth-and-estate-planning`.
+- **Worked example [Calc].** Executive defers USD 300,000 of bonus under a plan that lets the executive pick the payment date after 3 years: a 409A failure includes USD 300,000 in income and adds USD 60,000 (20%) plus interest at the underpayment rate plus 1 point; the company deduction follows the income year. Fix with a fixed date or defined event.
+- **Tier.** PLANNING for plan design; counsel and a plan document are required.
+- *Check:* every deferral has a permitted payment event and an election date; every employer-owned policy has a signed notice and consent on file; the book-tax deduction schedule is built.
+
 ## Deliverable
 
 1. **One-line verdict first:** `Recommend profits interests, 10% pool, threshold USD 20.0M (valuation dated 2026-11-15), 4-year vest plus sale-event acceleration. At 2x exit equity (USD 40.0M) payout USD 2.0M, 5.0% dilution to owners.`
